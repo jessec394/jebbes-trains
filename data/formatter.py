@@ -1,4 +1,3 @@
-"""Rewrite data/map_data.py in its canonical layout (sorted, one entry per line). Run: python data/formatter.py"""
 import os, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
