@@ -1,6 +1,6 @@
 Modes = {
-    "High-Speed Rail": {'Color': '#101957', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 3, 'MinorPx': 10, 'MinorZoom': 6, 'Name': 'High-Speed Rail', 'Weight': 8.0, 'zOrder': 1},
-    "Intercity Rail": {'Color': '#4A6BA0', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 4, 'MinorPx': 10, 'MinorZoom': 7, 'Name': 'Intercity Rail', 'Weight': 2.5, 'zOrder': 2},
+    "High-Speed Rail": {'Badge': 'Operator', 'Color': '#101957', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 3, 'MinorPx': 10, 'MinorZoom': 6, 'Name': 'High-Speed Rail', 'Weight': 8.0, 'zOrder': 1},
+    "Intercity Rail": {'Badge': 'Operator', 'Color': '#4A6BA0', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 4, 'MinorPx': 10, 'MinorZoom': 7, 'Name': 'Intercity Rail', 'Weight': 2.5, 'zOrder': 2},
     "Heavy Rail": {'Color': '#B840B4', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 6, 'MinorPx': 8, 'MinorZoom': 9, 'Name': 'Heavy Rail', 'Weight': 5.0, 'zOrder': 3},
     "Heavy Metro": {'Color': '#EB0D0D', 'MajorPxMax': 12, 'MajorPxMin': 10, 'MajorZoom': 9, 'MinorPx': 7, 'MinorZoom': 12, 'Name': 'Heavy Metro', 'Weight': 6.0, 'zOrder': 7},
     "Light Metro": {'Color': '#D87B16', 'MajorPxMax': 12, 'MajorPxMin': 10, 'MajorZoom': 9, 'MinorPx': 7, 'MinorZoom': 12, 'Name': 'Light Metro', 'Weight': 6.0, 'zOrder': 6},
@@ -14,11 +14,25 @@ Nodes = {
 }
 
 Stations = {
+    "103rd St (Rosemoor) [65xeu7]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.70675, -87.60737), 'Span': [(41.70643, -87.60744), (41.70708, -87.60729)]},
+            'Track 2': {'Location': (41.70674, -87.60727), 'Span': [(41.70642, -87.60734), (41.70707, -87.60720)]},
+        },
+    },
     "103rd St/Watts Towers [xr4b59]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (33.94226, -118.24321), 'Span': [(33.94184, -118.24321), (33.94267, -118.24321)]},
             'Track 2': {'Location': (33.94226, -118.24313), 'Span': [(33.94184, -118.24313), (33.94267, -118.24313)]},
+        },
+    },
+    "107th St [9jmfcc]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.69952, -87.60902), 'Span': [(41.69932, -87.60907), (41.69972, -87.60898)]},
+            'Track 2': {'Location': (41.69951, -87.60892), 'Span': [(41.69931, -87.60897), (41.69971, -87.60887)]},
         },
     },
     "109th Ave [h6ppkm]": {
@@ -40,6 +54,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.95062, -93.09751), 'Span': [(44.95033, -93.09720), (44.95092, -93.09782)]},
             'Track 2': {'Location': (44.95060, -93.09755), 'Span': [(44.95090, -93.09786), (44.95031, -93.09724)]},
+        },
+    },
+    "111th St (Pullman) [zu643w]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.69296, -87.61052), 'Span': [(41.69270, -87.61058), (41.69322, -87.61046)]},
+            'Track 2': {'Location': (41.69295, -87.61042), 'Span': [(41.69269, -87.61048), (41.69321, -87.61036)]},
         },
     },
     "117th Ave [9vkdy2]": {
@@ -65,6 +86,13 @@ Stations = {
             'Track 2': {'Location': (44.74752, -93.21771), 'Span': [(44.74716, -93.21771), (44.74788, -93.21771)]},
         },
     },
+    "147th St (Sibley Blvd) [n85q7h]": {
+        'Region': ['Harvey', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.62353, -87.63573), 'Span': [(41.62273, -87.63616), (41.62432, -87.63530)]},
+            'Track 2': {'Location': (41.62350, -87.63564), 'Span': [(41.62270, -87.63607), (41.62430, -87.63522)]},
+        },
+    },
     "147th St [sa7gye]": {
         'Region': ['Apple Valley', 'Minnesota', 'USA'],
         'Platforms': {
@@ -84,6 +112,13 @@ Stations = {
     },
     "18th & California [7wyk4v]": {'Location': (39.74659, -104.99030), 'Region': ['Denver', 'Colorado', 'USA'], 'Span': [(39.74627, -104.99071), (39.74691, -104.98989)]},
     "18th & Stout [qs9fvt]": {'Location': (39.74819, -104.99013), 'Region': ['Denver', 'Colorado', 'USA'], 'Span': [(39.74789, -104.99053), (39.74850, -104.98973)]},
+    "18th St [4g68ne]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.85748, -87.61778), 'Span': [(41.85723, -87.61767), (41.85772, -87.61790)]},
+            'Track 2': {'Location': (41.85750, -87.61768), 'Span': [(41.85725, -87.61758), (41.85775, -87.61778)]},
+        },
+    },
     "18th [a6nj3m]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -97,6 +132,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.74789, -104.98688), 'Span': [(39.74759, -104.98719), (39.74819, -104.98657)]},
             'Track 2': {'Location': (39.74793, -104.98694), 'Span': [(39.74763, -104.98725), (39.74822, -104.98662)]},
+        },
+    },
+    "211th St (Lincoln Hwy) [7ry6m7]": {
+        'Region': ['Olympia Fields', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.50634, -87.69832), 'Span': [(41.50547, -87.69879), (41.50722, -87.69785)]},
+            'Track 2': {'Location': (41.50631, -87.69821), 'Span': [(41.50543, -87.69867), (41.50719, -87.69774)]},
         },
     },
     "25th & Welton [gyrywa]": {
@@ -118,6 +160,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.75510, -104.97752), 'Span': [(39.75483, -104.97788), (39.75537, -104.97717)]},
             'Track 2': {'Location': (39.75514, -104.97759), 'Span': [(39.75487, -104.97794), (39.75541, -104.97724)]},
+        },
+    },
+    "27th St [xdp9un]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.84419, -87.61342), 'Span': [(41.84395, -87.61330), (41.84444, -87.61353)]},
+            'Track 2': {'Location': (41.84422, -87.61333), 'Span': [(41.84397, -87.61321), (41.84446, -87.61345)]},
         },
     },
     "2nd Ave & Abilene [mzra5k]": {
@@ -228,6 +277,13 @@ Stations = {
             'Track 2': {'Location': (44.92081, -93.21995), 'Span': [(44.92114, -93.22019), (44.92048, -93.21973)]},
         },
     },
+    "47th St (Kenwood) [9ry686]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.80949, -87.59121), 'Span': [(41.80936, -87.59112), (41.80962, -87.59130)]},
+            'Track 2': {'Location': (41.80952, -87.59112), 'Span': [(41.80940, -87.59103), (41.80965, -87.59121)]},
+        },
+    },
     "47th [eua5tr]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -264,7 +320,30 @@ Stations = {
             'Track 2': {'Location': (41.80250, -87.61851), 'Span': [(41.80187, -87.61850), (41.80312, -87.61853)]},
         },
     },
+    "51st-53rd St (Hyde Park) [yhadbe]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.80140, -87.58721), 'Span': [(41.80066, -87.58708), (41.80214, -87.58739)]},
+            'Track 2': {'Location': (41.80139, -87.58716), 'Span': [(41.80065, -87.58703), (41.80213, -87.58733)]},
+        },
+    },
     "54th/Cermak [9e3csa]": {'Location': (41.85181, -87.75780), 'Region': ['Cicero', 'Illinois', 'USA'], 'Span': [(41.85182, -87.75692), (41.85179, -87.75868)]},
+    "55th-56th-57th St [fjv8dk]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.79273, -87.58783), 'Span': [(41.79188, -87.58802), (41.79358, -87.58764)]},
+            'Track 2': {'Location': (41.79272, -87.58773), 'Span': [(41.79187, -87.58793), (41.79357, -87.58754)]},
+            'Track 3': {'Location': (41.79273, -87.58768), 'Span': [(41.79188, -87.58787), (41.79358, -87.58749)]},
+            'Track 4': {'Location': (41.79272, -87.58759), 'Span': [(41.79187, -87.58778), (41.79357, -87.58739)]},
+        },
+    },
+    "59th St (University of Chicago) [kx98kk]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.78738, -87.58894), 'Span': [(41.78691, -87.58905), (41.78785, -87.58884)]},
+            'Track 2': {'Location': (41.78738, -87.58890), 'Span': [(41.78690, -87.58901), (41.78785, -87.58879)]},
+        },
+    },
     "5th Ave/Arts District [ramhap]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
         'Platforms': {
@@ -294,6 +373,15 @@ Stations = {
             'Track 2': {'Location': (45.07007, -93.36847), 'Span': [(45.06974, -93.36826), (45.07039, -93.36869)]},
         },
     },
+    "63rd St [yyf52j]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.77965, -87.59081), 'Span': [(41.77909, -87.59094), (41.78021, -87.59068)]},
+            'Track 2': {'Location': (41.77964, -87.59071), 'Span': [(41.77908, -87.59084), (41.78020, -87.59059)]},
+            'Track 3': {'Location': (41.77964, -87.59067), 'Span': [(41.77907, -87.59079), (41.78021, -87.59053)]},
+            'Track 4': {'Location': (41.77963, -87.59057), 'Span': [(41.77906, -87.59070), (41.78020, -87.59044)]},
+        },
+    },
     "63rd [s3hb3j]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -316,6 +404,27 @@ Stations = {
             'Track 2': {'Location': (34.03800, -118.22887), 'Span': [(34.03726, -118.22869), (34.03874, -118.22903)]},
         },
     },
+    "75th St (Grand Crossing) [fpdh8x]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.75918, -87.59539), 'Span': [(41.75899, -87.59543), (41.75938, -87.59534)]},
+            'Track 2': {'Location': (41.75917, -87.59529), 'Span': [(41.75898, -87.59533), (41.75937, -87.59524)]},
+        },
+    },
+    "79th St (Chatham) [t3mfcs]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.75064, -87.59733), 'Span': [(41.75025, -87.59742), (41.75102, -87.59725)]},
+            'Track 2': {'Location': (41.75062, -87.59722), 'Span': [(41.75023, -87.59731), (41.75101, -87.59714)]},
+        },
+    },
+    "79th St (Cheltenham) [bwup8f]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.75278, -87.55341), 'Span': [(41.75236, -87.55297), (41.75319, -87.55385)]},
+            'Track 2': {'Location': (41.75281, -87.55334), 'Span': [(41.75240, -87.55290), (41.75322, -87.55378)]},
+        },
+    },
     "79th [rn8jjv]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -332,6 +441,20 @@ Stations = {
             'Track 4': {'Location': (34.04840, -118.25894), 'Span': [(34.04811, -118.25922), (34.04870, -118.25867)]},
         },
     },
+    "83rd St (Avalon Park) [vvd3nm]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.74462, -87.59870), 'Span': [(41.74443, -87.59874), (41.74480, -87.59866)]},
+            'Track 2': {'Location': (41.74460, -87.59859), 'Span': [(41.74442, -87.59864), (41.74479, -87.59855)]},
+        },
+    },
+    "83rd St (South Chicago) [78snfy]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.74576, -87.55162), 'Span': [(41.74523, -87.55161), (41.74628, -87.55163)]},
+            'Track 2': {'Location': (41.74576, -87.55152), 'Span': [(41.74523, -87.55151), (41.74628, -87.55153)]},
+        },
+    },
     "85th Ave [5wxzxe]": {
         'Region': ['Brooklyn Park', 'Minnesota', 'USA'],
         'Platforms': {
@@ -346,6 +469,20 @@ Stations = {
             'Track 2': {'Location': (44.84809, -93.24751), 'Span': [(44.84773, -93.24752), (44.84845, -93.24750)]},
         },
     },
+    "87th St (South Chicago) [p7a6x4]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.73853, -87.54839), 'Span': [(41.73802, -87.54828), (41.73904, -87.54855)]},
+            'Track 2': {'Location': (41.73854, -87.54830), 'Span': [(41.73803, -87.54818), (41.73905, -87.54845)]},
+        },
+    },
+    "87th St (Woodruff) [qtnssv]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.73750, -87.60033), 'Span': [(41.73729, -87.60038), (41.73772, -87.60028)]},
+            'Track 2': {'Location': (41.73748, -87.60022), 'Span': [(41.73727, -87.60027), (41.73770, -87.60017)]},
+        },
+    },
     "87th [ezkvpq]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -354,11 +491,32 @@ Stations = {
         },
     },
     "8th & Main [amc4qr]": {'Location': (39.10524, -84.51069), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.10515, -84.51067), (39.10533, -84.51071)]},
+    "91st St (Chesterfield) [3rez6a]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.73004, -87.60204), 'Span': [(41.72985, -87.60208), (41.73022, -87.60199)]},
+            'Track 2': {'Location': (41.73003, -87.60192), 'Span': [(41.72984, -87.60197), (41.73021, -87.60188)]},
+        },
+    },
     "93rd Ave [7ugrff]": {
         'Region': ['Brooklyn Park', 'Minnesota', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (45.12279, -93.37662), 'Span': [(45.12243, -93.37663), (45.12315, -93.37661)]},
             'Track 2': {'Location': (45.12279, -93.37667), 'Span': [(45.12315, -93.37667), (45.12243, -93.37668)]},
+        },
+    },
+    "93rd St (South Chicago) [txnpkn]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.72737, -87.54784), 'Span': [(41.72678, -87.54783), (41.72797, -87.54786)]},
+            'Track 2': {'Location': (41.72737, -87.54773), 'Span': [(41.72678, -87.54772), (41.72797, -87.54775)]},
+        },
+    },
+    "95th St (Chicago State University) [cap9xq]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.72152, -87.60398), 'Span': [(41.72133, -87.60403), (41.72170, -87.60394)]},
+            'Track 2': {'Location': (41.72150, -87.60389), 'Span': [(41.72132, -87.60393), (41.72169, -87.60384)]},
         },
     },
     "95th/Dan Ryan [4j4gu7]": {
@@ -475,6 +633,13 @@ Stations = {
             'Track 2': {'Location': (42.36624, -83.07064), 'Span': [(42.36616, -83.07058), (42.36633, -83.07070)]},
         },
     },
+    "Anaheim Regional TIC [ua9gmu]": {
+        'Major': True,
+        'Platforms': {
+            'Track 1': {'Location': (33.80317, -117.88050), 'Span': [(33.80230, -117.87740), (33.80407, -117.88360)]},
+            'Track 2': {'Location': (33.80323, -117.88048), 'Span': [(33.80236, -117.87738), (33.80412, -117.88357)]},
+        },
+    },
     "Anaheim St [dwh47v]": {
         'Region': ['Long Beach', 'California', 'USA'],
         'Platforms': {
@@ -556,6 +721,7 @@ Stations = {
             'Track 2': {'Location': (41.46818, -81.57216), 'Span': [(41.46796, -81.57185), (41.46842, -81.57246)]},
         },
     },
+    "Ashland Ave [ghz6p2]": {'Location': (41.66933, -87.66068), 'Region': ['Calumet Park', 'Illinois', 'USA'], 'Span': [(41.66955, -87.66044), (41.66912, -87.66093)]},
     "Ashland [5u3kwf]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -775,6 +941,13 @@ Stations = {
             'Track 2': {'Location': (41.97822, -87.65863), 'Span': [(41.97750, -87.65861), (41.97893, -87.65865)]},
         },
     },
+    "Beverly Shores [vm8d7w]": {
+        'Region': ['Beverly Shores', 'Indiana', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.67322, -86.98537), 'Span': [(41.67308, -86.98569), (41.67336, -86.98505)]},
+            'Track 2': {'Location': (41.67319, -86.98534), 'Span': [(41.67305, -86.98567), (41.67333, -86.98502)]},
+        },
+    },
     "Big Lake [rpzpua]": {
         'Region': ['Big Lake', 'Minnesota', 'USA'],
         'Platforms': {
@@ -802,6 +975,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (40.50835, -88.98471), 'Span': [(40.50800, -88.98539), (40.50871, -88.98402)]},
             'Track 2': {'Location': (40.50831, -88.98467), 'Span': [(40.50796, -88.98536), (40.50867, -88.98398)]},
+        },
+    },
+    "Blue Island [jcbbrd]": {
+        'Region': ['Blue Island', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.65617, -87.67583), 'Span': [(41.65586, -87.67616), (41.65648, -87.67552)]},
+            'Track 2': {'Location': (41.65612, -87.67576), 'Span': [(41.65582, -87.67609), (41.65644, -87.67544)]},
         },
     },
     "Bonanza [r35yrn]": {
@@ -888,6 +1068,13 @@ Stations = {
             'Track 2': {'Location': (44.96803, -93.30909), 'Span': [(44.96782, -93.30952), (44.96824, -93.30867)]},
         },
     },
+    "Bryn Mawr [gu5ukv]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.76618, -87.57761), 'Span': [(41.76617, -87.57814), (41.76618, -87.57708)]},
+            'Track 2': {'Location': (41.76611, -87.57761), 'Span': [(41.76611, -87.57814), (41.76612, -87.57708)]},
+        },
+    },
     "Bryn Mawr [kc5yq8]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -909,6 +1096,7 @@ Stations = {
             'Track 2': {'Location': (36.15913, -115.26137), 'Span': [(36.15913, -115.26093), (36.15913, -115.26182)]},
         },
     },
+    "Burr Oak [pn7ky9]": {'Location': (41.66235, -87.66878), 'Region': ['Blue Island', 'Illinois', 'USA'], 'Span': [(41.66271, -87.66836), (41.66199, -87.66919)]},
     "C Gates [abcy58]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
@@ -943,6 +1131,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.88427, -87.69691), 'Span': [(41.88424, -87.69777), (41.88430, -87.69606)]},
             'Track 2': {'Location': (41.88421, -87.69691), 'Span': [(41.88418, -87.69776), (41.88424, -87.69605)]},
+        },
+    },
+    "Calumet [qmnp9q]": {
+        'Region': ['East Hazel Crest', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.57267, -87.66285), 'Span': [(41.57199, -87.66322), (41.57335, -87.66249)]},
+            'Track 2': {'Location': (41.57264, -87.66276), 'Span': [(41.57196, -87.66312), (41.57332, -87.66239)]},
         },
     },
     "Cambridge [nknpfc]": {'Location': (45.57117, -93.22116), 'Region': ['Cambridge', 'Minnesota', 'USA'], 'Span': [(45.57052, -93.22142), (45.57181, -93.22089)]},
@@ -989,6 +1184,7 @@ Stations = {
             'Track 2': {'Location': (39.27912, -89.88945), 'Span': [(39.27869, -89.88974), (39.27955, -89.88916)]},
         },
     },
+    "Carroll Ave [wpurrp]": {'Location': (41.71331, -86.86755), 'Region': ['Michigan City', 'Indiana', 'USA'], 'Span': [(41.71331, -86.86807), (41.71328, -86.86704)]},
     "Castle Rock [7znh82]": {
         'Region': ['Castle Rock', 'Colorado', 'USA'],
         'Platforms': {
@@ -1744,6 +1940,13 @@ Stations = {
             'Track 1': {'Location': (46.78032, -92.10447), 'Span': [(46.77930, -92.10573), (46.78133, -92.10321)]},
         },
     },
+    "Dune Park [jx5rd5]": {
+        'Region': ['Porter', 'Indiana', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.64510, -87.06063), 'Span': [(41.64488, -87.06125), (41.64532, -87.06000)]},
+            'Track 2': {'Location': (41.64522, -87.06010), 'Span': [(41.64471, -87.06152), (41.64573, -87.05867)]},
+        },
+    },
     "Durango [7s73n4]": {
         'Region': ['Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -1800,6 +2003,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.97373, -93.23108), 'Span': [(44.97373, -93.23055), (44.97373, -93.23160)]},
             'Track 2': {'Location': (44.97363, -93.23108), 'Span': [(44.97363, -93.23160), (44.97363, -93.23055)]},
+        },
+    },
+    "East Chicago [ps5uzw]": {
+        'Region': ['East Chicago', 'Indiana', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.61196, -87.47977), 'Span': [(41.61128, -87.47829), (41.61266, -87.48123)]},
+            'Track 2': {'Location': (41.61203, -87.47971), 'Span': [(41.61133, -87.47825), (41.61272, -87.48118)]},
         },
     },
     "East LA Civic Center [y9bn8b]": {
@@ -2131,6 +2341,13 @@ Stations = {
             'Track 2': {'Location': (39.68997, -104.82856), 'Span': [(39.68950, -104.82855), (39.69044, -104.82856)]},
         },
     },
+    "Flossmoor [4vf5dk]": {
+        'Region': ['Flossmoor', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.54262, -87.67891), 'Span': [(41.54192, -87.67928), (41.54333, -87.67853)]},
+            'Track 2': {'Location': (41.54259, -87.67881), 'Span': [(41.54189, -87.67919), (41.54330, -87.67843)]},
+        },
+    },
     "Foley Blvd [mtuv5y]": {
         'Region': ['Coon Rapids', 'Minnesota', 'USA'],
         'Platforms': {
@@ -2242,6 +2459,20 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.73659, -105.09948), 'Span': [(39.73658, -105.09984), (39.73659, -105.09911)]},
             'Track 2': {'Location': (39.73655, -105.09948), 'Span': [(39.73655, -105.09984), (39.73655, -105.09911)]},
+        },
+    },
+    "Gary Metro Center [kw95hb]": {
+        'Region': ['Gary', 'Indiana', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.60465, -87.33740), 'Airport': None, 'Span': [(41.60453, -87.33657), (41.60476, -87.33823)]},
+            'Track 2': {'Location': (41.60473, -87.33738), 'Airport': None, 'Span': [(41.60461, -87.33655), (41.60484, -87.33821)]},
+        },
+    },
+    "Gary/Chicago Airport [6m3z9k]": {
+        'Airport': 'True', 'Region': ['Gary', 'Indiana', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.60548, -87.39449), 'Span': [(41.60548, -87.39502), (41.60548, -87.39396)]},
+            'Track 2': {'Location': (41.60543, -87.39449), 'Span': [(41.60543, -87.39502), (41.60544, -87.39396)]},
         },
     },
     "German Village [gwyqxy]": {
@@ -2433,6 +2664,14 @@ Stations = {
             'Track 2': {'Location': (44.95569, -93.15595), 'Span': [(44.95569, -93.15647), (44.95570, -93.15543)]},
         },
     },
+    "Hammond Gateway [ahtdke]": {
+        'Region': ['Hammond', 'Indiana', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.63143, -87.52050), 'Span': [(41.63122, -87.51883), (41.63162, -87.52217)]},
+            'Track 2': {'Location': (41.63135, -87.52052), 'Span': [(41.63114, -87.51885), (41.63155, -87.52219)]},
+            'Track 3': {'Location': (41.63125, -87.52122), 'Span': [(41.63132, -87.52165), (41.63119, -87.52078)]},
+        },
+    },
     "Hammond-Whiting [8qc7p8]": {'Location': (41.69104, -87.50695), 'Region': ['Hammond', 'Indiana', 'USA'], 'Span': [(41.69174, -87.50807), (41.69034, -87.50584)]},
     "Harbor Freeway [xbg94w]": {
         'Region': ['Los Angeles', 'California', 'USA'],
@@ -2490,6 +2729,13 @@ Stations = {
             'Track 2': {'Location': (41.87316, -87.62752), 'Span': [(41.87238, -87.62751), (41.87394, -87.62755)]},
         },
     },
+    "Harvey [q6cmhy]": {
+        'Region': ['Harvey', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.60910, -87.64345), 'Span': [(41.60856, -87.64374), (41.60965, -87.64316)]},
+            'Track 2': {'Location': (41.60908, -87.64336), 'Span': [(41.60853, -87.64365), (41.60962, -87.64307)]},
+        },
+    },
     "Hawthorne/Lennox [jcjq2r]": {
         'Region': ['Lennox', 'California', 'USA'],
         'Platforms': {
@@ -2498,6 +2744,20 @@ Stations = {
         },
     },
     "Hayden [7s4ukp]": {'Location': (40.49701, -107.25649), 'Region': ['Hayden', 'Colorado', 'USA'], 'Span': [(40.49681, -107.25806), (40.49722, -107.25491)]},
+    "Hazel Crest [4hdqz5]": {
+        'Region': ['Hazel Crest', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.58000, -87.65902), 'Span': [(41.57939, -87.65935), (41.58061, -87.65869)]},
+            'Track 2': {'Location': (41.57997, -87.65893), 'Span': [(41.57936, -87.65926), (41.58059, -87.65861)]},
+        },
+    },
+    "Hegewisch [cdpu4p]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.64644, -87.54399), 'Span': [(41.64573, -87.54308), (41.64715, -87.54490)]},
+            'Track 2': {'Location': (41.64648, -87.54391), 'Span': [(41.64578, -87.54300), (41.64719, -87.54483)]},
+        },
+    },
     "Henderson Rd [5kh52g]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
         'Platforms': {
@@ -2611,6 +2871,7 @@ Stations = {
             'Track 2': {'Location': (36.15900, -115.31288), 'Span': [(36.15900, -115.31243), (36.15900, -115.31333)]},
         },
     },
+    "Hudson Lake [wtb7d4]": {'Location': (41.70949, -86.53763), 'Region': ['Hudson Lake', 'Indiana', 'USA'], 'Span': [(41.70950, -86.53769), (41.70949, -86.53757)]},
     "Hudson [jzdwyh]": {
         'Region': ['Hudson', 'Wisconsin', 'USA'],
         'Platforms': {
@@ -2704,6 +2965,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.12909, -117.93249), 'Span': [(34.12903, -117.93292), (34.12914, -117.93205)]},
             'Track 2': {'Location': (34.12905, -117.93248), 'Span': [(34.12900, -117.93292), (34.12910, -117.93204)]},
+        },
+    },
+    "Ivanhoe [mm23t9]": {
+        'Region': ['Riverdale', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.63292, -87.63070), 'Span': [(41.63222, -87.63108), (41.63362, -87.63032)]},
+            'Track 2': {'Location': (41.63289, -87.63061), 'Span': [(41.63219, -87.63098), (41.63359, -87.63023)]},
         },
     },
     "Jackson [6s7rw2]": {
@@ -2850,6 +3118,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.46662, -81.55275), 'Span': [(41.46662, -81.55319), (41.46662, -81.55231)]},
             'Track 2': {'Location': (41.46658, -81.55406), 'Span': [(41.46658, -81.55449), (41.46658, -81.55362)]},
+        },
+    },
+    "Kensington (115th St) [vck2p9]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.68681, -87.61199), 'Span': [(41.68592, -87.61219), (41.68770, -87.61178)]},
+            'Track 2': {'Location': (41.68679, -87.61188), 'Span': [(41.68590, -87.61209), (41.68769, -87.61168)]},
         },
     },
     "Kenton [wvuz6g]": {'Location': (40.64470, -83.61272), 'Region': ['Kenton', 'Ohio', 'USA'], 'Span': [(40.64472, -83.61332), (40.64468, -83.61213)]},
@@ -3339,6 +3614,13 @@ Stations = {
         },
     },
     "Marysville [fggk32]": {'Location': (40.23961, -83.36785), 'Region': ['Marysville', 'Ohio', 'USA'], 'Span': [(40.23936, -83.36736), (40.23985, -83.36835)]},
+    "Matteson [a8ph5q]": {
+        'Region': ['Matteson', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.49794, -87.70282), 'Span': [(41.49733, -87.70314), (41.49855, -87.70249)]},
+            'Track 2': {'Location': (41.49791, -87.70272), 'Span': [(41.49730, -87.70304), (41.49852, -87.70239)]},
+        },
+    },
     "Mattoon [rx5q8m]": {
         'Region': ['Mattoon', 'Illinois', 'USA'],
         'Platforms': {
@@ -3351,6 +3633,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.75967, -93.21771), 'Span': [(44.76003, -93.21770), (44.75931, -93.21772)]},
             'Track 2': {'Location': (44.75967, -93.21777), 'Span': [(44.75931, -93.21778), (44.76003, -93.21776)]},
+        },
+    },
+    "McCormick Place [xpwzmb]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.85169, -87.61654), 'Span': [(41.85127, -87.61638), (41.85211, -87.61671)]},
+            'Track 2': {'Location': (41.85171, -87.61644), 'Span': [(41.85129, -87.61627), (41.85213, -87.61662)]},
         },
     },
     "Melrose [kytzbm]": {
@@ -3382,6 +3671,13 @@ Stations = {
             'Track 2': {'Location': (42.32751, -83.07808), 'Span': [(42.32731, -83.07721), (42.32771, -83.07895)]},
         },
     },
+    "Michigan City-11th St [t96rxx]": {
+        'Region': ['Michigan City', 'Indiana', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.71212, -86.89672), 'Span': [(41.71169, -86.89825), (41.71255, -86.89519)]},
+            'Track 2': {'Location': (41.71205, -86.89669), 'Span': [(41.71162, -86.89822), (41.71247, -86.89516)]},
+        },
+    },
     "Michigan [kyd4rv]": {'Location': (42.33135, -83.05215), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.33146, -83.05218), (42.33124, -83.05212)]},
     "Midtown Crossing [5dqj93]": {
         'Region': ['Los Angeles', 'California', 'USA'],
@@ -3399,6 +3695,29 @@ Stations = {
         },
     },
     "Millender Center [xnwrbm]": {'Location': (42.33024, -83.04192), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.33028, -83.04209), (42.33021, -83.04174)]},
+    "Millennium Station [vbckv3]": {
+        'Major': True, 'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88544, -87.62365), 'Span': [(41.88432, -87.62365), (41.88655, -87.62365)]},
+            'Track 10': {'Location': (41.88347, -87.62280), 'Span': [(41.88416, -87.62279), (41.88279, -87.62280)]},
+            'Track 11': {'Location': (41.88348, -87.62271), 'Span': [(41.88416, -87.62272), (41.88279, -87.62271)]},
+            'Track 2': {'Location': (41.88537, -87.62355), 'Span': [(41.88419, -87.62355), (41.88655, -87.62355)]},
+            'Track 3': {'Location': (41.88537, -87.62343), 'Span': [(41.88419, -87.62342), (41.88655, -87.62343)]},
+            'Track 4': {'Location': (41.88522, -87.62333), 'Span': [(41.88388, -87.62333), (41.88655, -87.62334)]},
+            'Track 5': {'Location': (41.88521, -87.62321), 'Span': [(41.88388, -87.62321), (41.88655, -87.62321)]},
+            'Track 6': {'Location': (41.88346, -87.62307), 'Span': [(41.88416, -87.62307), (41.88276, -87.62306)]},
+            'Track 7': {'Location': (41.88346, -87.62299), 'Span': [(41.88416, -87.62300), (41.88276, -87.62298)]},
+            'Track 8': {'Location': (41.88328, -87.62293), 'Span': [(41.88416, -87.62293), (41.88240, -87.62293)]},
+            'Track 9': {'Location': (41.88328, -87.62285), 'Span': [(41.88416, -87.62286), (41.88240, -87.62284)]},
+        },
+    },
+    "Miller [qczcsp]": {
+        'Region': ['Gary', 'Indiana', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.59771, -87.26898), 'Span': [(41.59771, -87.27026), (41.59771, -87.26771)]},
+            'Track 2': {'Location': (41.59762, -87.26899), 'Span': [(41.59762, -87.27026), (41.59762, -87.26771)]},
+        },
+    },
     "Milwaukee Airport [t3c23j]": {
         'Airport': 'True', 'Region': ['Milwaukee', 'Wisconsin', 'USA'],
         'Platforms': {
@@ -3492,6 +3811,17 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.95446, -82.99918), 'Span': [(39.95372, -82.99903), (39.95521, -82.99933)]},
             'Track 2': {'Location': (39.95447, -82.99913), 'Span': [(39.95373, -82.99898), (39.95521, -82.99927)]},
+        },
+    },
+    "Munster Ridge [svrr5x]": {'Location': (41.56466, -87.51853), 'Region': ['Munster', 'Indiana', 'USA'], 'Span': [(41.56497, -87.51853), (41.56436, -87.51853)]},
+    "Munster/Dyer [tkdqc6]": {'Location': (41.52374, -87.51790), 'Region': ['Munster', 'Indiana', 'USA'], 'Span': [(41.52456, -87.51790), (41.52292, -87.51791)]},
+    "Museum Campus/11th St [uadyrj]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.86855, -87.62169), 'Span': [(41.86783, -87.62139), (41.86928, -87.62199)]},
+            'Track 2': {'Location': (41.86857, -87.62159), 'Span': [(41.86785, -87.62129), (41.86930, -87.62190)]},
+            'Track 3': {'Location': (41.86855, -87.62139), 'Span': [(41.86783, -87.62109), (41.86927, -87.62169)]},
+            'Track 4': {'Location': (41.86857, -87.62130), 'Span': [(41.86785, -87.62100), (41.86930, -87.62159)]},
         },
     },
     "Nellis [jz2r5f]": {
@@ -3858,6 +4188,13 @@ Stations = {
             'Track 2': {'Location': (43.54714, -89.46730), 'Span': [(43.54714, -89.46778), (43.54715, -89.46681)]},
         },
     },
+    "Portage/Ogden Dunes [xxyyma]": {
+        'Region': ['Portage', 'Indiana', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.61732, -87.18678), 'Span': [(41.61718, -87.18780), (41.61747, -87.18575)]},
+            'Track 2': {'Location': (41.61727, -87.18684), 'Span': [(41.61712, -87.18786), (41.61742, -87.18582)]},
+        },
+    },
     "Prospect Park [xgx59e]": {
         'Region': ['Minneapolis', 'Minnesota', 'USA'],
         'Platforms': {
@@ -3890,6 +4227,13 @@ Stations = {
             'Track 2': {'Location': (41.85383, -87.72393), 'Span': [(41.85382, -87.72470), (41.85384, -87.72315)]},
         },
     },
+    "Pulaski [u43hd8]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.79992, -87.72457), 'Span': [(41.79965, -87.72525), (41.80019, -87.72389)]},
+            'Track 2': {'Location': (41.79984, -87.72451), 'Span': [(41.79957, -87.72519), (41.80011, -87.72383)]},
+        },
+    },
     "Puritas [ec5fys]": {
         'Region': ['Cleveland', 'Ohio', 'USA'],
         'Platforms': {
@@ -3911,6 +4255,7 @@ Stations = {
             'Track 2': {'Location': (41.87877, -87.63374), 'Span': [(41.87819, -87.63372), (41.87934, -87.63376)]},
         },
     },
+    "Racine Ave [hr56rz]": {'Location': (41.67408, -87.65214), 'Region': ['Chicago', 'Illinois', 'USA'], 'Span': [(41.67408, -87.65246), (41.67408, -87.65182)]},
     "Racine [uj6jtj]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -3983,6 +4328,7 @@ Stations = {
             'Track 2': {'Location': (36.06006, -115.16338), 'Span': [(36.05970, -115.16338), (36.06042, -115.16338)]},
         },
     },
+    "Richton Park [stcs3b]": {'Location': (41.48638, -87.70888), 'Region': ['Richton Park', 'Illinois', 'USA'], 'Span': [(41.48711, -87.70849), (41.48565, -87.70927)]},
     "RidgeGate [59gc2q]": {
         'Region': ['Lone Tree', 'Colorado', 'USA'],
         'Platforms': {
@@ -3995,6 +4341,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.88722, -87.78348), 'Span': [(41.88721, -87.78426), (41.88723, -87.78271)]},
             'Track 2': {'Location': (41.88716, -87.78348), 'Span': [(41.88715, -87.78425), (41.88717, -87.78271)]},
+        },
+    },
+    "Riverdale [v3scqf]": {
+        'Region': ['Riverdale', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.64566, -87.62388), 'Span': [(41.64493, -87.62426), (41.64639, -87.62348)]},
+            'Track 2': {'Location': (41.64563, -87.62378), 'Span': [(41.64490, -87.62417), (41.64636, -87.62339)]},
         },
     },
     "Robert St [sc2x35]": {
@@ -4194,6 +4547,13 @@ Stations = {
             'Track 2': {'Location': (34.04391, -118.21021), 'Span': [(34.04374, -118.20982), (34.04409, -118.21060)]},
         },
     },
+    "South Bend Airport [jkqbb4]": {
+        'Airport': 'True', 'Region': ['South Bend', 'Indiana', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.70081, -86.31060), 'Span': [(41.70079, -86.31143), (41.70082, -86.30977)]},
+            'Track 2': {'Location': (41.70075, -86.31060), 'Span': [(41.70074, -86.31143), (41.70077, -86.30977)]},
+        },
+    },
     "South Bend [49w9e2]": {
         'Region': ['South Bend', 'Indiana', 'USA'],
         'Platforms': {
@@ -4222,6 +4582,7 @@ Stations = {
             'Track 2': {'Location': (39.99521, -83.00710), 'Span': [(39.99447, -83.00694), (39.99596, -83.00725)]},
         },
     },
+    "South Hammond [vwcnbe]": {'Location': (41.58296, -87.51851), 'Region': ['Hammond', 'Indiana', 'USA'], 'Span': [(41.58355, -87.51851), (41.58237, -87.51851)]},
     "South Harbor [hpvxnb]": {
         'Region': ['Cleveland', 'Ohio', 'USA'],
         'Platforms': {
@@ -4248,6 +4609,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (36.01137, -115.17404), 'Span': [(36.01080, -115.17465), (36.01194, -115.17344)]},
             'Track 2': {'Location': (36.01134, -115.17400), 'Span': [(36.01078, -115.17461), (36.01191, -115.17340)]},
+        },
+    },
+    "South Shore [2bdrnh]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.76517, -87.56570), 'Span': [(41.76473, -87.56531), (41.76560, -87.56610)]},
+            'Track 2': {'Location': (41.76521, -87.56563), 'Span': [(41.76477, -87.56523), (41.76564, -87.56602)]},
         },
     },
     "South Woodland [74bxjh]": {
@@ -4356,6 +4724,7 @@ Stations = {
         },
     },
     "Staples [5b6enr]": {'Location': (46.35434, -94.79538), 'Region': ['Staples', 'Minnesota', 'USA'], 'Span': [(46.35440, -94.79587), (46.35427, -94.79490)]},
+    "State St [cmgctn]": {'Location': (41.67442, -87.62103), 'Region': ['Chicago', 'Illinois', 'USA'], 'Span': [(41.67442, -87.62147), (41.67443, -87.62060)]},
     "Statehouse/Metro Center [6yj2qa]": {
         'Major': True, 'Region': ['Columbus', 'Ohio', 'USA'],
         'Platforms': {
@@ -4379,11 +4748,19 @@ Stations = {
             'Track 2': {'Location': (40.35972, -80.61086), 'Span': [(40.35909, -80.61116), (40.36036, -80.61056)]},
         },
     },
+    "Stewart Ridge [nhw39m]": {'Location': (41.67430, -87.63169), 'Region': ['Chicago', 'Illinois', 'USA'], 'Span': [(41.67431, -87.63137), (41.67430, -87.63202)]},
     "Stokes-Windermere [eq4ytr]": {
         'Region': ['East Cleveland', 'Ohio', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.53052, -81.58518), 'Span': [(41.53013, -81.58557), (41.53091, -81.58479)]},
             'Track 2': {'Location': (41.53049, -81.58513), 'Span': [(41.53010, -81.58552), (41.53088, -81.58475)]},
+        },
+    },
+    "Stony Island [kxgknj]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.76609, -87.58786), 'Span': [(41.76608, -87.58856), (41.76609, -87.58715)]},
+            'Track 2': {'Location': (41.76602, -87.58785), 'Span': [(41.76601, -87.58856), (41.76602, -87.58715)]},
         },
     },
     "Sturtevant [wbmj63]": {
@@ -4647,6 +5024,7 @@ Stations = {
             'Track 2': {'Location': (36.15887, -115.16795), 'Span': [(36.15886, -115.16839), (36.15887, -115.16750)]},
         },
     },
+    "University Park [zgmdnn]": {'Location': (41.45964, -87.72325), 'Region': ['University Park', 'Illinois', 'USA'], 'Span': [(41.46029, -87.72290), (41.45898, -87.72360)]},
     "University of Denver [yeqsfq]": {
         'Region': ['Denver', 'Colorado', 'USA'],
         'Platforms': {
@@ -4669,6 +5047,14 @@ Stations = {
         },
     },
     "Valparaiso [t4x8e3]": {'Location': (41.46717, -87.06711), 'Region': ['Valparaiso', 'Indiana', 'USA'], 'Span': [(41.46756, -87.06795), (41.46679, -87.06626)]},
+    "Van Buren St [d2fd5a]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.87720, -87.62288), 'Span': [(41.87646, -87.62286), (41.87793, -87.62292)]},
+            'Track 2': {'Location': (41.87720, -87.62301), 'Span': [(41.87646, -87.62299), (41.87793, -87.62302)]},
+            'Track 3': {'Location': (41.87691, -87.62304), 'Span': [(41.87576, -87.62301), (41.87805, -87.62307)]},
+        },
+    },
     "Vegas Valley [bpmmja]": {
         'Region': ['Winchester', 'Nevada', 'USA'],
         'Platforms': {
@@ -4927,6 +5313,13 @@ Stations = {
             'Track 2': {'Location': (41.45690, -81.79259), 'Span': [(41.45660, -81.79284), (41.45720, -81.79234)]},
         },
     },
+    "West Pullman [fekyq9]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.67419, -87.64260), 'Span': [(41.67419, -87.64306), (41.67419, -87.64213)]},
+            'Track 2': {'Location': (41.67412, -87.64260), 'Span': [(41.67411, -87.64306), (41.67412, -87.64213)]},
+        },
+    },
     "Westchester/Veterans [5zvhw3]": {
         'Region': ['Inglewood', 'California', 'USA'],
         'Platforms': {
@@ -5130,6 +5523,13 @@ Stations = {
             'Track 4': {'Location': (41.96481, -87.65776), 'Span': [(41.96412, -87.65755), (41.96550, -87.65798)]},
         },
     },
+    "Windsor Park [2twpu2]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.75821, -87.55928), 'Span': [(41.75780, -87.55883), (41.75862, -87.55972)]},
+            'Track 2': {'Location': (41.75825, -87.55920), 'Span': [(41.75785, -87.55876), (41.75866, -87.55965)]},
+        },
+    },
     "Windsor [jr5wqt]": {'Location': (42.32494, -83.00728), 'Region': ['Windsor', 'Ontario', 'CAN'], 'Span': [(42.32510, -83.00880), (42.32479, -83.00575)]},
     "Winnipeg Union Station [2n2bcd]": {
         'Region': ['Winnipeg', 'Manitoba', 'CAN'],
@@ -5315,6 +5715,9 @@ Segments = {
     "Metra / HC / Chicago - Joliet": {
         "F": ['Chicago Union Station [dfvd8t] {Track 2}'],
     },
+    "Metra / ME / Millennium - Blue Island": {
+        "F": ['Millennium Station [vbckv3] {Track 3}'],
+    },
     "Metro Transit / Blue Line / Anoka Station - Apple Valley": {
         "F": ['Anoka [4r6bx3] {LRT}', 'Downtown Anoka [uhdgbf] {Track 2}', 'Champlin [mdarrj] {Track 2}', '117th Ave [9vkdy2] {Track 2}', '109th Ave [h6ppkm] {Track 2}', 'Oak Grove Pkwy [jd7754] {Track 2}', '93rd Ave [7ugrff] {Track 2}', '85th Ave [5wxzxe] {Track 2}', 'Brooklyn Blvd [g3pspe] {Track 2}', '63rd Ave [sz8u67] {Track 2}', 'Bass Lake Rd [htmvxm] {Track 2}', 'Downtown Robbinsdale [5vu6rm] {Track 2}', 'Lowry Ave [8x74b2] {Track 2}', 'Penn Ave [8xs44r] {Track 2}', 'Emerson-Fremont [gshzz6] {Track 2}', 'Lyndale Ave [nuauv5] {Track 2}', 'West Broadway [c9wbs4] {Track 2}', 'Plymouth Ave [4kz5sv] {Track 2}', 'Target Field [y9ptht] {Track 2}', 'Warehouse District/Hennepin Ave [392wcz] {Track 2}', 'Nicollet Mall [xjqc7y] {Track 2}', 'Government Plaza [hh387h] {Track 2}', 'US Bank Stadium [jvbydd] {Track 2}', 'Cedar-Riverside [wbvsya] {Track 2}', 'Franklin Ave [5qbhk2] {Track 2}', 'Lake St/Midtown [hhym2v] {Track 2}', '38th St [mj9p8c] {Track 2}', '46th St [r5a6ny] {Track 2}', '50th St/Minnehaha [fm6a5w] {Track 2}', 'VA Medical Center [jp65eq] {Track 2}', 'Fort Snelling [npyy4x] {Track 2}', 'Terminal 1 [8thb65] {Track 2}', 'Terminal 2 [pnxh3z] {Track 2}', 'American Blvd [kzdfye] {Track 2}', 'Bloomington Central [p8mp5a] {Track 2}', 'Mall of America [bpuuk7] {Track 2}', '86th St [kxjpx2] {Track 2}', 'Old Shakopee Rd [yqexdw] {Track 2}', 'Cedar Grove [nnauza] {Track 2}', 'Cliff Rd [ftspd6] {Track 2}', 'McAndrews Rd [3ja9ym] {Track 2}', '140th St [6s7yzh] {Track 2}', '147th St [sa7gye] {Track 2}', 'Apple Valley Transit Center [ha4ryd]', '147th St [sa7gye] {Track 1}', '140th St [6s7yzh] {Track 1}', 'McAndrews Rd [3ja9ym] {Track 1}', 'Cliff Rd [ftspd6] {Track 1}', 'Cedar Grove [nnauza] {Track 1}', 'Old Shakopee Rd [yqexdw] {Track 1}', '86th St [kxjpx2] {Track 1}', 'Mall of America [bpuuk7] {Track 1}', 'Bloomington Central [p8mp5a] {Track 1}', 'American Blvd [kzdfye] {Track 1}', 'Terminal 2 [pnxh3z] {Track 1}', 'Terminal 1 [8thb65] {Track 1}', 'Fort Snelling [npyy4x] {Track 1}', 'VA Medical Center [jp65eq] {Track 1}', '50th St/Minnehaha [fm6a5w] {Track 1}', '38th St [mj9p8c] {Track 1}', 'Lake St/Midtown [hhym2v] {Track 1}', 'Franklin Ave [5qbhk2] {Track 1}', 'Cedar-Riverside [wbvsya] {Track 1}', 'US Bank Stadium [jvbydd] {Track 1}', 'Government Plaza [hh387h] {Track 1}', 'Nicollet Mall [xjqc7y] {Track 1}', 'Warehouse District/Hennepin Ave [392wcz] {Track 1}', 'Target Field [y9ptht] {Track 1}', 'Plymouth Ave [4kz5sv] {Track 1}', 'West Broadway [c9wbs4] {Track 1}', 'Lyndale Ave [nuauv5] {Track 1}', 'Emerson-Fremont [gshzz6] {Track 1}', 'Penn Ave [8xs44r] {Track 1}', 'Lowry Ave [8x74b2] {Track 1}', 'Downtown Robbinsdale [5vu6rm] {Track 1}', 'Bass Lake Rd [htmvxm] {Track 1}', '63rd Ave [sz8u67] {Track 1}', 'Brooklyn Blvd [g3pspe] {Track 1}', '85th Ave [5wxzxe] {Track 1}', '93rd Ave [7ugrff] {Track 1}', 'Oak Grove Pkwy [jd7754] {Track 1}', '109th Ave [h6ppkm] {Track 1}', 'Champlin [mdarrj] {Track 1}', 'Downtown Anoka [uhdgbf] {Track 1}'],
     },
@@ -5329,6 +5732,12 @@ Segments = {
     },
     "Metro Transit / Northstar / Minneapolis - St. Cloud": {
         "F": ['Minneapolis Target Field [4rs4vp]', 'Northeast Minneapolis [znehmg] {Track 1}', 'Fridley [6v7vxh] {Track 2}', 'Foley Blvd [mtuv5y] {Track 1}', 'Coon Rapids-Riverdale [kxrbtw] {Track 1}', 'Anoka [4r6bx3] {Track 1}', 'Ramsey [4vgupj] {Track 1}', 'Elk River [5nympn] {Track 1}', 'Big Lake [rpzpua] {Track 1}', 'Becker [nxtuwm] {Track 1}', 'St. Cloud [8qnerh] {Track 1}', 'Becker [nxtuwm] {Track 2}', 'Big Lake [rpzpua] {Track 2}', 'Elk River [5nympn] {Track 2}', 'Ramsey [4vgupj] {Track 2}', 'Anoka [4r6bx3] {Track 2}', 'Coon Rapids-Riverdale [kxrbtw] {Track 2}', 'Foley Blvd [mtuv5y] {Track 2}', 'Fridley [6v7vxh] {Track 1}', 'Northeast Minneapolis [znehmg] {Track 2}'],
+    },
+    "NICTD / South Shore Line / Millennium - South Bend Airport": {
+        "F": ['Millennium Station [vbckv3] {Track 7}'],
+    },
+    "NICTD / South Shore Line / Millenniumn - Dyer": {
+        "F": ['Millennium Station [vbckv3] {Track 6}'],
     },
     "RTA / Blue Line / South Harbor - Van Aken": {
         "F": ['South Harbor [hpvxnb] {Track 1}'],
@@ -6351,126 +6760,18 @@ Segments = {
         "Skip": ['Western [hvhahm] {Track 2}'],
     },
     "~ CTA / Orange Line / Midway - Loop / Fantasy": {
-        "F": ['CTA / Orange Line / Midway - Loop'],
-        "Swap": [('Midway [9ggmf8] {Track 3}', 'Midway [9ggmf8] {Track 1}'), ('Midway [9ggmf8] {Track 3}', '~ CTA / Orange Line / Midway - Loop / Fantasy +1'), ('Kedzie [ehnj6m] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Fantasy +2'), ('Western [nxjwue] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Fantasy +3'), ('35th/Archer [hgkjtt] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Fantasy +4'), ('Ashland [bj7dhz] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Fantasy +5'), ('Halsted [p3ng4k] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Fantasy +6'), ('Roosevelt [s3yg5c] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Fantasy +7'), ('Harold Washington Library-State/Van Buren [cfwepa] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Fantasy +8'), ('LaSalle/Van Buren [8e8s5s] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Fantasy +9'), ('Quincy [v9htqg] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Fantasy +10'), ('Washington/Wells [tpdark] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Fantasy +11'), ('Clark/Lake [pgdm83] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Fantasy +12'), ('Washington/Wabash [hfy9c8] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Fantasy +13'), ('Adams/Wabash [7bmcyv] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Fantasy +14'), ('Roosevelt [s3yg5c] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Fantasy +15'), ('Halsted [p3ng4k] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Fantasy +16'), ('Ashland [bj7dhz] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Fantasy +17'), ('35th/Archer [hgkjtt] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Fantasy +18'), ('Western [nxjwue] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Fantasy +19')],
+        "F": ['Midway [9ggmf8] {Track 1}', 'Pulaski [u43hd8] {Track 2}', 'Kedzie [ehnj6m] {Track 2}', 'Western [nxjwue] {Track 2}', '35th/Archer [hgkjtt] {Track 2}', 'Ashland [bj7dhz] {Track 2}', 'Halsted [p3ng4k] {Track 2}', 'Roosevelt [s3yg5c] {Track 2}', 'Harold Washington Library-State/Van Buren [cfwepa] {Track 1}', 'LaSalle/Van Buren [8e8s5s] {Track 1}', 'Quincy [v9htqg] {Track 2}', 'Washington/Wells [tpdark] {Track 2}', 'Clark/Lake [pgdm83] {Track 2}', 'Washington/Wabash [hfy9c8] {Track 1}', 'Adams/Wabash [7bmcyv] {Track 1}', 'Roosevelt [s3yg5c] {Track 1}', 'Halsted [p3ng4k] {Track 1}', 'Ashland [bj7dhz] {Track 1}', '35th/Archer [hgkjtt] {Track 1}', 'Western [nxjwue] {Track 1}', 'Kedzie [ehnj6m] {Track 1}'],
+        "Swap": [('Kedzie [ehnj6m] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Fantasy +1')],
     },
     "~ CTA / Orange Line / Midway - Loop / Fantasy +1": {
-        "F": ['Midway [9ggmf8] {Track 3}', 'Kedzie [ehnj6m] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +10": {
-        "F": ['Quincy [v9htqg] {Track 2}', 'Washington/Wells [tpdark] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +11": {
-        "F": ['Washington/Wells [tpdark] {Track 2}', 'Clark/Lake [pgdm83] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +12": {
-        "F": ['Clark/Lake [pgdm83] {Track 2}', 'Washington/Wabash [hfy9c8] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +13": {
-        "F": ['Washington/Wabash [hfy9c8] {Track 1}', 'Adams/Wabash [7bmcyv] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +14": {
-        "F": ['Adams/Wabash [7bmcyv] {Track 1}', 'Roosevelt [s3yg5c] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +15": {
-        "F": ['Roosevelt [s3yg5c] {Track 1}', 'Halsted [p3ng4k] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +16": {
-        "F": ['Halsted [p3ng4k] {Track 1}', 'Ashland [bj7dhz] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +17": {
-        "F": ['Ashland [bj7dhz] {Track 1}', '35th/Archer [hgkjtt] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +18": {
-        "F": ['35th/Archer [hgkjtt] {Track 1}', 'Western [nxjwue] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +19": {
-        "F": ['Western [nxjwue] {Track 1}', 'Kedzie [ehnj6m] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +2": {
-        "F": ['Kedzie [ehnj6m] {Track 2}', 'Western [nxjwue] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +3": {
-        "F": ['Western [nxjwue] {Track 2}', '35th/Archer [hgkjtt] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +4": {
-        "F": ['35th/Archer [hgkjtt] {Track 2}', 'Ashland [bj7dhz] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +5": {
-        "F": ['Ashland [bj7dhz] {Track 2}', 'Halsted [p3ng4k] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +6": {
-        "F": ['Halsted [p3ng4k] {Track 2}', 'Roosevelt [s3yg5c] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +7": {
-        "F": ['Roosevelt [s3yg5c] {Track 2}', 'Harold Washington Library-State/Van Buren [cfwepa] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +8": {
-        "F": ['Harold Washington Library-State/Van Buren [cfwepa] {Track 1}', 'LaSalle/Van Buren [8e8s5s] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Fantasy +9": {
-        "F": ['LaSalle/Van Buren [8e8s5s] {Track 1}', 'Quincy [v9htqg] {Track 2}'],
+        "F": ['Kedzie [ehnj6m] {Track 1}', 'Pulaski [u43hd8] {Track 1}'],
     },
     "~ CTA / Orange Line / Midway - Loop / Present": {
-        "F": ['CTA / Orange Line / Midway - Loop'],
-        "Swap": [('Midway [9ggmf8] {Track 3}', 'Midway [9ggmf8] {Track 1}'), ('Midway [9ggmf8] {Track 3}', '~ CTA / Orange Line / Midway - Loop / Present +1'), ('Kedzie [ehnj6m] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Present +2'), ('Western [nxjwue] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Present +3'), ('35th/Archer [hgkjtt] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Present +4'), ('Ashland [bj7dhz] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Present +5'), ('Halsted [p3ng4k] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Present +6'), ('Roosevelt [s3yg5c] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Present +7'), ('Harold Washington Library-State/Van Buren [cfwepa] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Present +8'), ('LaSalle/Van Buren [8e8s5s] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Present +9'), ('Quincy [v9htqg] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Present +10'), ('Washington/Wells [tpdark] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Present +11'), ('Clark/Lake [pgdm83] {Track 2}', '~ CTA / Orange Line / Midway - Loop / Present +12'), ('Washington/Wabash [hfy9c8] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Present +13'), ('Adams/Wabash [7bmcyv] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Present +14'), ('Roosevelt [s3yg5c] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Present +15'), ('Halsted [p3ng4k] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Present +16'), ('Ashland [bj7dhz] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Present +17'), ('35th/Archer [hgkjtt] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Present +18'), ('Western [nxjwue] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Present +19')],
+        "F": ['Midway [9ggmf8] {Track 1}', 'Pulaski [u43hd8] {Track 2}', 'Kedzie [ehnj6m] {Track 2}', 'Western [nxjwue] {Track 2}', '35th/Archer [hgkjtt] {Track 2}', 'Ashland [bj7dhz] {Track 2}', 'Halsted [p3ng4k] {Track 2}', 'Roosevelt [s3yg5c] {Track 2}', 'Harold Washington Library-State/Van Buren [cfwepa] {Track 1}', 'LaSalle/Van Buren [8e8s5s] {Track 1}', 'Quincy [v9htqg] {Track 2}', 'Washington/Wells [tpdark] {Track 2}', 'Clark/Lake [pgdm83] {Track 2}', 'Washington/Wabash [hfy9c8] {Track 1}', 'Adams/Wabash [7bmcyv] {Track 1}', 'Roosevelt [s3yg5c] {Track 1}', 'Halsted [p3ng4k] {Track 1}', 'Ashland [bj7dhz] {Track 1}', '35th/Archer [hgkjtt] {Track 1}', 'Western [nxjwue] {Track 1}', 'Kedzie [ehnj6m] {Track 1}'],
+        "Swap": [('Kedzie [ehnj6m] {Track 1}', '~ CTA / Orange Line / Midway - Loop / Present +1')],
     },
     "~ CTA / Orange Line / Midway - Loop / Present +1": {
-        "F": ['Midway [9ggmf8] {Track 3}', 'Kedzie [ehnj6m] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +10": {
-        "F": ['Quincy [v9htqg] {Track 2}', 'Washington/Wells [tpdark] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +11": {
-        "F": ['Washington/Wells [tpdark] {Track 2}', 'Clark/Lake [pgdm83] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +12": {
-        "F": ['Clark/Lake [pgdm83] {Track 2}', 'Washington/Wabash [hfy9c8] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +13": {
-        "F": ['Washington/Wabash [hfy9c8] {Track 1}', 'Adams/Wabash [7bmcyv] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +14": {
-        "F": ['Adams/Wabash [7bmcyv] {Track 1}', 'Roosevelt [s3yg5c] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +15": {
-        "F": ['Roosevelt [s3yg5c] {Track 1}', 'Halsted [p3ng4k] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +16": {
-        "F": ['Halsted [p3ng4k] {Track 1}', 'Ashland [bj7dhz] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +17": {
-        "F": ['Ashland [bj7dhz] {Track 1}', '35th/Archer [hgkjtt] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +18": {
-        "F": ['35th/Archer [hgkjtt] {Track 1}', 'Western [nxjwue] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +19": {
-        "F": ['Western [nxjwue] {Track 1}', 'Kedzie [ehnj6m] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +2": {
-        "F": ['Kedzie [ehnj6m] {Track 2}', 'Western [nxjwue] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +3": {
-        "F": ['Western [nxjwue] {Track 2}', '35th/Archer [hgkjtt] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +4": {
-        "F": ['35th/Archer [hgkjtt] {Track 2}', 'Ashland [bj7dhz] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +5": {
-        "F": ['Ashland [bj7dhz] {Track 2}', 'Halsted [p3ng4k] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +6": {
-        "F": ['Halsted [p3ng4k] {Track 2}', 'Roosevelt [s3yg5c] {Track 2}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +7": {
-        "F": ['Roosevelt [s3yg5c] {Track 2}', 'Harold Washington Library-State/Van Buren [cfwepa] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +8": {
-        "F": ['Harold Washington Library-State/Van Buren [cfwepa] {Track 1}', 'LaSalle/Van Buren [8e8s5s] {Track 1}'],
-    },
-    "~ CTA / Orange Line / Midway - Loop / Present +9": {
-        "F": ['LaSalle/Van Buren [8e8s5s] {Track 1}', 'Quincy [v9htqg] {Track 2}'],
+        "F": ['Kedzie [ehnj6m] {Track 1}', 'Pulaski [u43hd8] {Track 1}'],
     },
     "~ CTA / Pink Line / 54th/Cermak - Loop / Fantasy": {
         "F": ['CTA / Pink Line / 54th/Cermak - Loop'],
@@ -7952,6 +8253,334 @@ Segments = {
     "~ Metra / HC / Chicago - Joliet / Present": {
         "F": ['Chicago Union Station [dfvd8t] {Track 2}', 'Summit [6ycmat] {Track 1}', 'Willow Springs [s835wv] {Track 1}', 'Lemont [ekusfu] {Track 1}', 'Romeoville [8esx6p] {Track 2}', 'Lockport [2577yq] {Track 1}', 'Joliet [2mrjq8] {Track 1}', 'Lockport [2577yq] {Track 2}', 'Lemont [ekusfu] {Track 2}', 'Willow Springs [s835wv] {Track 2}', 'Summit [6ycmat] {Track 2}'],
     },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy": {
+        "F": ['Millennium Station [vbckv3] {Track 1}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}', '18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 1}', '79th St (Chatham) [t3mfcs] {Track 1}', '87th St (Woodruff) [qtnssv] {Track 1}', '91st St (Chesterfield) [3rez6a] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}', '103rd St (Rosemoor) [65xeu7] {Track 1}', '107th St [9jmfcc] {Track 1}', '111th St (Pullman) [zu643w] {Track 1}', 'Kensington (115th St) [vck2p9] {Track 1}', 'State St [cmgctn]', 'Stewart Ridge [nhw39m]', 'West Pullman [fekyq9] {Track 1}', 'Racine Ave [hr56rz]', 'Ashland Ave [ghz6p2]', 'Burr Oak [pn7ky9]', 'Blue Island [jcbbrd] {Track 1}', 'Burr Oak [pn7ky9]', 'Ashland Ave [ghz6p2]', 'Racine Ave [hr56rz]', 'West Pullman [fekyq9] {Track 2}', 'Stewart Ridge [nhw39m]', 'State St [cmgctn]', 'Kensington (115th St) [vck2p9] {Track 2}'],
+        "Swap": [('Kensington (115th St) [vck2p9] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +1'), ('111th St (Pullman) [zu643w] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +2'), ('107th St [9jmfcc] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +3'), ('103rd St (Rosemoor) [65xeu7] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +4'), ('95th St (Chicago State University) [cap9xq] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +5'), ('87th St (Woodruff) [qtnssv] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +6'), ('79th St (Chatham) [t3mfcs] {Track 1}', '~ Metra / ME / Millennium - Blue Island / Fantasy +7'), ('83rd St (Avalon Park) [vvd3nm] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +8'), ('79th St (Chatham) [t3mfcs] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +9'), ('75th St (Grand Crossing) [fpdh8x] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +10'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Fantasy +11'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +12'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Fantasy +13'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +14'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +15'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +16'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +17'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +18'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Fantasy +19')],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +1": {
+        "F": ['Kensington (115th St) [vck2p9] {Track 2}', '111th St (Pullman) [zu643w] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +10": {
+        "F": ['75th St (Grand Crossing) [fpdh8x] {Track 2}', '63rd St [yyf52j] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +11": {
+        "F": ['63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +12": {
+        "F": ['59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +13": {
+        "F": ['55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +14": {
+        "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +15": {
+        "F": ['47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +16": {
+        "F": ['27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +17": {
+        "F": ['McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +18": {
+        "F": ['18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +19": {
+        "F": ['Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +2": {
+        "F": ['111th St (Pullman) [zu643w] {Track 2}', '107th St [9jmfcc] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +3": {
+        "F": ['107th St [9jmfcc] {Track 2}', '103rd St (Rosemoor) [65xeu7] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +4": {
+        "F": ['103rd St (Rosemoor) [65xeu7] {Track 2}', '95th St (Chicago State University) [cap9xq] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +5": {
+        "F": ['95th St (Chicago State University) [cap9xq] {Track 2}', '87th St (Woodruff) [qtnssv] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +6": {
+        "F": ['87th St (Woodruff) [qtnssv] {Track 2}', '83rd St (Avalon Park) [vvd3nm] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +7": {
+        "F": ['79th St (Chatham) [t3mfcs] {Track 1}', '83rd St (Avalon Park) [vvd3nm] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +8": {
+        "F": ['83rd St (Avalon Park) [vvd3nm] {Track 2}', '79th St (Chatham) [t3mfcs] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Fantasy +9": {
+        "F": ['79th St (Chatham) [t3mfcs] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present": {
+        "F": ['Millennium Station [vbckv3] {Track 1}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}', '18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 1}', '79th St (Chatham) [t3mfcs] {Track 1}', '87th St (Woodruff) [qtnssv] {Track 1}', '91st St (Chesterfield) [3rez6a] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}', '103rd St (Rosemoor) [65xeu7] {Track 1}', '107th St [9jmfcc] {Track 1}', '111th St (Pullman) [zu643w] {Track 1}', 'Kensington (115th St) [vck2p9] {Track 1}', 'State St [cmgctn]', 'Stewart Ridge [nhw39m]', 'West Pullman [fekyq9] {Track 1}', 'Racine Ave [hr56rz]', 'Ashland Ave [ghz6p2]', 'Burr Oak [pn7ky9]', 'Blue Island [jcbbrd] {Track 1}', 'Burr Oak [pn7ky9]', 'Ashland Ave [ghz6p2]', 'Racine Ave [hr56rz]', 'West Pullman [fekyq9] {Track 2}', 'Stewart Ridge [nhw39m]', 'State St [cmgctn]', 'Kensington (115th St) [vck2p9] {Track 2}'],
+        "Swap": [('Kensington (115th St) [vck2p9] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +1'), ('111th St (Pullman) [zu643w] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +2'), ('107th St [9jmfcc] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +3'), ('103rd St (Rosemoor) [65xeu7] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +4'), ('95th St (Chicago State University) [cap9xq] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +5'), ('87th St (Woodruff) [qtnssv] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +6'), ('79th St (Chatham) [t3mfcs] {Track 1}', '~ Metra / ME / Millennium - Blue Island / Present +7'), ('83rd St (Avalon Park) [vvd3nm] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +8'), ('79th St (Chatham) [t3mfcs] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +9'), ('75th St (Grand Crossing) [fpdh8x] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +10'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Present +11'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +12'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Present +13'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +14'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +15'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +16'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +17'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +18'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Present +19')],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +1": {
+        "F": ['Kensington (115th St) [vck2p9] {Track 2}', '111th St (Pullman) [zu643w] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +10": {
+        "F": ['75th St (Grand Crossing) [fpdh8x] {Track 2}', '63rd St [yyf52j] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +11": {
+        "F": ['63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +12": {
+        "F": ['59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +13": {
+        "F": ['55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +14": {
+        "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +15": {
+        "F": ['47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +16": {
+        "F": ['27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +17": {
+        "F": ['McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +18": {
+        "F": ['18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +19": {
+        "F": ['Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +2": {
+        "F": ['111th St (Pullman) [zu643w] {Track 2}', '107th St [9jmfcc] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +3": {
+        "F": ['107th St [9jmfcc] {Track 2}', '103rd St (Rosemoor) [65xeu7] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +4": {
+        "F": ['103rd St (Rosemoor) [65xeu7] {Track 2}', '95th St (Chicago State University) [cap9xq] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +5": {
+        "F": ['95th St (Chicago State University) [cap9xq] {Track 2}', '87th St (Woodruff) [qtnssv] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +6": {
+        "F": ['87th St (Woodruff) [qtnssv] {Track 2}', '83rd St (Avalon Park) [vvd3nm] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +7": {
+        "F": ['79th St (Chatham) [t3mfcs] {Track 1}', '83rd St (Avalon Park) [vvd3nm] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +8": {
+        "F": ['83rd St (Avalon Park) [vvd3nm] {Track 2}', '79th St (Chatham) [t3mfcs] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - Blue Island / Present +9": {
+        "F": ['79th St (Chatham) [t3mfcs] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy": {
+        "F": ['Millennium Station [vbckv3] {Track 3}', '18th St [4g68ne] {Track 1}', '93rd St (South Chicago) [txnpkn] {Track 2}'],
+        "Swap": [('Millennium Station [vbckv3] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Fantasy +1'), ('Van Buren St [d2fd5a] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +2'), ('18th St [4g68ne] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +3'), ('McCormick Place [xpwzmb] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +4'), ('27th St [xdp9un] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +5'), ('47th St (Kenwood) [9ry686] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +6'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +7'), ('55th-56th-57th St [fjv8dk] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +8'), ('59th St (University of Chicago) [kx98kk] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +9'), ('63rd St [yyf52j] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +10'), ('Stony Island [kxgknj] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +11'), ('Bryn Mawr [gu5ukv] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +12'), ('South Shore [2bdrnh] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +13'), ('Windsor Park [2twpu2] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +14'), ('79th St (Cheltenham) [bwup8f] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +15'), ('83rd St (South Chicago) [78snfy] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +16'), ('93rd St (South Chicago) [txnpkn] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +17'), ('87th St (South Chicago) [p7a6x4] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +18'), ('83rd St (South Chicago) [78snfy] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +19'), ('Windsor Park [2twpu2] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +20'), ('South Shore [2bdrnh] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +21'), ('Bryn Mawr [gu5ukv] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +22'), ('Stony Island [kxgknj] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +23'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Fantasy +24'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +25'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Fantasy +26'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +27'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +28'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +29'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +30'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +31'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Fantasy +32')],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +1": {
+        "F": ['Millennium Station [vbckv3] {Track 3}', 'Van Buren St [d2fd5a] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +10": {
+        "F": ['63rd St [yyf52j] {Track 2}', 'Stony Island [kxgknj] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +11": {
+        "F": ['Stony Island [kxgknj] {Track 2}', 'Bryn Mawr [gu5ukv] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +12": {
+        "F": ['Bryn Mawr [gu5ukv] {Track 2}', 'South Shore [2bdrnh] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +13": {
+        "F": ['South Shore [2bdrnh] {Track 1}', 'Windsor Park [2twpu2] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +14": {
+        "F": ['Windsor Park [2twpu2] {Track 1}', '79th St (Cheltenham) [bwup8f] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +15": {
+        "F": ['79th St (Cheltenham) [bwup8f] {Track 1}', '83rd St (South Chicago) [78snfy] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +16": {
+        "F": ['83rd St (South Chicago) [78snfy] {Track 1}', '87th St (South Chicago) [p7a6x4] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +17": {
+        "F": ['93rd St (South Chicago) [txnpkn] {Track 2}', '87th St (South Chicago) [p7a6x4] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +18": {
+        "F": ['87th St (South Chicago) [p7a6x4] {Track 2}', '83rd St (South Chicago) [78snfy] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +19": {
+        "F": ['83rd St (South Chicago) [78snfy] {Track 2}', 'Windsor Park [2twpu2] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +2": {
+        "F": ['Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +20": {
+        "F": ['Windsor Park [2twpu2] {Track 2}', 'South Shore [2bdrnh] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +21": {
+        "F": ['South Shore [2bdrnh] {Track 2}', 'Bryn Mawr [gu5ukv] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +22": {
+        "F": ['Bryn Mawr [gu5ukv] {Track 1}', 'Stony Island [kxgknj] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +23": {
+        "F": ['Stony Island [kxgknj] {Track 1}', '63rd St [yyf52j] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +24": {
+        "F": ['63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +25": {
+        "F": ['59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +26": {
+        "F": ['55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +27": {
+        "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +28": {
+        "F": ['47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +29": {
+        "F": ['27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +3": {
+        "F": ['18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +30": {
+        "F": ['McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +31": {
+        "F": ['18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +32": {
+        "F": ['Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +4": {
+        "F": ['McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +5": {
+        "F": ['27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +6": {
+        "F": ['47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +7": {
+        "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +8": {
+        "F": ['55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Fantasy +9": {
+        "F": ['59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present": {
+        "F": ['Millennium Station [vbckv3] {Track 3}', '18th St [4g68ne] {Track 1}', '93rd St (South Chicago) [txnpkn] {Track 2}'],
+        "Swap": [('Millennium Station [vbckv3] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Present +1'), ('Van Buren St [d2fd5a] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +2'), ('18th St [4g68ne] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +3'), ('McCormick Place [xpwzmb] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +4'), ('27th St [xdp9un] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +5'), ('47th St (Kenwood) [9ry686] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +6'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +7'), ('55th-56th-57th St [fjv8dk] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +8'), ('59th St (University of Chicago) [kx98kk] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +9'), ('63rd St [yyf52j] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +10'), ('Stony Island [kxgknj] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +11'), ('Bryn Mawr [gu5ukv] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +12'), ('South Shore [2bdrnh] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +13'), ('Windsor Park [2twpu2] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +14'), ('79th St (Cheltenham) [bwup8f] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +15'), ('83rd St (South Chicago) [78snfy] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +16'), ('93rd St (South Chicago) [txnpkn] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +17'), ('87th St (South Chicago) [p7a6x4] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +18'), ('83rd St (South Chicago) [78snfy] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +19'), ('Windsor Park [2twpu2] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +20'), ('South Shore [2bdrnh] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +21'), ('Bryn Mawr [gu5ukv] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +22'), ('Stony Island [kxgknj] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +23'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Present +24'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +25'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Present +26'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +27'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +28'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +29'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +30'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +31'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Present +32')],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +1": {
+        "F": ['Millennium Station [vbckv3] {Track 3}', 'Van Buren St [d2fd5a] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +10": {
+        "F": ['63rd St [yyf52j] {Track 2}', 'Stony Island [kxgknj] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +11": {
+        "F": ['Stony Island [kxgknj] {Track 2}', 'Bryn Mawr [gu5ukv] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +12": {
+        "F": ['Bryn Mawr [gu5ukv] {Track 2}', 'South Shore [2bdrnh] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +13": {
+        "F": ['South Shore [2bdrnh] {Track 1}', 'Windsor Park [2twpu2] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +14": {
+        "F": ['Windsor Park [2twpu2] {Track 1}', '79th St (Cheltenham) [bwup8f] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +15": {
+        "F": ['79th St (Cheltenham) [bwup8f] {Track 1}', '83rd St (South Chicago) [78snfy] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +16": {
+        "F": ['83rd St (South Chicago) [78snfy] {Track 1}', '87th St (South Chicago) [p7a6x4] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +17": {
+        "F": ['93rd St (South Chicago) [txnpkn] {Track 2}', '87th St (South Chicago) [p7a6x4] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +18": {
+        "F": ['87th St (South Chicago) [p7a6x4] {Track 2}', '83rd St (South Chicago) [78snfy] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +19": {
+        "F": ['83rd St (South Chicago) [78snfy] {Track 2}', 'Windsor Park [2twpu2] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +2": {
+        "F": ['Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +20": {
+        "F": ['Windsor Park [2twpu2] {Track 2}', 'South Shore [2bdrnh] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +21": {
+        "F": ['South Shore [2bdrnh] {Track 2}', 'Bryn Mawr [gu5ukv] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +22": {
+        "F": ['Bryn Mawr [gu5ukv] {Track 1}', 'Stony Island [kxgknj] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +23": {
+        "F": ['Stony Island [kxgknj] {Track 1}', '63rd St [yyf52j] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +24": {
+        "F": ['63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +25": {
+        "F": ['59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +26": {
+        "F": ['55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +27": {
+        "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +28": {
+        "F": ['47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +29": {
+        "F": ['27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +3": {
+        "F": ['18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +30": {
+        "F": ['McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +31": {
+        "F": ['18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +32": {
+        "F": ['Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +4": {
+        "F": ['McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +5": {
+        "F": ['27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +6": {
+        "F": ['47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +7": {
+        "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +8": {
+        "F": ['55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - South Chicago / Present +9": {
+        "F": ['59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}'],
+    },
+    "~ Metra / ME / Millennium - University Park / Fantasy": {
+        "F": ['Millennium Station [vbckv3] {Track 2}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}', '18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 1}', '79th St (Chatham) [t3mfcs] {Track 1}', '83rd St (Avalon Park) [vvd3nm] {Track 1}', '87th St (Woodruff) [qtnssv] {Track 1}', '91st St (Chesterfield) [3rez6a] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}', '103rd St (Rosemoor) [65xeu7] {Track 1}', '107th St [9jmfcc] {Track 1}', '111th St (Pullman) [zu643w] {Track 1}', 'Kensington (115th St) [vck2p9] {Track 1}', 'Riverdale [v3scqf] {Track 1}', 'Ivanhoe [mm23t9] {Track 1}', '147th St (Sibley Blvd) [n85q7h] {Track 1}', 'Harvey [q6cmhy] {Track 1}', 'Hazel Crest [4hdqz5] {Track 1}', 'Calumet [qmnp9q] {Track 1}', 'Homewood [p6grvx] {Track 3}', 'Flossmoor [4vf5dk] {Track 1}', '211th St (Lincoln Hwy) [7ry6m7] {Track 1}', 'Matteson [a8ph5q] {Track 1}', 'Richton Park [stcs3b]', 'University Park [zgmdnn]', 'Richton Park [stcs3b]', 'Matteson [a8ph5q] {Track 2}', '211th St (Lincoln Hwy) [7ry6m7] {Track 2}', 'Flossmoor [4vf5dk] {Track 2}', 'Homewood [p6grvx] {Track 4}', 'Calumet [qmnp9q] {Track 2}', 'Hazel Crest [4hdqz5] {Track 2}', 'Harvey [q6cmhy] {Track 2}', '147th St (Sibley Blvd) [n85q7h] {Track 2}', 'Ivanhoe [mm23t9] {Track 2}', 'Riverdale [v3scqf] {Track 2}', 'Kensington (115th St) [vck2p9] {Track 2}', '111th St (Pullman) [zu643w] {Track 2}', '107th St [9jmfcc] {Track 2}', '103rd St (Rosemoor) [65xeu7] {Track 2}', '95th St (Chicago State University) [cap9xq] {Track 2}', '91st St (Chesterfield) [3rez6a] {Track 2}', '87th St (Woodruff) [qtnssv] {Track 2}', '83rd St (Avalon Park) [vvd3nm] {Track 2}', '79th St (Chatham) [t3mfcs] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 2}', '63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
+    },
+    "~ Metra / ME / Millennium - University Park / Present": {
+        "F": ['Millennium Station [vbckv3] {Track 2}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}', '18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 1}', '79th St (Chatham) [t3mfcs] {Track 1}', '83rd St (Avalon Park) [vvd3nm] {Track 1}', '87th St (Woodruff) [qtnssv] {Track 1}', '91st St (Chesterfield) [3rez6a] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}', '103rd St (Rosemoor) [65xeu7] {Track 1}', '107th St [9jmfcc] {Track 1}', '111th St (Pullman) [zu643w] {Track 1}', 'Kensington (115th St) [vck2p9] {Track 1}', 'Riverdale [v3scqf] {Track 1}', 'Ivanhoe [mm23t9] {Track 1}', '147th St (Sibley Blvd) [n85q7h] {Track 1}', 'Harvey [q6cmhy] {Track 1}', 'Hazel Crest [4hdqz5] {Track 1}', 'Calumet [qmnp9q] {Track 1}', 'Homewood [p6grvx] {Track 3}', 'Flossmoor [4vf5dk] {Track 1}', '211th St (Lincoln Hwy) [7ry6m7] {Track 1}', 'Matteson [a8ph5q] {Track 1}', 'Richton Park [stcs3b]', 'University Park [zgmdnn]', 'Richton Park [stcs3b]', 'Matteson [a8ph5q] {Track 2}', '211th St (Lincoln Hwy) [7ry6m7] {Track 2}', 'Flossmoor [4vf5dk] {Track 2}', 'Homewood [p6grvx] {Track 4}', 'Calumet [qmnp9q] {Track 2}', 'Hazel Crest [4hdqz5] {Track 2}', 'Harvey [q6cmhy] {Track 2}', '147th St (Sibley Blvd) [n85q7h] {Track 2}', 'Ivanhoe [mm23t9] {Track 2}', 'Riverdale [v3scqf] {Track 2}', 'Kensington (115th St) [vck2p9] {Track 2}', '111th St (Pullman) [zu643w] {Track 2}', '107th St [9jmfcc] {Track 2}', '103rd St (Rosemoor) [65xeu7] {Track 2}', '95th St (Chicago State University) [cap9xq] {Track 2}', '91st St (Chesterfield) [3rez6a] {Track 2}', '87th St (Woodruff) [qtnssv] {Track 2}', '83rd St (Avalon Park) [vvd3nm] {Track 2}', '79th St (Chatham) [t3mfcs] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 2}', '63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
+    },
     "~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy": {
         "F": ['SouthWest Station [upxqfx] {Track 2}', 'Town Center [uz7hd6] {Track 2}', 'Golden Triangle [n6ph2v] {Track 2}', 'City West [7yw5fj] {Track 2}', 'Opus [u9mq73] {Track 2}', 'Shady Oak [vz9af3] {Track 2}', 'Downtown Hopkins [gzd7g5] {Track 2}', 'Blake Rd [qb7ac8] {Track 2}', 'Louisiana Ave [6dmcdz] {Track 2}', 'Wooddale Ave [7w45ss] {Track 2}', 'Beltline Blvd [5shw55] {Track 2}', 'West Lake St [pxsb87] {Track 2}', 'West 21st St [vu6d5s] {Track 2}', 'Bryn Mawr [cfkwgd] {Track 2}', 'Bassett Creek Valley [bnsxnx] {Track 2}', 'Royalston Ave [nqnshs] {Track 2}', 'Target Field [y9ptht] {Track 2}', 'Warehouse District/Hennepin Ave [392wcz] {Track 2}', 'Nicollet Mall [xjqc7y] {Track 2}', 'Government Plaza [hh387h] {Track 2}', 'US Bank Stadium [jvbydd] {Track 2}', 'West Bank [e79xhy] {Track 2}', 'East Bank [d28j5d] {Track 2}', 'Stadium Village [cg8swq] {Track 2 [2]}', 'Prospect Park [xgx59e] {Track 2 [2]}', 'Westgate [8dxdmc] {Track 2}', 'Raymond Ave [xhabsp] {Track 2}', 'Fairview Ave [6ab6ym] {Track 2}', 'Snelling Ave [mjded5] {Track 2 [2]}', 'Hamline Ave [8q4kk7] {Track 2}', 'Lexington Pkwy [gxcu6b] {Track 2}', 'Victoria St [5c39vs] {Track 2}', 'Dale St [paj2xb] {Track 2}', 'Western Ave [r3qr2q] {Track 2}', 'Capitol/Rice St [6kfkyd] {Track 2}', 'Robert St [sc2x35] {Track 2}', '10th St [89v65y] {Track 2}', 'Central Station [9njcxw] {Track 2}', 'Union Depot [8vckhh] {Track 2}', 'Central Station [9njcxw] {Track 1}', '10th St [89v65y] {Track 1}', 'Robert St [sc2x35] {Track 1}', 'Capitol/Rice St [6kfkyd] {Track 1}', 'Western Ave [r3qr2q] {Track 1}', 'Dale St [paj2xb] {Track 1}', 'Victoria St [5c39vs] {Track 1}', 'Lexington Pkwy [gxcu6b] {Track 1}', 'Hamline Ave [8q4kk7] {Track 1}'],
         "Swap": [('Hamline Ave [8q4kk7] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +1'), ('Snelling Ave [mjded5] {Track 1 [2]}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +2'), ('Fairview Ave [6ab6ym] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +3'), ('Raymond Ave [xhabsp] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +4'), ('Westgate [8dxdmc] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +5'), ('Prospect Park [xgx59e] {Track 1 [2]}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +6'), ('Stadium Village [cg8swq] {Track 1 [2]}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +7'), ('East Bank [d28j5d] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +8'), ('West Bank [e79xhy] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +9'), ('US Bank Stadium [jvbydd] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +10'), ('Government Plaza [hh387h] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +11'), ('Nicollet Mall [xjqc7y] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +12'), ('Warehouse District/Hennepin Ave [392wcz] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +13'), ('Target Field [y9ptht] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +14'), ('Royalston Ave [nqnshs] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +15'), ('Bassett Creek Valley [bnsxnx] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +16'), ('Bryn Mawr [cfkwgd] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +17'), ('West 21st St [vu6d5s] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +18'), ('West Lake St [pxsb87] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +19'), ('Beltline Blvd [5shw55] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +20'), ('Wooddale Ave [7w45ss] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +21'), ('Louisiana Ave [6dmcdz] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +22'), ('Blake Rd [qb7ac8] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +23'), ('Downtown Hopkins [gzd7g5] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +24'), ('Shady Oak [vz9af3] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +25'), ('Opus [u9mq73] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +26'), ('City West [7yw5fj] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +27'), ('Golden Triangle [n6ph2v] {Track 1}', '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +28')],
@@ -8039,6 +8668,42 @@ Segments = {
     },
     "~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +9": {
         "F": ['West Bank [e79xhy] {Track 1}', 'US Bank Stadium [jvbydd] {Track 1}'],
+    },
+    "~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy": {
+        "F": ['Millennium Station [vbckv3] {Track 7}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 1}', '63rd St [yyf52j] {Track 1}', 'Hegewisch [cdpu4p] {Track 1}', 'Hammond Gateway [ahtdke] {Track 2}', 'East Chicago [ps5uzw] {Track 1}', 'Gary/Chicago Airport [6m3z9k] {Track 2}', 'Gary Metro Center [kw95hb] {Track 1}', 'Miller [qczcsp] {Track 2}', 'Portage/Ogden Dunes [xxyyma] {Track 2}', 'Dune Park [jx5rd5] {Track 2}', 'Beverly Shores [vm8d7w] {Track 2}', 'Michigan City-11th St [t96rxx] {Track 2}', 'Carroll Ave [wpurrp]', 'Hudson Lake [wtb7d4]', 'South Bend Airport [jkqbb4] {Track 2}', 'Hudson Lake [wtb7d4]', 'Carroll Ave [wpurrp]', 'Michigan City-11th St [t96rxx] {Track 1}', 'Beverly Shores [vm8d7w] {Track 1}', 'Dune Park [jx5rd5] {Track 1}', 'Portage/Ogden Dunes [xxyyma] {Track 1}', 'Miller [qczcsp] {Track 1}', 'Gary Metro Center [kw95hb] {Track 2}', 'Gary/Chicago Airport [6m3z9k] {Track 1}', 'Hammond Gateway [ahtdke] {Track 1}', 'Hegewisch [cdpu4p] {Track 2}', '63rd St [yyf52j] {Track 4}', '55th-56th-57th St [fjv8dk] {Track 4}', 'Museum Campus/11th St [uadyrj] {Track 4}'],
+        "Swap": [('Museum Campus/11th St [uadyrj] {Track 4}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +1'), ('63rd St [yyf52j] {Track 1}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +2'), ('Hegewisch [cdpu4p] {Track 2}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +3'), ('Gary/Chicago Airport [6m3z9k] {Track 1}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +4')],
+    },
+    "~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +1": {
+        "F": ['Museum Campus/11th St [uadyrj] {Track 4}', 'Van Buren St [d2fd5a] {Track 1}'],
+    },
+    "~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +2": {
+        "F": ['63rd St [yyf52j] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}'],
+    },
+    "~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +3": {
+        "F": ['Hegewisch [cdpu4p] {Track 2}', '95th St (Chicago State University) [cap9xq] {Track 2}'],
+    },
+    "~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +4": {
+        "F": ['Gary/Chicago Airport [6m3z9k] {Track 1}', 'East Chicago [ps5uzw] {Track 2}'],
+    },
+    "~ NICTD / South Shore Line / Millennium - South Bend Airport / Present": {
+        "F": ['Millennium Station [vbckv3] {Track 7}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 1}', '63rd St [yyf52j] {Track 1}', 'Hegewisch [cdpu4p] {Track 1}', 'Hammond Gateway [ahtdke] {Track 2}', 'East Chicago [ps5uzw] {Track 1}', 'Gary/Chicago Airport [6m3z9k] {Track 2}', 'Gary Metro Center [kw95hb] {Track 1}', 'Miller [qczcsp] {Track 2}', 'Portage/Ogden Dunes [xxyyma] {Track 2}', 'Dune Park [jx5rd5] {Track 2}', 'Beverly Shores [vm8d7w] {Track 2}', 'Michigan City-11th St [t96rxx] {Track 2}', 'Carroll Ave [wpurrp]', 'Hudson Lake [wtb7d4]', 'South Bend Airport [jkqbb4] {Track 2}', 'Hudson Lake [wtb7d4]', 'Carroll Ave [wpurrp]', 'Michigan City-11th St [t96rxx] {Track 1}', 'Beverly Shores [vm8d7w] {Track 1}', 'Dune Park [jx5rd5] {Track 1}', 'Portage/Ogden Dunes [xxyyma] {Track 1}', 'Miller [qczcsp] {Track 1}', 'Gary Metro Center [kw95hb] {Track 2}', 'Gary/Chicago Airport [6m3z9k] {Track 1}', 'Hammond Gateway [ahtdke] {Track 1}', 'Hegewisch [cdpu4p] {Track 2}', '63rd St [yyf52j] {Track 4}', '55th-56th-57th St [fjv8dk] {Track 4}', 'Museum Campus/11th St [uadyrj] {Track 4}'],
+        "Swap": [('Museum Campus/11th St [uadyrj] {Track 4}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Present +1'), ('63rd St [yyf52j] {Track 1}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Present +2'), ('Hegewisch [cdpu4p] {Track 2}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Present +3'), ('Gary/Chicago Airport [6m3z9k] {Track 1}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Present +4')],
+    },
+    "~ NICTD / South Shore Line / Millennium - South Bend Airport / Present +1": {
+        "F": ['Museum Campus/11th St [uadyrj] {Track 4}', 'Van Buren St [d2fd5a] {Track 1}'],
+    },
+    "~ NICTD / South Shore Line / Millennium - South Bend Airport / Present +2": {
+        "F": ['63rd St [yyf52j] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}'],
+    },
+    "~ NICTD / South Shore Line / Millennium - South Bend Airport / Present +3": {
+        "F": ['Hegewisch [cdpu4p] {Track 2}', '95th St (Chicago State University) [cap9xq] {Track 2}'],
+    },
+    "~ NICTD / South Shore Line / Millennium - South Bend Airport / Present +4": {
+        "F": ['Gary/Chicago Airport [6m3z9k] {Track 1}', 'East Chicago [ps5uzw] {Track 2}'],
+    },
+    "~ NICTD / South Shore Line / Millenniumn - Dyer / Present": {
+        "F": ['Dyer [wygpjy]', 'Hammond Gateway [ahtdke] {Track 3}'],
+        "Skip": ['Dyer [wygpjy]', 'Hammond Gateway [ahtdke] {Track 3}'],
     },
     "~ RTA / Blue Line / South Harbor - Van Aken / Fantasy": {
         "F": ['RTA / Blue Line / South Harbor - Van Aken'],
@@ -9191,6 +9856,18 @@ Lines = {
                 "Chicago - Joliet": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / HC / Chicago - Joliet / Present'},
             },
         },
+        "ME": {
+            "Fantasy": {
+                "Millennium - Blue Island": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - Blue Island / Fantasy', 'Alt': [['Blue Island [jcbbrd] {Track 1}', 'Blue Island [jcbbrd] {Track 2}']]},
+                "Millennium - South Chicago": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - South Chicago / Fantasy'},
+                "Millennium - University Park": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - University Park / Fantasy'},
+            },
+            "Present": {
+                "Millennium - Blue Island": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - Blue Island / Present', 'Alt': [['Blue Island [jcbbrd] {Track 1}', 'Blue Island [jcbbrd] {Track 2}']]},
+                "Millennium - South Chicago": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - South Chicago / Present'},
+                "Millennium - University Park": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - University Park / Present'},
+            },
+        },
     },
     "Metro Transit": {
         "Blue Line": {
@@ -9212,6 +9889,18 @@ Lines = {
         "Northstar": {
             "Fantasy": {
                 "Minneapolis - St. Cloud": {'Mode': 'Heavy Rail', 'Stations': 'Metro Transit / Northstar / Minneapolis - St. Cloud'},
+            },
+        },
+    },
+    "NICTD": {
+        "South Shore Line": {
+            "Fantasy": {
+                "Millennium - South Bend Airport": {'Mode': 'Heavy Rail', 'Stations': '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy'},
+                "Millenniumn - Dyer": {'Mode': 'Heavy Rail', 'Stations': 'NICTD / South Shore Line / Millenniumn - Dyer'},
+            },
+            "Present": {
+                "Millennium - South Bend Airport": {'Mode': 'Heavy Rail', 'Stations': '~ NICTD / South Shore Line / Millennium - South Bend Airport / Present'},
+                "Millenniumn - Dyer": {'Mode': 'Heavy Rail', 'Stations': '~ NICTD / South Shore Line / Millenniumn - Dyer / Present'},
             },
         },
     },
@@ -9398,7 +10087,7 @@ Destinations = {
         '(IND) Indianapolis International Airport': {"Location": (39.72229, -86.30195), "Exists": ['Present', 'Fantasy'], "Image": 'https://people.com/thmb/FxPxHgIw8MoPBIVCPjx1sPjsIZQ=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/indianapolis-airport-042726-dc5758e9b06540db9ee59a897d6904d1.jpg'},
         '(JAX) Jacksonville International Airport': {"Location": (30.49433, -81.68714), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTFvbgbxTuFCsk-8ozVB2NuMJ-bM9GpgXnPVOibKlExg&s'},
         '(JFK) New York John F. Kennedy International Airport': {"Location": (40.64325, -73.78895), "Exists": ['Present', 'Fantasy'], "Image": 'https://i.insider.com/6202c50abd50410019193c99?width=886&format=jpeg'},
-        '(LAS) Las Vegas Harry Reid International Airport': {"Location": (36.08309, -115.14822), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/6/69/Baggage_claim_carousels_at_Harry_Reid_International_Airport_in_Las_Vegas%2C_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
+        '(LAS) Las Vegas Harry Reid International Airport': {"Location": (36.08309, -115.14822), "FutureStations": ['Terminal 1 [5ugrgu]', 'Terminal 3 [sjsjk2]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/6/69/Baggage_claim_carousels_at_Harry_Reid_International_Airport_in_Las_Vegas%2C_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(LAX) Los Angeles International Airport': {"Location": (33.94215, -118.40360), "FutureStations": ['LAX/Metro Transit Center [ujspyk]'], "Exists": ['Fantasy'], "Image": 'https://www.flylax.com/sites/lax/files/styles/page_banner_full/public/2024-09/8.jpg?itok=Swt_tt1w'},
         '(LGA) New York LaGuardia Airport': {"Location": (40.77663, -73.87425), "Exists": ['Fantasy'], "Image": 'https://thumbs.6sqft.com/wp-content/uploads/2020/06/10135655/Terminal-B-arrivals-and-departures-3.jpg?w=1560&format=webp'},
         '(MCI) Kansas City International Airport': {"Location": (39.30140, -94.71045), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.visitkc.com/uploads/2025/02/d5f25c51-fe1a-4ec4-8a04-a1fe75435bcc.jpg'},
@@ -9428,7 +10117,7 @@ Destinations = {
         '(RDU) Raleigh-Durham International Airport': {"Location": (35.87976, -78.78555), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnzMoRjC-Z-PnmQRaD7HcdoCsh9V-W00yk1oYtfEB78ApUgJYvm0VMgR4&s=10'},
         '(SAN) San Diego International Airport': {"Location": (32.73289, -117.18971), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.san.org/wp-content/uploads/2025/08/media-object-3-business-cert.webp'},
         '(SAT) San Antonio International Airport': {"Location": (29.53312, -98.47054), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmACXUrH74-ZyHGk9TGi3hlmELCysjl6maIic3ydEig8VPP7P8TJ438as&s=10'},
-        '(SBN) South Bend International Airport': {"Location": (41.70770, -86.31579), "Exists": ['Present', 'Fantasy'], "Image": 'https://flysbn.com/wp-content/uploads/2023/07/10.jpg'},
+        '(SBN) South Bend International Airport': {"Location": (41.70770, -86.31579), "Stations": ['South Bend Airport [jkqbb4]'], "FutureStations": ['South Bend Airport [jkqbb4]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://flysbn.com/wp-content/uploads/2023/07/10.jpg'},
         '(SDF) Louisville Muhammad Ali International Airport': {"Location": (38.17065, -85.73076), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.bizj.us/view/img/11603082/louisville-international-airportsmart-led-signs*1200xx1440-1080-40-0.jpg'},
         '(SEA) Seattle-Tacoma International Airport': {"Location": (47.44836, -122.30859), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.portseattle.org/sites/default/files/styles/detailpageimagesize/public/2023-09/SEATAC_Interior_View01_ERA-co_Adjusted.jpg?itok=Xhx1mhGs'},
         '(SFO) San Francisco International Airport': {"Location": (37.61911, -122.38162), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,q_75,w_1200/v1/crm/sanmateoca/IT-main-hall-ab49e4815056a36_ab49e69d-5056-a36a-0bf200caa91424fa.jpg'},
@@ -9450,6 +10139,8 @@ Destinations = {
         '(YYZ) Toronto Pearson International Airport': {"Location": (43.67983, -79.62838), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdQ0-jbFZt29ZzxiiGWYlaPGraFl1PNgrxY1LIp9NV1MDqdjvzlrNcHeg&s=10'},
         'Buffalo Niagara International Airport': {"Location": (42.93940, -78.73350), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVmW08a3G8CrDXuRQcmz9CxYJlhNYZdrZgAKWFNs05EoRzB4stGm97yxo&s=10'},
         'Daytona Beach International Airport': {"Location": (29.18016, -81.05977), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/visitflorida/58963_zy2dwk4zk49th5az729fryxdob7st0hu_c9494a47-9cac-760a-1a8de7e1f0ed6fd9.jpg'},
+        'SAFE Credit Union Convention Center': {"Location": (38.57777, -121.48808), "Exists": ['Present', 'Fantasy'], "Image": 'https://safecreditunionconventioncenter.com/content/dam/city-scu/new-images/facilities/convention-center/explore/Convention%20Center%20Exterior%20Marquee_01.jpg'},
+        'Winnipeg Richardson International Airport': {"Location": (49.90974, -97.23639), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.chrisd.ca/blog/wp-content/uploads/2011/03/winnipeg-airport-departures.jpg'},
     },
     'Campuses': {
         'Adams State University': {"Location": (37.47427, -105.87985), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.adams.edu/wp-content/uploads/2018/09/adams-state-campus-viewbook.jpg'},
@@ -9463,10 +10154,13 @@ Destinations = {
         'Baylor University': {"Location": (31.55008, -97.11354), "Exists": ['Present', 'Fantasy'], "Image": 'https://news.web.baylor.edu/sites/g/files/ecbvkj1396/files/2024-09/campus_aerial_20230413_mm_27005.jpg'},
         'Bethany Lutheran College': {"Location": (44.16675, -93.99129), "Exists": ['Present', 'Fantasy'], "Image": 'https://studyminnesota.us/wp-content/uploads/2021/06/Main-Photo1.png'},
         'Bethune-Cookman University': {"Location": (29.21098, -81.03144), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb8Ln7L8RP3WpVsF2U_dVYjMYF3CbIXoUDR49_KuOX2XTTIU0_96S6tkk&s=10'},
+        'Binghamton University': {"Location": (42.08942, -75.96948), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpDIYuvVYI_fsZgh8p18kvxu39QMJdiBb-DRuj6Jdi5HGHMLwZRlixrVPO&s=10'},
         'Boise State University': {"Location": (43.60233, -116.20097), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.boisestate.edu/computing/wp-content/uploads/sites/981/2025/06/BoiseState_21_22_001.jpg'},
         'Boston College': {"Location": (42.33554, -71.16849), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.ivycoach.com/wp-content/uploads/2025/09/How-To-Get-Into-Boston-College.jpg'},
         'Boston University': {"Location": (42.35049, -71.10539), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.bu.edu/questrom/wp-content/uploads/sites/2/2024/04/BOSTON-UNIVERSITY-CAMPUS-ALONG-CHARLES-RIVER-0983-resize-1400x788-1.jpg'},
         'Bowie State University': {"Location": (39.01927, -76.75934), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2f4ylmRuYVvaPVuDuOlO2RSKVru4w_UGZy89cucggjw&s'},
+        'Bradley University': {"Location": (40.69777, -89.61534), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.usnews.com/dims4/USNEWS/d768c5e/17177859217/resize/800x540%3E/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F82%2Fa687e6047f141e66e22b94c48fc3b3%2Fcollege-photo_9520.jpg'},
+        'Brigham Young University': {"Location": (40.25184, -111.64930), "Exists": ['Present', 'Fantasy'], "Image": 'https://i.ytimg.com/vi/qohZGTqhXmg/maxresdefault.jpg'},
         'Brown University': {"Location": (41.82677, -71.40254), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.brown.edu/sites/default/files/styles/wide_xlrg/public/2019-04/01_About.jpg?h=920929c4&itok=lgYUTHil'},
         'CUAAD Campus Huentitán': {"Location": (20.74059, -103.31216), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3JIDXPekuB32gfYnNvVAsW_K3QJzQ1PjCXnfdGlZiLp3B5uWukOxAH30j&s=10'},
         'California Institute of Technology': {"Location": (34.13765, -118.12526), "Exists": ['Present', 'Fantasy'], "Image": 'https://caltech-prod.resources.caltech.edu/main/images/2021-Campus-Aerials-02120-WE.2cd0207b.fill-1600x810-c100.jpg'},
@@ -9488,6 +10182,7 @@ Destinations = {
         'Central Washington University': {"Location": (47.00731, -120.53628), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.cwu.edu/_images/hero-images/cwu-masthead-placeholder.jpg'},
         'Chapman University': {"Location": (33.79432, -117.85184), "Exists": ['Present', 'Fantasy'], "Image": 'https://news.chapman.edu/wp-content/uploads/2024/07/Schmid-Gate-3.jpg'},
         'Cheyney University of Pennsylvania': {"Location": (39.93326, -75.52954), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.bucks.edu/academics/transferplanning/agreements/cheyney.jpeg'},
+        'Chicago State University': {"Location": (41.71797, -87.60944), "Stations": ['95th St (Chicago State University) [cap9xq]'], "FutureStations": ['95th St (Chicago State University) [cap9xq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.britannica.com/66/264766-050-DBF4EE32/Aerial-Campus-Chicago-State-University.jpg'},
         'Christian Brothers University': {"Location": (35.12834, -89.98014), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxW4E5ZQB7g1qxQDKZDCi54QjDfTeqjhoPVeW_Bei9gu0cKKcjo9gwCPHL&s=10'},
         'Citrus College': {"Location": (34.13332, -117.88511), "Stations": ['APU/Citrus College [ucmh6n]'], "FutureStations": ['APU/Citrus College [ucmh6n]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIjELT1yNAY5LrC8a-BSa5f34jplRPZcKsM1aSFoX6cQ82ix09yy08rMe&s=10'},
         'City University of New York': {"Location": (40.75828, -73.99533), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.dasny.org/sites/default/files/project-story-images/Shepard%20Hall%2004.12.10%20020%20%28Large%29.jpg'},
@@ -9505,8 +10200,10 @@ Destinations = {
         'Cornell University': {"Location": (42.45344, -76.47350), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.britannica.com/08/235008-050-C82C6C44/Cornell-University-Uris-Library-Ithaca-New-York.jpg'},
         'Cypress College': {"Location": (33.82521, -118.02263), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEEWFyHi5Es0_zuqQoMJn2AUnyOM4ikRq1BDP85K4wbfxe8o9fczv2Llg&s=10'},
         'Dalhousie University': {"Location": (44.63694, -63.59033), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.dal.ca/study/why-dal/_jcr_content/_cq_featuredimage.coreimg.jpeg/1752605659717/hicks-quad-summer.jpeg'},
+        'Dartmouth College': {"Location": (43.70444, -72.28869), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFOfvmR6qp01ak5zohAoPM5mjVTGnKB_aaCjuC7LnCMRBAzrKTYF7mt6cD&s=10'},
         'De Anza College': {"Location": (37.31928, -122.04479), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRExIgP4hviJZVbXJwxD9PmhSGkeXZ6bcFq-71g9z3HvdvXcoxj3uC4E&s=10'},
         'Delaware Valley University': {"Location": (40.29506, -75.15878), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjxTFLxA02QyhsWx_gwC20wYcOnFwNK2Bf35Pr3jJt2w&s=10'},
+        'Dillard University': {"Location": (29.99719, -90.06649), "Exists": ['Present', 'Fantasy'], "Image": 'https://vghvhanhsrscfnnyakkv.supabase.co/storage/v1/object/public/institution-photos/v3/Dillard_University/Dillard_University_1.jpg'},
         'Drake University': {"Location": (41.60309, -93.65464), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.drake.edu/images/modal-bg.jpg'},
         'Duquesne University': {"Location": (40.43694, -79.99025), "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Duquesne_University_-_Nasuti_College_of_Osteopathic_Medicine.jpg/250px-Duquesne_University_-_Nasuti_College_of_Osteopathic_Medicine.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail'},
         'Eastern Michigan University': {"Location": (42.27714, -83.73820), "Exists": ['Present', 'Fantasy'], "Image": 'https://today.emich.edu/imgs/story/img10268_story-20170307092704.jpg'},
@@ -9517,13 +10214,16 @@ Destinations = {
         'George Washington University': {"Location": (38.89917, -77.04709), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA68ZZd_j4KOWnSZ8dCmLRgt52qgG7HtvsD803IEqW9u9puKO_-TrkhHQ&s=10'},
         'Georgia Institute of Technology': {"Location": (33.77797, -84.39796), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn-ileoeah.nitrocdn.com/pBVPlxkqxnkIifgYsfOqhhsQzCeSvZVv/assets/images/optimized/rev-95fcff3/www.ivywise.com/wp-content/uploads/2025/07/how-to-get-into-georgia-tech-379x214.jpeg'},
         'Glendale Community College': {"Location": (34.16635, -118.22812), "Exists": ['Present', 'Fantasy'], "Image": 'https://keystoneacademic-res.cloudinary.com/image/upload/c_fill,w_1920,h_636,g_auto/dpr_1/f_auto/q_auto/v1/element/63/63842_cover.jpg'},
+        'Governors State University': {"Location": (41.44839, -87.71618), "Stations": ['University Park [zgmdnn]'], "FutureStations": ['University Park [zgmdnn]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://collegevine.imgix.net/0dd690ee-294a-4743-ae64-a18319c439b0.jpg?fit=crop&crop=edges&auto=format'},
         'Hartnell College': {"Location": (36.67442, -121.66604), "Exists": ['Present', 'Fantasy'], "Image": 'https://kingcityrustler.com/wp-content/uploads/sites/9/2021/09/Hartnell-Main-Campus-Salinas-STEM-Center.jpg'},
         'Harvard University': {"Location": (42.37443, -71.11824), "Exists": ['Present', 'Fantasy'], "Image": 'https://alec.org/wp-content/uploads/2023/10/harvard.jpg'},
         'Howard University': {"Location": (38.92268, -77.01943), "Exists": ['Present', 'Fantasy'], "Image": 'https://blackpast.org/wp-content/uploads/2024/08/Founders_Library_Howard_University_Washington_DC_August_16_2017.jpg'},
         'Idaho State University': {"Location": (42.86272, -112.42971), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.isu.edu/media/libraries/physical-therapy/160601_rendezvous1.jpg'},
         'Illinois Instutite of Technology': {"Location": (41.83670, -87.62596), "Stations": ['35th-Bronzeville-IIT [bz7pdy]', 'Sox-35th [9zp9xd]'], "FutureStations": ['35th-Bronzeville-IIT [bz7pdy]', 'Sox-35th [9zp9xd]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.usnews.com/dims4/USNEWS/6962c7f/17177859217/resize/800x540%3E/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2Fa5%2F79%2F29b12bd84f69be47256070e79b86%2F190903illinois-institute-of-technology15.jpg'},
+        'Illinois Wesleyan University': {"Location": (40.49088, -88.99065), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.iwu.edu/admissions/images/illinois-wesleyan-campus-drone.jpg'},
         'Indiana State University': {"Location": (39.47139, -87.40828), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.indianastate.edu/sites/default/files/2023-06/studentlife-2_up_panel.jpg'},
         'Iowa State University': {"Location": (42.02665, -93.64645), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjNDSsn8ZulgOaB4BwbGPNikLYuENcWnJdJQSJbKhRn9bIyMLfqumMrKw&s=10'},
+        'Johns Hopkins University': {"Location": (39.32990, -76.62051), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMzShbuyHFT3a0dzUQfvlZbenVAtlEAgB0UW_YCVIajNPaVHA8CrTAk37X&s=10'},
         'Kent State University': {"Location": (41.14602, -81.33947), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6ZgeQb6L3SDDK17PVKAIusZZIgAL1rqzZwA_krGY9--HTWUSD43bEW1Y&s=10'},
         'Kentucky State University': {"Location": (38.19997, -84.85653), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwt5vT4PHtdrft8xy8yUxNa3T389ZajlcIAE35tb0UFt_9HeBeFxqseeo&s=10'},
         'Liberty University': {"Location": (37.35206, -79.17538), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaC68B8PzdAKoS91rZqa-6Huid7Nhfb_YoxAY7khF7aiDoLHk0tCqyBk5Z&s=10'},
@@ -9532,11 +10232,13 @@ Destinations = {
         'Los Angeles City College': {"Location": (34.08726, -118.29247), "Stations": ['Vermont/Santa Monica [e9ktmf]'], "FutureStations": ['Vermont/Santa Monica [e9ktmf]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbUkYZ55B4B4yMrRWm2ZqP-WFwTPXlngaKj2iTN13ya6Dbv_OSbqejdlCx&s=10'},
         'Los Angeles Harbor College': {"Location": (33.78413, -118.28402), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0Ha0tF0eSK3f55d-WhimFgfaYG7eRcE1D6Vrjl74DtlU6p4pjbhJrI2w&s=10'},
         'Los Angeles Valley College': {"Location": (34.17533, -118.41898), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.studyusa.com/school/cdn_FLAlQjUf10by0D-X4ibE3KNK6E9KRgUn.jpg?format=webp'},
+        'Louisiana State University': {"Location": (30.41024, -91.18570), "Exists": ['Present', 'Fantasy'], "Image": 'https://files.idss.com/C541/d71a104f-4311-4c71-a178-de23176c3f91.jpg'},
         'Louisiana State University New Orleans': {"Location": (30.02836, -90.06664), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.lsu.edu/images/2021/lsu1984-bronze-tiger.jpg'},
         'Loyola Marymount University': {"Location": (33.96919, -118.41889), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3PxboTfIYEu9JhlLhoU4C-0ggnfSK3ktZfi_ih4Tp0jneqJh29UZZQm8&s=10'},
         'Loyola University Chicago': {"Location": (41.99835, -87.65693), "Stations": ['Loyola [2ymhm7]'], "FutureStations": ['Loyola [2ymhm7]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.luc.edu/media/lucedu/uao-2024rebuild/standardimages-1000x560/lake-shore-campus-on-lake-michigan-blue-sky-2000x1120.jpg'},
         'Loyola University New Orleans': {"Location": (29.93457, -90.12154), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwgTipprxQdPA8vkTDVb0SWsKtrUCagS5XfRVHB4LljCMS0pQ_MUvn6-g&s=10'},
         'MacEwan University': {"Location": (53.54707, -113.50755), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/39/51/47/macewan-university-city.jpg?w=1200&h=-1&s=1'},
+        'Macalester College': {"Location": (44.93790, -93.16848), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.macalester.edu/about/wp-content/uploads/sites/191/2025/01/20241015_drone_0036-scaled-960x0-c-default.jpg'},
         'Marshall University': {"Location": (38.42365, -82.42471), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.britannica.com/10/130010-050-C347D4F1/Old-Main-Marshall-University-Huntington-WVa.jpg'},
         'Massachusetts Institute of Technology': {"Location": (42.36009, -71.09416), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqSWgA61sSXUY_lT5X_R5DvlLHYABnaOFmfCuNhBi9oik2WKRJGPe_WnJF&s=10'},
         'McGill University': {"Location": (45.50601, -73.57832), "Exists": ['Present', 'Fantasy'], "Image": 'https://historicplacesdays.ca/wp-content/uploads/2023/07/R-95_kindlephoto-105116543.jpg'},
@@ -9558,6 +10260,7 @@ Destinations = {
         'North Dakota State University': {"Location": (46.89775, -96.80243), "Stations": ['Fargo [j58p59]'], "FutureStations": ['Fargo [j58p59]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.ndsu.edu/sites/default/files/styles/paragraph_banner_default_large/public/2025-04/220928-Drone-Campus-61-Pano.jpg.webp?itok=2stWySeB&cb=d6454448'},
         'Northeastern University': {"Location": (42.33980, -71.08917), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOcDe89sVu1JQcWUrX6d_8ARTBz32XWQ2ksmEYow-bZ0QDhQKD-5Ay_Lwy&s=10'},
         'Northern Alberta Institute of Technology': {"Location": (53.56806, -113.50164), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.nait.ca/NAIT/media/nait-ca-content/home-banner-spring.jpg?ext=.jpg'},
+        'Northern Arizona University': {"Location": (35.18026, -111.65403), "Exists": ['Present', 'Fantasy'], "Image": 'https://athleticademix.se/custom/uploads/2020/05/image-05-05-2020-at-21-27-800x533.jpg'},
         'Northwestern University': {"Location": (42.05645, -87.67526), "Stations": ['Foster [dphb53]', 'Noyes [gx9qcy]'], "FutureStations": ['Foster [dphb53]', 'Noyes [gx9qcy]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQOPRycpwHRS3cf0160QYPZDzDetDfeKmaEC12sRyAV6JLsuniB7lBirI_&s=10'},
         'Ohio Dominican University': {"Location": (39.99403, -82.93988), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGySyqlzXDDETUlH5rQjrdnoUyIhg5YeTgCZqQZ4jDyjmxfLoejIO-3Wo&s=10'},
         'Ohio University': {"Location": (39.32435, -82.10138), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.ohio.edu/sites/default/files/styles/max_1300x1300/public/2024-07/Living-Learning-Athens_Hero.jpg?itok=V6UD0jaA'},
@@ -9582,6 +10285,7 @@ Destinations = {
         'Southwestern Illinois College': {"Location": (38.51669, -89.92334), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_hENcC2ZMVCfhZQFEGrz32MYiEF1DefMfi_fq3GYr2ckFYSyETiEafvQ&s=10'},
         'Southwestern University': {"Location": (30.63692, -97.66285), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHl-gb2yxEVGU_oeviLvjQadt3pZ9EweOfK35CA29pKYEUn4M40pAtqro&s=10'},
         'Spalding University': {"Location": (38.24239, -85.75805), "Exists": ['Present', 'Fantasy'], "Image": 'https://spalding.edu/wp-content/uploads/2020/09/SpaldingU_downtown_Louisville.jpg'},
+        'St. Catherine University': {"Location": (44.92481, -93.18233), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.stkate.edu/sites/default/files/background-image/2024-03/about_hero.jpg'},
         "St. Edward's University": {"Location": (30.22969, -97.75371), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/21/1d/26/main-building-downtown.jpg?w=1200&h=-1&s=1'},
         'St. John Fisher University': {"Location": (43.11606, -77.51190), "Exists": ['Present', 'Fantasy'], "Image": 'https://collegevine.imgix.net/968a49a6-c8b2-4085-bf29-2bde6f9f64f1.jpg?fit=crop&crop=edges&auto=format'},
         "St. John's College": {"Location": (38.97991, -76.49269), "Exists": ['Present', 'Fantasy'], "Image": 'https://collegesofdistinction.com/wp-content/uploads/2024/06/st-johns-college-annapolis-4.png'},
@@ -9634,7 +10338,7 @@ Destinations = {
         'University of California, San Diego': {"Location": (32.88116, -117.23436), "Exists": ['Present', 'Fantasy'], "Image": 'https://dbia.org/wp-content/uploads/2026/08/2026-Awards-Educational-UC-San-Diego-Ridge-Walk-Gallery1.jpg'},
         'University of California, Santa Barbara': {"Location": (34.41396, -119.84894), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.licdn.com/dms/image/v2/D4E12AQGnzGpUKPb5EA/article-cover_image-shrink_720_1280/B4EZjDSpzXGcAM-/0/1755623104589?e=2147483647&v=beta&t=X0Cru3LeW3NRyqohARkSXFadb5jYO91Fs7k_czQT9aU'},
         'University of California, Santa Cruz': {"Location": (36.99053, -122.05843), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hpsarch.com/sites/default/files/styles/lg_16_9/public/2019-10/UCSC2_0.jpg?itok=Qes1XJRX'},
-        'University of Chicago: Hyde Park': {"Location": (41.79194, -87.60283), "Exists": ['Present', 'Fantasy'], "Image": 'https://ciic.uchicago.edu/sites/default/files/styles/max_width_full/public/images/2019-12/droneshot_wider.jpg?itok=F9HN_0KS'},
+        'University of Chicago: Hyde Park': {"Location": (41.79194, -87.60283), "Stations": ['55th-56th-57th St [fjv8dk]', '59th St (University of Chicago) [kx98kk]'], "FutureStations": ['55th-56th-57th St [fjv8dk]', '59th St (University of Chicago) [kx98kk]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://ciic.uchicago.edu/sites/default/files/styles/max_width_full/public/images/2019-12/droneshot_wider.jpg?itok=F9HN_0KS'},
         'University of Cincinnati': {"Location": (39.13292, -84.51495), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.uc.edu/content/uc/news/articles/2020/06/n20926155/_jcr_content/image.img.2400.high.jpg/1593179898820.jpg'},
         'University of Colorado Boulder': {"Location": (40.00734, -105.26598), "FutureStations": ['Boulder [7hbka2]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.colorado.edu/sites/default/files/2024-08/ADM-2021_aerial1051ga-web.jpg'},
         'University of Colorado Colorado Springs': {"Location": (38.89281, -104.80079), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.commonapp.org/static/9c8c0bcd67d23f965e19c7d89774a3d5/university-colorado-colorado-springs_1123.jpg'},
@@ -9654,6 +10358,7 @@ Destinations = {
         'University of Iowa': {"Location": (41.66270, -91.55497), "Exists": ['Present', 'Fantasy'], "Image": 'https://uiowa.edu/sites/uiowa.edu/files/2022-03/20220202_Homepage%20Loop-Up%20to%204K2.mp4.png'},
         'University of Kentucky': {"Location": (38.03065, -84.50396), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.studyusa.com/school/cdn_K28-Mx80qbmCv3XYKE-o8A9JvUf4VzNz.JPG?format=webp'},
         'University of La Verne': {"Location": (34.10022, -117.77157), "Stations": ['La Verne/Fairplex [88jp44]'], "FutureStations": ['La Verne/Fairplex [88jp44]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTApz233WvvcYMddny9lHY6T4eE2iOFDwoHC2j1EUQVxjdwSucXaJl8FY&s=10'},
+        'University of Louisiana Lafayette': {"Location": (30.21199, -92.01991), "Exists": ['Present', 'Fantasy'], "Image": 'https://louisiana.edu/sites/default/files/styles/ul_760w/public/2020-10/5.0_ul_welcome_week.jpg?itok=AoCjHgT7'},
         'University of Louisville': {"Location": (38.21579, -85.76143), "Exists": ['Present', 'Fantasy'], "Image": 'https://image-static.collegedunia.com/public/college_data/images/studyabroad/appImage/college_1569_01-11:40_University_of_Louisville.jpeg'},
         'University of Manitoba': {"Location": (49.80685, -97.13962), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.britannica.com/90/153890-050-32CB447A/Administration-Building-University-of-Manitoba-Winnipeg-Canada.jpg'},
         'University of Maryland Eastern Shore': {"Location": (38.21021, -75.68480), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4DbErkLi59tc9uGyOWjcRp825MqXZLBYJwxqJHwZ6GzeypwCSgE__LyqY&s=10'},
@@ -9665,6 +10370,7 @@ Destinations = {
         'University of Michigan': {"Location": (42.27714, -83.73820), "Stations": ['Ann Arbor [xkrr4p]'], "FutureStations": ['Ann Arbor [xkrr4p]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.commonapp.org/static/1c588201d2773604b235f6e2aa423c67/university-michigan_439.jpg'},
         'University of Minnesota Crookston': {"Location": (47.80175, -96.60982), "FutureStations": ['Crookston [wnb6df]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://crk.umn.edu/sites/crk.umn.edu/files/2022-05/umccampus_1993.jpg'},
         'University of Minnesota Duluth': {"Location": (46.81877, -92.08433), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.commonapp.org/static/23bdd9d0827c2767e0799ed2ed5d4850/university-minnesota-duluth_828.jpg'},
+        'University of Minnesota Rochester': {"Location": (44.02240, -92.46350), "Exists": ['Present', 'Fantasy'], "Image": 'https://collegevine.imgix.net/5bc13345-6b10-4d02-b83b-1898b019aac3.jpg'},
         'University of Minnesota Twin Cities': {"Location": (44.97535, -93.23307), "Stations": ['East Bank [d28j5d]', 'West Bank [e79xhy]'], "FutureStations": ['East Bank [d28j5d]', 'West Bank [e79xhy]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://housing.umn.edu/sites/housing.umn.edu/files/2021-02/Aerial.jpg', "Source": 'Minnesota Alumni'},
         'University of Missouri-Kansas City': {"Location": (39.03330, -94.57754), "Exists": ['Present', 'Fantasy'], "Image": 'https://npr.brightspotcdn.com/dims4/default/da9e6ea/2147483647/strip/true/crop/1024x683+0+0/resize/880x587!/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Flegacy%2Fsites%2Fkcur%2Ffiles%2F201507%2FUMKC.jpg'},
         'University of Missouri-St. Louis': {"Location": (38.70921, -90.30832), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgx_suFuV-YLgN4LdnUY6sPUUx8LcarMshh9qiH4MHdqzpMGwn8M9pUXY&s=10'},
@@ -9686,9 +10392,11 @@ Destinations = {
         'University of South Florida': {"Location": (28.06223, -82.41350), "Exists": ['Present', 'Fantasy'], "Image": 'https://collegevine.imgix.net/b0fb76c8-9187-4581-baf7-185acabf88fb.jpg?fit=crop&crop=edges&auto=format'},
         'University of South Florida St. Petersburg': {"Location": (27.76244, -82.63548), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWgqVvP77CJhgLPziZem47CDG3-vKtNAsSp2YPI-8etBLclm1u5B7BqVU&s=10'},
         'University of Southern California': {"Location": (34.02235, -118.28511), "Stations": ['Expo Park/USC [xr3nn4]', 'Expo/Vermont [rq8w8r]', 'Jefferson/USC [4kmmsk]'], "FutureStations": ['Expo Park/USC [xr3nn4]', 'Expo/Vermont [rq8w8r]', 'Jefferson/USC [4kmmsk]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.usc.edu/wp-content/uploads/2024/06/TFM_SUM24_Fountain_Feat_01-1920x1080-copy.jpg'},
+        'University of St. Thomas': {"Location": (44.94150, -93.19049), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.stthomas.edu/_media-library/_images/our-campuses/1920x1080/stthomas-st-paul-campus-banner.jpg'},
         'University of Tampa': {"Location": (27.94537, -82.46593), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.ut.edu/content/dam/ut/uploadedImages/About/InstitutionalResearch.jpg'},
         'University of Tennessee': {"Location": (35.95440, -83.92945), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.utk.edu/wp-content/uploads/2025/06/Gallery-2Up-Large.jpg'},
         'University of Texas at Dallas': {"Location": (32.98592, -96.75033), "Exists": ['Present', 'Fantasy'], "Image": 'https://utdallas.edu/files/2024/04/campus-mall-drone-shot-spring-2023-f9da6375e486abef.jpg'},
+        'University of Texas at El Paso': {"Location": (31.77261, -106.50595), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.utep.edu/newsfeed/2023/CAMPUS-SHOTS377.jpg'},
         'University of Texas at San Antonio Downtown Campus': {"Location": (29.42314, -98.50258), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.utsa.edu/_files/images/about/downtown/downtown-campus.png'},
         'University of Toronto Mississauga': {"Location": (43.54825, -79.66268), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/00/6a/28/utm-maanjiwe-nendamowinan.jpg?w=1200&h=-1&s=1'},
         'University of Toronto St. George': {"Location": (43.66348, -79.39582), "Exists": ['Present', 'Fantasy'], "Image": 'https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2024/01/26/U-of-T-campus-St.-George-e1706278731428.jpg'},
@@ -9730,6 +10438,7 @@ Destinations = {
         '3M Arena at Mariucci': {"Location": (44.97801, -93.22806), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgophersports.com%2Fimages%2F2020%2F10%2F13%2FDSC09577.jpg&width=1600&type=jpeg'},
         '7 17 Credit Union Park': {"Location": (41.07812, -81.52222), "Exists": ['Present', 'Fantasy'], "Image": 'https://s3.amazonaws.com/eventticketscenter/images/venues/6784-7-17-credit-union-park-akronoh.webp'},
         'AT&T Stadium': {"Location": (32.74802, -97.09281), "Exists": ['Present', 'Fantasy'], "Image": 'https://attstadium.com/wp-content/uploads/2025/07/header-stadium-exterior-glow.jpg', "Teams": ['Dallas Cowboys']},
+        'Abraham Chavez Theatre': {"Location": (31.75756, -106.49079), "Exists": ['Present', 'Fantasy'], "Image": 'https://visit-el-paso-2-production.s3.amazonaws.com/places/images/000/002/523/optimized/Abraham_Chavez_Exterior.jpg?1674834273'},
         'Acrisure Arena': {"Location": (33.77972, -116.33992), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/21/45/8b/acrisure-arena-in-greater.jpg?w=1200&h=-1&s=1', "Teams": ['Coachella Valley Firebirds']},
         'Acrisure Stadium': {"Location": (40.44676, -80.01576), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCUafIIPbAkBEjpovGxXnjFPre_wSQvp_eyDcoGzPGEPoGobUK_pRDF-E&s=10', "Teams": ['Pittsburgh Steelers']},
         'Adirondack Bank Center': {"Location": (43.10495, -75.23340), "Exists": ['Present', 'Fantasy'], "Image": 'https://bloximages.chicago2.vip.townnews.com/romesentinel.com/content/tncms/assets/v3/editorial/8/3d/83d52374-1f4e-44b0-85ec-7f5e7f553884/69a1d5ac8755a.image.jpg?resize=1396%2C930', "Teams": ['Utica Comets']},
@@ -9738,6 +10447,7 @@ Destinations = {
         'Alamodome': {"Location": (29.41698, -98.47881), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.alamodome.com/assets/img/Alamodome-V2_856x560-456737df34.jpg'},
         'Alaska Airlines Arena': {"Location": (47.65206, -122.30214), "Exists": ['Present', 'Fantasy'], "Image": 'https://archipedia-images.s3.amazonaws.com/full/WA-01-033-0085-12_001.jpg'},
         'Albertsons Stadium': {"Location": (43.60285, -116.19585), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.boisestate.edu/about/wp-content/uploads/sites/738/2026/03/Blue-Turf-Photo-3-1024x683.jpg'},
+        'Albuquerque Convention Center': {"Location": (35.08736, -106.64880), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.bpce.com/wp-content/uploads/ABQ-Convention-Center-059_1200x675_acf_cropped.jpg'},
         'Albuquerque University Stadium': {"Location": (35.06696, -106.62829), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/3/3d/University_Stadium%2C_University_of_New_Mexico_Lobos_football_stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'},
         'Allegiant Stadium': {"Location": (36.09086, -115.18332), "Stations": ['Mandalay Bay [qmn7fh]'], "FutureStations": ['Mandalay Bay [axwxsu]', 'Mandalay Bay [qmn7fh]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://media.coliseum-online.com/2026/09/Coliseum-GSVA-News-Allegiant-Stadium-renovation-funds-approved.webp', "Teams": ['Las Vegas Raiders']},
         'Allianz Field': {"Location": (44.95316, -93.16471), "Stations": ['Snelling Ave [mjded5]'], "FutureStations": ['Snelling Ave [mjded5]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://steeltubeinstitute.org/wp-content/uploads/2022/08/Allianz-Field_1_ExteriorNight-CreditSteveBergerson_1080.png', "Teams": ['Minnesota United FC']},
@@ -9751,7 +10461,7 @@ Destinations = {
         'American Legion Memorial Stadium': {"Location": (35.21823, -80.82820), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.newsobserver.com/public/latest-news/d4h63z/picture252310778/alternates/FREE_1200/Stadium_1970.JPG', "Teams": ['Carolina Ascent FC']},
         'Amica Mutual Pavilion': {"Location": (41.82362, -71.41795), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.amicamutualpavilion.com/assets/img/AMP_thumb-7d86a98c8f.jpg', "Teams": ['Providence Bruins']},
         'Anaheim Convention Center': {"Location": (33.80087, -117.92092), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.exhibitoronline.com/exhibitormagazine/images/feb18/conventionalWisdom/1-AnaheimConvCtr.jpg'},
-        'Angel Stadium': {"Location": (33.80030, -117.88273), "Exists": ['Present', 'Fantasy'], "Image": 'https://res.cloudinary.com/simpleview/image/upload/v1612193234/clients/anaheimca/2018stadium_fullcrowd_09259285-82ac-4e00-819e-6e4c7a915307.jpg', "Teams": ['Los Angeles Angels']},
+        'Angel Stadium': {"Location": (33.80030, -117.88273), "Stations": ['Anaheim Regional TIC [ua9gmu]'], "FutureStations": ['Anaheim Regional TIC [ua9gmu]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://res.cloudinary.com/simpleview/image/upload/v1612193234/clients/anaheimca/2018stadium_fullcrowd_09259285-82ac-4e00-819e-6e4c7a915307.jpg', "Teams": ['Los Angeles Angels']},
         'Angel of the Winds Arena': {"Location": (47.97857, -122.20317), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.angelofthewindsarena.com/assets/img/angel-exterior-63558cbfd4.jpg', "Teams": ['Everett Silvertips']},
         'Arena México': {"Location": (19.42470, -99.15168), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/3/34/ArenaMexicoDF.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'},
         'Arizona Stadium': {"Location": (32.22880, -110.94850), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.uanews.arizona.edu/s3fs-public/styles/az_large/public/2026-09/Casino-Del-Sol-Stadium-Rendering.jpg.webp?VersionId=o4VGzizOhe2DmWgsnC3VvKkMCcekPV9i&itok=AoX553fi'},
@@ -9783,8 +10493,10 @@ Destinations = {
         'Blue FCU Arena': {"Location": (40.44415, -104.98949), "Exists": ['Present'], "Image": 'https://static.wixstatic.com/media/9bb46d_7d00a5c8f0924d39a805fa2a8f198cde~mv2.webp', "Teams": ['Colorado Eagles']},
         'Boart Longyear Memorial Gardens': {"Location": (46.31437, -79.44908), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIA0yo96XKOzo4vi9aQZ_xr1uO9sqNY4fAVeFkJZp1B_k1OAmd38t6Vfc&s=10', "Teams": ['North Bay Battalion']},
         'Bobby Dodd Stadium at Hyundai Field': {"Location": (33.77259, -84.39325), "Exists": ['Present', 'Fantasy'], "Image": 'https://ramblinwreck.com/imgproxy/eV6-TfGuo8WM-OF5OgIONfdOZiXgy8SWUzNLjDC4SZQ/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDE4LzA2LzEwMTcyMl9ESy0yMy0yLmpwZw.jpg'},
+        'Bobcat Stadium': {"Location": (45.65898, -111.04955), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/b/bc/Bobcat_Stadium_-_Bozeman%2C_Montana_-_Aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         'Bojangles Coliseum': {"Location": (35.20509, -80.79517), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLxJ41iUa7WyFsyX8EN7DZ3-JGHeJZ9Gp3wJIT0mJhde-YJ5jTrhGCoxzP&s=10', "Teams": ['Charlotte Checkers']},
         'Brandt Centre': {"Location": (50.45037, -104.63762), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6_5JLCXEstjH-hrss05DVy4-pGOAuauDSiafCDP_MSX923VaAiP77JEw&s=10', "Teams": ['Regina Pats']},
+        'Brick Breeden Fieldhouse': {"Location": (45.66339, -111.05061), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.montana.edu/calendar/images/regular/54BrickBreeden.jpg'},
         'Bridgestone Arena': {"Location": (36.15917, -86.77849), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.tennessean.com/gcdn/authoring/authoring-images/2026/09/15/PNAS/91783442007-ba-1.jpg?width=700&height=394&fit=crop&format=pjpg&auto=webp', "Teams": ['Nashville Predators']},
         'Bryant-Denny Stadium': {"Location": (33.20792, -87.55034), "Exists": ['Present', 'Fantasy'], "Image": 'https://sodsolutionspro.com/wp-content/uploads/2024/06/AlabamaHeader.jpg'},
         'Bud Walton Arena': {"Location": (36.06153, -94.17813), "Exists": ['Present', 'Fantasy'], "Image": 'https://arkansasrazorbacks.com/wp-content/uploads/2015/06/Bud-Walton-Exterior-from-SW.png'},
@@ -9871,6 +10583,7 @@ Destinations = {
         'Donald W. Reynolds Razorback Stadium': {"Location": (36.06805, -94.17892), "Exists": ['Present', 'Fantasy'], "Image": 'https://arkansasrazorbacks.com/wp-content/uploads/2018/12/DJI_0182-1.jpg'},
         'Dort Financial Center': {"Location": (43.01131, -83.64203), "Exists": ['Present', 'Fantasy'], "Image": 'https://news.umflint.edu/wp-content/uploads/2025/09/dortheader.png', "Teams": ['Flint Firebirds']},
         'Dow Event Center': {"Location": (43.43547, -83.93623), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.koobit.com/the-dow-event-center-is-the-home-of-the-ohl-saginaw-spirit-m-v2-13448.jpg', "Teams": ['Saginaw Spirit']},
+        'Dozer Park': {"Location": (40.68751, -89.59785), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.rccllc.com/wp-content/uploads/dozer2-scaled.jpg'},
         "Dunkin' Park": {"Location": (41.77136, -72.67445), "Exists": ['Present', 'Fantasy'], "Image": 'https://i.redd.it/rid3uglii6l81.jpg'},
         'Durham Bulls Athletic Park': {"Location": (35.99154, -78.90490), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSED6mzSKXtJw-hgkMAUOQhnSOZmD53smi8upBNn3TU69KeIC3sVKzrFE0&s=10'},
         'Eastlink Centre': {"Location": (46.24519, -63.11740), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3_y2XbYRFvIGJ9xVlIq15ZcTpzepugZQr7GnR7H_kMvhmCKhw5mwN5do&s=10', "Teams": ['Charlottetown Islanders']},
@@ -9955,6 +10668,7 @@ Destinations = {
         'Greater Columbus Convention Center': {"Location": (39.97150, -83.00079), "FutureStations": ['Columbus Union Station [ppr3tr]', 'Union Station/Convention Center [3x35dc]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://columbusconventions.com/wp-content/uploads/2018/06/170904_001-1400x590.jpg'},
         'Greater Nevada Field': {"Location": (39.52836, -119.80837), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5mTwEQo_IsxP3GQn_qH5Mv3PwfYNwFDak9l8HLitT-cF_175GvmyVcJmu&s=10'},
         'Greater Richmond Convention Center': {"Location": (37.54507, -77.43683), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLdzP8yWfTnRFrWelBV__P3tBQtbxVpfTGnWz_EfGzQDLbraK_mGlsFaI&s=10'},
+        'Grossinger Motors Arena': {"Location": (40.47814, -88.99687), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ouJKNMK4_hEfVS4pFTu-V0K4jGyCLQPmX5HF0W1Fxjpn1Z1LwHZNqi7v&s=10'},
         'H-E-B Center at Cedar Park': {"Location": (30.54151, -97.81978), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/cedarparktx/HEB-Entrance-2025_D79D3250-D1C7-A7F5-4838B66ABE5E557F-d79d30fdb0d3c79_d79d38b4-0c7e-4d61-9305bf2527e3bb36.jpg', "Teams": ['Texas Stars']},
         'Hamilton Stadium': {"Location": (43.25271, -79.83004), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCKechH3HWfbGNnQsG5OxERQH5Z159SjZLjfRt9kITU0zaFR9qPv8A3HHx&s=10', "Teams": ['Hamilton Tiger-Cats']},
         'Harbor Park': {"Location": (36.84318, -76.27945), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3X-CaGreWP55zxVBYlSF2RBXnxaz7vLf6sDibGAzE5A&s=10'},
@@ -9966,8 +10680,9 @@ Destinations = {
         'Highmark Stadium': {"Location": (42.77311, -78.79220), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.whec.com/wp-content/uploads/2023/11/407703_638347854084143212_thumbnail.png', "Teams": ['Buffalo Bills']},
         'Hodges Stadium': {"Location": (30.27505, -81.51167), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.unf.edu/newsroom/2026/images/hodges-story.png', "Teams": ['Sporting Club Jacksonville']},
         'Hodgetown Stadium': {"Location": (35.20501, -101.83173), "Exists": ['Present', 'Fantasy'], "Image": 'https://populous.com/uploads/2019/04/Hodgetown.jpg'},
-        'Hollywood Bowl': {"Location": (34.11222, -118.33912), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQred1cAQBjjpQeg1FEynDkHap0XYbiMOQ8_gn9Mm3D2M-FT7JwBw3lKlE&s=10'},
-        'Honda Center': {"Location": (33.80784, -117.87646), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbwuUR1jCs65tK2TDI9wxP-E1I69Gqtfaet-Q_kexeILW1u4Lba0aFozg&s=10', "Teams": ['Anaheim Ducks']},
+        'Hollywood Bowl': {"Location": (34.11222, -118.33912), "FutureStations": ['Hollywood Bowl [3umqbe]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQred1cAQBjjpQeg1FEynDkHap0XYbiMOQ8_gn9Mm3D2M-FT7JwBw3lKlE&s=10'},
+        'Homewood Field': {"Location": (39.33350, -76.62086), "Exists": ['Present', 'Fantasy'], "Image": 'https://hopkinssports.com/images/2018/6/27/11927878.jpeg'},
+        'Honda Center': {"Location": (33.80784, -117.87646), "Stations": ['Anaheim Regional TIC [ua9gmu]'], "FutureStations": ['Anaheim Regional TIC [ua9gmu]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbwuUR1jCs65tK2TDI9wxP-E1I69Gqtfaet-Q_kexeILW1u4Lba0aFozg&s=10', "Teams": ['Anaheim Ducks']},
         'Huntington Bank Field': {"Location": (41.50605, -81.69954), "Exists": ['Present'], "Image": 'https://haslamsports.com/wp-content/uploads/2023/11/24_WEB_HSG_CBS2.jpg', "Teams": ['Cleveland Browns']},
         'Huntington Bank Stadium': {"Location": (44.97652, -93.22454), "Stations": ['Stadium Village [cg8swq]'], "FutureStations": ['Stadium Village [cg8swq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgophersports.com%2Fimages%2F2022%2F10%2F18%2F1stHBS_L21EA.jpg&width=540&type=webp'},
         'Huntington Center': {"Location": (41.65108, -83.53669), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/8/85/Huntington_Center_%28Toledo%2C_Ohio%29%2C_April_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'},
@@ -10007,12 +10722,13 @@ Destinations = {
         'Kyle Field': {"Location": (30.61009, -96.34010), "Exists": ['Present', 'Fantasy'], "Image": 'https://stories.tamu.edu/wp-content/uploads/2023/10/Kyle-Field-aerial-23.jpg'},
         'L&N Federal Credit Union Stadium': {"Location": (38.20591, -85.75879), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_XU3s6lq0889JCj739p1-zvDf2YZLpJOTGWmJhvvBCHNIGBdETxb3Sj7s&s=10'},
         'LA Memorial Coliseum': {"Location": (34.01366, -118.28783), "Stations": ['Expo Park/USC [xr3nn4]', 'Expo/Vermont [rq8w8r]'], "FutureStations": ['Expo Park/USC [xr3nn4]', 'Expo/Vermont [rq8w8r]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.lacoliseum.com/wp-content/uploads/news_05@2x.jpg'},
+        'LaVell Edwards Stadium': {"Location": (40.25728, -111.65461), "Exists": ['Present', 'Fantasy'], "Image": 'https://byucougars.com/imgproxy/EXrL9DwAjfXBFu317IsmmKGrJg10iSusYTNexOPm83c/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2J5dWNvdWdhcnMtcHJvZC8yMDIzLzA3LzE4LzhpOXdkY05iQk5UbThNdG1HWVJpTEpCSFlBZkIwTXdpQXRoRUE2SlUucG5n.png'},
         'Lambeau Field': {"Location": (44.50134, -88.06220), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/pxicaca3n8keqfihnwrn', "Teams": ['Green Bay Packers']},
         'Lamport Stadium': {"Location": (43.63898, -79.42323), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRj0dX5u2G64R6ysoH9yQvxDFtisRhlK2HmBuFyehNhM9mfj7sBD6v20&s=10'},
         'Langley Events Centre': {"Location": (49.14585, -122.66645), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx2wZmwzIs1j72fXn2GkKGBAOPkeOs5GOUuwXhig0INg&s=10', "Teams": ['Vancouver Giants']},
         'Las Vegas Ballpark': {"Location": (36.15280, -115.32967), "FutureStations": ['Downtown Summerlin [vp4hvq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://summerlin.com/wp-content/uploads/2026/05/Summerlin_Explore-Prefessional-Sports.webp'},
         'Las Vegas Convention Center': {"Location": (36.13361, -115.15733), "FutureStations": ['Convention Center [rv3zvq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewcms.com/simpleview/image/fetch/c_limit,q_75,w_1200/https://lasvegas.simpleviewcrm.com/images/listings/original_LVCC-WH-Entrance-OptB_JeffGreen_April-2021_86A553A6-EEA2-AB11-39337D11F666639F-86a552abee02db1.jpg'},
-        'Las Vegas Sphere': {"Location": (36.12121, -115.16204), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/6/67/Sphere-exosphere-on-Jan-26-2024.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'},
+        'Las Vegas Sphere': {"Location": (36.12121, -115.16204), "FutureStations": ['Sands [95f73j]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/6/67/Sphere-exosphere-on-Jan-26-2024.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'},
         'Lawlor Events Center': {"Location": (39.54508, -119.81830), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.eventective.com/3956751_lg.jpg'},
         "Lee's Family Forum": {"Location": (36.01921, -115.08135), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.cityofhenderson.com/home/showpublishedimage/12699/638478167878430000', "Teams": ['Henderson Silver Knights']},
         'Legacy Arena': {"Location": (33.52387, -86.81285), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV096U0_q1hWZtAG7xgqp4vRht-ocamdNuk5AgjL1czA&s=10'},
@@ -10104,6 +10820,7 @@ Destinations = {
         'Peoplesbank Arena': {"Location": (41.76852, -72.67696), "Exists": ['Present', 'Fantasy'], "Image": 'https://s.hdnux.com/photos/01/54/62/53/28519150/5/1920x0.jpg', "Teams": ['Hartford Wolf Pack']},
         'Percival Molson Memorial Stadium': {"Location": (45.51013, -73.58077), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTeOhD8BlR2kMVdsGcFhJjKRii9eMeprbWE4zgz59hkA&s=10', "Teams": ['Montréal Alouettes']},
         'Petco Park': {"Location": (32.70761, -117.15704), "Exists": ['Present', 'Fantasy'], "Image": 'https://populous.com/uploads/2018/01/PetcoPark_Populous.jpg', "Teams": ['San Diego Padres']},
+        'Pete Maravich Assembly Center': {"Location": (30.41427, -91.18462), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/50/45/a4/pete-maravich-assembly.jpg?w=700&h=700&s=1'},
         'Peterborough Memorial Centre': {"Location": (44.28899, -78.31576), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPWxhZRhodbxF7QJBeWgzsaqIi5zFVzECxhL0AgeJ0NGlkxtApU1ORd30&s=10', "Teams": ['Peterborough Petes']},
         'Phoenix Convention Center': {"Location": (33.44989, -112.07053), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.phoenixconventioncenter.com/PublishingImages/Canyon4.jpg'},
         'Phoenix Rising FC Stadium': {"Location": (33.44520, -112.00149), "Exists": ['Present', 'Fantasy'], "Image": 'https://soccerstadiumdigest.com/wp-content/uploads/2020/12/phoenixrising-rendering-scaled.jpeg', "Teams": ['Phoenix Rising FC']},
@@ -10111,6 +10828,7 @@ Destinations = {
         'Place Bell': {"Location": (45.55613, -73.72122), "Exists": ['Present', 'Fantasy'], "Image": 'https://enclav.ca/wp-content/uploads/place-bell-arena-laval-lemay-architecture-design-banner-2048x1018.webp', "Teams": ['Laval Rocket', 'Montréal Victoire']},
         'Polar Park': {"Location": (42.25713, -71.80022), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnpT8zLEe5sVyiX3Xe0Z0nLhvXoVK1MJZbztA-jPR8ew&s=10'},
         'Portland Expo Center': {"Location": (45.60676, -122.68952), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.expocenter.org/sites/default/files/2026-10/expo-entrance-for-homepage-hero-component.png'},
+        'Prairie Home Alliance Theater': {"Location": (40.69337, -89.59400), "Exists": ['Present', 'Fantasy'], "Image": 'https://s3.amazonaws.com/eventticketscenter/images/venues/5471-prairie-home-alliance-theater-at-peoria-civic-center-peoriail.webp'},
         'Princess Auto Stadium': {"Location": (49.80787, -97.14297), "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Winnipeg_CFL_football_stadium.jpg/1280px-Winnipeg_CFL_football_stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail', "Teams": ['Winnipeg Blue Bombers']},
         'Principal Park': {"Location": (41.57988, -93.61624), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.desmoinesregister.com/gcdn/-mm-/430e87d42f4a5338a98b0bc908a1a5dff77ab2ce/c=6-0-2744-1547/local/-/media/2018/05/29/IAGroup/DesMoines/636631900879222738-0524-dsmdrone-03.jpg?width=700&height=396&fit=crop&format=pjpg&auto=webp'},
         'Progressive Auto Sales Arena': {"Location": (42.97736, -82.34772), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.wixstatic.com/media/cc5b6a_648a17f3d40447fa85bcd905213d7e5f~mv2.jpeg/v1/fill/w_1874,h_1406,al_c,q_90,enc_auto/cc5b6a_648a17f3d40447fa85bcd905213d7e5f~mv2.jpeg', "Teams": ['Sarnia Sting']},
@@ -10163,12 +10881,14 @@ Destinations = {
         'Shell Energy Stadium': {"Location": (29.75216, -95.35228), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.mlssoccer.com/image/private/t_editorial_landscape_12_desktop/prd-league/vpjfv1cqiz5jrpqolzhf.png', "Teams": ['Houston Dash', 'Houston Dynamo FC']},
         'Simmons Bank Arena': {"Location": (34.75508, -92.26432), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/8/8a/Simmons_Bank_Arena_%28North_Little_Rock%2C_AR%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'},
         'Simmons Bank Liberty Stadium': {"Location": (35.12102, -89.97722), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrZESwhbq2vw76RdZoQPeTZESmVBkDI4zU4N2lhR9zaleAz54UKEnmp3Dj&s=10'},
+        'Sioux Falls Arena': {"Location": (43.56212, -96.74926), "Exists": ['Present', 'Fantasy'], "Image": 'https://espnsiouxfalls.com/site/535/files/2016/06/JLG_Arena_1.png?w=780&q=75'},
+        'Sioux Falls Convention Center': {"Location": (43.56144, -96.75036), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv4sTCcPBAM4bqDENUbJUOxTqM4qDxilHji4N-dXXk7BADKakXhAhSj_A&s=10'},
         'Sleeman Centre': {"Location": (43.54694, -80.24666), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7LW9pCxTVZSI5r7hIGgu1acg8gDsLFPyc0yZIxALvrWzLTvXVUhLGbv2B&s=10', "Teams": ['Guelph Storm']},
         'Slush Puppie Place': {"Location": (44.23329, -76.47954), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO9pEsotFdGOATrFQN05pnQYvmdFNsvbbCnmsrh5p-kgu9jDLPn9VM93RN&s=10', "Teams": ['Kingston Frontenacs']},
         'Smoothie King Center': {"Location": (29.94903, -90.08205), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.smoothiekingcenter.com/assets/img/thumbnail_default-1c671cd0f8.jpg', "Teams": ['New Orleans Pelicans']},
         'Snapdragon Stadium': {"Location": (32.78413, -117.12243), "Exists": ['Present', 'Fantasy'], "Image": 'https://goaztecs.com/imgproxy/zrcwjpXEIIlUS7m24xnlepkD7u6bDwpxhg2P4mtWO08/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3Nkc3UtcHJvZC8yMDI0LzA2LzIwLzV0bnc1empBY0VPbWhITVNFR09vN3p2Z0RQTHF5Q3JEQUlHOXdDc0UuanBn.jpg', "Teams": ['San Diego FC', 'San Diego Wave FC']},
         'SoFi Stadium': {"Location": (33.95347, -118.33902), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/b/b3/SoFi_Stadium_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original', "Teams": ['Los Angeles Chargers', 'Los Angeles Rams']},
-        'Soldier Field': {"Location": (41.86231, -87.61668), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.soldierfield.com/assets/img/default-intro-82e4e9f343.jpg', "Teams": ['Chicago Bears', 'Chicago Fire']},
+        'Soldier Field': {"Location": (41.86231, -87.61668), "Stations": ['18th St [4g68ne]'], "FutureStations": ['18th St [4g68ne]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.soldierfield.com/assets/img/default-intro-82e4e9f343.jpg', "Teams": ['Chicago Bears', 'Chicago Fire']},
         'South Okanagan Events Centre': {"Location": (49.49490, -119.60671), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC9-wfFhK4yccQiy7mI3bWV2oYUEDjBrBpW7iUgrXGfx03uQd-1HobTohZ&s=10', "Teams": ['Penticton Vees']},
         'Southwest University Park': {"Location": (31.75929, -106.49252), "Exists": ['Present', 'Fantasy'], "Image": 'https://populous.com/uploads/2018/01/ELPASOMiLBB_0127_BrianWancho.jpg', "Teams": ['El Paso Locomotive FC', 'New Mexico United']},
         'Spectrum Center': {"Location": (35.22519, -80.83934), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr0ypPgPAy8jCZHoES86c1InHUynYC2DgBjxMyXWLfqxN9G71vbVixpmwS&s=10', "Teams": ['Charlotte Hornets']},
@@ -10181,6 +10901,7 @@ Destinations = {
         'State Farm Stadium': {"Location": (33.52762, -112.26255), "Exists": ['Present', 'Fantasy'], "Image": 'https://freight.cargo.site/t/original/i/85469701d57100274188ac560fdc494e9c1d70f4d35be8ba583f9e386735da6b/36.jpg', "Teams": ['Arizona Cardinals']},
         'Subaru Park': {"Location": (39.83268, -75.37839), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3tEBsAcHfrMxYp5Kt_OSw9n59cDl7LEpajuP0cEJuf6jWQY_ipYCHMTlp&s=10', "Teams": ['Philadelphia Union']},
         'Sudbury Community Arena': {"Location": (46.48869, -80.99234), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU04pdoEkjGqyk9dAf8YstpdwzmPkC3_kQ8bK6-r0uaQ&s=10', "Teams": ['Sudbury Wolves']},
+        'Sun Bowl': {"Location": (31.77334, -106.50792), "Exists": ['Present', 'Fantasy'], "Image": 'https://utepminers.com/images/2023/5/11/DJI_0953.jpg'},
         'T-Mobile Arena': {"Location": (36.10281, -115.17819), "Stations": ['Excalibur North [q5q789]', 'Park MGM [ge9s59]'], "FutureStations": ['Excalibur North [q5q789]', 'Park MGM [ge9s59]', 'Tropicana [nm5qfn]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewcms.com/simpleview/image/fetch/c_limit,q_75,w_1200/https://lasvegas.simpleviewcrm.com/images/listings/original_T-Mobile-1600x1200_736FB6C5-BEC0-9F80-59C1D88A9D9CE5F5-736fb53fd902107.jpg', "Teams": ['Vegas Golden Knights']},
         'T-Mobile Center': {"Location": (39.09746, -94.58015), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.t-mobile.com/news/_admin/uploads/2020/07/nr-T-Mobile-Center-7-8-20.png'},
         'T-Mobile Park': {"Location": (47.59147, -122.33258), "Exists": ['Present', 'Fantasy'], "Image": 'https://blog.ticketmaster.com/wp-content/uploads/step-inside-t-mobile-park.png', "Teams": ['Seattle Mariners']},
@@ -10205,6 +10926,7 @@ Destinations = {
         'Thomas & Mack Center': {"Location": (36.10480, -115.14404), "FutureStations": ['UNLV [beyquz]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.unlv.edu/sites/default/files/styles/900_width/public/media/image/2026-01/tmc-D74286_020-2000x1333.jpg?itok=uTY3QULI'},
         'Thomas M. Menino Convention & Exhibition Center': {"Location": (42.34504, -71.04719), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhSaolMe6_q_kEB-_Rfa4EwCe3bb1VVDgAKH_IUiZSHIZlIyvN70Z_GPY&s=10'},
         'Thompson-Boling Arena at Food City Center': {"Location": (35.95117, -83.92503), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,q_75,w_1200/v1/crm/knoxville/thompson-boling-exterior_ac03d7e4-5056-a348-3a91d4aa42f3219e.jpg'},
+        'Tiger Stadium': {"Location": (30.41203, -91.18381), "Exists": ['Present', 'Fantasy'], "Image": 'https://lsusports.net/imgproxy/yks3BhqgX_DmkVN_WVZ4EAQasVGOK9JcHAUGpMEXghg/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2xzdXNwb3J0cy1uZXQtcHJvZC8yMDI0LzEwLzk4ZWQ0MDQwLWZiX2duXzQ1NzlfMTAxMjI0XzE4NDM0ODk2YS5qcGc.jpg'},
         'Town Toyota Center': {"Location": (47.44260, -120.32195), "Exists": ['Present', 'Fantasy'], "Image": 'https://towntoyotacenter.com/wp-content/uploads/2025/01/1-ExtDuskPP-e1737739563136.png', "Teams": ['Wenatchee Wild']},
         'Toyota Arena': {"Location": (34.07289, -117.56627), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.eventective.com/3488173_lg.jpg', "Teams": ['Ontario Reign']},
         'Toyota Center': {"Location": (29.75720, -95.35525), "Exists": ['Present', 'Fantasy'], "Image": 'https://wpb.houston.org/app/uploads/2026/04/20260409_RealEstate_ToyotaCenterReimagined_Exterior2_ToyotaCenter.jpg', "Teams": ['Houston Comets', 'Houston Rockets']},
@@ -10218,6 +10940,7 @@ Destinations = {
         'Truist Park': {"Location": (33.89095, -84.46828), "Exists": ['Present', 'Fantasy'], "Image": 'https://baseballinstadiums.com/wp-content/uploads/2021/05/Ariel-Innovations-Southeast.jpg', "Teams": ['Atlanta Braves']},
         'Tucson Arena': {"Location": (32.21849, -110.97367), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNLKCU94qUAwvzWc56NKNXf2mekE-nxQMk1hlaIpIHQfRw7PPC4GKD4UcB&s=10', "Teams": ['Tucson Roadrunners']},
         'Tucson Convention Center': {"Location": (32.21780, -110.97403), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,g_auto,h_360,q_65,w_640/v1/clients/asm-tucson/DJI_0505a_18996323-f769-4d93-b58b-db3e24e97532.jpg'},
+        'Tyson Events Center': {"Location": (42.49137, -96.40718), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.tysoncenter.com/assets/img/Directions-Spot-d592ec3a21.jpeg'},
         'UBS Arena': {"Location": (40.71179, -73.72603), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGPZ6sM678BcpZGhAO1DJdkBnhdb2fbP30g15qmpe-JsORhG5qIYsRLul1&s=10', "Teams": ['New York Islanders']},
         'UPMC Park': {"Location": (42.12703, -80.08016), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCqekmKIPO1Gjo3wNk_T0kiplwPw3qF6vd2SmrQCHAlg&s'},
         'US Bank Stadium': {"Location": (44.97364, -93.25749), "Stations": ['US Bank Stadium [jvbydd]'], "FutureStations": ['US Bank Stadium [jvbydd]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://blog.ticketmaster.com/wp-content/uploads/step-inside-us-bank-stadium-1.png', "Teams": ['Minnesota Vikings']},

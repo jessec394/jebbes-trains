@@ -1,6 +1,6 @@
 Modes = {
-    "High-Speed Rail": {'Color': '#101957', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 3, 'MinorPx': 10, 'MinorZoom': 6, 'Name': 'High-Speed Rail', 'Weight': 8.0, 'zOrder': 1},
-    "Intercity Rail": {'Color': '#4A6BA0', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 4, 'MinorPx': 10, 'MinorZoom': 7, 'Name': 'Intercity Rail', 'Weight': 2.5, 'zOrder': 2},
+    "High-Speed Rail": {'Badge': 'Operator', 'Color': '#101957', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 3, 'MinorPx': 10, 'MinorZoom': 6, 'Name': 'High-Speed Rail', 'Weight': 8.0, 'zOrder': 1},
+    "Intercity Rail": {'Badge': 'Operator', 'Color': '#4A6BA0', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 4, 'MinorPx': 10, 'MinorZoom': 7, 'Name': 'Intercity Rail', 'Weight': 2.5, 'zOrder': 2},
     "Heavy Rail": {'Color': '#B840B4', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 6, 'MinorPx': 8, 'MinorZoom': 9, 'Name': 'Heavy Rail', 'Weight': 5.0, 'zOrder': 3},
     "Heavy Metro": {'Color': '#EB0D0D', 'MajorPxMax': 12, 'MajorPxMin': 10, 'MajorZoom': 9, 'MinorPx': 7, 'MinorZoom': 12, 'Name': 'Heavy Metro', 'Weight': 6.0, 'zOrder': 7},
     "Light Metro": {'Color': '#D87B16', 'MajorPxMax': 12, 'MajorPxMin': 10, 'MajorZoom': 9, 'MinorPx': 7, 'MinorZoom': 12, 'Name': 'Light Metro', 'Weight': 6.0, 'zOrder': 6},
