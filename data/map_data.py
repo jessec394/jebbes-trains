@@ -21119,14 +21119,10 @@ Segments = {
         "F": ['St. Louis Gateway Station', '[X] STL Union Bend SW', '[X] Grand [St. Louis]'],
     },
     "St. Louis Metrolink (Airport - Mid America)": {
-        "F": ['[R] St. Louis Metrolink (Shiloh - Airport)', 'Mid America Airport'],
+        "F": ['[R] St. Louis Metrolink (Fairview - Airport)', 'Memorial Hospital', 'Swansea', 'Belleville [IL]', 'College [SWIC]', 'Shiloh-Scott', 'Mid America Airport'],
     },
     "St. Louis Metrolink (Airport - Patch)": {
         "F": ['Lambert Airport Terminal 1', 'Lambert Airport Terminal 2', 'Brown Rd', 'Inner Belt [St. Louis]', 'Hanley Rd', 'UMSL-South [Metro]', 'Beverly Hills [St. Louis]', 'Uplands Park', 'Goodfellow Blvd', 'Union Blvd', 'Kingshighway Blvd', 'Marcus Ave', 'Newstead Ave', 'Fair Ave', 'Vandeventer Ave', 'Grand Blvd [St. Louis]', 'Parnell St', 'Herbert St', 'St. Louis Ave', 'Madison St', 'Cass Ave', 'MLK/Convention Plaza', 'Market St', '[X] STL Clark Bend E', 'Civic Center [St. Louis] {Metro}', 'Union Station [St. Louis-Metro]', '[X] STL Clark Bend W', 'Scott Ave/Ewing Yard', 'Park Ave [St. Louis]', 'Russell Blvd', 'Gravois Ave/Sidney St', 'Arsenal St', 'Cherokee St', 'Chippewa St', 'Meramec St', 'Mt. Pleasant St', 'Bates St', 'Holly Hills Ave', 'Nagel Ave', 'Patch {LRT}'],
-    },
-    "St. Louis Metrolink (Airport - Shiloh) [Old]": {
-        "F": ['[R] St. Louis Metrolink (Shiloh - Airport)'],
-        "Skip": ['East St. Louis {LRT}'],
     },
     "St. Louis Metrolink (Fairfiew - Forest Park)": {
         "F": ['Fairview Heights [St. Louis-LRT]', 'Washington Park [St. Louis-LRT]', 'JJK Center', 'Emerson Park', '5th & Missouri', 'East St. Louis {LRT}', 'East Riverfront [St. Louis]', "Laclede's Landing {LRT}", 'Convention Center [St. Louis]', '8th & Pine', 'Stadium [St. Louis]', 'Civic Center [St. Louis] {LRT}', 'Union Station [St. Louis-LRT]', '[X] STL Union Bend NW', '[X] STL Union Bend SW', 'Grand [St. Louis]', 'Cortex', 'Central West End', 'Forest Park-DeBaliviere'],
@@ -21134,18 +21130,12 @@ Segments = {
     "St. Louis Metrolink (Fairview - Airport)": {
         "F": ['St. Louis Metrolink (Fairfiew - Forest Park)', 'Delmar Loop', 'Wellston', 'Rock Road', 'UMSL-South [LRT]', 'UMSL-North', 'North Hanley', 'Lambert Airport Terminal 2', 'Lambert Airport Terminal 1'],
     },
-    "St. Louis Metrolink (Fairview - Shiloh)": {
-        "F": ['Fairview Heights [St. Louis-LRT]', 'Memorial Hospital', 'Swansea', 'Belleville [IL]', 'College [SWIC]', 'Shiloh-Scott'],
-    },
     "St. Louis Metrolink (Fairview - Shrewsbury)": {
         "F": ['St. Louis Metrolink (Fairfiew - Forest Park)', 'Skinker', 'University City-Big Bend', 'Forsyth [MO]', 'Clayton [MO]', 'Richmond Heights', 'Brentwood I-64', 'Maplewood-Manchester', 'Sunnen {LRT}', 'Shrewsbury-Lansdowne I-44'],
     },
     "St. Louis Metrolink (Fairview - Shrewsbury) [Old]": {
         "F": ['St. Louis Metrolink (Fairview - Shrewsbury)'],
         "Skip": ['East St. Louis {LRT}'],
-    },
-    "St. Louis Metrolink (Shiloh - Airport)": {
-        "F": ['[R] St. Louis Metrolink (Fairview - Shiloh)', 'St. Louis Metrolink (Fairview - Airport)'],
     },
     "St. Louis Regional Rail (Gateway - Alton)": {
         "F": ['St. Louis Regional Rail (Gateway - Wood River)', 'Downtown Alton'],
@@ -25296,6 +25286,69 @@ Lines = {
             },
         },
     },
+    "MetroLink": {
+        "Alton Line": {
+            "Fantasy": {
+                "Gateway - Alton": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Alton)'},
+            },
+        },
+        "Blue Line": {
+            "Fantasy": {
+                "Fairview - Shrewsbury": {'Mode': 'Light Rail', 'Stations': 'St. Louis Metrolink (Fairview - Shrewsbury)'},
+            },
+            "Present": {
+                "Fairview - Shrewsbury": {'Mode': 'Light Rail', 'Stations': 'St. Louis Metrolink (Fairview - Shrewsbury) [Old]'},
+            },
+        },
+        "Brighton Line": {
+            "Fantasy": {
+                "Gateway - Brighton": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Brighton)'},
+            },
+        },
+        "Edwardsville Line": {
+            "Fantasy": {
+                "Gateway - Edwardsville": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Edwardsville)'},
+            },
+        },
+        "Festus Line": {
+            "Fantasy": {
+                "Gateway - Festus": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Festus)'},
+            },
+        },
+        "Green Line": {
+            "Fantasy": {
+                "Airport - Patch": {'Mode': 'Heavy Metro', 'Stations': 'St. Louis Metrolink (Airport - Patch)'},
+            },
+        },
+        "Highland Line": {
+            "Fantasy": {
+                "Gateway - Highland": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Highland)'},
+            },
+        },
+        "Red Line": {
+            "Fantasy": {
+                "Lambert Airport - MidAmerica Airport": {'Mode': 'Light Rail', 'Stations': 'St. Louis Metrolink (Airport - Mid America)'},
+            },
+            "Present": {
+                "Lambert Airport - MidAmerica Airport": {'Mode': 'Light Rail', 'Stations': 'St. Louis Metrolink (Airport - Mid America)'},
+            },
+        },
+        "Trenton Line": {
+            "Fantasy": {
+                "Gateway - Trenton": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Trenton)'},
+            },
+        },
+        "Washington Line": {
+            "Fantasy": {
+                "Gateway - Washington": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Washington)'},
+            },
+        },
+        "Wentzville Line": {
+            "Fantasy": {
+                "Gateway - Wentzville": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Wentzville)'},
+            },
+        },
+    },
     "Metrolink": {
         "91-Perris Valley Line": {
             "Fantasy": {
@@ -25375,69 +25428,6 @@ Lines = {
             },
             "Present": {
                 "Los Angeles - East Ventura": {'Mode': 'Heavy Rail', 'Stations': 'Los Angeles Metrolink (Union - East Ventura)'},
-            },
-        },
-    },
-    "Metrolink St. Louis": {
-        "Alton Line": {
-            "Fantasy": {
-                "Gateway - Alton": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Alton)'},
-            },
-        },
-        "Blue Line": {
-            "Fantasy": {
-                "Fairview - Shrewsbury": {'Mode': 'Light Rail', 'Stations': 'St. Louis Metrolink (Fairview - Shrewsbury)'},
-            },
-            "Present": {
-                "Fairview - Shrewsbury": {'Mode': 'Light Rail', 'Stations': 'St. Louis Metrolink (Fairview - Shrewsbury) [Old]'},
-            },
-        },
-        "Brighton Line": {
-            "Fantasy": {
-                "Gateway - Brighton": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Brighton)'},
-            },
-        },
-        "Edwardsville Line": {
-            "Fantasy": {
-                "Gateway - Edwardsville": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Edwardsville)'},
-            },
-        },
-        "Festus Line": {
-            "Fantasy": {
-                "Gateway - Festus": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Festus)'},
-            },
-        },
-        "Green Line": {
-            "Fantasy": {
-                "Airport - Patch": {'Mode': 'Heavy Metro', 'Stations': 'St. Louis Metrolink (Airport - Patch)'},
-            },
-        },
-        "Highland Line": {
-            "Fantasy": {
-                "Gateway - Highland": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Highland)'},
-            },
-        },
-        "Red Line": {
-            "Fantasy": {
-                "Lambert Airport - Mid America": {'Mode': 'Light Rail', 'Stations': 'St. Louis Metrolink (Airport - Mid America)'},
-            },
-            "Present": {
-                "Lambert Airport - Shiloh-Scott": {'Mode': 'Light Rail', 'Stations': 'St. Louis Metrolink (Airport - Shiloh) [Old]'},
-            },
-        },
-        "Trenton Line": {
-            "Fantasy": {
-                "Gateway - Trenton": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Trenton)'},
-            },
-        },
-        "Washington Line": {
-            "Fantasy": {
-                "Gateway - Washington": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Washington)'},
-            },
-        },
-        "Wentzville Line": {
-            "Fantasy": {
-                "Gateway - Wentzville": {'Mode': 'Heavy Rail', 'Stations': 'St. Louis Regional Rail (Gateway - Wentzville)'},
             },
         },
     },

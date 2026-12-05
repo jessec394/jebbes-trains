@@ -1,19 +1,26 @@
 Modes = {
-    "High-Speed Rail": {'Badge': 'Operator', 'Color': '#101957', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 3, 'MinorPx': 10, 'MinorZoom': 6, 'Name': 'High-Speed Rail', 'Weight': 8.0, 'zOrder': 1},
-    "Intercity Rail": {'Badge': 'Operator', 'Color': '#4A6BA0', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 4, 'MinorPx': 10, 'MinorZoom': 7, 'Name': 'Intercity Rail', 'Weight': 2.5, 'zOrder': 2},
-    "Heavy Rail": {'Color': '#B840B4', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 6, 'MinorPx': 8, 'MinorZoom': 9, 'Name': 'Heavy Rail', 'Weight': 5.0, 'zOrder': 3},
-    "Heavy Metro": {'Color': '#EB0D0D', 'MajorPxMax': 12, 'MajorPxMin': 10, 'MajorZoom': 9, 'MinorPx': 7, 'MinorZoom': 12, 'Name': 'Heavy Metro', 'Weight': 6.0, 'zOrder': 7},
-    "Light Metro": {'Color': '#D87B16', 'MajorPxMax': 12, 'MajorPxMin': 10, 'MajorZoom': 9, 'MinorPx': 7, 'MinorZoom': 12, 'Name': 'Light Metro', 'Weight': 6.0, 'zOrder': 6},
-    "Light Rail": {'Color': '#43A047', 'MajorPxMax': 11, 'MajorPxMin': 9, 'MajorZoom': 10, 'MinorPx': 6, 'MinorZoom': 12, 'Name': 'Light Rail', 'Weight': 3.0, 'zOrder': 4},
-    "Streetcar": {'Color': '#EBCC1C', 'MajorPxMax': 10, 'MajorPxMin': 8, 'MajorZoom': 11, 'MinorPx': 5, 'MinorZoom': 13, 'Name': 'Streetcar', 'Weight': 2.0, 'zOrder': 5},
-    "Monorail": {'Color': '#808080', 'MajorPxMax': 10, 'MajorPxMin': 8, 'MajorZoom': 10, 'MinorPx': 7, 'MinorZoom': 13, 'Name': 'Monorail', 'Weight': 3.0, 'zOrder': 8},
-    "Peoplemover": {'Color': '#2D2D2D', 'MajorPxMax': 10, 'MajorPxMin': 8, 'MajorZoom': 11, 'MinorPx': 7, 'MinorZoom': 13, 'Name': 'Peoplemover', 'Weight': 2.0, 'zOrder': 8},
+    "High-Speed Rail": {'Abbr': 'HS', 'Badge': 'Operator', 'Color': '#101957', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 3, 'MinorPx': 10, 'MinorZoom': 6, 'Name': 'High-Speed Rail', 'Weight': 8.0, 'zOrder': 1},
+    "Intercity Rail": {'Abbr': 'IC', 'Badge': 'Operator', 'Color': '#4A6BA0', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 4, 'MinorPx': 10, 'MinorZoom': 7, 'Name': 'Intercity Rail', 'Weight': 2.5, 'zOrder': 2},
+    "Heavy Rail": {'Abbr': 'HR', 'Color': '#B840B4', 'MajorPxMax': 15, 'MajorPxMin': 10, 'MajorZoom': 6, 'MinorPx': 8, 'MinorZoom': 9, 'Name': 'Heavy Rail', 'Weight': 5.0, 'zOrder': 3},
+    "Heavy Metro": {'Abbr': 'HM', 'Color': '#EB0D0D', 'MajorPxMax': 12, 'MajorPxMin': 10, 'MajorZoom': 9, 'MinorPx': 7, 'MinorZoom': 12, 'Name': 'Heavy Metro', 'Weight': 6.0, 'zOrder': 7},
+    "Light Metro": {'Abbr': 'LM', 'Color': '#D87B16', 'MajorPxMax': 12, 'MajorPxMin': 10, 'MajorZoom': 9, 'MinorPx': 7, 'MinorZoom': 12, 'Name': 'Light Metro', 'Weight': 6.0, 'zOrder': 6},
+    "Light Rail": {'Abbr': 'LR', 'Color': '#43A047', 'MajorPxMax': 11, 'MajorPxMin': 9, 'MajorZoom': 10, 'MinorPx': 6, 'MinorZoom': 12, 'Name': 'Light Rail', 'Weight': 3.0, 'zOrder': 4},
+    "Streetcar": {'Abbr': 'SC', 'Color': '#EBCC1C', 'MajorPxMax': 10, 'MajorPxMin': 8, 'MajorZoom': 11, 'MinorPx': 5, 'MinorZoom': 13, 'Name': 'Streetcar', 'Weight': 2.0, 'zOrder': 5},
+    "Monorail": {'Abbr': 'MR', 'Color': '#808080', 'MajorPxMax': 10, 'MajorPxMin': 8, 'MajorZoom': 10, 'MinorPx': 7, 'MinorZoom': 13, 'Name': 'Monorail', 'Weight': 3.0, 'zOrder': 8},
+    "Peoplemover": {'Abbr': 'PM', 'Color': '#2D2D2D', 'MajorPxMax': 10, 'MajorPxMin': 8, 'MajorZoom': 11, 'MinorPx': 7, 'MinorZoom': 13, 'Name': 'Peoplemover', 'Weight': 2.0, 'zOrder': 8},
 }
 
 Nodes = {
 }
 
 Stations = {
+    "103rd St (Beverly Hills) [vvydws]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.70568, -87.66897), 'Span': [(41.70485, -87.66907), (41.70650, -87.66887)]},
+            'Track 2': {'Location': (41.70568, -87.66893), 'Span': [(41.70486, -87.66902), (41.70650, -87.66882)]},
+        },
+    },
     "103rd St (Rosemoor) [65xeu7]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -21,11 +28,25 @@ Stations = {
             'Track 2': {'Location': (41.70674, -87.60727), 'Span': [(41.70642, -87.60734), (41.70707, -87.60720)]},
         },
     },
+    "103rd St (Washington Heights) [6hmgwn]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.70561, -87.65614), 'Span': [(41.70518, -87.65631), (41.70603, -87.65599)]},
+            'Track 2': {'Location': (41.70559, -87.65610), 'Span': [(41.70516, -87.65626), (41.70601, -87.65594)]},
+        },
+    },
     "103rd St/Watts Towers [xr4b59]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (33.94226, -118.24321), 'Span': [(33.94184, -118.24321), (33.94267, -118.24321)]},
             'Track 2': {'Location': (33.94226, -118.24313), 'Span': [(33.94184, -118.24313), (33.94267, -118.24313)]},
+        },
+    },
+    "107th St (Beverly Hills) [4f7da8]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.69852, -87.66984), 'Span': [(41.69787, -87.66992), (41.69916, -87.66976)]},
+            'Track 2': {'Location': (41.69855, -87.66980), 'Span': [(41.69793, -87.66987), (41.69916, -87.66972)]},
         },
     },
     "107th St [9jmfcc]": {
@@ -56,6 +77,13 @@ Stations = {
             'Track 2': {'Location': (44.95060, -93.09755), 'Span': [(44.95090, -93.09786), (44.95031, -93.09724)]},
         },
     },
+    "111th St (Morgan Park) [zwjfff]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.69267, -87.67055), 'Span': [(41.69206, -87.67063), (41.69328, -87.67047)]},
+            'Track 2': {'Location': (41.69270, -87.67050), 'Span': [(41.69206, -87.67058), (41.69333, -87.67043)]},
+        },
+    },
     "111th St (Pullman) [zu643w]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -63,11 +91,32 @@ Stations = {
             'Track 2': {'Location': (41.69295, -87.61042), 'Span': [(41.69269, -87.61048), (41.69321, -87.61036)]},
         },
     },
+    "115th St (Morgan Park [qhj26h]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.68540, -87.67143), 'Span': [(41.68474, -87.67151), (41.68605, -87.67135)]},
+            'Track 2': {'Location': (41.68539, -87.67139), 'Span': [(41.68474, -87.67147), (41.68605, -87.67131)]},
+        },
+    },
     "117th Ave [9vkdy2]": {
         'Region': ['Champlin', 'Minnesota', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (45.16560, -93.39147), 'Span': [(45.16524, -93.39147), (45.16596, -93.39147)]},
             'Track 2': {'Location': (45.16560, -93.39153), 'Span': [(45.16596, -93.39153), (45.16524, -93.39153)]},
+        },
+    },
+    "119th St [puzzfh]": {
+        'Region': ['Blue Island', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.67659, -87.67250), 'Span': [(41.67593, -87.67258), (41.67724, -87.67242)]},
+            'Track 2': {'Location': (41.67678, -87.67243), 'Span': [(41.67631, -87.67249), (41.67725, -87.67238)]},
+        },
+    },
+    "123rd St [wreygt]": {
+        'Region': ['Blue Island', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.67043, -87.67358), 'Span': [(41.67014, -87.67363), (41.67072, -87.67352)]},
+            'Track 2': {'Location': (41.67043, -87.67353), 'Span': [(41.67014, -87.67359), (41.67072, -87.67348)]},
         },
     },
     "12th & Main [t34bh5]": {'Location': (39.10838, -84.51147), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.10847, -84.51149), (39.10829, -84.51145)]},
@@ -101,8 +150,10 @@ Stations = {
         },
     },
     "14th & Elm [cmuu2h]": {'Location': (39.10983, -84.51848), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.10992, -84.51850), (39.10974, -84.51846)]},
+    "153rd St (Orland Park) [b9xpvp]": {'Location': (41.60957, -87.87361), 'Region': ['Orland Park', 'Illinois', 'USA'], 'Span': [(41.61071, -87.87339), (41.60844, -87.87384)]},
     "16th & California [qfsag6]": {'Location': (39.74473, -104.99270), 'Region': ['Denver', 'Colorado', 'USA'], 'Span': [(39.74440, -104.99312), (39.74506, -104.99227)]},
     "16th & Stout [gv4t6s]": {'Location': (39.74633, -104.99252), 'Region': ['Denver', 'Colorado', 'USA'], 'Span': [(39.74666, -104.99210), (39.74600, -104.99294)]},
+    "179th St (Orland Park) [hc9ywm]": {'Location': (41.56384, -87.90240), 'Region': ['Orland Park', 'Illinois', 'USA'], 'Span': [(41.56401, -87.90211), (41.56368, -87.90269)]},
     "17th St/SMC [tck6mm]": {
         'Region': ['Santa Monica', 'California', 'USA'],
         'Platforms': {
@@ -202,6 +253,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.76613, -104.97333), 'Span': [(39.76579, -104.97333), (39.76646, -104.97333)]},
             'Track 2': {'Location': (39.76612, -104.97337), 'Span': [(39.76579, -104.97337), (39.76646, -104.97337)]},
+        },
+    },
+    "35th St [3j82qp]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.83201, -87.62946), 'Span': [(41.83111, -87.62944), (41.83291, -87.62948)]},
+            'Track 2': {'Location': (41.83200, -87.62941), 'Span': [(41.83109, -87.62938), (41.83291, -87.62943)]},
         },
     },
     "35th-Bronzeville-IIT [bz7pdy]": {
@@ -342,6 +400,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.78738, -87.58894), 'Span': [(41.78691, -87.58905), (41.78785, -87.58884)]},
             'Track 2': {'Location': (41.78738, -87.58890), 'Span': [(41.78690, -87.58901), (41.78785, -87.58879)]},
+        },
+    },
+    "5th & Missouri [3csfzz]": {
+        'Region': ['East St. Louis', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62494, -90.15961), 'Span': [(38.62476, -90.15987), (38.62513, -90.15936)]},
+            'Track 2': {'Location': (38.62491, -90.15954), 'Span': [(38.62471, -90.15981), (38.62510, -90.15926)]},
         },
     },
     "5th Ave/Arts District [ramhap]": {
@@ -491,6 +556,20 @@ Stations = {
         },
     },
     "8th & Main [amc4qr]": {'Location': (39.10524, -84.51069), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.10515, -84.51067), (39.10533, -84.51071)]},
+    "8th & Pine [sym9bp]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62763, -90.19282), 'Span': [(38.62737, -90.19293), (38.62789, -90.19272)]},
+            'Track 2': {'Location': (38.62762, -90.19277), 'Span': [(38.62736, -90.19288), (38.62788, -90.19267)]},
+        },
+    },
+    "91st St (Beverly Hills) [xbyjpq]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.72745, -87.66723), 'Span': [(41.72678, -87.66726), (41.72813, -87.66720)]},
+            'Track 2': {'Location': (41.72753, -87.66718), 'Span': [(41.72678, -87.66722), (41.72828, -87.66714)]},
+        },
+    },
     "91st St (Chesterfield) [3rez6a]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -512,11 +591,25 @@ Stations = {
             'Track 2': {'Location': (41.72737, -87.54773), 'Span': [(41.72678, -87.54772), (41.72797, -87.54775)]},
         },
     },
+    "95st St (Beverly Hills) [vfz6q9]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.72209, -87.66750), 'Span': [(41.72130, -87.66754), (41.72288, -87.66746)]},
+            'Track 2': {'Location': (41.72209, -87.66746), 'Span': [(41.72130, -87.66749), (41.72288, -87.66742)]},
+        },
+    },
     "95th St (Chicago State University) [cap9xq]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.72152, -87.60398), 'Span': [(41.72133, -87.60403), (41.72170, -87.60394)]},
             'Track 2': {'Location': (41.72150, -87.60389), 'Span': [(41.72132, -87.60393), (41.72169, -87.60384)]},
+        },
+    },
+    "95th St (Longwood) [fgfv3w]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.72178, -87.65015), 'Span': [(41.72155, -87.65024), (41.72202, -87.65007)]},
+            'Track 2': {'Location': (41.72179, -87.65010), 'Span': [(41.72156, -87.65018), (41.72201, -87.65001)]},
         },
     },
     "95th/Dan Ryan [4j4gu7]": {
@@ -526,6 +619,13 @@ Stations = {
             'Track 2': {'Location': (41.72243, -87.62434), 'Span': [(41.72188, -87.62433), (41.72298, -87.62436)]},
         },
     },
+    "99th St (Beverly Hills) [c5g7gw]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.71298, -87.66738), 'Span': [(41.71212, -87.66755), (41.71384, -87.66733)]},
+            'Track 2': {'Location': (41.71297, -87.66734), 'Span': [(41.71211, -87.66751), (41.71384, -87.66729)]},
+        },
+    },
     "A Gates [6k33yt]": {
         'Region': ['Denver', 'Colorado', 'USA'],
         'Platforms': {
@@ -533,6 +633,7 @@ Stations = {
             'Track 2': {'Location': (39.85383, -104.67372), 'Span': [(39.85356, -104.67372), (39.85409, -104.67371)]},
         },
     },
+    "A Gates [kyuyke]": {'Location': (33.64083, -84.43920), 'Region': ['College Park', 'Georgia', 'USA'], 'Span': [(33.64083, -84.43893), (33.64083, -84.43947)]},
     "APU/Citrus College [ucmh6n]": {
         'Region': ['Azusa', 'California', 'USA'],
         'Platforms': {
@@ -585,6 +686,15 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.41091, -81.83768), 'Span': [(41.41072, -81.83721), (41.41110, -81.83814)]},
             'Track 2': {'Location': (41.41095, -81.83765), 'Span': [(41.41076, -81.83719), (41.41114, -81.83812)]},
+        },
+    },
+    "Airport [uxprss]": {
+        'Airport': 'True', 'Region': ['College Park', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.64080, -84.44629), 'Span': [(33.64001, -84.44628), (33.64160, -84.44629)]},
+            'Track 2': {'Location': (33.64080, -84.44615), 'Span': [(33.64001, -84.44614), (33.64160, -84.44615)]},
+            'Track 3': {'Location': (33.64084, -84.44689), 'Span': [(33.64036, -84.44688), (33.64131, -84.44689)]},
+            'Track 4': {'Location': (33.64083, -84.44669), 'Span': [(33.64036, -84.44669), (33.64131, -84.44669)]},
         },
     },
     "Alameda [56xvhm]": {
@@ -663,6 +773,13 @@ Stations = {
             'Track 2': {'Location': (45.20771, -93.38409), 'Span': [(45.20794, -93.38485), (45.20748, -93.38333)]},
         },
     },
+    "Antioch [qz76mu]": {
+        'Region': ['Antioch', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.48158, -88.09237), 'Span': [(42.48071, -88.09215), (42.48244, -88.09259)]},
+            'Track 2': {'Location': (42.48159, -88.09233), 'Span': [(42.48072, -88.09210), (42.48245, -88.09254)]},
+        },
+    },
     "Apple Valley Transit Center [ha4ryd]": {'Location': (44.72564, -93.21773), 'Region': ['Apple Valley', 'Minnesota', 'USA'], 'Span': [(44.72528, -93.21773), (44.72600, -93.21772)]},
     "Appleton [vqefzm]": {'Location': (44.26346, -88.41180), 'Region': ['Appleton', 'Wisconsin', 'USA'], 'Span': [(44.26376, -88.41114), (44.26315, -88.41246)]},
     "Arapahoe at Village Center [2gz88j]": {
@@ -693,11 +810,39 @@ Stations = {
             'Track 2': {'Location': (41.97340, -87.65850), 'Span': [(41.97272, -87.65848), (41.97407, -87.65852)]},
         },
     },
+    "Arlington Heights [t368n7]": {
+        'Region': ['Arlington Heights', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.08442, -87.98450), 'Span': [(42.08378, -87.98306), (42.08506, -87.98595)]},
+            'Track 2': {'Location': (42.08452, -87.98447), 'Span': [(42.08390, -87.98306), (42.08515, -87.98588)]},
+        },
+    },
+    "Arlington Park [hmzzme]": {
+        'Region': ['Arlington Heights', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.09499, -88.00826), 'Span': [(42.09434, -88.00682), (42.09564, -88.00968)]},
+            'Track 2': {'Location': (42.09509, -88.00818), 'Span': [(42.09445, -88.00674), (42.09573, -88.00962)]},
+        },
+    },
     "Armitage [dq66ag]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.91796, -87.65270), 'Span': [(41.91738, -87.65268), (41.91854, -87.65271)]},
             'Track 2': {'Location': (41.91795, -87.65257), 'Span': [(41.91738, -87.65255), (41.91853, -87.65259)]},
+        },
+    },
+    "Armour [ueffgm]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.06343, -94.58577), 'Span': [(39.06333, -94.58578), (39.06354, -94.58577)]},
+            'Track 2': {'Location': (39.06409, -94.58561), 'Span': [(39.06398, -94.58562), (39.06419, -94.58561)]},
+        },
+    },
+    "Art Museums [us3d8j]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.04589, -94.58685), 'Span': [(39.04578, -94.58685), (39.04600, -94.58684)]},
+            'Track 2': {'Location': (39.04593, -94.58663), 'Span': [(39.04582, -94.58664), (39.04604, -94.58662)]},
         },
     },
     "Artesia [7mknsm]": {
@@ -712,6 +857,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.79260, -105.11147), 'Span': [(39.79267, -105.11113), (39.79253, -105.11181)]},
             'Track 2': {'Location': (39.79250, -105.11143), 'Span': [(39.79243, -105.11177), (39.79257, -105.11109)]},
+        },
+    },
+    "Ashburn [hrbrqw]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.74098, -87.71365), 'Span': [(41.74016, -87.71470), (41.74181, -87.71260)]},
+            'Track 2': {'Location': (41.74095, -87.71361), 'Span': [(41.74013, -87.71466), (41.74177, -87.71257)]},
         },
     },
     "Ashby [af7mpj]": {
@@ -757,6 +909,13 @@ Stations = {
             'Track 2': {'Location': (41.47871, -81.55773), 'Span': [(41.47862, -81.55728), (41.47883, -81.55817)]},
         },
     },
+    "Auburn [9ygcy8]": {
+        'Region': ['Auburn', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.30645, -122.23238), 'Span': [(47.30564, -122.23237), (47.30726, -122.23239)]},
+            'Track 2': {'Location': (47.30646, -122.23225), 'Span': [(47.30565, -122.23224), (47.30726, -122.23226)]},
+        },
+    },
     "Auraria West [2x8ua3]": {
         'Region': ['Denver', 'Colorado', 'USA'],
         'Platforms': {
@@ -783,6 +942,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.70853, -104.81906), 'Span': [(39.70803, -104.81905), (39.70904, -104.81906)]},
             'Track 2': {'Location': (39.70853, -104.81911), 'Span': [(39.70803, -104.81910), (39.70904, -104.81911)]},
+        },
+    },
+    "Aurora [bb5tmg]": {
+        'Region': ['Aurora', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.76055, -88.30810), 'Span': [(41.75954, -88.30909), (41.76170, -88.30739)]},
+            'Track 2': {'Location': (41.76049, -88.30805), 'Span': [(41.75949, -88.30906), (41.76163, -88.30734)]},
         },
     },
     "Austin [4equqs]": {
@@ -834,6 +1000,7 @@ Stations = {
             'Track 2': {'Location': (34.13586, -117.90661), 'Span': [(34.13573, -117.90703), (34.13599, -117.90620)]},
         },
     },
+    "B Gates [2a9dyq]": {'Location': (33.64083, -84.43589), 'Region': ['College Park', 'Georgia', 'USA'], 'Span': [(33.64082, -84.43562), (33.64083, -84.43616)]},
     "B Gates [d4hpnc]": {
         'Region': ['Denver', 'Colorado', 'USA'],
         'Platforms': {
@@ -853,6 +1020,21 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (42.36871, -83.07235), 'Span': [(42.36862, -83.07229), (42.36880, -83.07241)]},
             'Track 2': {'Location': (42.36874, -83.07227), 'Span': [(42.36865, -83.07221), (42.36883, -83.07233)]},
+        },
+    },
+    "Bangor [mv45vs]": {'Location': (42.31461, -86.11141), 'Region': ['Bangor', 'Michigan', 'USA'], 'Span': [(42.31424, -86.11163), (42.31497, -86.11118)]},
+    "Barrington [dv9j7a]": {
+        'Region': ['Barrington', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.15211, -88.13071), 'Span': [(42.15136, -88.12925), (42.15286, -88.13217)]},
+            'Track 2': {'Location': (42.15250, -88.13138), 'Span': [(42.15181, -88.13004), (42.15320, -88.13273)]},
+        },
+    },
+    "Bartlett [x8kbh2]": {
+        'Region': ['Bartlett', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.99212, -88.18314), 'Span': [(41.99194, -88.18166), (41.99230, -88.18463)]},
+            'Track 2': {'Location': (41.99265, -88.18721), 'Span': [(41.99247, -88.18569), (41.99284, -88.18874)]},
         },
     },
     "Bass Lake Rd [htmvxm]": {
@@ -897,6 +1079,41 @@ Stations = {
             'Track 2': {'Location': (39.62757, -104.90435), 'Span': [(39.62708, -104.90407), (39.62806, -104.90463)]},
         },
     },
+    "Belleville [b98yhw]": {
+        'Region': ['Belleville', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.52196, -89.97465), 'Span': [(38.52179, -89.97436), (38.52214, -89.97494)]},
+            'Track 2': {'Location': (38.52203, -89.97461), 'Span': [(38.52186, -89.97433), (38.52220, -89.97488)]},
+        },
+    },
+    "Belltown [z4kbpm]": {
+        'Region': ['Seattle', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.61404, -122.35292), 'Span': [(47.61360, -122.35217), (47.61449, -122.35367)]},
+            'Track 2': {'Location': (47.61407, -122.35288), 'Span': [(47.61363, -122.35213), (47.61452, -122.35363)]},
+        },
+    },
+    "Bellwood [3yw5ax]": {
+        'Region': ['Bellwood', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.89134, -87.88049), 'Span': [(41.89134, -87.87982), (41.89135, -87.88116)]},
+            'Track 2': {'Location': (41.89147, -87.88113), 'Span': [(41.89147, -87.88047), (41.89147, -87.88179)]},
+        },
+    },
+    "Belmont Ave (Franklin Park) [aq4f94]": {
+        'Region': ['Franklin Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.93876, -87.86043), 'Span': [(41.93832, -87.86027), (41.93920, -87.86058)]},
+            'Track 2': {'Location': (41.93877, -87.86035), 'Span': [(41.93833, -87.86020), (41.93921, -87.86050)]},
+        },
+    },
+    "Belmont [ckvcqk]": {
+        'Region': ['Downers Grove', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.79549, -88.03916), 'Span': [(41.79557, -88.04091), (41.79550, -88.03740)]},
+            'Track 2': {'Location': (41.79543, -88.03916), 'Span': [(41.79549, -88.04088), (41.79543, -88.03743)]},
+        },
+    },
     "Belmont [upx2yb]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -934,11 +1151,32 @@ Stations = {
             'Track 2': {'Location': (41.47851, -81.52738), 'Span': [(41.47851, -81.52781), (41.47851, -81.52694)]},
         },
     },
+    "Bensenville [8wn5g4]": {
+        'Region': ['Bensenville', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.95692, -87.94137), 'Span': [(41.95676, -87.94031), (41.95708, -87.94242)]},
+            'Track 2': {'Location': (41.95696, -87.94139), 'Span': [(41.95680, -87.94032), (41.95712, -87.94246)]},
+        },
+    },
+    "Berkeley [j2mmgt]": {
+        'Region': ['Berkeley', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.89609, -87.91555), 'Span': [(41.89588, -87.91477), (41.89630, -87.91634)]},
+            'Track 2': {'Location': (41.89621, -87.91550), 'Span': [(41.89599, -87.91472), (41.89641, -87.91628)]},
+        },
+    },
     "Berwyn [33ksv6]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.97822, -87.65874), 'Span': [(41.97750, -87.65872), (41.97893, -87.65876)]},
             'Track 2': {'Location': (41.97822, -87.65863), 'Span': [(41.97750, -87.65861), (41.97893, -87.65865)]},
+        },
+    },
+    "Berwyn [5abay7]": {
+        'Region': ['Berwyn', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.83319, -87.79421), 'Span': [(41.83291, -87.79545), (41.83347, -87.79296)]},
+            'Track 2': {'Location': (41.83342, -87.79284), 'Span': [(41.83317, -87.79393), (41.83366, -87.79175)]},
         },
     },
     "Beverly Shores [vm8d7w]": {
@@ -953,6 +1191,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (45.32990, -93.72995), 'Span': [(45.32998, -93.73078), (45.32982, -93.72913)]},
             'Track 2': {'Location': (45.32985, -93.72997), 'Span': [(45.32977, -93.72914), (45.32993, -93.73079)]},
+        },
+    },
+    "Big Timber Rd [cewrhz]": {
+        'Region': ['Elgin', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.05873, -88.32887), 'Span': [(42.05860, -88.32768), (42.05885, -88.33006)]},
+            'Track 2': {'Location': (42.05876, -88.32886), 'Span': [(42.05864, -88.32767), (42.05889, -88.33005)]},
         },
     },
     "Black River Falls [3neh82]": {'Location': (44.30484, -90.81024), 'Region': ['Black River Falls', 'Wisconsin', 'USA'], 'Span': [(44.30553, -90.81052), (44.30415, -90.80997)]},
@@ -977,11 +1222,29 @@ Stations = {
             'Track 2': {'Location': (40.50831, -88.98467), 'Span': [(40.50796, -88.98536), (40.50867, -88.98398)]},
         },
     },
+    "Blue Island (Vermont St) [qbcnte]": {
+        'Region': ['Blue Island', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.65504, -87.67716), 'Span': [(41.65469, -87.67753), (41.65539, -87.67678)]},
+            'Track 2': {'Location': (41.65501, -87.67726), 'Span': [(41.65462, -87.67767), (41.65539, -87.67685)]},
+            'Track 3': {'Location': (41.65505, -87.67767), 'Span': [(41.65466, -87.67814), (41.65543, -87.67719)]},
+            'Track 4': {'Location': (41.65507, -87.67771), 'Span': [(41.65469, -87.67818), (41.65545, -87.67723)]},
+        },
+    },
     "Blue Island [jcbbrd]": {
         'Region': ['Blue Island', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.65617, -87.67583), 'Span': [(41.65586, -87.67616), (41.65648, -87.67552)]},
             'Track 2': {'Location': (41.65612, -87.67576), 'Span': [(41.65582, -87.67609), (41.65644, -87.67544)]},
+        },
+    },
+    "Boeing Access Rd [xmyg4k]": {
+        'Region': ['Renton', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.50726, -122.28349), 'Span': [(47.50723, -122.28402), (47.50729, -122.28296)]},
+            'Track 2': {'Location': (47.50722, -122.28349), 'Span': [(47.50719, -122.28402), (47.50724, -122.28296)]},
+            'Track 3': {'Location': (47.50713, -122.28343), 'Span': [(47.50644, -122.28281), (47.50784, -122.28400)]},
+            'Track 4': {'Location': (47.50711, -122.28348), 'Span': [(47.50641, -122.28287), (47.50782, -122.28405)]},
         },
     },
     "Bonanza [r35yrn]": {
@@ -1022,9 +1285,37 @@ Stations = {
             'Track 2': {'Location': (40.02793, -105.24918), 'Span': [(40.02896, -105.24859), (40.02690, -105.24978)]},
         },
     },
+    "Braeside [hawp4x]": {
+        'Region': ['Highland Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.15295, -87.77286), 'Span': [(42.15248, -87.77247), (42.15341, -87.77325)]},
+            'Track 2': {'Location': (42.15295, -87.77280), 'Span': [(42.15247, -87.77240), (42.15343, -87.77321)]},
+        },
+    },
+    "Brainerd [c2bfkw]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.73223, -87.65894), 'Span': [(41.73222, -87.65963), (41.73224, -87.65825)]},
+            'Track 2': {'Location': (41.73219, -87.65894), 'Span': [(41.73218, -87.65963), (41.73220, -87.65825)]},
+        },
+    },
+    "Brentwood I-64 [farn6y]": {
+        'Region': ['Brentwood', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62844, -90.33811), 'Span': [(38.62815, -90.33812), (38.62873, -90.33810)]},
+            'Track 2': {'Location': (38.62844, -90.33806), 'Span': [(38.62815, -90.33807), (38.62873, -90.33805)]},
+        },
+    },
     "Brewery District [rryk44]": {'Location': (39.11714, -84.52034), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.11723, -84.52036), (39.11705, -84.52032)]},
     "Bricktown [p6mdae]": {'Location': (42.33329, -83.04122), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.33340, -83.04130), (42.33317, -83.04115)]},
     "Broadway [x5z2h3]": {'Location': (42.33544, -83.04824), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.33557, -83.04831), (42.33532, -83.04818)]},
+    "Brookfield [qj82v3]": {
+        'Region': ['Brookfield', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.82229, -87.84273), 'Span': [(41.82203, -87.84386), (41.82254, -87.84160)]},
+            'Track 2': {'Location': (41.82224, -87.84256), 'Span': [(41.82202, -87.84354), (41.82246, -87.84158)]},
+        },
+    },
     "Brooklyn Blvd [g3pspe]": {
         'Region': ['Brooklyn Park', 'Minnesota', 'USA'],
         'Platforms': {
@@ -1089,6 +1380,13 @@ Stations = {
             'Track 2': {'Location': (41.48268, -81.61865), 'Span': [(41.48267, -81.61923), (41.48274, -81.61807)]},
         },
     },
+    "Buffalo Grove [rfy5k5]": {
+        'Region': ['Buffalo Grove', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.16919, -87.94151), 'Span': [(42.16837, -87.94115), (42.17002, -87.94188)]},
+            'Track 2': {'Location': (42.16920, -87.94147), 'Span': [(42.16838, -87.94110), (42.17003, -87.94183)]},
+        },
+    },
     "Buffalo [hgk274]": {
         'Region': ['Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -1104,6 +1402,7 @@ Stations = {
             'Track 2': {'Location': (36.08125, -115.14699), 'Span': [(36.08111, -115.14690), (36.08140, -115.14708)]},
         },
     },
+    "C Gates [dt58sh]": {'Location': (33.64082, -84.43261), 'Region': ['College Park', 'Georgia', 'USA'], 'Span': [(33.64082, -84.43234), (33.64082, -84.43288)]},
     "C Gates [nt82mf]": {
         'Region': ['Denver', 'Colorado', 'USA'],
         'Platforms': {
@@ -1185,6 +1484,13 @@ Stations = {
         },
     },
     "Carroll Ave [wpurrp]": {'Location': (41.71331, -86.86755), 'Region': ['Michigan City', 'Indiana', 'USA'], 'Span': [(41.71331, -86.86807), (41.71328, -86.86704)]},
+    "Cary [cfsjr2]": {
+        'Region': ['Cary', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.20938, -88.24200), 'Span': [(42.20884, -88.24095), (42.20992, -88.24304)]},
+            'Track 2': {'Location': (42.20939, -88.24193), 'Span': [(42.20884, -88.24085), (42.20995, -88.24301)]},
+        },
+    },
     "Castle Rock [7znh82]": {
         'Region': ['Castle Rock', 'Colorado', 'USA'],
         'Platforms': {
@@ -1240,6 +1546,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.94620, -93.09228), 'Span': [(44.94613, -93.09178), (44.94629, -93.09278)]},
             'Track 2': {'Location': (44.94617, -93.09230), 'Span': [(44.94625, -93.09281), (44.94609, -93.09179)]},
+        },
+    },
+    "Central West End [f9qqxs]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.63586, -90.26210), 'Span': [(38.63576, -90.26175), (38.63596, -90.26245)]},
+            'Track 2': {'Location': (38.63593, -90.26207), 'Span': [(38.63583, -90.26171), (38.63602, -90.26242)]},
         },
     },
     "Central [cqja8k]": {
@@ -1331,6 +1644,13 @@ Stations = {
             'Track 2': {'Location': (36.21905, -115.10751), 'Span': [(36.21830, -115.10752), (36.21981, -115.10751)]},
         },
     },
+    "Chicago Ridge [5wn7f7]": {
+        'Region': ['Chicago Ridge', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.70333, -87.78058), 'Span': [(41.70251, -87.78164), (41.70415, -87.77952)]},
+            'Track 2': {'Location': (41.70326, -87.78060), 'Span': [(41.70244, -87.78167), (41.70408, -87.77953)]},
+        },
+    },
     "Chicago Union Station [dfvd8t]": {
         'Major': True, 'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -1408,6 +1728,13 @@ Stations = {
             'Track 2': {'Location': (41.88656, -87.74429), 'Span': [(41.88651, -87.74347), (41.88661, -87.74510)]},
         },
     },
+    "Cicero [ph25jt]": {
+        'Region': ['Cicero', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.84417, -87.74592), 'Span': [(41.84405, -87.74694), (41.84432, -87.74490)]},
+            'Track 2': {'Location': (41.84405, -87.74621), 'Span': [(41.84392, -87.74755), (41.84424, -87.74489)]},
+        },
+    },
     "Cincinnati Union Terminal [7pwynm]": {
         'Major': True, 'Region': ['Cincinnati', 'Ohio', 'USA'],
         'Platforms': {
@@ -1415,11 +1742,19 @@ Stations = {
             'Track 2': {'Location': (39.11002, -84.53850), 'Span': [(39.11128, -84.53851), (39.10876, -84.53849)]},
         },
     },
+    "City Market [38m4zv]": {'Location': (39.10849, -94.58201), 'Region': ['Kansas City', 'Missouri', 'USA'], 'Span': [(39.10846, -94.58214), (39.10851, -94.58188)]},
     "City West [7yw5fj]": {
         'Region': ['Eden Prairie', 'Minnesota', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (44.89049, -93.41103), 'Span': [(44.89073, -93.41142), (44.89025, -93.41062)]},
             'Track 2': {'Location': (44.89056, -93.41094), 'Span': [(44.89032, -93.41055), (44.89080, -93.41134)]},
+        },
+    },
+    "Civic Center [a42vqr]": {
+        'Major': True, 'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62480, -90.20318), 'Span': [(38.62453, -90.20322), (38.62508, -90.20314)]},
+            'Track 2': {'Location': (38.62478, -90.20303), 'Span': [(38.62452, -90.20310), (38.62505, -90.20296)]},
         },
     },
     "Civic Center [ybndaa]": {
@@ -1436,6 +1771,13 @@ Stations = {
             'Track 2': {'Location': (34.05486, -118.24604), 'Span': [(34.05438, -118.24648), (34.05534, -118.24559)]},
         },
     },
+    "Clarendon Hills [3knxka]": {
+        'Region': ['Clarendon Hills', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.79742, -87.95305), 'Span': [(41.79709, -87.95449), (41.79774, -87.95161)]},
+            'Track 2': {'Location': (41.79753, -87.95221), 'Span': [(41.79719, -87.95370), (41.79786, -87.95071)]},
+        },
+    },
     "Clark/Division [57rr3d]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -1450,6 +1792,13 @@ Stations = {
             'Track 2': {'Location': (41.88573, -87.63136), 'Span': [(41.88573, -87.63218), (41.88573, -87.63053)]},
             'Track 3': {'Location': (41.88577, -87.63272), 'Span': [(41.88577, -87.63372), (41.88577, -87.63173)]},
             'Track 4': {'Location': (41.88571, -87.63272), 'Span': [(41.88570, -87.63372), (41.88571, -87.63173)]},
+        },
+    },
+    "Clayton [fd752c]": {
+        'Region': ['Clayton', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.64566, -90.33995), 'Span': [(38.64563, -90.34029), (38.64568, -90.33960)]},
+            'Track 2': {'Location': (38.64558, -90.33994), 'Span': [(38.64556, -90.34028), (38.64561, -90.33959)]},
         },
     },
     "Clear Creek & Federal [rc723j]": {
@@ -1496,6 +1845,15 @@ Stations = {
             'Track 2': {'Location': (41.87555, -87.64127), 'Span': [(41.87554, -87.64226), (41.87557, -87.64028)]},
         },
     },
+    "Clybourn [gdze3v]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.91711, -87.66856), 'Span': [(41.91656, -87.66811), (41.91762, -87.66907)]},
+            'Track 2': {'Location': (41.91718, -87.66847), 'Span': [(41.91665, -87.66803), (41.91769, -87.66896)]},
+            'Track 3': {'Location': (41.91722, -87.66814), 'Span': [(41.91673, -87.66786), (41.91772, -87.66838)]},
+            'Track 4': {'Location': (41.91726, -87.66811), 'Span': [(41.91674, -87.66782), (41.91778, -87.66836)]},
+        },
+    },
     "Colfax [r59yvt]": {
         'Region': ['Aurora', 'Colorado', 'USA'],
         'Platforms': {
@@ -1508,6 +1866,20 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.74033, -105.00210), 'Span': [(39.74030, -105.00268), (39.74036, -105.00151)]},
             'Track 2': {'Location': (39.74029, -105.00207), 'Span': [(39.74033, -105.00149), (39.74026, -105.00266)]},
+        },
+    },
+    "College Ave [mht9cn]": {
+        'Region': ['Wheaton', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.86839, -88.09024), 'Span': [(41.86780, -88.09168), (41.86910, -88.08891)]},
+            'Track 2': {'Location': (41.86833, -88.09019), 'Span': [(41.86774, -88.09163), (41.86905, -88.08885)]},
+        },
+    },
+    "College [dexkum]": {
+        'Region': ['Belleville', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.51606, -89.91971), 'Span': [(38.51577, -89.91970), (38.51634, -89.91971)]},
+            'Track 2': {'Location': (38.51604, -89.91962), 'Span': [(38.51577, -89.91961), (38.51631, -89.91962)]},
         },
     },
     "Colorado Springs [kaxvm3]": {'Location': (38.83407, -104.82907), 'Region': ['Colorado Springs', 'Colorado', 'USA'], 'Span': [(38.83350, -104.82923), (38.83464, -104.82891)]},
@@ -1553,6 +1925,13 @@ Stations = {
             'Track 2': {'Location': (33.89754, -118.22423), 'Span': [(33.89713, -118.22420), (33.89795, -118.22426)]},
         },
     },
+    "Congress Park [xwqcfg]": {
+        'Region': ['Brookfield', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.81899, -87.85738), 'Span': [(41.81881, -87.85818), (41.81917, -87.85658)]},
+            'Track 2': {'Location': (41.81893, -87.85732), 'Span': [(41.81874, -87.85816), (41.81912, -87.85647)]},
+        },
+    },
     "Congress Street [e962kz]": {'Location': (42.32982, -83.04556), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.32990, -83.04563), (42.32974, -83.04550)]},
     "Connersville [q3saw5]": {'Location': (39.64589, -85.13326), 'Region': ['Connersville', 'Indiana', 'USA'], 'Span': [(39.64607, -85.13385), (39.64570, -85.13267)]},
     "Conservatory-Central Park Dr [7vve2v]": {
@@ -1569,11 +1948,25 @@ Stations = {
             'Track 2': {'Location': (36.13653, -115.16204), 'Span': [(36.13587, -115.16247), (36.13720, -115.16160)]},
         },
     },
+    "Convention Center [v3nc5g]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.63020, -90.18936), 'Span': [(38.63014, -90.18912), (38.63025, -90.18961)]},
+            'Track 2': {'Location': (38.63024, -90.18935), 'Span': [(38.63019, -90.18910), (38.63029, -90.18960)]},
+        },
+    },
     "Coon Rapids-Riverdale [kxrbtw]": {
         'Region': ['Coon Rapids', 'Minnesota', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (45.19105, -93.35148), 'Span': [(45.19067, -93.35087), (45.19143, -93.35210)]},
             'Track 2': {'Location': (45.19101, -93.35153), 'Span': [(45.19139, -93.35215), (45.19063, -93.35091)]},
+        },
+    },
+    "Cortex [2s8h57]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.63370, -90.25124), 'Span': [(38.63363, -90.25090), (38.63377, -90.25158)]},
+            'Track 2': {'Location': (38.63377, -90.25122), 'Span': [(38.63370, -90.25088), (38.63384, -90.25156)]},
         },
     },
     "Coshocton [uag7md]": {'Location': (40.27288, -81.86350), 'Region': ['Coshocton', 'Ohio', 'USA'], 'Span': [(40.27344, -81.86346), (40.27232, -81.86353)]},
@@ -1638,6 +2031,13 @@ Stations = {
         },
     },
     "Crookston [wnb6df]": {'Location': (47.80033, -96.60213), 'Region': ['Crookston', 'Minnesota', 'USA'], 'Span': [(47.80104, -96.60226), (47.79961, -96.60201)]},
+    "Crystal Lake [ta7ewn]": {
+        'Region': ['Crystal Lake', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.24423, -88.31719), 'Span': [(42.24374, -88.31625), (42.24473, -88.31812)]},
+            'Track 2': {'Location': (42.24426, -88.31716), 'Span': [(42.24382, -88.31632), (42.24471, -88.31799)]},
+        },
+    },
     "Culver City [gfwmsc]": {
         'Region': ['Culver City', 'California', 'USA'],
         'Platforms': {
@@ -1652,6 +2052,13 @@ Stations = {
             'Track 2': {'Location': (41.98427, -87.83785), 'Span': [(41.98423, -87.83885), (41.98432, -87.83686)]},
         },
     },
+    "Cumberland [ycnngf]": {
+        'Region': ['Des Plaines', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.05237, -87.91261), 'Span': [(42.05197, -87.91171), (42.05277, -87.91351)]},
+            'Track 2': {'Location': (42.05247, -87.91256), 'Span': [(42.05208, -87.91169), (42.05286, -87.91344)]},
+        },
+    },
     "D Gates [73wnse]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
@@ -1661,6 +2068,7 @@ Stations = {
             'Track 4': {'Location': (36.08222, -115.13764), 'Span': [(36.08213, -115.13764), (36.08230, -115.13764)]},
         },
     },
+    "D Gates [t9nj3v]": {'Location': (33.64081, -84.42930), 'Region': ['College Park', 'Georgia', 'USA'], 'Span': [(33.64081, -84.42903), (33.64081, -84.42957)]},
     "Dale St [paj2xb]": {
         'Region': ['St. Paul', 'Minnesota', 'USA'],
         'Platforms': {
@@ -1725,11 +2133,25 @@ Stations = {
             'Track 2': {'Location': (39.73727, -105.02399), 'Span': [(39.73710, -105.02437), (39.73744, -105.02361)]},
         },
     },
+    "Dee Rd [4fedvh]": {
+        'Region': ['Park Ridge', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.02411, -87.85661), 'Span': [(42.02344, -87.85541), (42.02479, -87.85780)]},
+            'Track 2': {'Location': (42.02418, -87.85650), 'Span': [(42.02356, -87.85541), (42.02480, -87.85760)]},
+        },
+    },
     "Deer Springs [xp3qm4]": {
         'Region': ['North Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (36.28436, -115.13500), 'Span': [(36.28400, -115.13500), (36.28472, -115.13499)]},
             'Track 2': {'Location': (36.28436, -115.13495), 'Span': [(36.28400, -115.13495), (36.28472, -115.13494)]},
+        },
+    },
+    "Deerfield [thd8ym]": {
+        'Region': ['Deerfield', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.16831, -87.84992), 'Span': [(42.16747, -87.84963), (42.16915, -87.85021)]},
+            'Track 2': {'Location': (42.16859, -87.84997), 'Span': [(42.16742, -87.84956), (42.16976, -87.85038)]},
         },
     },
     "Del Amo [aqy7uz]": {
@@ -1747,6 +2169,14 @@ Stations = {
         },
     },
     "Delaware [djamyu]": {'Location': (40.29902, -83.05823), 'Region': ['Delaware', 'Ohio', 'USA'], 'Span': [(40.29953, -83.05834), (40.29851, -83.05809)]},
+    "Delaware [kry7qr]": {'Location': (39.10880, -94.58439), 'Region': ['Kansas City', 'Missouri', 'USA'], 'Span': [(39.10890, -94.58442), (39.10870, -94.58435)]},
+    "Delmar Loop [tc6y7w]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.65580, -90.29465), 'Span': [(38.65554, -90.29451), (38.65607, -90.29478)]},
+            'Track 2': {'Location': (38.65582, -90.29460), 'Span': [(38.65555, -90.29446), (38.65609, -90.29473)]},
+        },
+    },
     "Delray Rd [xzaq5r]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
         'Platforms': {
@@ -1788,6 +2218,13 @@ Stations = {
             'Track 7': {'Location': (39.75418, -105.00032), 'Span': [(39.75503, -104.99924), (39.75334, -105.00140)]},
             'Track 8': {'Location': (39.75458, -104.99989), 'Span': [(39.75522, -104.99906), (39.75394, -105.00072)]},
             'Track 9': {'Location': (39.75537, -105.00303), 'Span': [(39.75490, -105.00342), (39.75584, -105.00263)]},
+        },
+    },
+    "Des Plaines [vms6yp]": {
+        'Region': ['Des Plaines', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.04094, -87.88703), 'Span': [(42.03994, -87.88479), (42.04194, -87.88928)]},
+            'Track 2': {'Location': (42.04091, -87.88669), 'Span': [(42.04003, -87.88472), (42.04179, -87.88866)]},
         },
     },
     "Desert Inn [wpmryg]": {
@@ -1832,6 +2269,7 @@ Stations = {
             'Track 2': {'Location': (41.90383, -87.66765), 'Span': [(41.90334, -87.66647), (41.90432, -87.66883)]},
         },
     },
+    "Domestic Terminal [q7uq9h]": {'Location': (33.64084, -84.44364), 'Region': ['College Park', 'Georgia', 'USA'], 'Span': [(33.64084, -84.44338), (33.64084, -84.44391)]},
     "Douglas [vt22q5]": {
         'Region': ['El Segundo', 'California', 'USA'],
         'Platforms': {
@@ -1844,6 +2282,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.98079, -86.10886), 'Span': [(41.98059, -86.10905), (41.98098, -86.10867)]},
             'Track 2': {'Location': (41.98076, -86.10881), 'Span': [(41.98057, -86.10900), (41.98096, -86.10862)]},
+        },
+    },
+    "Downers Grove Main St [ft3nzb]": {
+        'Region': ['Downers Grove', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.79557, -88.00866), 'Span': [(41.79556, -88.01029), (41.79557, -88.00703)]},
+            'Track 2': {'Location': (41.79549, -88.00866), 'Span': [(41.79549, -88.01031), (41.79549, -88.00702)]},
         },
     },
     "Downtown Anoka [uhdgbf]": {
@@ -1927,6 +2372,7 @@ Stations = {
             'Track 2': {'Location': (38.01229, -89.23988), 'Span': [(38.01208, -89.23987), (38.01249, -89.23989)]},
         },
     },
+    "DuPont [qyq2p4]": {'Location': (47.09102, -122.63353), 'Region': ['DuPont', 'Washington', 'USA'], 'Span': [(47.09128, -122.63248), (47.09076, -122.63459)]},
     "Duarte/City of Hope [f8a3wv]": {
         'Region': ['Duarte', 'California', 'USA'],
         'Platforms': {
@@ -1947,6 +2393,13 @@ Stations = {
             'Track 2': {'Location': (41.64522, -87.06010), 'Span': [(41.64471, -87.06152), (41.64573, -87.05867)]},
         },
     },
+    "Durand [np93w6]": {
+        'Region': ['Durand', 'Michigan', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.90975, -83.98261), 'Span': [(42.90964, -83.98303), (42.90986, -83.98220)]},
+            'Track 2': {'Location': (42.90972, -83.98260), 'Span': [(42.90960, -83.98301), (42.90983, -83.98219)]},
+        },
+    },
     "Durango [7s73n4]": {
         'Region': ['Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -1956,6 +2409,7 @@ Stations = {
     },
     "Dwight [s6u292]": {'Location': (41.09021, -88.43083), 'Region': ['Dwight', 'Illinois', 'USA'], 'Span': [(41.09070, -88.43021), (41.08972, -88.43144)]},
     "Dyer [wygpjy]": {'Location': (41.51565, -87.51805), 'Region': ['Dyer', 'Indiana', 'USA'], 'Span': [(41.51639, -87.51805), (41.51490, -87.51805)]},
+    "E Gates [nd7eqz]": {'Location': (33.64081, -84.42643), 'Region': ['College Park', 'Georgia', 'USA'], 'Span': [(33.64081, -84.42616), (33.64081, -84.42670)]},
     "East 105th-Quincy [ewnfat]": {
         'Region': ['Cleveland', 'Ohio', 'USA'],
         'Platforms': {
@@ -2019,6 +2473,20 @@ Stations = {
             'Track 2': {'Location': (34.03333, -118.16115), 'Span': [(34.03333, -118.16167), (34.03334, -118.16062)]},
         },
     },
+    "East Lansing [579kgc]": {
+        'Region': ['East Lansing', 'Michigan', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.71920, -84.49536), 'Span': [(42.71920, -84.49418), (42.71920, -84.49654)]},
+            'Track 2': {'Location': (42.71924, -84.49536), 'Span': [(42.71924, -84.49418), (42.71924, -84.49654)]},
+        },
+    },
+    "East Riverfront [9atd9r]": {
+        'Region': ['East St. Louis', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62847, -90.17498), 'Span': [(38.62843, -90.17466), (38.62850, -90.17530)]},
+            'Track 2': {'Location': (38.62852, -90.17497), 'Span': [(38.62848, -90.17465), (38.62856, -90.17529)]},
+        },
+    },
     "East St. Paul [3zduvg]": {
         'Region': ['St. Paul', 'Minnesota', 'USA'],
         'Platforms': {
@@ -2041,12 +2509,35 @@ Stations = {
         },
     },
     "Eau Claire [zzxu6q]": {'Location': (44.81694, -91.49658), 'Region': ['Eau Claire', 'Wisconsin', 'USA'], 'Span': [(44.81695, -91.49579), (44.81694, -91.49738)]},
+    "Edgebrook [hjrnd6]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.99822, -87.76597), 'Span': [(41.99751, -87.76560), (41.99893, -87.76635)]},
+            'Track 2': {'Location': (41.99824, -87.76593), 'Span': [(41.99749, -87.76554), (41.99899, -87.76632)]},
+        },
+    },
+    "Edison Park [qbvysu]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.00245, -87.81828), 'Span': [(42.00189, -87.81730), (42.00300, -87.81925)]},
+            'Track 2': {'Location': (42.00250, -87.81813), 'Span': [(42.00196, -87.81717), (42.00304, -87.81909)]},
+        },
+    },
+    "Edmonds [5djr7f]": {'Location': (47.81173, -122.38372), 'Region': ['Edmonds', 'Washington', 'USA'], 'Span': [(47.81244, -122.38278), (47.81101, -122.38467)]},
     "Effingham [e8yuky]": {'Location': (39.11755, -88.54719), 'Region': ['Effingham', 'Illinois', 'USA'], 'Span': [(39.11655, -88.54765), (39.11855, -88.54673)]},
     "El Segundo [urxtg5]": {
         'Region': ['El Segundo', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (33.91620, -118.38682), 'Span': [(33.91588, -118.38643), (33.91652, -118.38721)]},
             'Track 2': {'Location': (33.91627, -118.38674), 'Span': [(33.91596, -118.38635), (33.91659, -118.38713)]},
+        },
+    },
+    "Elburn [uxm4de]": {'Location': (41.89072, -88.46470), 'Region': ['Elburn', 'Illinois', 'USA'], 'Span': [(41.89063, -88.46352), (41.89081, -88.46588)]},
+    "Elgin [fpassn]": {
+        'Region': ['Elgin', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.03610, -88.28628), 'Span': [(42.03559, -88.28588), (42.03660, -88.28667)]},
+            'Track 2': {'Location': (42.03611, -88.28624), 'Span': [(42.03560, -88.28584), (42.03662, -88.28663)]},
         },
     },
     "Elk River [5nympn]": {
@@ -2057,6 +2548,20 @@ Stations = {
         },
     },
     "Elkhart [hun9m9]": {'Location': (41.67974, -85.97309), 'Region': ['Elkhart', 'Indiana', 'USA'], 'Span': [(41.67905, -85.97483), (41.68045, -85.97135)]},
+    "Elmhurst [5tu2gw]": {
+        'Region': ['Elmhurst', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.89960, -87.94060), 'Span': [(41.89944, -87.93914), (41.89973, -87.94205)]},
+            'Track 2': {'Location': (41.89964, -87.94037), 'Span': [(41.89948, -87.93890), (41.89979, -87.94184)]},
+        },
+    },
+    "Elmwood Park [6tubgw]": {
+        'Region': ['Elmwood Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.92489, -87.81485), 'Span': [(41.92469, -87.81375), (41.92514, -87.81594)]},
+            'Track 2': {'Location': (41.92496, -87.81484), 'Span': [(41.92475, -87.81375), (41.92521, -87.81591)]},
+        },
+    },
     "Elyria [f2wy6f]": {
         'Region': ['Elyria', 'Ohio', 'USA'],
         'Platforms': {
@@ -2069,6 +2574,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.37017, -82.09669), 'Span': [(41.37036, -82.09581), (41.36999, -82.09756)]},
             'Track 2': {'Location': (41.37022, -82.09670), 'Span': [(41.37040, -82.09582), (41.37003, -82.09758)]},
+        },
+    },
+    "Emerson Park [zaqcse]": {
+        'Region': ['East St. Louis', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62878, -90.13691), 'Span': [(38.62856, -90.13667), (38.62899, -90.13716)]},
+            'Track 2': {'Location': (38.62882, -90.13681), 'Span': [(38.62862, -90.13658), (38.62903, -90.13705)]},
         },
     },
     "Emerson-Fremont [gshzz6]": {
@@ -2138,6 +2650,13 @@ Stations = {
             'Track 4': {'Location': (42.03308, -87.67960), 'Label': 'Main', 'Span': [(42.03264, -87.67949), (42.03352, -87.67970)]},
         },
     },
+    "Everett [jejduq]": {
+        'Region': ['Everett', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.97477, -122.19711), 'Span': [(47.97364, -122.19660), (47.97591, -122.19762)]},
+            'Track 2': {'Location': (47.97510, -122.19712), 'Span': [(47.97426, -122.19675), (47.97594, -122.19749)]},
+        },
+    },
     "Excalibur North [q5q789]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
@@ -2203,6 +2722,7 @@ Stations = {
             'Track 2': {'Location': (34.01837, -118.30993), 'Span': [(34.01836, -118.30948), (34.01838, -118.31038)]},
         },
     },
+    "F Gates & International Terminal [3tw8ja]": {'Location': (33.64060, -84.42106), 'Region': ['College Park', 'Georgia', 'USA'], 'Span': [(33.64051, -84.42082), (33.64069, -84.42131)]},
     "Fairfax/Beverly [h78wkd]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -2222,6 +2742,20 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.95643, -93.17874), 'Span': [(44.95625, -93.17829), (44.95661, -93.17919)]},
             'Track 2': {'Location': (44.95640, -93.17876), 'Span': [(44.95658, -93.17921), (44.95622, -93.17831)]},
+        },
+    },
+    "Fairview Ave [bhz6yu]": {
+        'Region': ['Downers Grove', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.79560, -87.99308), 'Span': [(41.79560, -87.99456), (41.79560, -87.99161)]},
+            'Track 2': {'Location': (41.79552, -87.99308), 'Span': [(41.79552, -87.99455), (41.79552, -87.99162)]},
+        },
+    },
+    "Fairview Heights [q7mpwc]": {
+        'Region': ['East St. Louis', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.59348, -90.04775), 'Span': [(38.59324, -90.04759), (38.59372, -90.04792)]},
+            'Track 2': {'Location': (38.59353, -90.04768), 'Span': [(38.59327, -90.04751), (38.59378, -90.04786)]},
         },
     },
     "Fairview Heights [rs8258]": {
@@ -2327,6 +2861,13 @@ Stations = {
             'Track 2': {'Location': (41.49947, -81.70356), 'Span': [(41.49916, -81.70328), (41.49979, -81.70384)]},
         },
     },
+    "Flint [t9qmf8]": {
+        'Region': ['Flint', 'Michigan', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (43.01570, -83.65166), 'Span': [(43.01543, -83.65227), (43.01598, -83.65105)]},
+            'Track 2': {'Location': (43.01567, -83.65163), 'Span': [(43.01540, -83.65225), (43.01595, -83.65102)]},
+        },
+    },
     "Florence [rct43b]": {
         'Region': ['Florence-Graham', 'California', 'USA'],
         'Platforms': {
@@ -2356,11 +2897,32 @@ Stations = {
         },
     },
     "Fond du Lac [scnb5e]": {'Location': (43.78731, -88.45617), 'Region': ['Fond du Lac', 'Wisconsin', 'USA'], 'Span': [(43.78664, -88.45618), (43.78799, -88.45616)]},
+    "Forest Glen [5nhmc2]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.97820, -87.75556), 'Span': [(41.97774, -87.75532), (41.97866, -87.75581)]},
+            'Track 2': {'Location': (41.97839, -87.75561), 'Span': [(41.97783, -87.75532), (41.97896, -87.75590)]},
+        },
+    },
     "Forest Park [rr7vjg]": {
         'Region': ['Forest Park', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.87422, -87.81676), 'Span': [(41.87416, -87.81598), (41.87429, -87.81754)]},
             'Track 2': {'Location': (41.87432, -87.81675), 'Span': [(41.87425, -87.81597), (41.87439, -87.81752)]},
+        },
+    },
+    "Forest Parl-DeBaliviere [2g2m6u]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.64775, -90.28464), 'Span': [(38.64771, -90.28429), (38.64778, -90.28499)]},
+            'Track 2': {'Location': (38.64784, -90.28462), 'Span': [(38.64781, -90.28427), (38.64787, -90.28497)]},
+        },
+    },
+    "Forsyth [t7n38v]": {
+        'Region': ['University City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.64899, -90.32806), 'Span': [(38.64891, -90.32821), (38.64907, -90.32790)]},
+            'Track 2': {'Location': (38.64896, -90.32804), 'Span': [(38.64888, -90.32819), (38.64905, -90.32788)]},
         },
     },
     "Fort Apache [gdpsqy]": {
@@ -2375,6 +2937,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (40.55353, -105.08001), 'Span': [(40.55295, -105.08003), (40.55412, -105.07999)]},
             'Track 2': {'Location': (40.55353, -105.08001), 'Span': [(40.55412, -105.07999), (40.55295, -105.08003)]},
+        },
+    },
+    "Fort Sheridan [nxen4d]": {
+        'Region': ['Highwood', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.21741, -87.82116), 'Span': [(42.21689, -87.82077), (42.21793, -87.82155)]},
+            'Track 2': {'Location': (42.21751, -87.82118), 'Span': [(42.21708, -87.82087), (42.21793, -87.82150)]},
         },
     },
     "Fort Snelling [npyy4x]": {
@@ -2395,6 +2964,14 @@ Stations = {
     },
     "Fountain Square [2jf35f]": {'Location': (39.10100, -84.51131), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.10109, -84.51134), (39.10091, -84.51129)]},
     "Fountain [xj796e]": {'Location': (38.68466, -104.70375), 'Region': ['Fountain', 'Colorado', 'USA'], 'Span': [(38.68407, -104.70369), (38.68524, -104.70381)]},
+    "Fox Lake [fxp6x8]": {'Location': (42.39823, -88.18234), 'Region': ['Fox Lake', 'Illinois', 'USA'], 'Span': [(42.39717, -88.18195), (42.39928, -88.18272)]},
+    "Fox River Grove [gjn34d]": {
+        'Region': ['Fox River Grove', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.19763, -88.21912), 'Span': [(42.19714, -88.21815), (42.19813, -88.22009)]},
+            'Track 2': {'Location': (42.19766, -88.21909), 'Span': [(42.19716, -88.21812), (42.19816, -88.22006)]},
+        },
+    },
     "Francisco [z8fcu9]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -2407,6 +2984,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.96263, -93.24703), 'Span': [(44.96229, -93.24680), (44.96297, -93.24726)]},
             'Track 2': {'Location': (44.96260, -93.24713), 'Span': [(44.96293, -93.24736), (44.96226, -93.24690)]},
+        },
+    },
+    "Franklin Park [khkmmk]": {
+        'Region': ['Franklin Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.93653, -87.86668), 'Span': [(41.93621, -87.86560), (41.93685, -87.86776)]},
+            'Track 2': {'Location': (41.93659, -87.86672), 'Span': [(41.93626, -87.86563), (41.93691, -87.86782)]},
         },
     },
     "Fraser-Winter Park [ywnya8]": {'Location': (39.94843, -105.81797), 'Region': ['Fraser', 'Colorado', 'USA'], 'Span': [(39.94674, -105.81740), (39.95012, -105.81855)]},
@@ -2438,6 +3022,27 @@ Stations = {
             'Track 2': {'Location': (41.92510, -87.65283), 'Span': [(41.92450, -87.65281), (41.92570, -87.65285)]},
             'Track 3': {'Location': (41.92510, -87.65279), 'Span': [(41.92450, -87.65277), (41.92570, -87.65281)]},
             'Track 4': {'Location': (41.92510, -87.65268), 'Span': [(41.92450, -87.65266), (41.92570, -87.65270)]},
+        },
+    },
+    "GICC/Gateway Center [8axn6b]": {
+        'Region': ['College Park', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.64386, -84.45673), 'Span': [(33.64349, -84.45707), (33.64422, -84.45639)]},
+            'Track 2': {'Location': (33.64378, -84.45663), 'Span': [(33.64341, -84.45698), (33.64415, -84.45629)]},
+        },
+    },
+    "Galesburg [c9canp]": {
+        'Region': ['Galesburg', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (40.94434, -90.36367), 'Span': [(40.94330, -90.36474), (40.94539, -90.36262)]},
+            'Track 2': {'Location': (40.94448, -90.36342), 'Span': [(40.94360, -90.36429), (40.94535, -90.36255)]},
+        },
+    },
+    "Galewood [wu3yb4]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.91649, -87.78650), 'Span': [(41.91638, -87.78536), (41.91673, -87.78760)]},
+            'Track 2': {'Location': (41.91658, -87.78650), 'Span': [(41.91646, -87.78535), (41.91683, -87.78762)]},
         },
     },
     "Garfield [p3x42y]": {
@@ -2475,6 +3080,13 @@ Stations = {
             'Track 2': {'Location': (41.60543, -87.39449), 'Span': [(41.60543, -87.39502), (41.60544, -87.39396)]},
         },
     },
+    "Geneva [63uwqk]": {
+        'Region': ['Geneva', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88154, -88.31109), 'Span': [(41.88149, -88.31259), (41.88158, -88.30959)]},
+            'Track 2': {'Location': (41.88143, -88.31120), 'Span': [(41.88138, -88.31268), (41.88147, -88.30972)]},
+        },
+    },
     "German Village [gwyqxy]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
         'Platforms': {
@@ -2488,6 +3100,27 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (40.75262, -87.99788), 'Span': [(40.75238, -87.99794), (40.75286, -87.99783)]},
             'Track 2': {'Location': (40.75261, -87.99783), 'Span': [(40.75237, -87.99789), (40.75285, -87.99778)]},
+        },
+    },
+    "Gladstone Park [yqfy39]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.97954, -87.77779), 'Span': [(41.97938, -87.77751), (41.97969, -87.77807)]},
+            'Track 2': {'Location': (41.97962, -87.77770), 'Span': [(41.97946, -87.77742), (41.97978, -87.77798)]},
+        },
+    },
+    "Glen Ellyn [qevmfj]": {
+        'Region': ['Glen Ellyn', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.87654, -88.06442), 'Span': [(41.87626, -88.06561), (41.87685, -88.06324)]},
+            'Track 2': {'Location': (41.87643, -88.06453), 'Span': [(41.87614, -88.06586), (41.87678, -88.06323)]},
+        },
+    },
+    "Glencoe [q4nnw7]": {
+        'Region': ['Glencoe', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.13575, -87.75841), 'Span': [(42.13512, -87.75788), (42.13638, -87.75895)]},
+            'Track 2': {'Location': (42.13577, -87.75837), 'Span': [(42.13513, -87.75784), (42.13641, -87.75891)]},
         },
     },
     "Glendora [qxjb4r]": {
@@ -2509,6 +3142,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.87726, -93.41016), 'Span': [(44.87761, -93.41028), (44.87691, -93.41004)]},
             'Track 2': {'Location': (44.87729, -93.41003), 'Span': [(44.87693, -93.40993), (44.87764, -93.41014)]},
+        },
+    },
+    "Golf [7g8frb]": {
+        'Region': ['Golf', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.05842, -87.79724), 'Span': [(42.05800, -87.79703), (42.05883, -87.79746)]},
+            'Track 2': {'Location': (42.05838, -87.79717), 'Span': [(42.05793, -87.79694), (42.05883, -87.79741)]},
         },
     },
     "Government Plaza [hh387h]": {
@@ -2564,6 +3204,7 @@ Stations = {
             'Track 2': {'Location': (39.06437, -108.57053), 'Span': [(39.06336, -108.56942), (39.06538, -108.57164)]},
         },
     },
+    "Grand Rapids [xufjcg]": {'Location': (42.95512, -85.67232), 'Region': ['Grand Rapids', 'Michigan', 'USA'], 'Span': [(42.95467, -85.67234), (42.95556, -85.67231)]},
     "Grand [3zy889]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -2571,11 +3212,25 @@ Stations = {
             'Track 2': {'Location': (41.89169, -87.62805), 'Span': [(41.89127, -87.62804), (41.89211, -87.62806)]},
         },
     },
+    "Grand [4pnyzj]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62945, -90.23534), 'Span': [(38.62939, -90.23502), (38.62951, -90.23565)]},
+            'Track 2': {'Location': (38.62954, -90.23531), 'Span': [(38.62948, -90.23499), (38.62960, -90.23562)]},
+        },
+    },
     "Grand [x6wwpd]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.89144, -87.64807), 'Span': [(41.89103, -87.64743), (41.89185, -87.64870)]},
             'Track 2': {'Location': (41.89149, -87.64799), 'Span': [(41.89109, -87.64735), (41.89190, -87.64864)]},
+        },
+    },
+    "Grand/Cicero [py7hms]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.91442, -87.74617), 'Span': [(41.91433, -87.74542), (41.91451, -87.74691)]},
+            'Track 2': {'Location': (41.91441, -87.74547), 'Span': [(41.91428, -87.74443), (41.91454, -87.74652)]},
         },
     },
     "Grand/LATTC [3xnh9u]": {
@@ -2590,6 +3245,27 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.99357, -87.65921), 'Span': [(41.99299, -87.65919), (41.99416, -87.65922)]},
             'Track 2': {'Location': (41.99357, -87.65912), 'Span': [(41.99299, -87.65910), (41.99416, -87.65914)]},
+        },
+    },
+    "Grayland [wx3yru]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.94825, -87.74006), 'Span': [(41.94754, -87.73969), (41.94895, -87.74042)]},
+            'Track 2': {'Location': (41.94826, -87.74001), 'Span': [(41.94756, -87.73965), (41.94897, -87.74038)]},
+        },
+    },
+    "Grayslake [cgxajk]": {
+        'Region': ['Grayslake', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.33322, -88.04246), 'Span': [(42.33279, -88.04128), (42.33366, -88.04363)]},
+            'Track 2': {'Location': (42.33317, -88.04222), 'Span': [(42.33266, -88.04083), (42.33369, -88.04360)]},
+        },
+    },
+    "Great Lakes [g2x6kj]": {
+        'Region': ['North Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.30709, -87.84665), 'Span': [(42.30632, -87.84666), (42.30786, -87.84664)]},
+            'Track 2': {'Location': (42.30704, -87.84660), 'Span': [(42.30622, -87.84661), (42.30786, -87.84659)]},
         },
     },
     "Great Southern Transit Center [k7s4c9]": {
@@ -2614,6 +3290,13 @@ Stations = {
             'Track 2': {'Location': (36.05292, -115.08425), 'Span': [(36.05271, -115.08346), (36.05312, -115.08505)]},
         },
     },
+    "Gresham [m7ddgx]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.73712, -87.64449), 'Span': [(41.73648, -87.64474), (41.73777, -87.64425)]},
+            'Track 2': {'Location': (41.73710, -87.64441), 'Span': [(41.73646, -87.64466), (41.73775, -87.64416)]},
+        },
+    },
     "Ground Transportation Center [fczpz6]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -2633,6 +3316,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (36.09403, -115.19573), 'Span': [(36.09337, -115.19589), (36.09469, -115.19554)]},
             'Track 2': {'Location': (36.09402, -115.19567), 'Span': [(36.09336, -115.19583), (36.09468, -115.19550)]},
+        },
+    },
+    "Halsted St [5k9fsr]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.86046, -87.64740), 'Span': [(41.86045, -87.64796), (41.86046, -87.64683)]},
+            'Track 2': {'Location': (41.86037, -87.64739), 'Span': [(41.86037, -87.64796), (41.86038, -87.64683)]},
         },
     },
     "Halsted [m7p536]": {
@@ -2673,6 +3363,21 @@ Stations = {
         },
     },
     "Hammond-Whiting [8qc7p8]": {'Location': (41.69104, -87.50695), 'Region': ['Hammond', 'Indiana', 'USA'], 'Span': [(41.69174, -87.50807), (41.69034, -87.50584)]},
+    "Hannibal [25eeb2]": {'Location': (39.71172, -91.35560), 'Region': ['Hannibal', 'Missouri', 'USA'], 'Span': [(39.71122, -91.35525), (39.71221, -91.35595)]},
+    "Hanover Park [ybtggt]": {
+        'Region': ['Hanover Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.98811, -88.14823), 'Span': [(41.98815, -88.14668), (41.98813, -88.14977)]},
+            'Track 2': {'Location': (41.98814, -88.14818), 'Span': [(41.98819, -88.14661), (41.98817, -88.14975)]},
+        },
+    },
+    "Hanson Park [dtzhjs]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.91671, -87.76692), 'Span': [(41.91670, -87.76762), (41.91672, -87.76621)]},
+            'Track 2': {'Location': (41.91664, -87.76690), 'Span': [(41.91663, -87.76760), (41.91665, -87.76621)]},
+        },
+    },
     "Harbor Freeway [xbg94w]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -2685,6 +3390,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (36.12021, -115.17243), 'Span': [(36.11948, -115.17265), (36.12093, -115.17215)]},
             'Track 2': {'Location': (36.12020, -115.17238), 'Span': [(36.11947, -115.17260), (36.12092, -115.17210)]},
+        },
+    },
+    "Harlem Ave [nbx4b6]": {
+        'Region': ['Berwyn', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.83159, -87.80135), 'Span': [(41.83127, -87.80275), (41.83190, -87.79994)]},
+            'Track 2': {'Location': (41.83163, -87.80084), 'Span': [(41.83131, -87.80224), (41.83194, -87.79944)]},
         },
     },
     "Harlem [8dk76a]": {
@@ -2729,6 +3441,13 @@ Stations = {
             'Track 2': {'Location': (41.87316, -87.62752), 'Span': [(41.87238, -87.62751), (41.87394, -87.62755)]},
         },
     },
+    "Harvard [hs6cc9]": {
+        'Region': ['Harvard', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.41956, -88.61730), 'Span': [(42.41924, -88.61683), (42.41986, -88.61777)]},
+            'Track 2': {'Location': (42.41959, -88.61728), 'Span': [(42.41929, -88.61683), (42.41989, -88.61774)]},
+        },
+    },
     "Harvey [q6cmhy]": {
         'Region': ['Harvey', 'Illinois', 'USA'],
         'Platforms': {
@@ -2749,6 +3468,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.58000, -87.65902), 'Span': [(41.57939, -87.65935), (41.58061, -87.65869)]},
             'Track 2': {'Location': (41.57997, -87.65893), 'Span': [(41.57936, -87.65926), (41.58059, -87.65861)]},
+        },
+    },
+    "Healy [87g3tg]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.92498, -87.72801), 'Span': [(41.92464, -87.72783), (41.92532, -87.72819)]},
+            'Track 2': {'Location': (41.92513, -87.72804), 'Span': [(41.92462, -87.72778), (41.92565, -87.72831)]},
         },
     },
     "Hegewisch [cdpu4p]": {
@@ -2786,6 +3512,13 @@ Stations = {
             'Track 2': {'Location': (38.70744, -91.43260), 'Span': [(38.70738, -91.43208), (38.70750, -91.43311)]},
         },
     },
+    "Hickory Creek [arrj9s]": {
+        'Region': ['Mokena', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.54859, -87.84619), 'Span': [(41.54818, -87.84712), (41.54900, -87.84525)]},
+            'Track 2': {'Location': (41.54868, -87.84588), 'Span': [(41.54812, -87.84719), (41.54925, -87.84458)]},
+        },
+    },
     "Highland Park [6bd6xa]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -2793,7 +3526,35 @@ Stations = {
             'Track 2': {'Location': (34.11119, -118.19253), 'Span': [(34.11100, -118.19292), (34.11138, -118.19215)]},
         },
     },
+    "Highland Park [va8dgc]": {
+        'Region': ['Highland Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.18341, -87.79771), 'Span': [(42.18248, -87.79712), (42.18434, -87.79830)]},
+            'Track 2': {'Location': (42.18344, -87.79767), 'Span': [(42.18252, -87.79709), (42.18435, -87.79826)]},
+        },
+    },
+    "Highlands [m4wskj]": {
+        'Region': ['Hinsdale', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.80541, -87.91768), 'Span': [(41.80518, -87.91868), (41.80563, -87.91668)]},
+            'Track 2': {'Location': (41.80528, -87.91787), 'Span': [(41.80511, -87.91865), (41.80546, -87.91710)]},
+        },
+    },
+    "Highwood [34hh9c]": {
+        'Region': ['Highwood', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.20331, -87.81070), 'Span': [(42.20277, -87.81030), (42.20385, -87.81110)]},
+            'Track 2': {'Location': (42.20332, -87.81066), 'Span': [(42.20278, -87.81026), (42.20386, -87.81106)]},
+        },
+    },
     "Hinckley [a9us7a]": {'Location': (46.01467, -92.93903), 'Region': ['Hinckley', 'Minnesota', 'USA'], 'Span': [(46.01408, -92.93950), (46.01526, -92.93856)]},
+    "Hinsdale [pz9pcm]": {
+        'Region': ['Hinsdale', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.80284, -87.92904), 'Span': [(41.80247, -87.93069), (41.80321, -87.92739)]},
+            'Track 2': {'Location': (41.80311, -87.92751), 'Span': [(41.80273, -87.92916), (41.80348, -87.92585)]},
+        },
+    },
     "Historic Broadway [9592tp]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -2801,11 +3562,19 @@ Stations = {
             'Track 2': {'Location': (34.05226, -118.24637), 'Span': [(34.05203, -118.24601), (34.05249, -118.24673)]},
         },
     },
+    "Holland [rm5n3d]": {'Location': (42.79082, -86.09646), 'Region': ['Holland', 'Michigan', 'USA'], 'Span': [(42.79059, -86.09671), (42.79106, -86.09622)]},
     "Hollenback Dr [bbr675]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (40.04078, -83.01834), 'Span': [(40.04004, -83.01814), (40.04151, -83.01854)]},
             'Track 2': {'Location': (40.04079, -83.01829), 'Span': [(40.04005, -83.01809), (40.04152, -83.01849)]},
+        },
+    },
+    "Hollywood (Zoo Stop) [rmp4nh]": {
+        'Region': ['Brookfield', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.82442, -87.83321), 'Span': [(41.82418, -87.83428), (41.82467, -87.83215)]},
+            'Track 2': {'Location': (41.82435, -87.83318), 'Span': [(41.82411, -87.83424), (41.82460, -87.83212)]},
         },
     },
     "Hollywood Bowl [3umqbe]": {
@@ -2871,6 +3640,13 @@ Stations = {
             'Track 2': {'Location': (36.15900, -115.31288), 'Span': [(36.15900, -115.31243), (36.15900, -115.31333)]},
         },
     },
+    "Hubbard Woods [zjkuq8]": {
+        'Region': ['Winnetka', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.11884, -87.74413), 'Span': [(42.11826, -87.74364), (42.11942, -87.74462)]},
+            'Track 2': {'Location': (42.11888, -87.74410), 'Span': [(42.11828, -87.74359), (42.11948, -87.74460)]},
+        },
+    },
     "Hudson Lake [wtb7d4]": {'Location': (41.70949, -86.53763), 'Region': ['Hudson Lake', 'Indiana', 'USA'], 'Span': [(41.70950, -86.53769), (41.70949, -86.53757)]},
     "Hudson [jzdwyh]": {
         'Region': ['Hudson', 'Wisconsin', 'USA'],
@@ -2925,6 +3701,13 @@ Stations = {
             'Track 2': {'Location': (39.08675, -94.42979), 'Span': [(39.08659, -94.42931), (39.08691, -94.43027)]},
         },
     },
+    "Indian Hill [pjk45n]": {
+        'Region': ['Winnetka', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.09468, -87.72386), 'Span': [(42.09383, -87.72315), (42.09554, -87.72458)]},
+            'Track 2': {'Location': (42.09419, -87.72339), 'Span': [(42.09378, -87.72305), (42.09459, -87.72372)]},
+        },
+    },
     "Indiana [ufm97d]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -2944,6 +3727,14 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.76228, -86.16015), 'Span': [(39.76224, -86.15853), (39.76232, -86.16177)]},
             'Track 2': {'Location': (39.76235, -86.16014), 'Span': [(39.76232, -86.15853), (39.76239, -86.16176)]},
+        },
+    },
+    "Ingleside [p6ddbc]": {'Location': (42.38378, -88.15352), 'Region': ['Fox Lake', 'Illinois', 'USA'], 'Span': [(42.38399, -88.15452), (42.38351, -88.15255)]},
+    "Interbay [hkanxb]": {
+        'Region': ['Seattle', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.65913, -122.38967), 'Span': [(47.65860, -122.38905), (47.65966, -122.39029)]},
+            'Track 2': {'Location': (47.65915, -122.38962), 'Span': [(47.65863, -122.38900), (47.65968, -122.39024)]},
         },
     },
     "Irving Park [2pmkjg]": {
@@ -2967,11 +3758,25 @@ Stations = {
             'Track 2': {'Location': (34.12905, -117.93248), 'Span': [(34.12900, -117.93292), (34.12910, -117.93204)]},
         },
     },
+    "Itasca [jpvz72]": {
+        'Region': ['Itasca', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.97160, -88.01413), 'Span': [(41.97144, -88.01318), (41.97176, -88.01508)]},
+            'Track 2': {'Location': (41.97166, -88.01427), 'Span': [(41.97149, -88.01324), (41.97183, -88.01531)]},
+        },
+    },
     "Ivanhoe [mm23t9]": {
         'Region': ['Riverdale', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.63292, -87.63070), 'Span': [(41.63222, -87.63108), (41.63362, -87.63032)]},
             'Track 2': {'Location': (41.63289, -87.63061), 'Span': [(41.63219, -87.63098), (41.63359, -87.63023)]},
+        },
+    },
+    "Jackie Joyner-Kersee Center [ybvtm8]": {
+        'Region': ['East St. Louis', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62319, -90.12437), 'Span': [(38.62308, -90.12405), (38.62331, -90.12469)]},
+            'Track 2': {'Location': (38.62327, -90.12435), 'Span': [(38.62315, -90.12401), (38.62339, -90.12468)]},
         },
     },
     "Jackson [6s7rw2]": {
@@ -3021,10 +3826,9 @@ Stations = {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.97094, -87.76259), 'Span': [(41.97047, -87.76176), (41.97142, -87.76341)]},
-            'Track 2': {'Location': (41.97100, -87.76253), 'Span': [(41.97053, -87.76171), (41.97147, -87.76336)]},
-            'Track 3': {'Location': (41.97106, -87.76255), 'Span': [(41.97056, -87.76168), (41.97155, -87.76342)]},
-            'Track 4': {'Location': (41.97062, -87.76092), 'Span': [(41.97031, -87.76023), (41.97089, -87.76164)]},
-            'Track 5': {'Location': (41.97070, -87.76086), 'Span': [(41.97038, -87.76017), (41.97096, -87.76159)]},
+            'Track 2': {'Location': (41.97106, -87.76255), 'Span': [(41.97056, -87.76168), (41.97155, -87.76342)]},
+            'Track 3': {'Location': (41.97062, -87.76092), 'Span': [(41.97031, -87.76023), (41.97089, -87.76164)]},
+            'Track 4': {'Location': (41.97070, -87.76086), 'Span': [(41.97038, -87.76017), (41.97096, -87.76159)]},
         },
     },
     "Jefferson/USC [4kmmsk]": {
@@ -3053,6 +3857,7 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.52552, -88.07906), 'Span': [(41.52458, -88.07918), (41.52646, -88.07895)]},
             'Track 2': {'Location': (41.52551, -88.07896), 'Span': [(41.52457, -88.07908), (41.52645, -88.07885)]},
+            'Track 3': {'Location': (41.52437, -88.07729), 'Span': [(41.52438, -88.07614), (41.52432, -88.07844)]},
         },
     },
     "Jones [j6emkc]": {
@@ -3078,6 +3883,13 @@ Stations = {
             'Track 3': {'Location': (39.08631, -94.58600), 'Span': [(39.08671, -94.58445), (39.08590, -94.58755)]},
         },
     },
+    "Kauffman Center [kfzyj6]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.09428, -94.58353), 'Span': [(39.09418, -94.58353), (39.09439, -94.58352)]},
+            'Track 2': {'Location': (39.09473, -94.58341), 'Span': [(39.09463, -94.58342), (39.09484, -94.58340)]},
+        },
+    },
     "Kedzie [3hw7gb]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -3090,6 +3902,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.85420, -87.70561), 'Span': [(41.85419, -87.70642), (41.85421, -87.70481)]},
             'Track 2': {'Location': (41.85411, -87.70561), 'Span': [(41.85409, -87.70642), (41.85412, -87.70480)]},
+        },
+    },
+    "Kedzie [8dhbgx]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88827, -87.70701), 'Span': [(41.88827, -87.70739), (41.88828, -87.70663)]},
+            'Track 2': {'Location': (41.88820, -87.70700), 'Span': [(41.88820, -87.70739), (41.88821, -87.70662)]},
         },
     },
     "Kedzie [8n2f66]": {
@@ -3113,11 +3932,25 @@ Stations = {
             'Track 2': {'Location': (41.87412, -87.70837), 'Span': [(41.87408, -87.70947), (41.87423, -87.70728)]},
         },
     },
+    "Kenilworth [x5tczd]": {
+        'Region': ['Kenilworth', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.08710, -87.71761), 'Span': [(42.08611, -87.71679), (42.08809, -87.71843)]},
+            'Track 2': {'Location': (42.08713, -87.71756), 'Span': [(42.08614, -87.71674), (42.08811, -87.71838)]},
+        },
+    },
     "Kenmore [tnh9xx]": {
         'Region': ['Shaker Heights', 'Ohio', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.46662, -81.55275), 'Span': [(41.46662, -81.55319), (41.46662, -81.55231)]},
             'Track 2': {'Location': (41.46658, -81.55406), 'Span': [(41.46658, -81.55449), (41.46658, -81.55362)]},
+        },
+    },
+    "Kenosha [2yh4q3]": {
+        'Region': ['Kenosha', 'Wisconsin', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.58565, -87.82609), 'Span': [(42.58523, -87.82609), (42.58606, -87.82609)]},
+            'Track 2': {'Location': (42.58564, -87.82598), 'Span': [(42.58523, -87.82598), (42.58606, -87.82597)]},
         },
     },
     "Kensington (115th St) [vck2p9]": {
@@ -3127,7 +3960,21 @@ Stations = {
             'Track 2': {'Location': (41.68679, -87.61188), 'Span': [(41.68590, -87.61209), (41.68769, -87.61168)]},
         },
     },
+    "Kent [pjbgs6]": {
+        'Region': ['Kent', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.38409, -122.23310), 'Span': [(47.38331, -122.23310), (47.38487, -122.23311)]},
+            'Track 2': {'Location': (47.38419, -122.23299), 'Span': [(47.38338, -122.23299), (47.38501, -122.23300)]},
+        },
+    },
     "Kenton [wvuz6g]": {'Location': (40.64470, -83.61272), 'Region': ['Kenton', 'Ohio', 'USA'], 'Span': [(40.64472, -83.61332), (40.64468, -83.61213)]},
+    "Kewanee [me7rev]": {
+        'Region': ['Kewanee', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.24605, -89.92800), 'Span': [(41.24595, -89.92826), (41.24615, -89.92775)]},
+            'Track 2': {'Location': (41.24603, -89.92795), 'Span': [(41.24589, -89.92829), (41.24616, -89.92760)]},
+        },
+    },
     "Kimball [2qvzmq]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -3201,6 +4048,13 @@ Stations = {
             'Track 2': {'Location': (43.83363, -91.24705), 'Span': [(43.83275, -91.24840), (43.83451, -91.24571)]},
         },
     },
+    "La Fox [cbjuw8]": {
+        'Region': ['La Fox', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88674, -88.41270), 'Span': [(41.88665, -88.41155), (41.88683, -88.41386)]},
+            'Track 2': {'Location': (41.88685, -88.41239), 'Span': [(41.88674, -88.41093), (41.88696, -88.41385)]},
+        },
+    },
     "La Porte [hbwhr2]": {
         'Region': ['La Porte', 'Indiana', 'USA'],
         'Platforms': {
@@ -3213,6 +4067,26 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.09719, -117.76812), 'Span': [(34.09708, -117.76770), (34.09730, -117.76855)]},
             'Track 2': {'Location': (34.09726, -117.76810), 'Span': [(34.09715, -117.76767), (34.09737, -117.76852)]},
+        },
+    },
+    "LaGrange Rd [ggtbsd]": {
+        'Region': ['La Grange', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.81592, -87.87104), 'Span': [(41.81566, -87.87219), (41.81618, -87.86988)]},
+            'Track 2': {'Location': (41.81585, -87.87102), 'Span': [(41.81559, -87.87218), (41.81611, -87.86987)]},
+        },
+    },
+    "LaSalle St Station [xub5ad]": {
+        'Major': True, 'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.87389, -87.63247), 'Span': [(41.87261, -87.63241), (41.87516, -87.63250)]},
+            'Track 2': {'Location': (41.87390, -87.63242), 'Span': [(41.87264, -87.63234), (41.87516, -87.63245)]},
+            'Track 3': {'Location': (41.87390, -87.63229), 'Span': [(41.87264, -87.63227), (41.87516, -87.63233)]},
+            'Track 4': {'Location': (41.87389, -87.63225), 'Span': [(41.87261, -87.63219), (41.87516, -87.63228)]},
+            'Track 5': {'Location': (41.87389, -87.63213), 'Span': [(41.87262, -87.63212), (41.87516, -87.63217)]},
+            'Track 6': {'Location': (41.87389, -87.63209), 'Span': [(41.87262, -87.63207), (41.87516, -87.63212)]},
+            'Track 7': {'Location': (41.87389, -87.63196), 'Span': [(41.87262, -87.63197), (41.87516, -87.63199)]},
+            'Track 8': {'Location': (41.87389, -87.63192), 'Span': [(41.87262, -87.63191), (41.87516, -87.63195)]},
         },
     },
     "LaSalle [atzcz8]": {
@@ -3229,7 +4103,49 @@ Stations = {
             'Track 2': {'Location': (41.87686, -87.63141), 'Span': [(41.87685, -87.63216), (41.87687, -87.63066)]},
         },
     },
+    "LaVergne [kpptjj]": {
+        'Region': ['Berwyn', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.83549, -87.78397), 'Span': [(41.83534, -87.78466), (41.83565, -87.78328)]},
+            'Track 2': {'Location': (41.83541, -87.78397), 'Span': [(41.83525, -87.78467), (41.83556, -87.78328)]},
+        },
+    },
+    "Laclede's Landing [by5tzc]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62943, -90.18406), 'Span': [(38.62939, -90.18369), (38.62947, -90.18443)]},
+            'Track 2': {'Location': (38.62950, -90.18405), 'Span': [(38.62946, -90.18368), (38.62954, -90.18441)]},
+        },
+    },
     "Lafayette [36ay57]": {'Location': (40.41971, -86.89627), 'Region': ['Lafayette', 'Indiana', 'USA'], 'Span': [(40.42045, -86.89587), (40.41896, -86.89662)]},
+    "Lake Bluff [enrhjv]": {
+        'Region': ['Lake Bluff', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.28007, -87.84677), 'Span': [(42.27955, -87.84676), (42.28060, -87.84677)]},
+            'Track 2': {'Location': (42.28005, -87.84672), 'Span': [(42.27950, -87.84672), (42.28060, -87.84672)]},
+        },
+    },
+    "Lake Cook Rd [6qcwph]": {
+        'Region': ['Deerfield', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.15182, -87.84106), 'Span': [(42.15068, -87.84036), (42.15295, -87.84177)]},
+            'Track 2': {'Location': (42.15182, -87.84102), 'Span': [(42.15069, -87.84032), (42.15294, -87.84171)]},
+        },
+    },
+    "Lake Forest [9gdqhw]": {
+        'Region': ['Lake Forest', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.22378, -87.87465), 'Span': [(42.22308, -87.87431), (42.22449, -87.87499)]},
+            'Track 2': {'Location': (42.22380, -87.87460), 'Span': [(42.22309, -87.87426), (42.22450, -87.87494)]},
+        },
+    },
+    "Lake Forest [jpy5nt]": {
+        'Region': ['Lake Forest', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.25257, -87.83985), 'Span': [(42.25145, -87.83951), (42.25369, -87.84019)]},
+            'Track 2': {'Location': (42.25215, -87.83967), 'Span': [(42.25100, -87.83933), (42.25330, -87.84002)]},
+        },
+    },
     "Lake Mead [n4gcz8]": {
         'Region': ['North Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -3249,6 +4165,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.94838, -93.23881), 'Span': [(44.94797, -93.23854), (44.94879, -93.23908)]},
             'Track 2': {'Location': (44.94834, -93.23894), 'Span': [(44.94875, -93.23921), (44.94792, -93.23867)]},
+        },
+    },
+    "Lake Villa [aebyxn]": {
+        'Region': ['Lake Villa', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.41714, -88.07913), 'Span': [(42.41633, -88.07878), (42.41796, -88.07948)]},
+            'Track 2': {'Location': (42.41783, -88.07937), 'Span': [(42.41700, -88.07901), (42.41866, -88.07973)]},
         },
     },
     "Lake [3nvwjf]": {
@@ -3272,6 +4195,7 @@ Stations = {
             'Track 2': {'Location': (33.91304, -118.14063), 'Span': [(33.91304, -118.14124), (33.91304, -118.14002)]},
         },
     },
+    "Lakewood [p3p72z]": {'Location': (47.15315, -122.49920), 'Region': ['Lakewood', 'Washington', 'USA'], 'Span': [(47.15368, -122.49829), (47.15261, -122.50011)]},
     "Lakewood-Wadsworth [mndkwp]": {
         'Region': ['Lakewood', 'Colorado', 'USA'],
         'Platforms': {
@@ -3293,6 +4217,27 @@ Stations = {
             'Track 2': {'Location': (36.15894, -115.08119), 'Span': [(36.15894, -115.08164), (36.15894, -115.08074)]},
         },
     },
+    "Lambert Airport Terminal 1 [h7bvkr]": {
+        'Airport': 'True', 'Region': ['Edmundson', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.74099, -90.36462), 'Span': [(38.74073, -90.36454), (38.74124, -90.36469)]},
+            'Track 2': {'Location': (38.74100, -90.36452), 'Span': [(38.74074, -90.36445), (38.74126, -90.36460)]},
+        },
+    },
+    "Lambert Airport Terminal 2 [pu4kxr]": {
+        'Airport': 'True', 'Region': ['Edmundson', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.73645, -90.35662), 'Span': [(38.73629, -90.35634), (38.73660, -90.35691)]},
+            'Track 2': {'Location': (38.73651, -90.35657), 'Span': [(38.73635, -90.35628), (38.73666, -90.35686)]},
+        },
+    },
+    "Lapeer [b2rhve]": {
+        'Region': ['Lapeer', 'Michigan', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (43.04935, -83.30621), 'Span': [(43.04932, -83.30662), (43.04939, -83.30581)]},
+            'Track 2': {'Location': (43.04932, -83.30621), 'Span': [(43.04928, -83.30661), (43.04935, -83.30580)]},
+        },
+    },
     "Laramie [mnkdck]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -3300,6 +4245,7 @@ Stations = {
             'Track 2': {'Location': (41.88719, -87.75461), 'Span': [(41.88714, -87.75377), (41.88724, -87.75544)]},
         },
     },
+    "Laraway Rd [y56yva]": {'Location': (41.48473, -87.95995), 'Region': ['New Lenox', 'Illinois', 'USA'], 'Span': [(41.48560, -87.95998), (41.48387, -87.95992)]},
     "Las Vegas Brightline Station [nzkyje]": {
         'Major': True, 'Region': ['Enterprise', 'Nevada', 'USA'],
         'Platforms': {
@@ -3363,6 +4309,14 @@ Stations = {
     },
     "Liberty & Elm [5ssv55]": {'Location': (39.11278, -84.51923), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.11269, -84.51921), (39.11287, -84.51926)]},
     "Liberty & Race [ssdz99]": {'Location': (39.11269, -84.51753), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.11278, -84.51755), (39.11260, -84.51751)]},
+    "Libertyville [4s3wrc]": {'Location': (42.29155, -87.95754), 'Region': ['Libertyville', 'Illinois', 'USA'], 'Span': [(42.29206, -87.95877), (42.29107, -87.95630)]},
+    "Library [z7g3js]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.10302, -94.58315), 'Span': [(39.10292, -94.58314), (39.10312, -94.58316)]},
+            'Track 2': {'Location': (39.10319, -94.58300), 'Span': [(39.10309, -94.58301), (39.10330, -94.58300)]},
+        },
+    },
     "Lima [zsgz8s]": {'Location': (40.74493, -84.10236), 'Region': ['Lima', 'Ohio', 'USA'], 'Span': [(40.74493, -84.10307), (40.74494, -84.10164)]},
     "Lincoln Park [dakcqj]": {
         'Region': ['Denver', 'Colorado', 'USA'],
@@ -3391,6 +4345,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (42.07277, -87.69058), 'Span': [(42.07227, -87.69031), (42.07326, -87.69085)]},
             'Track 2': {'Location': (42.07279, -87.69049), 'Span': [(42.07230, -87.69022), (42.07329, -87.69076)]},
+        },
+    },
+    "Lisle [7jvutc]": {
+        'Region': ['Lisle', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.79776, -88.07314), 'Span': [(41.79750, -88.07466), (41.79803, -88.07162)]},
+            'Track 2': {'Location': (41.79771, -88.07279), 'Span': [(41.79744, -88.07430), (41.79797, -88.07128)]},
         },
     },
     "Little Falls [nsv95c]": {'Location': (45.97877, -94.36975), 'Region': ['Little Falls', 'Minnesota', 'USA'], 'Span': [(45.97796, -94.36972), (45.97958, -94.36979)]},
@@ -3436,6 +4397,13 @@ Stations = {
             'Track 2': {'Location': (41.93021, -87.70919), 'Span': [(41.92945, -87.70794), (41.93096, -87.71043)]},
         },
     },
+    "Lombard [cg4mbs]": {
+        'Region': ['Lombard', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88616, -88.01983), 'Span': [(41.88589, -88.02071), (41.88643, -88.01895)]},
+            'Track 2': {'Location': (41.88600, -88.02009), 'Span': [(41.88555, -88.02158), (41.88645, -88.01861)]},
+        },
+    },
     "Lone Mountain [yreybc]": {
         'Region': ['North Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -3450,6 +4418,7 @@ Stations = {
             'Track 2': {'Location': (39.52767, -104.86319), 'Span': [(39.52712, -104.86319), (39.52821, -104.86320)]},
         },
     },
+    "Long Lake [emj9zf]": {'Location': (42.36780, -88.12774), 'Region': ['Long Lake', 'Illinois', 'USA'], 'Span': [(42.36763, -88.12709), (42.36799, -88.12839)]},
     "Longmont [mm3q7p]": {'Location': (40.16037, -105.10116), 'Region': ['Longmont', 'Colorado', 'USA'], 'Span': [(40.16038, -105.09999), (40.16034, -105.10234)]},
     "Los Angeles Union Station [ktwfay]": {
         'Major': True, 'Region': ['Los Angeles', 'California', 'USA'],
@@ -3549,6 +4518,14 @@ Stations = {
             'Track 2': {'Location': (42.34720, -83.05761), 'Span': [(42.34707, -83.05753), (42.34732, -83.05770)]},
         },
     },
+    "MMF [dcy7z6]": {
+        'Major': True, 'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.99291, -87.88241), 'Span': [(41.99281, -87.88237), (41.99302, -87.88245)]},
+            'Track 2': {'Location': (41.99294, -87.88224), 'Span': [(41.99284, -87.88221), (41.99305, -87.88228)]},
+        },
+    },
+    "Macomb [pqjte2]": {'Location': (40.46148, -90.67089), 'Region': ['Macomb', 'Illinois', 'USA'], 'Span': [(40.46160, -90.67033), (40.46135, -90.67146)]},
     "Madison [jgy5t6]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -3585,6 +4562,21 @@ Stations = {
             'Track 2': {'Location': (36.09309, -115.17461), 'Span': [(36.09302, -115.17468), (36.09316, -115.17454)]},
         },
     },
+    "Manhattan [hwbwr5]": {'Location': (41.41846, -87.98893), 'Region': ['Manhattan', 'Illinois', 'USA'], 'Span': [(41.41929, -87.98857), (41.41763, -87.98929)]},
+    "Mannheim [6s85vj]": {
+        'Region': ['Franklin Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.94149, -87.88333), 'Span': [(41.94141, -87.88311), (41.94158, -87.88355)]},
+            'Track 2': {'Location': (41.94152, -87.88330), 'Span': [(41.94144, -87.88308), (41.94161, -87.88353)]},
+        },
+    },
+    "Maplewood-Manchester [9xtv7w]": {
+        'Region': ['Maplewood', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.61413, -90.33149), 'Span': [(38.61387, -90.33133), (38.61439, -90.33164)]},
+            'Track 2': {'Location': (38.61415, -90.33139), 'Span': [(38.61390, -90.33124), (38.61440, -90.33154)]},
+        },
+    },
     "Maravilla [77cwcx]": {
         'Region': ['East Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -3604,6 +4596,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (33.92314, -118.38765), 'Span': [(33.92286, -118.38765), (33.92342, -118.38765)]},
             'Track 2': {'Location': (33.92314, -118.38753), 'Span': [(33.92286, -118.38753), (33.92342, -118.38754)]},
+        },
+    },
+    "Mars [aa4u5c]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.91915, -87.79433), 'Span': [(41.91893, -87.79371), (41.91937, -87.79494)]},
+            'Track 2': {'Location': (41.91926, -87.79436), 'Span': [(41.91904, -87.79374), (41.91948, -87.79498)]},
         },
     },
     "Martin Luther King Jr. [fps8yp]": {
@@ -3628,6 +4627,20 @@ Stations = {
             'Track 2': {'Location': (39.48309, -88.37602), 'Span': [(39.48249, -88.37631), (39.48370, -88.37575)]},
         },
     },
+    "Mayfair [h3saas]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.95994, -87.74609), 'Span': [(41.95925, -87.74573), (41.96062, -87.74645)]},
+            'Track 2': {'Location': (41.95985, -87.74599), 'Span': [(41.95917, -87.74563), (41.96054, -87.74635)]},
+        },
+    },
+    "Maywood [8kjb63]": {
+        'Region': ['Maywood', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88826, -87.83829), 'Span': [(41.88818, -87.83759), (41.88834, -87.83899)]},
+            'Track 2': {'Location': (41.88835, -87.83833), 'Span': [(41.88827, -87.83761), (41.88844, -87.83905)]},
+        },
+    },
     "McAndrews Rd [3ja9ym]": {
         'Region': ['Eagan', 'Minnesota', 'USA'],
         'Platforms': {
@@ -3642,11 +4655,33 @@ Stations = {
             'Track 2': {'Location': (41.85171, -87.61644), 'Span': [(41.85129, -87.61627), (41.85213, -87.61662)]},
         },
     },
+    "McHenry [q9kcc4]": {'Location': (42.34314, -88.27606), 'Region': ['McHenry', 'Illinois', 'USA'], 'Span': [(42.34365, -88.27620), (42.34263, -88.27597)]},
+    "Medinah [a957r5]": {
+        'Region': ['Bloomingdale Township', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.97843, -88.05188), 'Span': [(41.97820, -88.05077), (41.97865, -88.05300)]},
+            'Track 2': {'Location': (41.97846, -88.05188), 'Span': [(41.97824, -88.05076), (41.97869, -88.05299)]},
+        },
+    },
+    "Melrose Park [bkdpze]": {
+        'Region': ['Maywood', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.89015, -87.85556), 'Span': [(41.89007, -87.85484), (41.89022, -87.85628)]},
+            'Track 2': {'Location': (41.89022, -87.85553), 'Span': [(41.89015, -87.85480), (41.89030, -87.85625)]},
+        },
+    },
     "Melrose [kytzbm]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (34.08158, -118.38328), 'Span': [(34.08125, -118.38311), (34.08191, -118.38345)]},
             'Track 2': {'Location': (34.08161, -118.38319), 'Span': [(34.08128, -118.38302), (34.08194, -118.38336)]},
+        },
+    },
+    "Memorial Hospital [h2pppr]": {
+        'Region': ['Belleville', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.55759, -90.01573), 'Span': [(38.55755, -90.01539), (38.55763, -90.01608)]},
+            'Track 2': {'Location': (38.55767, -90.01574), 'Span': [(38.55762, -90.01538), (38.55771, -90.01610)]},
         },
     },
     "Memorial Park [c66537]": {
@@ -3656,12 +4691,26 @@ Stations = {
             'Track 2': {'Location': (34.14837, -118.14750), 'Span': [(34.14806, -118.14766), (34.14868, -118.14734)]},
         },
     },
+    "Mendota [h77kpb]": {
+        'Region': ['Mendota', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.54949, -89.11774), 'Span': [(41.54849, -89.11773), (41.55049, -89.11766)]},
+            'Track 2': {'Location': (41.54949, -89.11767), 'Span': [(41.54849, -89.11766), (41.55049, -89.11760)]},
+        },
+    },
     "Menomonie [38ekhj]": {'Location': (44.91464, -91.92649), 'Region': ['Menomonie', 'Wisconsin', 'USA'], 'Span': [(44.91439, -91.92560), (44.91489, -91.92737)]},
     "Merchandise Mart [h76nrf]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.88877, -87.63404), 'Span': [(41.88817, -87.63404), (41.88938, -87.63405)]},
             'Track 2': {'Location': (41.88877, -87.63399), 'Span': [(41.88817, -87.63396), (41.88938, -87.63401)]},
+        },
+    },
+    "Metro Center [9pz8s3]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.09971, -94.58326), 'Span': [(39.09960, -94.58327), (39.09981, -94.58326)]},
+            'Track 2': {'Location': (39.10017, -94.58315), 'Span': [(39.10007, -94.58315), (39.10027, -94.58315)]},
         },
     },
     "Michigan Central Station [vryf7q]": {
@@ -3679,6 +4728,20 @@ Stations = {
         },
     },
     "Michigan [kyd4rv]": {'Location': (42.33135, -83.05215), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.33146, -83.05218), (42.33124, -83.05212)]},
+    "MidAmerica Airport [tv2rhs]": {
+        'Airport': 'True', 'Region': ['Mascoutah', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.54971, -89.81377), 'Span': [(38.54946, -89.81347), (38.54996, -89.81406)]},
+            'Track 2': {'Location': (38.54977, -89.81368), 'Span': [(38.54953, -89.81338), (38.55002, -89.81398)]},
+        },
+    },
+    "Midlothian [2qfry8]": {
+        'Region': ['Midlothian', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.62552, -87.71306), 'Span': [(41.62470, -87.71406), (41.62633, -87.71206)]},
+            'Track 2': {'Location': (41.62661, -87.71166), 'Span': [(41.62577, -87.71269), (41.62746, -87.71064)]},
+        },
+    },
     "Midtown Crossing [5dqj93]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -3743,6 +4806,13 @@ Stations = {
             'Track 2': {'Location': (36.15883, -115.10639), 'Span': [(36.15883, -115.10684), (36.15883, -115.10595)]},
         },
     },
+    "Mokena [zhnzex]": {
+        'Region': ['Mokena', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.53128, -87.88615), 'Span': [(41.53102, -87.88676), (41.53155, -87.88554)]},
+            'Track 2': {'Location': (41.53086, -87.88702), 'Span': [(41.53052, -87.88782), (41.53121, -87.88622)]},
+        },
+    },
     "Monroe [3g9tgm]": {
         'Region': ['Monroe', 'Michigan', 'USA'],
         'Platforms': {
@@ -3764,11 +4834,19 @@ Stations = {
             'Track 2': {'Location': (41.88073, -87.62934), 'Span': [(41.87979, -87.62931), (41.88168, -87.62937)]},
         },
     },
+    "Monroe [g9a4qy]": {'Location': (47.85733, -121.96901), 'Region': ['Monroe', 'Washington', 'USA'], 'Span': [(47.85748, -121.97004), (47.85719, -121.96797)]},
     "Monrovia [zzr3hf]": {
         'Region': ['Monrovia', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (34.13314, -118.00348), 'Span': [(34.13303, -118.00306), (34.13325, -118.00390)]},
             'Track 2': {'Location': (34.13317, -118.00347), 'Span': [(34.13306, -118.00305), (34.13329, -118.00388)]},
+        },
+    },
+    "Mont Care [2kcdes]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.92179, -87.80158), 'Span': [(41.92151, -87.80083), (41.92207, -87.80234)]},
+            'Track 2': {'Location': (41.92190, -87.80161), 'Span': [(41.92162, -87.80085), (41.92218, -87.80238)]},
         },
     },
     "Montcalm Street [qrcyjp]": {
@@ -3806,11 +4884,39 @@ Stations = {
             'Track 2': {'Location': (42.00825, -87.66593), 'Span': [(42.00767, -87.66591), (42.00883, -87.66595)]},
         },
     },
+    "Morton Grove [zqf8h2]": {
+        'Region': ['Morton Grove', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.03562, -87.78541), 'Span': [(42.03467, -87.78491), (42.03658, -87.78590)]},
+            'Track 2': {'Location': (42.03569, -87.78539), 'Span': [(42.03487, -87.78496), (42.03651, -87.78581)]},
+        },
+    },
     "Mound St [8d9j2p]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (39.95446, -82.99918), 'Span': [(39.95372, -82.99903), (39.95521, -82.99933)]},
             'Track 2': {'Location': (39.95447, -82.99913), 'Span': [(39.95373, -82.99898), (39.95521, -82.99927)]},
+        },
+    },
+    "Mt. Prospect [u4n8xn]": {
+        'Region': ['Mt. Prospect', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.06250, -87.93529), 'Span': [(42.06189, -87.93395), (42.06309, -87.93664)]},
+            'Track 2': {'Location': (42.06254, -87.93512), 'Span': [(42.06186, -87.93360), (42.06321, -87.93664)]},
+        },
+    },
+    "Mukilteo [ap8wcd]": {
+        'Region': ['Mukilteo', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.94918, -122.29856), 'Span': [(47.94892, -122.29952), (47.94944, -122.29760)]},
+            'Track 2': {'Location': (47.94913, -122.29853), 'Span': [(47.94887, -122.29949), (47.94939, -122.29756)]},
+        },
+    },
+    "Mundelein [cbtzfw]": {
+        'Region': ['Mundelein', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.26691, -87.99789), 'Span': [(42.26615, -87.99732), (42.26767, -87.99847)]},
+            'Track 2': {'Location': (42.26693, -87.99785), 'Span': [(42.26616, -87.99728), (42.26769, -87.99843)]},
         },
     },
     "Munster Ridge [svrr5x]": {'Location': (41.56466, -87.51853), 'Region': ['Munster', 'Indiana', 'USA'], 'Span': [(41.56497, -87.51853), (41.56436, -87.51853)]},
@@ -3824,6 +4930,20 @@ Stations = {
             'Track 4': {'Location': (41.86857, -87.62130), 'Span': [(41.86785, -87.62100), (41.86930, -87.62159)]},
         },
     },
+    "Naperville [mpe4h3]": {
+        'Region': ['Naperville', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.77981, -88.14604), 'Span': [(41.77976, -88.14785), (41.77986, -88.14423)]},
+            'Track 2': {'Location': (41.77973, -88.14605), 'Span': [(41.77968, -88.14788), (41.77978, -88.14423)]},
+        },
+    },
+    "National St [uypmd8]": {
+        'Region': ['Elgin', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.02643, -88.27867), 'Span': [(42.02536, -88.27814), (42.02750, -88.27920)]},
+            'Track 2': {'Location': (42.02644, -88.27862), 'Span': [(42.02537, -88.27809), (42.02751, -88.27916)]},
+        },
+    },
     "Nellis [jz2r5f]": {
         'Region': ['Sunrise Manor', 'Nevada', 'USA'],
         'Platforms': {
@@ -3832,6 +4952,13 @@ Stations = {
         },
     },
     "New Buffalo [umgc8v]": {'Location': (41.79642, -86.74611), 'Region': ['New Buffalo', 'Michigan', 'USA'], 'Span': [(41.79628, -86.74642), (41.79656, -86.74579)]},
+    "New Lenox [8s34x8]": {
+        'Region': ['New Lenox', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.51472, -87.96345), 'Span': [(41.51458, -87.96483), (41.51494, -87.96209)]},
+            'Track 2': {'Location': (41.51468, -87.96347), 'Span': [(41.51454, -87.96487), (41.51490, -87.96208)]},
+        },
+    },
     "Newark [wwpz4s]": {
         'Region': ['Newark', 'Ohio', 'USA'],
         'Platforms': {
@@ -3860,11 +4987,25 @@ Stations = {
             'Track 2': {'Location': (39.65761, -104.84513), 'Span': [(39.65735, -104.84564), (39.65787, -104.84461)]},
         },
     },
+    "North Chicago [e3xwz2]": {
+        'Region': ['North Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.32832, -87.83742), 'Span': [(42.32769, -87.83777), (42.32895, -87.83707)]},
+            'Track 2': {'Location': (42.32847, -87.83729), 'Span': [(42.32800, -87.83755), (42.32894, -87.83702)]},
+        },
+    },
     "North Colorado Springs [r6sfnm]": {
         'Region': ['Air Force Academy', 'Colorado', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (38.97352, -104.83361), 'Span': [(38.97295, -104.83376), (38.97410, -104.83346)]},
             'Track 2': {'Location': (38.97354, -104.83367), 'Span': [(38.97411, -104.83352), (38.97296, -104.83382)]},
+        },
+    },
+    "North Hanley [r96rju]": {
+        'Region': ['Carsonville', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.71993, -90.31551), 'Span': [(38.71993, -90.31514), (38.71993, -90.31588)]},
+            'Track 2': {'Location': (38.72000, -90.31549), 'Span': [(38.72000, -90.31584), (38.72000, -90.31514)]},
         },
     },
     "North Hollywood [fyxr2x]": {
@@ -3881,12 +5022,27 @@ Stations = {
             'Track 2': {'Location': (36.20227, -115.13635), 'Span': [(36.20169, -115.13678), (36.20285, -115.13593)]},
         },
     },
+    "North Loop [hxc5b2]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.10524, -94.58312), 'Span': [(39.10513, -94.58312), (39.10535, -94.58312)]},
+            'Track 2': {'Location': (39.10525, -94.58295), 'Span': [(39.10515, -94.58295), (39.10536, -94.58294)]},
+        },
+    },
+    "North Station [6cxmew]": {'Location': (42.21336, -83.35415), 'Region': ['Romulus', 'Michigan', 'USA'], 'Span': [(42.21349, -83.35406), (42.21323, -83.35424)]},
     "North Thornton & Hwy 7 [f2589e]": {'Location': (39.98737, -104.94055), 'Region': ['Thornton', 'Colorado', 'USA'], 'Span': [(39.98783, -104.94049), (39.98690, -104.94060)]},
     "North/Clybourn [5ea78h]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.91060, -87.64916), 'Span': [(41.91012, -87.64849), (41.91108, -87.64984)]},
             'Track 2': {'Location': (41.91066, -87.64910), 'Span': [(41.91019, -87.64845), (41.91112, -87.64974)]},
+        },
+    },
+    "Northbrook [7qnwea]": {
+        'Region': ['Northbrook', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.12712, -87.82790), 'Span': [(42.12642, -87.82762), (42.12781, -87.82819)]},
+            'Track 2': {'Location': (42.12740, -87.82797), 'Span': [(42.12695, -87.82779), (42.12786, -87.82816)]},
         },
     },
     "Northeast Minneapolis [znehmg]": {
@@ -3913,11 +5069,25 @@ Stations = {
             'Track 4': {'Location': (33.91718, -118.06127), 'Span': [(33.91717, -118.06181), (33.91718, -118.06073)]},
         },
     },
+    "Norwood Park [dna55z]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.99142, -87.79880), 'Span': [(41.99098, -87.79801), (41.99187, -87.79958)]},
+            'Track 2': {'Location': (41.99151, -87.79871), 'Span': [(41.99107, -87.79793), (41.99195, -87.79949)]},
+        },
+    },
     "Noyes [gx9qcy]": {
         'Region': ['Evanston', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (42.05816, -87.68352), 'Span': [(42.05775, -87.68353), (42.05857, -87.68351)]},
             'Track 2': {'Location': (42.05816, -87.68343), 'Span': [(42.05775, -87.68344), (42.05857, -87.68343)]},
+        },
+    },
+    "O'Hare Transfer [hccmbu]": {
+        'Airport': 'True', 'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.99558, -87.88063), 'Span': [(41.99505, -87.88045), (41.99611, -87.88081)]},
+            'Track 2': {'Location': (41.99423, -87.88012), 'Span': [(41.99338, -87.87981), (41.99509, -87.88042)]},
         },
     },
     "O'Hare [vsmghv]": {
@@ -3929,6 +5099,13 @@ Stations = {
         },
     },
     "Oak Creek [eep9rx]": {'Location': (40.27538, -106.96105), 'Region': ['Oak Creek', 'Colorado', 'USA'], 'Span': [(40.27536, -106.96028), (40.27537, -106.96181)]},
+    "Oak Forest [2qa777]": {
+        'Region': ['Oak Forest', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.60390, -87.73919), 'Span': [(41.60292, -87.74038), (41.60488, -87.73801)]},
+            'Track 2': {'Location': (41.60409, -87.73888), 'Span': [(41.60303, -87.74017), (41.60516, -87.73760)]},
+        },
+    },
     "Oak Grove Pkwy [jd7754]": {
         'Region': ['Brooklyn Park', 'Minnesota', 'USA'],
         'Platforms': {
@@ -3936,11 +5113,25 @@ Stations = {
             'Track 2': {'Location': (45.13516, -93.37768), 'Span': [(45.13480, -93.37768), (45.13552, -93.37767)]},
         },
     },
+    "Oak Lawn [hv87ft]": {
+        'Region': ['Oak Lawn', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.71935, -87.74925), 'Span': [(41.71890, -87.75037), (41.71980, -87.74813)]},
+            'Track 2': {'Location': (41.71943, -87.74895), 'Span': [(41.71904, -87.74992), (41.71982, -87.74798)]},
+        },
+    },
     "Oak Park [fmzhex]": {
         'Region': ['Oak Park', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.88708, -87.79390), 'Span': [(41.88706, -87.79467), (41.88709, -87.79313)]},
             'Track 2': {'Location': (41.88701, -87.79390), 'Span': [(41.88700, -87.79467), (41.88703, -87.79313)]},
+        },
+    },
+    "Oak Park [s9g58g]": {
+        'Region': ['Oak Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88708, -87.80165), 'Span': [(41.88706, -87.80258), (41.88709, -87.80072)]},
+            'Track 2': {'Location': (41.88699, -87.80056), 'Span': [(41.88697, -87.80243), (41.88702, -87.79869)]},
         },
     },
     "Oak Park [t8cyz7]": {
@@ -3972,6 +5163,27 @@ Stations = {
         },
     },
     "Oconomowoc [wyu2kg]": {'Location': (43.10928, -88.49861), 'Region': ['Oconomowoc', 'Wisconsin', 'USA'], 'Span': [(43.10939, -88.49917), (43.10916, -88.49805)]},
+    "Ogilvie Transportation Center [zxnfm7]": {
+        'Major': True, 'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88367, -87.64108), 'Span': [(41.88288, -87.64106), (41.88446, -87.64110)]},
+            'Track 10': {'Location': (41.88367, -87.64040), 'Span': [(41.88289, -87.64038), (41.88446, -87.64043)]},
+            'Track 11': {'Location': (41.88367, -87.64036), 'Span': [(41.88289, -87.64034), (41.88446, -87.64038)]},
+            'Track 12': {'Location': (41.88368, -87.64026), 'Span': [(41.88290, -87.64023), (41.88446, -87.64028)]},
+            'Track 13': {'Location': (41.88368, -87.64022), 'Span': [(41.88290, -87.64020), (41.88446, -87.64024)]},
+            'Track 14': {'Location': (41.88368, -87.64012), 'Span': [(41.88290, -87.64009), (41.88446, -87.64014)]},
+            'Track 15': {'Location': (41.88368, -87.64007), 'Span': [(41.88290, -87.64006), (41.88446, -87.64010)]},
+            'Track 16': {'Location': (41.88368, -87.63997), 'Span': [(41.88291, -87.63995), (41.88446, -87.64000)]},
+            'Track 2': {'Location': (41.88367, -87.64098), 'Span': [(41.88288, -87.64095), (41.88446, -87.64100)]},
+            'Track 3': {'Location': (41.88367, -87.64094), 'Span': [(41.88288, -87.64092), (41.88446, -87.64096)]},
+            'Track 4': {'Location': (41.88367, -87.64083), 'Span': [(41.88289, -87.64081), (41.88446, -87.64086)]},
+            'Track 5': {'Location': (41.88367, -87.64079), 'Span': [(41.88289, -87.64078), (41.88446, -87.64081)]},
+            'Track 6': {'Location': (41.88367, -87.64069), 'Span': [(41.88289, -87.64066), (41.88446, -87.64072)]},
+            'Track 7': {'Location': (41.88367, -87.64065), 'Span': [(41.88289, -87.64063), (41.88446, -87.64067)]},
+            'Track 8': {'Location': (41.88368, -87.64054), 'Span': [(41.88289, -87.64052), (41.88446, -87.64057)]},
+            'Track 9': {'Location': (41.88367, -87.64051), 'Span': [(41.88289, -87.64048), (41.88446, -87.64053)]},
+        },
+    },
     "Old Clintonville [uagaah]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
         'Platforms': {
@@ -3993,6 +5205,14 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (40.02314, -83.01367), 'Span': [(40.02240, -83.01347), (40.02387, -83.01386)]},
             'Track 2': {'Location': (40.02315, -83.01362), 'Span': [(40.02241, -83.01342), (40.02388, -83.01381)]},
+        },
+    },
+    "Olympia [he2kzm]": {'Location': (47.04085, -122.89421), 'Region': ['Olympia', 'Washington', 'USA'], 'Span': [(47.04011, -122.89354), (47.04159, -122.89489)]},
+    "Olympia-Lacey [dyub4z]": {
+        'Region': ['Lacey', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (46.99148, -122.79446), 'Span': [(46.99071, -122.79612), (46.99224, -122.79281)]},
+            'Track 2': {'Location': (46.99144, -122.79443), 'Span': [(46.99068, -122.79608), (46.99221, -122.79278)]},
         },
     },
     "Onaway [8xyzug]": {
@@ -4017,6 +5237,13 @@ Stations = {
         },
     },
     "Original Thornton & 88th [znyudf]": {'Location': (39.85883, -104.95312), 'Region': ['Thornton', 'Colorado', 'USA'], 'Span': [(39.85842, -104.95340), (39.85924, -104.95284)]},
+    "Orland Park [4xg84g]": {
+        'Region': ['Orland Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.63291, -87.85687), 'Span': [(41.63209, -87.85781), (41.63374, -87.85592)]},
+            'Track 2': {'Location': (41.63289, -87.85683), 'Span': [(41.63206, -87.85778), (41.63372, -87.85588)]},
+        },
+    },
     "Oshkosh [nysvkm]": {'Location': (44.01882, -88.53153), 'Region': ['Oshkosh', 'Wisconsin', 'USA'], 'Span': [(44.01934, -88.53153), (44.01831, -88.53151)]},
     "Owens [gwjryp]": {
         'Region': ['Las Vegas', 'Nevada', 'USA'],
@@ -4048,6 +5275,13 @@ Stations = {
             'Track 2': {'Location': (33.78910, -118.18935), 'Span': [(33.78868, -118.18935), (33.78952, -118.18935)]},
         },
     },
+    "Palatine [gbdnzq]": {
+        'Region': ['Palatine', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.11324, -88.04927), 'Span': [(42.11260, -88.04783), (42.11389, -88.05072)]},
+            'Track 2': {'Location': (42.11323, -88.04898), 'Span': [(42.11261, -88.04757), (42.11386, -88.05038)]},
+        },
+    },
     "Palms [ssredg]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -4055,11 +5289,32 @@ Stations = {
             'Track 2': {'Location': (34.02937, -118.40427), 'Span': [(34.02933, -118.40382), (34.02941, -118.40471)]},
         },
     },
+    "Palos Heights [jba4m2]": {
+        'Region': ['Worth', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.68189, -87.80728), 'Span': [(41.68117, -87.80804), (41.68262, -87.80652)]},
+            'Track 2': {'Location': (41.68188, -87.80724), 'Span': [(41.68116, -87.80799), (41.68259, -87.80648)]},
+        },
+    },
+    "Palos Park [w8w8z9]": {
+        'Region': ['Palos Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.66922, -87.82020), 'Span': [(41.66834, -87.82107), (41.67010, -87.81933)]},
+            'Track 2': {'Location': (41.66920, -87.82016), 'Span': [(41.66831, -87.82103), (41.67008, -87.81929)]},
+        },
+    },
     "Park MGM [ge9s59]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (36.10615, -115.17618), 'Span': [(36.10605, -115.17626), (36.10625, -115.17609)]},
             'Track 2': {'Location': (36.10613, -115.17614), 'Span': [(36.10603, -115.17622), (36.10623, -115.17605)]},
+        },
+    },
+    "Park Ridge [axv536]": {
+        'Region': ['Park Ridge', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.01023, -87.83204), 'Span': [(42.00964, -87.83099), (42.01083, -87.83308)]},
+            'Track 2': {'Location': (42.01046, -87.83223), 'Span': [(42.00972, -87.83091), (42.01121, -87.83354)]},
         },
     },
     "Paulina [y9qj4q]": {
@@ -4127,6 +5382,13 @@ Stations = {
             'Track 2': {'Location': (34.04960, -118.25094), 'Span': [(34.04912, -118.25139), (34.05008, -118.25050)]},
         },
     },
+    "Peterson/Ridge [f724q4]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.99144, -87.67508), 'Span': [(41.99091, -87.67506), (41.99198, -87.67509)]},
+            'Track 2': {'Location': (41.99144, -87.67503), 'Span': [(41.99091, -87.67501), (41.99198, -87.67504)]},
+        },
+    },
     "Pewaukee [t3pa64]": {'Location': (43.08378, -88.25920), 'Region': ['Village of Pewaukee', 'Wisconsin', 'USA'], 'Span': [(43.08356, -88.25846), (43.08400, -88.25994)]},
     "Pico [7pjk4n]": {
         'Region': ['Los Angeles', 'California', 'USA'],
@@ -4142,12 +5404,33 @@ Stations = {
             'Track 2': {'Location': (34.04769, -118.22605), 'Span': [(34.04765, -118.22556), (34.04772, -118.22654)]},
         },
     },
+    "Pingree Rd [22mr45]": {
+        'Region': ['Crystal Lake', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.23440, -88.29862), 'Span': [(42.23370, -88.29730), (42.23510, -88.29994)]},
+            'Track 2': {'Location': (42.23443, -88.29859), 'Span': [(42.23373, -88.29727), (42.23513, -88.29991)]},
+        },
+    },
     "Pittsburgh Union Station [85xmpr]": {
         'Major': True, 'Region': ['Pittsburgh', 'Pennsylvania', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (40.44623, -79.98995), 'Span': [(40.44525, -79.99157), (40.44722, -79.98833)]},
             'Track 2': {'Location': (40.44585, -79.99002), 'Span': [(40.44482, -79.99201), (40.44703, -79.98813)]},
             'Track 3': {'Location': (40.44618, -79.98933), 'Span': [(40.44490, -79.99139), (40.44747, -79.98727)]},
+        },
+    },
+    "Plano [nhjy2y]": {
+        'Region': ['Plano', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.66217, -88.53810), 'Span': [(41.66210, -88.53842), (41.66225, -88.53777)]},
+            'Track 2': {'Location': (41.66214, -88.53807), 'Span': [(41.66207, -88.53839), (41.66221, -88.53776)]},
+        },
+    },
+    "Plaza [mxb2xu]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.04112, -94.58618), 'Span': [(39.04082, -94.58603), (39.04141, -94.58633)]},
+            'Track 2': {'Location': (39.04114, -94.58610), 'Span': [(39.04085, -94.58594), (39.04143, -94.58625)]},
         },
     },
     "Plymouth Ave [4kz5sv]": {
@@ -4181,6 +5464,13 @@ Stations = {
             'St. Louis Gateway Station': {'Location': (40.87887, -88.63738), 'Span': [(40.87922, -88.63716), (40.87853, -88.63760)]},
         },
     },
+    "Port Huron [uzz9rp]": {
+        'Region': ['Port Huron', 'Michigan', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.96063, -82.44465), 'Span': [(42.96056, -82.44336), (42.96073, -82.44594)]},
+            'Track 2': {'Location': (42.96069, -82.44464), 'Span': [(42.96061, -82.44335), (42.96078, -82.44593)]},
+        },
+    },
     "Portage [y2qebm]": {
         'Region': ['Portage', 'Wisconsin', 'USA'],
         'Platforms': {
@@ -4193,6 +5483,43 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.61732, -87.18678), 'Span': [(41.61718, -87.18780), (41.61747, -87.18575)]},
             'Track 2': {'Location': (41.61727, -87.18684), 'Span': [(41.61712, -87.18786), (41.61742, -87.18582)]},
+        },
+    },
+    "Power and Light [5a4q4r]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.09678, -94.58338), 'Span': [(39.09668, -94.58339), (39.09689, -94.58338)]},
+            'Track 2': {'Location': (39.09691, -94.58329), 'Span': [(39.09681, -94.58330), (39.09701, -94.58329)]},
+        },
+    },
+    "Prairie Crossing [285w72]": {'Location': (42.31827, -88.01760), 'Region': ['Libertyville', 'Illinois', 'USA'], 'Span': [(42.31755, -88.01702), (42.31899, -88.01819)]},
+    "Prairie Crossing [tarabs]": {'Location': (42.32106, -88.01537), 'Region': ['Libertyville', 'Illinois', 'USA'], 'Span': [(42.32052, -88.01446), (42.32160, -88.01628)]},
+    "Prairie St [pxt6qt]": {
+        'Region': ['Blue Island', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.66207, -87.67513), 'Span': [(41.66181, -87.67518), (41.66233, -87.67509)]},
+            'Track 2': {'Location': (41.66206, -87.67509), 'Span': [(41.66180, -87.67513), (41.66232, -87.67504)]},
+        },
+    },
+    "Prairie View [cjpz7t]": {
+        'Region': ['Buffalo Grove', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.19800, -87.95568), 'Span': [(42.19719, -87.95525), (42.19881, -87.95610)]},
+            'Track 2': {'Location': (42.19801, -87.95564), 'Span': [(42.19720, -87.95521), (42.19882, -87.95606)]},
+        },
+    },
+    "Princeton [r6xu3y]": {
+        'Region': ['Princeton', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.38540, -89.46693), 'Span': [(41.38532, -89.46783), (41.38548, -89.46603)]},
+            'Track 2': {'Location': (41.38536, -89.46692), 'Span': [(41.38529, -89.46782), (41.38544, -89.46602)]},
+        },
+    },
+    "Prospect Heights [a95shd]": {
+        'Region': ['Prospect Heights', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.09211, -87.90782), 'Span': [(42.09126, -87.90745), (42.09296, -87.90819)]},
+            'Track 2': {'Location': (42.09212, -87.90777), 'Span': [(42.09127, -87.90740), (42.09297, -87.90815)]},
         },
     },
     "Prospect Park [xgx59e]": {
@@ -4248,6 +5575,14 @@ Stations = {
             'Track 2': {'Location': (36.15882, -115.09152), 'Span': [(36.15882, -115.09196), (36.15882, -115.09107)]},
         },
     },
+    "Puyallup [fy9zu3]": {
+        'Region': ['Puyallup', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.19269, -122.29569), 'Span': [(47.19247, -122.29442), (47.19291, -122.29696)]},
+            'Track 2': {'Location': (47.19272, -122.29557), 'Span': [(47.19252, -122.29440), (47.19293, -122.29674)]},
+        },
+    },
+    "Quincy [qvp9bq]": {'Location': (39.95685, -91.36833), 'Region': ['Quincy', 'Illinois', 'USA'], 'Span': [(39.95667, -91.36861), (39.95702, -91.36805)]},
     "Quincy [v9htqg]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -4282,6 +5617,27 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (40.31155, -88.15906), 'Span': [(40.31128, -88.15917), (40.31183, -88.15894)]},
             'Track 2': {'Location': (40.31154, -88.15900), 'Span': [(40.31127, -88.15912), (40.31182, -88.15889)]},
+        },
+    },
+    "Ravenswood [kbqzhf]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.96763, -87.67450), 'Span': [(41.96669, -87.67447), (41.96856, -87.67453)]},
+            'Track 2': {'Location': (41.96763, -87.67444), 'Span': [(41.96669, -87.67442), (41.96856, -87.67446)]},
+        },
+    },
+    "Ravinia Park [xwqp3x]": {
+        'Region': ['Highland Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.15769, -87.77686), 'Span': [(42.15693, -87.77621), (42.15846, -87.77750)]},
+            'Track 2': {'Location': (42.15822, -87.77724), 'Span': [(42.15767, -87.77677), (42.15878, -87.77771)]},
+        },
+    },
+    "Ravinia [65g5h3]": {
+        'Region': ['Highland Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.16476, -87.78279), 'Span': [(42.16412, -87.78226), (42.16540, -87.78333)]},
+            'Track 2': {'Location': (42.16479, -87.78277), 'Span': [(42.16422, -87.78228), (42.16537, -87.78325)]},
         },
     },
     "Raymond Ave [xhabsp]": {
@@ -4328,6 +5684,20 @@ Stations = {
             'Track 2': {'Location': (36.06006, -115.16338), 'Span': [(36.05970, -115.16338), (36.06042, -115.16338)]},
         },
     },
+    "Rental Car Center [wvppjh]": {
+        'Region': ['College Park', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.63998, -84.46438), 'Span': [(33.63998, -84.46366), (33.63998, -84.46510)]},
+            'Track 2': {'Location': (33.63981, -84.46438), 'Span': [(33.63981, -84.46510), (33.63981, -84.46366)]},
+        },
+    },
+    "Richmond [eegh3m]": {
+        'Region': ['Richmond Heights', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.63487, -90.34212), 'Span': [(38.63464, -90.34190), (38.63510, -90.34235)]},
+            'Track 2': {'Location': (38.63491, -90.34204), 'Span': [(38.63469, -90.34183), (38.63512, -90.34225)]},
+        },
+    },
     "Richton Park [stcs3b]": {'Location': (41.48638, -87.70888), 'Region': ['Richton Park', 'Illinois', 'USA'], 'Span': [(41.48711, -87.70849), (41.48565, -87.70927)]},
     "RidgeGate [59gc2q]": {
         'Region': ['Lone Tree', 'Colorado', 'USA'],
@@ -4343,11 +5713,47 @@ Stations = {
             'Track 2': {'Location': (41.88716, -87.78348), 'Span': [(41.88715, -87.78425), (41.88717, -87.78271)]},
         },
     },
+    "River Forest [99s8v7]": {
+        'Region': ['River Forest', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88676, -87.82462), 'Span': [(41.88673, -87.82398), (41.88681, -87.82526)]},
+            'Track 2': {'Location': (41.88689, -87.82443), 'Span': [(41.88684, -87.82353), (41.88695, -87.82533)]},
+        },
+    },
+    "River Grove [6eg8tp]": {
+        'Region': ['River Grove', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.93116, -87.83708), 'Span': [(41.93086, -87.83597), (41.93146, -87.83819)]},
+            'Track 2': {'Location': (41.93120, -87.83710), 'Span': [(41.93090, -87.83602), (41.93149, -87.83818)]},
+        },
+    },
+    "River Market [n3ptuq]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.11027, -94.58152), 'Span': [(39.11029, -94.58140), (39.11024, -94.58165)]},
+            'Track 2': {'Location': (39.11058, -94.58102), 'Span': [(39.11050, -94.58100), (39.11065, -94.58105)]},
+        },
+    },
     "Riverdale [v3scqf]": {
         'Region': ['Riverdale', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.64566, -87.62388), 'Span': [(41.64493, -87.62426), (41.64639, -87.62348)]},
             'Track 2': {'Location': (41.64563, -87.62378), 'Span': [(41.64490, -87.62417), (41.64636, -87.62339)]},
+        },
+    },
+    "Riverfront [9x357s]": {'Location': (39.11715, -94.57211), 'Region': ['Kansas City', 'Missouri', 'USA'], 'Span': [(39.11723, -94.57193), (39.11707, -94.57229)]},
+    "Riverside [yeqfrq]": {
+        'Region': ['Riverside', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.82714, -87.82113), 'Span': [(41.82681, -87.82261), (41.82747, -87.81965)]},
+            'Track 2': {'Location': (41.82753, -87.81906), 'Span': [(41.82719, -87.82058), (41.82787, -87.81753)]},
+        },
+    },
+    "Robbins [wce5g4]": {
+        'Region': ['Robbins', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.64092, -87.69446), 'Span': [(41.64071, -87.69472), (41.64113, -87.69421)]},
+            'Track 2': {'Location': (41.64097, -87.69433), 'Span': [(41.64077, -87.69458), (41.64117, -87.69407)]},
         },
     },
     "Robert St [sc2x35]": {
@@ -4357,11 +5763,25 @@ Stations = {
             'Track 2': {'Location': (44.95401, -93.09751), 'Span': [(44.95429, -93.09783), (44.95372, -93.09718)]},
         },
     },
+    "Rock Rd [hqfe9v]": {
+        'Region': ['Pagedale', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.68516, -90.30143), 'Span': [(38.68488, -90.30138), (38.68544, -90.30148)]},
+            'Track 2': {'Location': (38.68517, -90.30138), 'Span': [(38.68488, -90.30133), (38.68545, -90.30143)]},
+        },
+    },
     "Rockwell [m22htc]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.96625, -87.69504), 'Span': [(41.96624, -87.69582), (41.96625, -87.69425)]},
             'Track 2': {'Location': (41.96618, -87.69504), 'Span': [(41.96618, -87.69582), (41.96619, -87.69425)]},
+        },
+    },
+    "Rogers Park [5dfmh4]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.00957, -87.67558), 'Span': [(42.00905, -87.67557), (42.01009, -87.67559)]},
+            'Track 2': {'Location': (42.00962, -87.67553), 'Span': [(42.00916, -87.67552), (42.01009, -87.67555)]},
         },
     },
     "Romeoville [8esx6p]": {
@@ -4380,11 +5800,40 @@ Stations = {
             'Track 4': {'Location': (41.86832, -87.62743), 'Span': [(41.86742, -87.62741), (41.86921, -87.62744)]},
         },
     },
+    "Roselle [yxr7r6]": {
+        'Region': ['Roselle', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.98141, -88.06669), 'Span': [(41.98116, -88.06546), (41.98165, -88.06791)]},
+            'Track 2': {'Location': (41.98144, -88.06667), 'Span': [(41.98119, -88.06545), (41.98169, -88.06790)]},
+        },
+    },
     "Rosemont [qdxvxk]": {
         'Region': ['Rosemont', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.98362, -87.85945), 'Span': [(41.98361, -87.85849), (41.98365, -87.86040)]},
             'Track 2': {'Location': (41.98351, -87.85944), 'Span': [(41.98349, -87.86039), (41.98355, -87.85848)]},
+        },
+    },
+    "Rosemont [sfynuy]": {
+        'Region': ['Rosemont', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.97545, -87.87378), 'Span': [(41.97480, -87.87358), (41.97611, -87.87395)]},
+            'Track 2': {'Location': (41.97547, -87.87367), 'Span': [(41.97482, -87.87349), (41.97612, -87.87384)]},
+        },
+    },
+    "Round Lake Beach [gnwb4r]": {
+        'Region': ['Round Lake Beach', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.38560, -88.06556), 'Span': [(42.38477, -88.06521), (42.38642, -88.06592)]},
+            'Track 2': {'Location': (42.38552, -88.06548), 'Span': [(42.38478, -88.06516), (42.38626, -88.06580)]},
+        },
+    },
+    "Round Lake [7htw9f]": {'Location': (42.35481, -88.09439), 'Region': ['Round Lake', 'Illinois', 'USA'], 'Span': [(42.35439, -88.09350), (42.35522, -88.09529)]},
+    "Route 59 [ury9fj]": {
+        'Region': ['Naperville', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.77809, -88.20908), 'Span': [(41.77804, -88.21064), (41.77813, -88.20753)]},
+            'Track 2': {'Location': (41.77804, -88.20798), 'Span': [(41.77799, -88.20969), (41.77809, -88.20627)]},
         },
     },
     "Royal Oak [pxrvpa]": {
@@ -4457,6 +5906,32 @@ Stations = {
             'Track 2': {'Location': (41.44048, -82.71831), 'Span': [(41.44040, -82.71753), (41.44055, -82.71909)]},
         },
     },
+    "Schaumburg [7vkwq2]": {
+        'Region': ['Schaumburg', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.98928, -88.11770), 'Span': [(41.98922, -88.11932), (41.98934, -88.11608)]},
+            'Track 2': {'Location': (41.98924, -88.11773), 'Span': [(41.98918, -88.11930), (41.98930, -88.11616)]},
+        },
+    },
+    "Schiller Park [nyhq58]": {
+        'Region': ['Schiller Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.96261, -87.87035), 'Span': [(41.96173, -87.87021), (41.96348, -87.87048)]},
+            'Track 2': {'Location': (41.96262, -87.87025), 'Span': [(41.96174, -87.87011), (41.96349, -87.87039)]},
+        },
+    },
+    "Seattle King St Station [e9nwtv]": {
+        'Major': True, 'Region': ['Seattle', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.59792, -122.32939), 'Span': [(47.59654, -122.32944), (47.59931, -122.32933)]},
+            'Track 2': {'Location': (47.59792, -122.32951), 'Span': [(47.59654, -122.32955), (47.59931, -122.32946)]},
+            'Track 3': {'Location': (47.59756, -122.32957), 'Span': [(47.59613, -122.32962), (47.59899, -122.32953)]},
+            'Track 4': {'Location': (47.59706, -122.32970), 'Span': [(47.59613, -122.32972), (47.59798, -122.32967)]},
+            'Track 5': {'Location': (47.59675, -122.32976), 'Span': [(47.59552, -122.32979), (47.59798, -122.32971)]},
+            'Track 6': {'Location': (47.59675, -122.32988), 'Span': [(47.59552, -122.32991), (47.59798, -122.32985)]},
+            'Track 7': {'Location': (47.59659, -122.32992), 'Span': [(47.59798, -122.32988), (47.59520, -122.32997)]},
+        },
+    },
     "Sedalia [yng9dc]": {'Location': (38.71134, -93.22818), 'Region': ['Sedalia', 'Missouri', 'USA'], 'Span': [(38.71144, -93.22878), (38.71124, -93.22759)]},
     "Sedgwick [523pax]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
@@ -4502,6 +5977,13 @@ Stations = {
             'Track 2': {'Location': (39.73510, -105.05322), 'Span': [(39.73510, -105.05276), (39.73511, -105.05367)]},
         },
     },
+    "Shiloh-Scott [bp7rh8]": {
+        'Region': ['Shiloh', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.53873, -89.87901), 'Span': [(38.53846, -89.87886), (38.53899, -89.87916)]},
+            'Track 2': {'Location': (38.53874, -89.87892), 'Span': [(38.53849, -89.87878), (38.53899, -89.87906)]},
+        },
+    },
     "Short North [3axyuv]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
         'Platforms': {
@@ -4509,11 +5991,25 @@ Stations = {
             'Track 2': {'Location': (39.98036, -83.00417), 'Span': [(39.97962, -83.00402), (39.98110, -83.00432)]},
         },
     },
+    "Shrewsbury-Lansdowne I-44 [ekwqp8]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.59368, -90.31953), 'Span': [(38.59340, -90.31951), (38.59397, -90.31955)]},
+            'Track 2': {'Location': (38.59367, -90.31943), 'Span': [(38.59340, -90.31941), (38.59395, -90.31945)]},
+        },
+    },
     "Sierra Madre Villa [far4zg]": {
         'Region': ['Pasadena', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (34.14782, -118.08123), 'Span': [(34.14780, -118.08167), (34.14783, -118.08079)]},
             'Track 2': {'Location': (34.14772, -118.08123), 'Span': [(34.14771, -118.08167), (34.14774, -118.08079)]},
+        },
+    },
+    "Skinker [t3v42x]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.64927, -90.30017), 'Span': [(38.64921, -90.29978), (38.64933, -90.30055)]},
+            'Track 2': {'Location': (38.64930, -90.30016), 'Span': [(38.64924, -90.29977), (38.64935, -90.30054)]},
         },
     },
     "Sky Ridge [8xa763]": {
@@ -4540,6 +6036,7 @@ Stations = {
             'Track 2 [2]': {'Location': (44.95567, -93.16701), 'Span': [(44.95567, -93.16753), (44.95567, -93.16648)]},
         },
     },
+    "Snohomish [qxrxk4]": {'Location': (47.90831, -122.10071), 'Region': ['Snohomish', 'Washington', 'USA'], 'Span': [(47.90808, -122.09967), (47.90855, -122.10175)]},
     "Soto [uca6vu]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -4618,6 +6115,8 @@ Stations = {
             'Track 2': {'Location': (41.76521, -87.56563), 'Span': [(41.76477, -87.56523), (41.76564, -87.56602)]},
         },
     },
+    "South Station [wfpdj3]": {'Location': (42.20404, -83.36099), 'Region': ['Romulus', 'Michigan', 'USA'], 'Span': [(42.20412, -83.36093), (42.20395, -83.36105)]},
+    "South Tacoma [8xyw8t]": {'Location': (47.20409, -122.48562), 'Region': ['Tacoma', 'Washington', 'USA'], 'Span': [(47.20491, -122.48569), (47.20327, -122.48554)]},
     "South Woodland [74bxjh]": {
         'Region': ['Cleveland', 'Ohio', 'USA'],
         'Platforms': {
@@ -4660,6 +6159,13 @@ Stations = {
             'Track 2': {'Location': (39.64860, -104.91620), 'Span': [(39.64816, -104.91595), (39.64903, -104.91645)]},
         },
     },
+    "Southmoreland [2aeh8a]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.04908, -94.58663), 'Span': [(39.04899, -94.58663), (39.04917, -94.58662)]},
+            'Track 2': {'Location': (39.04964, -94.58647), 'Span': [(39.04953, -94.58647), (39.04975, -94.58646)]},
+        },
+    },
     "Southport [gk37rd]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -4698,6 +6204,7 @@ Stations = {
             'Track 2': {'Location': (45.56808, -94.14874), 'Span': [(45.56741, -94.14828), (45.56874, -94.14920)]},
         },
     },
+    "St. Joseph [45ws7f]": {'Location': (42.10918, -86.48467), 'Region': ['St. Joseph', 'Michigan', 'USA'], 'Span': [(42.10889, -86.48489), (42.10946, -86.48444)]},
     "St. Louis Gateway Station [u8hdd4]": {
         'Major': True, 'Region': ['St. Louis', 'Missouri', 'USA'],
         'Platforms': {
@@ -4721,6 +6228,13 @@ Stations = {
             'Track 1 [2]': {'Location': (44.97363, -93.22470), 'Span': [(44.97363, -93.22418), (44.97363, -93.22522)]},
             'Track 2': {'Location': (44.97476, -93.22282), 'Span': [(44.97444, -93.22307), (44.97508, -93.22257)]},
             'Track 2 [2]': {'Location': (44.97359, -93.22470), 'Span': [(44.97359, -93.22418), (44.97360, -93.22522)]},
+        },
+    },
+    "Stadium [f7d9fu]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62348, -90.19452), 'Span': [(38.62324, -90.19462), (38.62372, -90.19442)]},
+            'Track 2': {'Location': (38.62346, -90.19446), 'Span': [(38.62322, -90.19456), (38.62371, -90.19437)]},
         },
     },
     "Staples [5b6enr]": {'Location': (46.35434, -94.79538), 'Region': ['Staples', 'Minnesota', 'USA'], 'Span': [(46.35440, -94.79587), (46.35427, -94.79490)]},
@@ -4756,6 +6270,13 @@ Stations = {
             'Track 2': {'Location': (41.53049, -81.58513), 'Span': [(41.53010, -81.58552), (41.53088, -81.58475)]},
         },
     },
+    "Stone Ave [x3hk5c]": {
+        'Region': ['La Grange', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.81434, -87.87806), 'Span': [(41.81404, -87.87940), (41.81464, -87.87672)]},
+            'Track 2': {'Location': (41.81429, -87.87794), 'Span': [(41.81395, -87.87945), (41.81462, -87.87644)]},
+        },
+    },
     "Stony Island [kxgknj]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -4777,6 +6298,20 @@ Stations = {
             'Track 2': {'Location': (41.79512, -87.80949), 'Span': [(41.79479, -87.81008), (41.79543, -87.80889)]},
         },
     },
+    "Sumner [427xvc]": {
+        'Region': ['Sumner', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.20114, -122.24504), 'Span': [(47.20048, -122.24579), (47.20180, -122.24429)]},
+            'Track 2': {'Location': (47.20119, -122.24489), 'Span': [(47.20055, -122.24562), (47.20182, -122.24416)]},
+        },
+    },
+    "Sunnen [vqe4zg]": {
+        'Region': ['Maplewood', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.60761, -90.33031), 'Span': [(38.60733, -90.33031), (38.60788, -90.33031)]},
+            'Track 2': {'Location': (38.60758, -90.33026), 'Span': [(38.60730, -90.33026), (38.60785, -90.33026)]},
+        },
+    },
     "Superior [3k6kyx]": {
         'Region': ['East Cleveland', 'Ohio', 'USA'],
         'Platforms': {
@@ -4785,11 +6320,26 @@ Stations = {
         },
     },
     "Superior [52p3sr]": {'Location': (46.71951, -92.11008), 'Region': ['Superior', 'Wisconsin', 'USA'], 'Span': [(46.71884, -92.10994), (46.72017, -92.11021)]},
+    "Swansea [rk4q52]": {
+        'Region': ['Swansea', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.53600, -89.98723), 'Span': [(38.53580, -89.98699), (38.53620, -89.98746)]},
+            'Track 2': {'Location': (38.53606, -89.98717), 'Span': [(38.53585, -89.98692), (38.53627, -89.98742)]},
+        },
+    },
+    "T Gates [sh92uw]": {'Location': (33.64084, -84.44242), 'Region': ['College Park', 'Georgia', 'USA'], 'Span': [(33.64084, -84.44215), (33.64084, -84.44269)]},
     "TBIT, Terminals 3 & 4 [wk4z2n]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (33.94394, -118.40725), 'Span': [(33.94389, -118.40773), (33.94399, -118.40676)]},
             'Track 2': {'Location': (33.94381, -118.40723), 'Span': [(33.94376, -118.40772), (33.94386, -118.40674)]},
+        },
+    },
+    "Tacoma Dome [qfmbjf]": {
+        'Major': True, 'Region': ['Tacoma', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.23964, -122.42601), 'Span': [(47.23937, -122.42863), (47.23986, -122.42338)]},
+            'Track 2': {'Location': (47.23948, -122.42715), 'Span': [(47.23933, -122.42862), (47.23961, -122.42567)]},
         },
     },
     "Target Field [y9ptht]": {
@@ -4815,6 +6365,13 @@ Stations = {
             'Track 2': {'Location': (44.88077, -93.20535), 'Span': [(44.88123, -93.20469), (44.88030, -93.20599)]},
         },
     },
+    "Terminal 1 [w9wy7r]": {
+        'Region': ['Rosemont', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.97928, -87.90561), 'Span': [(41.97907, -87.90566), (41.97949, -87.90556)]},
+            'Track 2': {'Location': (41.97927, -87.90550), 'Span': [(41.97905, -87.90555), (41.97948, -87.90545)]},
+        },
+    },
     "Terminal 1 [yqgt8a]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
@@ -4822,6 +6379,13 @@ Stations = {
             'Track 2': {'Location': (36.08446, -115.14880), 'Span': [(36.08427, -115.14869), (36.08465, -115.14890)]},
             'Track 3': {'Location': (36.08447, -115.14857), 'Span': [(36.08428, -115.14847), (36.08466, -115.14868)]},
             'Track 4': {'Location': (36.08453, -115.14841), 'Span': [(36.08434, -115.14831), (36.08472, -115.14852)]},
+        },
+    },
+    "Terminal 2 [3xgd55]": {
+        'Region': ['Rosemont', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.97729, -87.90498), 'Span': [(41.97717, -87.90474), (41.97741, -87.90523)]},
+            'Track 2': {'Location': (41.97735, -87.90492), 'Span': [(41.97723, -87.90468), (41.97748, -87.90516)]},
         },
     },
     "Terminal 2 [pnxh3z]": {
@@ -4847,6 +6411,27 @@ Stations = {
             'Track 4': {'Location': (36.08708, -115.13701), 'Span': [(36.08708, -115.13657), (36.08708, -115.13746)]},
         },
     },
+    "Terminal 3 [ukkrtz]": {
+        'Region': ['Rosemont', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.97716, -87.90187), 'Span': [(41.97704, -87.90211), (41.97728, -87.90163)]},
+            'Track 2': {'Location': (41.97709, -87.90181), 'Span': [(41.97697, -87.90205), (41.97722, -87.90157)]},
+        },
+    },
+    "Terminal 5 [ugbnah]": {
+        'Region': ['Rosemont', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.97497, -87.89029), 'Span': [(41.97488, -87.89017), (41.97505, -87.89040)]},
+            'Track 2': {'Location': (41.97501, -87.89022), 'Span': [(41.97493, -87.89011), (41.97510, -87.89033)]},
+        },
+    },
+    "Terminal Station [znrgre]": {
+        'Region': ['Romulus', 'Michigan', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.20831, -83.35782), 'Span': [(42.20815, -83.35793), (42.20846, -83.35770)]},
+            'Track 2': {'Location': (42.20826, -83.35769), 'Span': [(42.20810, -83.35781), (42.20842, -83.35757)]},
+        },
+    },
     "Terminals 1 & 7 [fghp66]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -4867,6 +6452,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (36.10803, -115.17525), 'Span': [(36.10783, -115.17526), (36.10822, -115.17525)]},
             'Track 2': {'Location': (36.10802, -115.17521), 'Span': [(36.10783, -115.17521), (36.10822, -115.17521)]},
+        },
+    },
+    "The Glen of North Glenview [tapggz]": {
+        'Region': ['Glenview', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.09680, -87.81545), 'Span': [(42.09574, -87.81502), (42.09786, -87.81589)]},
+            'Track 2': {'Location': (42.09681, -87.81541), 'Span': [(42.09575, -87.81498), (42.09787, -87.81585)]},
         },
     },
     "Theatre District/Convention Center [xschqe]": {
@@ -4890,7 +6482,22 @@ Stations = {
             'Track 2': {'Location': (39.88209, -104.94245), 'Span': [(39.88243, -104.94288), (39.88176, -104.94203)]},
         },
     },
+    "Tillicum [xumvtn]": {'Location': (47.11953, -122.55635), 'Region': ['Lakewood', 'Washington', 'USA'], 'Span': [(47.11915, -122.55700), (47.11991, -122.55570)]},
     "Times Square [gdffy3]": {'Location': (42.33362, -83.05217), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.33373, -83.05215), (42.33351, -83.05218)]},
+    "Tinley Park [rd4xxk]": {
+        'Region': ['Tinley Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.57613, -87.78254), 'Span': [(41.57541, -87.78422), (41.57685, -87.78087)]},
+            'Track 2': {'Location': (41.57608, -87.78254), 'Span': [(41.57536, -87.78423), (41.57681, -87.78086)]},
+        },
+    },
+    "Tinley Park-80th Ave [qefwst]": {
+        'Region': ['Tinley Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.56451, -87.80940), 'Span': [(41.56396, -87.81068), (41.56506, -87.80812)]},
+            'Track 2': {'Location': (41.56448, -87.80938), 'Span': [(41.56393, -87.81066), (41.56503, -87.80810)]},
+        },
+    },
     "Toledo [s5sv6n]": {'Location': (41.63799, -83.54130), 'Region': ['Toledo', 'Ohio', 'USA'], 'Span': [(41.63775, -83.53906), (41.63804, -83.54359)]},
     "Tomah [akt7q9]": {'Location': (43.98614, -90.50538), 'Region': ['Tomah', 'Wisconsin', 'USA'], 'Span': [(43.98629, -90.50597), (43.98599, -90.50480)]},
     "Tower City [rud5pw]": {
@@ -4960,6 +6567,13 @@ Stations = {
             'Track 2': {'Location': (42.54277, -83.19147), 'Span': [(42.54253, -83.19125), (42.54302, -83.19169)]},
         },
     },
+    "Tukwila [ju5akb]": {
+        'Region': ['Renton', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (47.46002, -122.24048), 'Span': [(47.45919, -122.24050), (47.46084, -122.24045)]},
+            'Track 2': {'Location': (47.46001, -122.24035), 'Span': [(47.45919, -122.24036), (47.46083, -122.24032)]},
+        },
+    },
     "Twain [6sehb7]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
@@ -4972,6 +6586,20 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.87552, -87.64965), 'Span': [(41.87550, -87.65072), (41.87554, -87.64857)]},
             'Track 2': {'Location': (41.87546, -87.64965), 'Span': [(41.87544, -87.65072), (41.87547, -87.64857)]},
+        },
+    },
+    "UMKC [v83k4v]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.03558, -94.58416), 'Span': [(39.03532, -94.58416), (39.03583, -94.58416)]},
+            'Track 2': {'Location': (39.03558, -94.58408), 'Span': [(39.03532, -94.58408), (39.03583, -94.58408)]},
+        },
+    },
+    "UMSL South [6w7u2p]": {
+        'Region': ['Normandy', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.70519, -90.30514), 'Span': [(38.70490, -90.30509), (38.70547, -90.30519)]},
+            'Track 2': {'Location': (38.70519, -90.30509), 'Span': [(38.70491, -90.30504), (38.70548, -90.30514)]},
         },
     },
     "UNLV [beyquz]": {
@@ -4988,12 +6616,40 @@ Stations = {
             'Track 2': {'Location': (44.97499, -93.25982), 'Span': [(44.97486, -93.26032), (44.97511, -93.25932)]},
         },
     },
+    "USML North [6rve5x]": {
+        'Region': ['Bellerive', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.71299, -90.30644), 'Span': [(38.71282, -90.30614), (38.71316, -90.30673)]},
+            'Track 2': {'Location': (38.71307, -90.30640), 'Span': [(38.71290, -90.30612), (38.71322, -90.30668)]},
+        },
+    },
     "Uhrichsville [ux53kf]": {'Location': (40.39252, -81.34450), 'Region': ['Uhrichsville', 'Ohio', 'USA'], 'Span': [(40.39254, -81.34506), (40.39249, -81.34394)]},
     "Union Depot [8vckhh]": {
         'Region': ['St. Paul', 'Minnesota', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (44.94821, -93.08679), 'Span': [(44.94841, -93.08636), (44.94800, -93.08722)]},
             'Track 2': {'Location': (44.94818, -93.08677), 'Span': [(44.94797, -93.08720), (44.94839, -93.08634)]},
+        },
+    },
+    "Union Hill [nfhjg6]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.07078, -94.58540), 'Span': [(39.07068, -94.58541), (39.07089, -94.58540)]},
+            'Track 2': {'Location': (39.07133, -94.58522), 'Span': [(39.07122, -94.58522), (39.07144, -94.58521)]},
+        },
+    },
+    "Union Station [ksu7g5]": {
+        'Major': True, 'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.08496, -94.58415), 'Span': [(39.08486, -94.58416), (39.08505, -94.58414)]},
+            'Track 2': {'Location': (39.08445, -94.58396), 'Span': [(39.08437, -94.58397), (39.08454, -94.58394)]},
+        },
+    },
+    "Union Station [tb95wa]": {
+        'Region': ['St. Louis', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.62662, -90.20693), 'Span': [(38.62655, -90.20656), (38.62670, -90.20730)]},
+            'Track 2': {'Location': (38.62669, -90.20689), 'Span': [(38.62661, -90.20650), (38.62677, -90.20727)]},
         },
     },
     "Union Station/Convention Center [3x35dc]": {
@@ -5008,6 +6664,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.13990, -118.36173), 'Span': [(34.13922, -118.36210), (34.14058, -118.36135)]},
             'Track 2': {'Location': (34.13986, -118.36163), 'Span': [(34.13918, -118.36202), (34.14054, -118.36124)]},
+        },
+    },
+    "University City-Big Bend [88xfq4]": {
+        'Region': ['University City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.65157, -90.31491), 'Span': [(38.65152, -90.31445), (38.65161, -90.31538)]},
+            'Track 2': {'Location': (38.65161, -90.31491), 'Span': [(38.65156, -90.31444), (38.65165, -90.31537)]},
         },
     },
     "University District [bwbpxa]": {
@@ -5090,6 +6753,13 @@ Stations = {
             'Track 2': {'Location': (34.09901, -118.29172), 'Span': [(34.09826, -118.29171), (34.09976, -118.29173)]},
         },
     },
+    "Vernon Hills [2mrbch]": {
+        'Region': ['Vernon Hills', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.21559, -87.96482), 'Span': [(42.21479, -87.96440), (42.21640, -87.96524)]},
+            'Track 2': {'Location': (42.21561, -87.96477), 'Span': [(42.21480, -87.96435), (42.21641, -87.96519)]},
+        },
+    },
     "Vernon [dg77s8]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -5104,6 +6774,13 @@ Stations = {
             'Track 2': {'Location': (44.95571, -93.13560), 'Span': [(44.95571, -93.13508), (44.95571, -93.13612)]},
         },
     },
+    "Villa Park [nfzjnz]": {
+        'Region': ['Villa Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.89643, -87.97744), 'Span': [(41.89628, -87.97878), (41.89658, -87.97610)]},
+            'Track 2': {'Location': (41.89635, -87.97745), 'Span': [(41.89619, -87.97882), (41.89650, -87.97608)]},
+        },
+    },
     "WIlshire/Crenshaw [7ut9qa]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -5116,6 +6793,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.06521, -118.37641), 'Span': [(34.06500, -118.37554), (34.06543, -118.37727)]},
             'Track 2': {'Location': (34.06528, -118.37638), 'Span': [(34.06506, -118.37551), (34.06550, -118.37725)]},
+        },
+    },
+    "WWI Museum & Memorial [zfnu92]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.07855, -94.58463), 'Span': [(39.07845, -94.58467), (39.07865, -94.58459)]},
+            'Track 2': {'Location': (39.07853, -94.58443), 'Span': [(39.07842, -94.58446), (39.07863, -94.58439)]},
         },
     },
     "Wadena [7vefqc]": {
@@ -5164,6 +6848,14 @@ Stations = {
         },
     },
     "Washington Park [jehegg]": {'Location': (39.10855, -84.51649), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.10864, -84.51651), (39.10846, -84.51647)]},
+    "Washington Park [ybquwj]": {
+        'Region': ['Washington Park', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.61364, -90.09504), 'Span': [(38.61354, -90.09471), (38.61374, -90.09536)]},
+            'Track 2': {'Location': (38.61371, -90.09502), 'Span': [(38.61360, -90.09468), (38.61382, -90.09536)]},
+        },
+    },
+    "Washington St (Grayslake) [ddbszr]": {'Location': (42.35949, -88.05032), 'Region': ['Grayslake', 'Illinois', 'USA'], 'Span': [(42.36023, -88.05091), (42.35874, -88.04974)]},
     "Washington [tq5tyn]": {
         'Region': ['Washington', 'Missouri', 'USA'],
         'Platforms': {
@@ -5222,11 +6914,25 @@ Stations = {
         },
     },
     "Watertown [bht436]": {'Location': (43.18593, -88.72273), 'Region': ['Watertown', 'Wisconsin', 'USA'], 'Span': [(43.18622, -88.72349), (43.18564, -88.72196)]},
+    "Waukegan [n98chk]": {
+        'Region': ['Waukegan', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.36007, -87.82818), 'Span': [(42.35932, -87.82826), (42.36081, -87.82810)]},
+            'Track 2': {'Location': (42.35979, -87.82816), 'Span': [(42.35878, -87.82827), (42.36081, -87.82805)]},
+        },
+    },
     "Wellington [6tpkzf]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.93644, -87.65334), 'Span': [(41.93586, -87.65332), (41.93701, -87.65336)]},
             'Track 2': {'Location': (41.93644, -87.65321), 'Span': [(41.93586, -87.65319), (41.93701, -87.65323)]},
+        },
+    },
+    "Wellston [6aajwu]": {
+        'Region': ['Wellston', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.66840, -90.29833), 'Span': [(38.66811, -90.29828), (38.66868, -90.29838)]},
+            'Track 2': {'Location': (38.66933, -90.29845), 'Span': [(38.66904, -90.29840), (38.66961, -90.29850)]},
         },
     },
     "West 117th-Madison [dwxqtv]": {
@@ -5292,11 +6998,25 @@ Stations = {
             'Track 2': {'Location': (44.99839, -93.28180), 'Span': [(44.99875, -93.28185), (44.99803, -93.28174)]},
         },
     },
+    "West Chicago [7bumbe]": {
+        'Region': ['West Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88109, -88.19931), 'Span': [(41.88072, -88.19816), (41.88149, -88.20043)]},
+            'Track 2': {'Location': (41.88119, -88.19925), 'Span': [(41.88081, -88.19811), (41.88157, -88.20038)]},
+        },
+    },
     "West Green [v37f3f]": {
         'Region': ['Shaker Heights', 'Ohio', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.47857, -81.52063), 'Span': [(41.47857, -81.52113), (41.47857, -81.52012)]},
             'Track 2': {'Location': (41.47853, -81.52063), 'Span': [(41.47853, -81.52113), (41.47853, -81.52012)]},
+        },
+    },
+    "West Hinsdale [2qcvtt]": {
+        'Region': ['Hinsdale', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.79924, -87.94499), 'Span': [(41.79895, -87.94624), (41.79952, -87.94375)]},
+            'Track 2': {'Location': (41.79915, -87.94501), 'Span': [(41.79887, -87.94628), (41.79944, -87.94374)]},
         },
     },
     "West Lake St [pxsb87]": {
@@ -5332,6 +7052,27 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.95579, -93.11706), 'Span': [(44.95578, -93.11757), (44.95579, -93.11654)]},
             'Track 2': {'Location': (44.95575, -93.11524), 'Span': [(44.95575, -93.11575), (44.95576, -93.11472)]},
+        },
+    },
+    "Western Ave [u767ct]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.88933, -87.68915), 'Span': [(41.88898, -87.68826), (41.88968, -87.69004)]},
+            'Track 2': {'Location': (41.88941, -87.68902), 'Span': [(41.88904, -87.68807), (41.88978, -87.68996)]},
+        },
+    },
+    "Western Ave [ym9eza]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.85777, -87.68529), 'Span': [(41.85746, -87.68631), (41.85809, -87.68428)]},
+            'Track 2': {'Location': (41.85786, -87.68487), 'Span': [(41.85756, -87.68585), (41.85816, -87.68389)]},
+        },
+    },
+    "Western Springs [ghcf2g]": {
+        'Region': ['Western Springs', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.80932, -87.90031), 'Span': [(41.80900, -87.90176), (41.80965, -87.89887)]},
+            'Track 2': {'Location': (41.80925, -87.90028), 'Span': [(41.80892, -87.90176), (41.80958, -87.89880)]},
         },
     },
     "Western [592dck]": {
@@ -5391,6 +7132,20 @@ Stations = {
         },
     },
     "Westminster [mx8rq7]": {'Location': (39.82279, -105.02916), 'Region': ['Westminster', 'Colorado', 'USA'], 'Span': [(39.82261, -105.02881), (39.82296, -105.02952)]},
+    "Westmont [btadkm]": {
+        'Region': ['Westmont', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.79563, -87.97689), 'Span': [(41.79563, -87.97831), (41.79563, -87.97546)]},
+            'Track 2': {'Location': (41.79556, -87.97689), 'Span': [(41.79556, -87.97546), (41.79556, -87.97831)]},
+        },
+    },
+    "Westport [u8v2rv]": {
+        'Region': ['Kansas City', 'Missouri', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.05598, -94.58619), 'Span': [(39.05588, -94.58619), (39.05609, -94.58618)]},
+            'Track 2': {'Location': (39.05686, -94.58604), 'Span': [(39.05676, -94.58604), (39.05697, -94.58603)]},
+        },
+    },
     "Westwood/Rancho Park [58xgyv]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -5417,6 +7172,20 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.78806, -105.13302), 'Span': [(39.78814, -105.13268), (39.78798, -105.13336)]},
             'Track 2': {'Location': (39.78796, -105.13298), 'Span': [(39.78789, -105.13332), (39.78804, -105.13264)]},
+        },
+    },
+    "Wheaton [nd4rnd]": {
+        'Region': ['Wheaton', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.86446, -88.11318), 'Span': [(41.86432, -88.11169), (41.86471, -88.11464)]},
+            'Track 2': {'Location': (41.86454, -88.11317), 'Span': [(41.86440, -88.11169), (41.86479, -88.11462)]},
+        },
+    },
+    "Wheeling [zmpy5x]": {
+        'Region': ['Wheeling', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.13660, -87.92724), 'Span': [(42.13577, -87.92688), (42.13743, -87.92760)]},
+            'Track 2': {'Location': (42.13661, -87.92719), 'Span': [(42.13578, -87.92683), (42.13744, -87.92755)]},
         },
     },
     "Williams Rd [4sc6mn]": {
@@ -5447,6 +7216,13 @@ Stations = {
             'Track 2': {'Location': (33.92795, -118.23746), 'Span': [(33.92746, -118.23720), (33.92844, -118.23771)]},
             'Track 3': {'Location': (33.92824, -118.23847), 'Span': [(33.92818, -118.23752), (33.92830, -118.23941)]},
             'Track 4': {'Location': (33.92834, -118.23846), 'Span': [(33.92828, -118.23752), (33.92840, -118.23940)]},
+        },
+    },
+    "Wilmette [ny8y4z]": {
+        'Region': ['Wilmette', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.07774, -87.70976), 'Span': [(42.07666, -87.70885), (42.07881, -87.71067)]},
+            'Track 2': {'Location': (42.07774, -87.70970), 'Span': [(42.07668, -87.70881), (42.07881, -87.71058)]},
         },
     },
     "Wilshire/14th [zc3sg2]": {
@@ -5531,6 +7307,20 @@ Stations = {
         },
     },
     "Windsor [jr5wqt]": {'Location': (42.32494, -83.00728), 'Region': ['Windsor', 'Ontario', 'CAN'], 'Span': [(42.32510, -83.00880), (42.32479, -83.00575)]},
+    "Winfield [vf5rhj]": {
+        'Region': ['Winfield', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.86983, -88.15664), 'Span': [(41.86962, -88.15520), (41.87011, -88.15807)]},
+            'Track 2': {'Location': (41.86991, -88.15664), 'Span': [(41.86970, -88.15521), (41.87018, -88.15806)]},
+        },
+    },
+    "Winnetka [73hcjn]": {
+        'Region': ['Winnetka', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.10513, -87.73260), 'Span': [(42.10449, -87.73207), (42.10576, -87.73314)]},
+            'Track 2': {'Location': (42.10512, -87.73254), 'Span': [(42.10451, -87.73202), (42.10574, -87.73305)]},
+        },
+    },
     "Winnipeg Union Station [2n2bcd]": {
         'Region': ['Winnipeg', 'Manitoba', 'CAN'],
         'Platforms': {
@@ -5549,12 +7339,47 @@ Stations = {
         },
     },
     "Winter Park Resort [m7jptd]": {'Location': (39.88785, -105.76370), 'Region': ['Winter Park', 'Colorado', 'USA'], 'Span': [(39.88742, -105.76216), (39.88880, -105.76480)]},
+    "Winthrop Harbor [etkwnw]": {
+        'Region': ['Winthrop Harbor', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.48276, -87.81625), 'Span': [(42.48248, -87.81624), (42.48304, -87.81626)]},
+            'Track 2': {'Location': (42.48276, -87.81620), 'Span': [(42.48248, -87.81619), (42.48304, -87.81622)]},
+        },
+    },
     "Wisconsin Dells [vy8wkt]": {'Location': (43.62630, -89.77748), 'Region': ['Mauston', 'Wisconsin', 'USA'], 'Span': [(43.62701, -89.77805), (43.62558, -89.77692)]},
+    "Wood Dale [3s84hv]": {
+        'Region': ['Wood Dale', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.96251, -87.97526), 'Span': [(41.96209, -87.97394), (41.96295, -87.97656)]},
+            'Track 2': {'Location': (41.96247, -87.97502), 'Span': [(41.96206, -87.97369), (41.96291, -87.97633)]},
+        },
+    },
     "Wooddale Ave [7w45ss]": {
-        'Label': 'Wooddale Ave', 'Region': ['St. Louis Park', 'Minnesota', 'USA'],
+        'Region': ['St. Louis Park', 'Minnesota', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (44.93861, -93.35481), 'Span': [(44.93877, -93.35434), (44.93845, -93.35527)]},
             'Track 2': {'Location': (44.93854, -93.35476), 'Span': [(44.93838, -93.35522), (44.93870, -93.35430)]},
+        },
+    },
+    "Woodstock [289yhq]": {
+        'Region': ['Woodstock', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.31714, -88.44753), 'Span': [(42.31663, -88.44705), (42.31764, -88.44801)]},
+            'Track 2': {'Location': (42.31694, -88.44729), 'Span': [(42.31661, -88.44698), (42.31728, -88.44760)]},
+        },
+    },
+    "Worth [pwgp8d]": {
+        'Region': ['Worth', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.69161, -87.79585), 'Span': [(41.69082, -87.79687), (41.69240, -87.79483)]},
+            'Track 2': {'Location': (41.69161, -87.79576), 'Span': [(41.69085, -87.79675), (41.69238, -87.79477)]},
+        },
+    },
+    "Wrightwood [u4e4ss]": {
+        'Region': ['Chicago', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (41.74889, -87.70352), 'Span': [(41.74831, -87.70439), (41.74943, -87.70263)]},
+            'Track 2': {'Location': (41.74886, -87.70349), 'Span': [(41.74828, -87.70435), (41.74940, -87.70260)]},
         },
     },
     "Wyoming [exrgvj]": {
@@ -5571,11 +7396,27 @@ Stations = {
             'Track 2': {'Location': (39.66865, -104.92703), 'Span': [(39.66816, -104.92677), (39.66915, -104.92730)]},
         },
     },
+    "Zion [v8nzt6]": {
+        'Region': ['Zion', 'Illinois', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (42.44909, -87.81812), 'Span': [(42.44854, -87.81816), (42.44965, -87.81807)]},
+            'Track 2': {'Location': (42.44921, -87.81806), 'Span': [(42.44877, -87.81809), (42.44965, -87.81802)]},
+        },
+    },
 }
 
 Segments = {
+    "ADOA / Plane Train / Airside": {
+        "F": ['Domestic Terminal [q7uq9h]'],
+    },
+    "ADOA / SkyTrain / Landside": {
+        "F": ['Rental Car Center [wvppjh] {Track 2}'],
+    },
     "Amtrak / Alexandrian / Minneapolis - Fargo": {
         "F": ['Minneapolis Target Field [4rs4vp]', 'Anoka [4r6bx3] {Track 1}', 'St. Cloud [8qnerh] {Track 2}', 'Little Falls [nsv95c]', 'Staples [5b6enr]', 'Wadena [7vefqc] {Track 2}', 'Perham [jspuaz] {Track 2}', 'Detroit Lakes [fu2t9r] {Track 2}', 'Fargo [j58p59]', 'Detroit Lakes [fu2t9r] {Track 1}', 'Perham [jspuaz] {Track 1}', 'Wadena [7vefqc] {Track 1}', 'Staples [5b6enr]', 'Little Falls [nsv95c]', 'St. Cloud [8qnerh] {Track 1}', 'Anoka [4r6bx3] {Track 2}'],
+    },
+    "Amtrak / Blue Water / Chicago - Port Huron": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 20}'],
     },
     "Amtrak / Borealis / Chicago - Minneapolis": {
         "F": ['Chicago Union Station [dfvd8t] {Track 19}', 'Glenview [tdy5ba] {Track 2}', 'Sturtevant [wbmj63] {Track 2}', 'Milwaukee Airport [t3c23j] {Track 2}', 'Milwaukee Intermodal Station [y7q39x] {Track 4}', 'Columbus [94umxh] {Track 2}', 'Portage [y2qebm] {Track 1}', 'Wisconsin Dells [vy8wkt]', 'Tomah [akt7q9]', 'La Crosse [vtqftm] {Track 1}', 'Winona [qcb8s9] {Track 2}', 'Red Wing [x7gex9] {Track 1}', 'St. Paul Union Depot [5j8mhy] {Track 1}', 'Red Wing [x7gex9] {Track 2}', 'Winona [qcb8s9] {Track 1}', 'La Crosse [vtqftm] {Track 2}', 'Tomah [akt7q9]', 'Wisconsin Dells [vy8wkt]', 'Portage [y2qebm] {Track 2}', 'Columbus [94umxh] {Track 1}', 'Milwaukee Intermodal Station [y7q39x] {Track 3}', 'Milwaukee Airport [t3c23j] {Track 1}', 'Sturtevant [wbmj63] {Track 1}', 'Glenview [tdy5ba] {Track 1}'],
@@ -5607,6 +7448,9 @@ Segments = {
     "Amtrak / Illini/Saluki / Chicago - Carbondale": {
         "F": ['Chicago Union Station [dfvd8t] {Track 18}'],
     },
+    "Amtrak / Illinois Zephyr / Chicago - Quincy": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 16}'],
+    },
     "Amtrak / Lincoln Service / Chicago - St. Louis": {
         "F": ['Chicago Union Station [dfvd8t] {Track 22}'],
     },
@@ -5622,6 +7466,9 @@ Segments = {
     "Amtrak / Northern Lights Express / Minneapolis - Duluth": {
         "F": ['Minneapolis Target Field [4rs4vp]', 'Foley Blvd [mtuv5y] {Track 1}', 'Cambridge [nknpfc]', 'Hinckley [a9us7a]', 'Superior [52p3sr]', 'Duluth Union Depot [mbpt7f] {Track 1}', 'Superior [52p3sr]', 'Hinckley [a9us7a]', 'Cambridge [nknpfc]', 'Foley Blvd [mtuv5y] {Track 2}'],
     },
+    "Amtrak / Pere Marquette / Chicago - Grand Rapids": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 26}'],
+    },
     "Amtrak / Winnipegger / Minneapolis - Winnipeg": {
         "F": ['Minneapolis Target Field [4rs4vp]', 'Anoka [4r6bx3] {Track 1}', 'St. Cloud [8qnerh] {Track 2}', 'Little Falls [nsv95c]', 'Staples [5b6enr]', 'Wadena [7vefqc] {Track 2}', 'Perham [jspuaz] {Track 2}', 'Detroit Lakes [fu2t9r] {Track 2}', 'Fargo [j58p59]', 'Grand Forks Downtown [3vtfpk]', 'Crookston [wnb6df]', 'Winnipeg Union Station [2n2bcd] {Track 1}', 'Crookston [wnb6df]', 'Grand Forks Downtown [3vtfpk]', 'Fargo [j58p59]', 'Detroit Lakes [fu2t9r] {Track 1}', 'Perham [jspuaz] {Track 1}', 'Wadena [7vefqc] {Track 1}', 'Staples [5b6enr]', 'Little Falls [nsv95c]', 'St. Cloud [8qnerh] {Track 1}', 'Anoka [4r6bx3] {Track 2}'],
     },
@@ -5630,6 +7477,21 @@ Segments = {
     },
     "Amtrak / Wolverine / Chicago - Pontiac": {
         "F": ['Chicago Union Station [dfvd8t] {Track 24}', 'Hammond-Whiting [8qc7p8]', 'New Buffalo [umgc8v]', 'Niles [965bd3] {Track 2}', 'Dowagiac [tsd64c] {Track 2}', 'Kalamazoo [x4tsad] {Track 2}', 'Battle Creek [ggxh3v] {Track 1}', 'Albion [kxwsky]', 'Jackson [g6f4dt] {Track 1}', 'Ann Arbor [xkrr4p]', 'Dearborn [kfne5w] {Track 2}', 'Detroit [whjbwc] {Track 1}', 'Royal Oak [pxrvpa] {Track 2}', 'Troy [83zyqq] {Track 2}', 'Pontiac [dkfekm]', 'Troy [83zyqq] {Track 1}', 'Royal Oak [pxrvpa] {Track 1}', 'Detroit [whjbwc] {Track 1}', 'Dearborn [kfne5w] {Track 1}', 'Ann Arbor [xkrr4p]', 'Jackson [g6f4dt] {Track 2}', 'Albion [kxwsky]', 'Battle Creek [ggxh3v] {Track 2}', 'Kalamazoo [x4tsad] {Track 1}', 'Dowagiac [tsd64c] {Track 1}', 'Niles [965bd3] {Track 1}', 'New Buffalo [umgc8v]', 'Hammond-Whiting [8qc7p8]'],
+    },
+    "CCDOA / Airport Trams / Terminal 1 - C Gates": {
+        "F": [],
+    },
+    "CCDOA / Blue Line / Terminal 1 - D Gates": {
+        "F": ['Terminal 1 [yqgt8a] {Track 3}'],
+    },
+    "CCDOA / Green Line / Terminal 1 - C Gates": {
+        "F": ['Terminal 1 [yqgt8a] {Track 2}'],
+    },
+    "CCDOA / Red Line / Terminal 3 - D Gates": {
+        "F": ['Terminal 3 [qx99mt] {Track 1}'],
+    },
+    "CDA / ATS / O'Hare Peoplemover": {
+        "F": ['MMF [dcy7z6] {Track 2}'],
     },
     "COTA / Line 1 / High St Subway": {
         "F": ['Great Southern Transit Center [k7s4c9] {Track 1}', 'Williams Rd [4sc6mn] {Track 2}', 'Southgate Dr [6nr783] {Track 2}', 'Delray Rd [xzaq5r] {Track 2}', 'Hosack St [kkp9qw] {Track 2}', 'Jenkins Ave [mjx6yu] {Track 2}', 'German Village [gwyqxy] {Track 2}', 'Mound St [8d9j2p] {Track 2}', 'Statehouse/Metro Center [6yj2qa] {Track 2}', 'Union Station/Convention Center [3x35dc] {Track 2}', 'Short North [3axyuv] {Track 2}', '5th Ave/Arts District [ramhap] {Track 2}', 'South Campus [t2mk4d] {Track 2}', 'University District [bwbpxa] {Track 2}', 'University District [bwbpxa] {Track 1}', 'South Campus [t2mk4d] {Track 1}', '5th Ave/Arts District [ramhap] {Track 1}', 'Short North [3axyuv] {Track 1}', 'Union Station/Convention Center [3x35dc] {Track 1}', 'Statehouse/Metro Center [6yj2qa] {Track 1}', 'Mound St [8d9j2p] {Track 1}', 'German Village [gwyqxy] {Track 1}', 'Jenkins Ave [mjx6yu] {Track 1}', 'Hosack St [kkp9qw] {Track 1}', 'Delray Rd [xzaq5r] {Track 1}', 'Southgate Dr [6nr783] {Track 1}', 'Williams Rd [4sc6mn] {Track 1}', 'Hudson/Old North [pvwyz3] {Track 2}', 'Olentangy Village [5y55th] {Track 2}', 'Old Clintonville [uagaah] {Track 2}', 'Hollenback Dr [bbr675] {Track 2}', 'Henderson Rd [5kh52g] {Track 2}', 'Graceland Transit Center [hsxs9v] {Track 1}', 'Henderson Rd [5kh52g] {Track 1}', 'Hollenback Dr [bbr675] {Track 1}', 'Old Clintonville [uagaah] {Track 1}', 'Olentangy Village [5y55th] {Track 1}', 'Hudson/Old North [pvwyz3] {Track 1}'],
@@ -5688,21 +7550,6 @@ Segments = {
     "LA Metro / L Line / Union Station - Pomona": {
         "F": ['Los Angeles Union Station [ktwfay] {Track 1}', 'Chinatown [8dukd7] {Track 2}', 'Lincoln/Cypress [56bbpd] {Track 2}', 'Heritage Square [ppv99s] {Track 2}', 'Southwest Museum [va68sg] {Track 2}', 'Highland Park [6bd6xa] {Track 2}', 'South Pasadena [u676g8] {Track 2}', 'Fillmore [unbn9r] {Track 2}', 'Del Mar [3ja75h] {Track 2}', 'Memorial Park [c66537] {Track 2}', 'Lake [x9a9tu] {Track 1}', 'Allen [marqun] {Track 2}', 'Sierra Madre Villa [far4zg] {Track 2}', 'Arcadia [6t6zct] {Track 1}', 'Monrovia [zzr3hf] {Track 1}', 'Duarte/City of Hope [f8a3wv] {Track 1}', 'Irwindale [588dn2] {Track 2}', 'Azusa Downtown [99ch3f] {Track 2}', 'APU/Citrus College [ucmh6n] {Track 2}', 'Glendora [qxjb4r] {Track 1}', 'San Dimas [h5w26a] {Track 1}', 'La Verne/Fairplex [88jp44] {Track 1}', 'Pomona-North [g9kbp6] {Track 3}', 'La Verne/Fairplex [88jp44] {Track 2}', 'San Dimas [h5w26a] {Track 2}', 'Glendora [qxjb4r] {Track 2}', 'APU/Citrus College [ucmh6n] {Track 1}', 'Azusa Downtown [99ch3f] {Track 1}', 'Irwindale [588dn2] {Track 1}', 'Duarte/City of Hope [f8a3wv] {Track 2}', 'Monrovia [zzr3hf] {Track 2}', 'Arcadia [6t6zct] {Track 2}', 'Sierra Madre Villa [far4zg] {Track 1}', 'Allen [marqun] {Track 1}', 'Lake [x9a9tu] {Track 2}', 'Memorial Park [c66537] {Track 1}', 'Del Mar [3ja75h] {Track 1}', 'Fillmore [unbn9r] {Track 1}', 'South Pasadena [u676g8] {Track 1}', 'Highland Park [6bd6xa] {Track 1}', 'Southwest Museum [va68sg] {Track 1}', 'Heritage Square [ppv99s] {Track 1}', 'Lincoln/Cypress [56bbpd] {Track 1}', 'Chinatown [8dukd7] {Track 1}'],
     },
-    "LAS Airport / Airport Trams / Terminal 1 - D Gates": {
-        "F": [],
-    },
-    "LAS Airport / Airport Trams / Terminal 3 - D Gates": {
-        "F": [],
-    },
-    "LAS Airport / Blue Line / Terminal 1 - D Gates": {
-        "F": ['Terminal 1 [yqgt8a] {Track 3}'],
-    },
-    "LAS Airport / Green Line / Terminal 1 - C Gates": {
-        "F": ['Terminal 1 [yqgt8a] {Track 2}'],
-    },
-    "LAS Airport / Red Line / Terminal 3 - D Gates": {
-        "F": ['Terminal 3 [qx99mt] {Track 1}'],
-    },
     "LAWA / SkyLink / LAX Peoplemover": {
         "F": ['Rental Car Center [8xju54] {Track 1}', 'LAX/Metro Transit Center [ujspyk] {Track 3}', 'Ground Transportation Center [fczpz6] {Track 1}', 'Terminals 1 & 7 [fghp66] {Track 1}', 'Terminals 2, 5, & 6 [xv52j4] {Track 1}', 'TBIT, Terminals 3 & 4 [wk4z2n] {Track 1}', 'Terminals 2, 5, & 6 [xv52j4] {Track 2}', 'Terminals 1 & 7 [fghp66] {Track 2}', 'Ground Transportation Center [fczpz6] {Track 2}', 'LAX/Metro Transit Center [ujspyk] {Track 4}'],
     },
@@ -5712,11 +7559,41 @@ Segments = {
     "MGM Resorts / Mandalay Bay Tram / Mandalay Bay - Excalibur": {
         "F": ['Mandalay Bay [qmn7fh] {Track 2}'],
     },
+    "Metra / BNSF / Chicago - Aurora": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 4}'],
+    },
     "Metra / HC / Chicago - Joliet": {
         "F": ['Chicago Union Station [dfvd8t] {Track 2}'],
     },
-    "Metra / ME / Millennium - Blue Island": {
+    "Metra / MD-N / Chicago - Fox Lake": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 9}'],
+    },
+    "Metra / MD-W / Chicago - Elgin": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 5}'],
+    },
+    "Metra / ME / Chicago - Blue Island": {
         "F": ['Millennium Station [vbckv3] {Track 3}'],
+    },
+    "Metra / NCS / Chicago - Antioch": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 7}'],
+    },
+    "Metra / RI / Chicago - Blue Island": {
+        "F": ['LaSalle St Station [xub5ad] {Track 2}'],
+    },
+    "Metra / RI / Chicago - Joliet": {
+        "F": ['LaSalle St Station [xub5ad] {Track 1}'],
+    },
+    "Metra / SWS / Chicago - Manhattan": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 4}'],
+    },
+    "Metra / UP-N / Chicago - Kenosha": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 1}'],
+    },
+    "Metra / UP-NW / Chicago - McHenry": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 2}'],
+    },
+    "Metra / UP-W / Chicago - Elburn": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 3}'],
     },
     "Metro Transit / Blue Line / Anoka Station - Apple Valley": {
         "F": ['Anoka [4r6bx3] {LRT}', 'Downtown Anoka [uhdgbf] {Track 2}', 'Champlin [mdarrj] {Track 2}', '117th Ave [9vkdy2] {Track 2}', '109th Ave [h6ppkm] {Track 2}', 'Oak Grove Pkwy [jd7754] {Track 2}', '93rd Ave [7ugrff] {Track 2}', '85th Ave [5wxzxe] {Track 2}', 'Brooklyn Blvd [g3pspe] {Track 2}', '63rd Ave [sz8u67] {Track 2}', 'Bass Lake Rd [htmvxm] {Track 2}', 'Downtown Robbinsdale [5vu6rm] {Track 2}', 'Lowry Ave [8x74b2] {Track 2}', 'Penn Ave [8xs44r] {Track 2}', 'Emerson-Fremont [gshzz6] {Track 2}', 'Lyndale Ave [nuauv5] {Track 2}', 'West Broadway [c9wbs4] {Track 2}', 'Plymouth Ave [4kz5sv] {Track 2}', 'Target Field [y9ptht] {Track 2}', 'Warehouse District/Hennepin Ave [392wcz] {Track 2}', 'Nicollet Mall [xjqc7y] {Track 2}', 'Government Plaza [hh387h] {Track 2}', 'US Bank Stadium [jvbydd] {Track 2}', 'Cedar-Riverside [wbvsya] {Track 2}', 'Franklin Ave [5qbhk2] {Track 2}', 'Lake St/Midtown [hhym2v] {Track 2}', '38th St [mj9p8c] {Track 2}', '46th St [r5a6ny] {Track 2}', '50th St/Minnehaha [fm6a5w] {Track 2}', 'VA Medical Center [jp65eq] {Track 2}', 'Fort Snelling [npyy4x] {Track 2}', 'Terminal 1 [8thb65] {Track 2}', 'Terminal 2 [pnxh3z] {Track 2}', 'American Blvd [kzdfye] {Track 2}', 'Bloomington Central [p8mp5a] {Track 2}', 'Mall of America [bpuuk7] {Track 2}', '86th St [kxjpx2] {Track 2}', 'Old Shakopee Rd [yqexdw] {Track 2}', 'Cedar Grove [nnauza] {Track 2}', 'Cliff Rd [ftspd6] {Track 2}', 'McAndrews Rd [3ja9ym] {Track 2}', '140th St [6s7yzh] {Track 2}', '147th St [sa7gye] {Track 2}', 'Apple Valley Transit Center [ha4ryd]', '147th St [sa7gye] {Track 1}', '140th St [6s7yzh] {Track 1}', 'McAndrews Rd [3ja9ym] {Track 1}', 'Cliff Rd [ftspd6] {Track 1}', 'Cedar Grove [nnauza] {Track 1}', 'Old Shakopee Rd [yqexdw] {Track 1}', '86th St [kxjpx2] {Track 1}', 'Mall of America [bpuuk7] {Track 1}', 'Bloomington Central [p8mp5a] {Track 1}', 'American Blvd [kzdfye] {Track 1}', 'Terminal 2 [pnxh3z] {Track 1}', 'Terminal 1 [8thb65] {Track 1}', 'Fort Snelling [npyy4x] {Track 1}', 'VA Medical Center [jp65eq] {Track 1}', '50th St/Minnehaha [fm6a5w] {Track 1}', '38th St [mj9p8c] {Track 1}', 'Lake St/Midtown [hhym2v] {Track 1}', 'Franklin Ave [5qbhk2] {Track 1}', 'Cedar-Riverside [wbvsya] {Track 1}', 'US Bank Stadium [jvbydd] {Track 1}', 'Government Plaza [hh387h] {Track 1}', 'Nicollet Mall [xjqc7y] {Track 1}', 'Warehouse District/Hennepin Ave [392wcz] {Track 1}', 'Target Field [y9ptht] {Track 1}', 'Plymouth Ave [4kz5sv] {Track 1}', 'West Broadway [c9wbs4] {Track 1}', 'Lyndale Ave [nuauv5] {Track 1}', 'Emerson-Fremont [gshzz6] {Track 1}', 'Penn Ave [8xs44r] {Track 1}', 'Lowry Ave [8x74b2] {Track 1}', 'Downtown Robbinsdale [5vu6rm] {Track 1}', 'Bass Lake Rd [htmvxm] {Track 1}', '63rd Ave [sz8u67] {Track 1}', 'Brooklyn Blvd [g3pspe] {Track 1}', '85th Ave [5wxzxe] {Track 1}', '93rd Ave [7ugrff] {Track 1}', 'Oak Grove Pkwy [jd7754] {Track 1}', '109th Ave [h6ppkm] {Track 1}', 'Champlin [mdarrj] {Track 1}', 'Downtown Anoka [uhdgbf] {Track 1}'],
@@ -5732,6 +7609,12 @@ Segments = {
     },
     "Metro Transit / Northstar / Minneapolis - St. Cloud": {
         "F": ['Minneapolis Target Field [4rs4vp]', 'Northeast Minneapolis [znehmg] {Track 1}', 'Fridley [6v7vxh] {Track 2}', 'Foley Blvd [mtuv5y] {Track 1}', 'Coon Rapids-Riverdale [kxrbtw] {Track 1}', 'Anoka [4r6bx3] {Track 1}', 'Ramsey [4vgupj] {Track 1}', 'Elk River [5nympn] {Track 1}', 'Big Lake [rpzpua] {Track 1}', 'Becker [nxtuwm] {Track 1}', 'St. Cloud [8qnerh] {Track 1}', 'Becker [nxtuwm] {Track 2}', 'Big Lake [rpzpua] {Track 2}', 'Elk River [5nympn] {Track 2}', 'Ramsey [4vgupj] {Track 2}', 'Anoka [4r6bx3] {Track 2}', 'Coon Rapids-Riverdale [kxrbtw] {Track 2}', 'Foley Blvd [mtuv5y] {Track 2}', 'Fridley [6v7vxh] {Track 1}', 'Northeast Minneapolis [znehmg] {Track 2}'],
+    },
+    "MetroLink / Blue Line / Fairview Heights - Lansdowne Ave": {
+        "F": ['Fairview Heights [q7mpwc] {Track 2}'],
+    },
+    "MetroLink / Red Line / Lambert Airport - MidAmerica Airport": {
+        "F": ['Lambert Airport Terminal 1 [h7bvkr] {Track 1}'],
     },
     "NICTD / South Shore Line / Millennium - South Bend Airport": {
         "F": ['Millennium Station [vbckv3] {Track 7}'],
@@ -5751,19 +7634,19 @@ Segments = {
     "RTASM / QLINE / Downtown Detroit": {
         "F": ['Congress Street [e962kz]', 'Campus Martius [nmeagz] {Track 2}', 'Grand Circus Park [jrjdfm] {Track 2}', 'Montcalm Street [qrcyjp] {Track 2}', 'Adelaide Street [46rbt4]', 'MLK Boulevard/Mack Avenue [wamfxp] {Track 2}', 'Canfield Street [rd99z2] {Track 2}', 'Warren Avenue [yy5a27] {Track 2}', 'Ferry Street [ew3tzf] {Track 2}', 'Amsterdam Street [sa9xhs] {Track 2}', 'Baltimore Street [kayskp] {Track 2}', 'Grand Boulevard [rfbah3] {Track 2}', 'Grand Boulevard [rfbah3] {Track 1}', 'Baltimore Street [kayskp] {Track 1}', 'Amsterdam Street [sa9xhs] {Track 1}', 'Ferry Street [ew3tzf] {Track 1}', 'Warren Avenue [yy5a27] {Track 1}', 'Canfield Street [rd99z2] {Track 1}', 'MLK Boulevard/Mack Avenue [wamfxp] {Track 1}', 'Sproat Street [v5kndj]', 'Montcalm Street [qrcyjp] {Track 1}', 'Grand Circus Park [jrjdfm] {Track 1}', 'Campus Martius [nmeagz] {Track 1}'],
     },
-    "RTC / Blue Line / North Las Vegas - Airport": {
-        "F": ['Craig [cwgwu2] {Track 1}', 'Alexander [3e7cjd] {Track 1}', 'Cheyenne [kp8aau] {Track 1}', 'Evans [kn54bf] {Track 1}', 'Civic Center [ybndaa] {Track 1}', 'Lake Mead [n4gcz8] {Track 1}', 'Owens [nqykfy] {Track 1}', 'Washington [w649cs] {Track 1}', 'Bonanza [r35yrn] {Track 1}', 'Fremont [fpqy5b] {Track 1}', 'Bonneville/Arts District [f95j8w] {Track 1}', 'Charleston [j6eey2] {Track 1}', 'Wyoming [exrgvj] {Track 1}', 'Sahara [kmve3g] {Track 1}', 'Convention Center [rv3zvq] {Track 1}', 'Encore [qjxxp4] {Track 1}', 'Sands [95f73j] {Track 1}', 'Hard Rock [acf96n] {Track 1}', 'Flamingo [csqzts] {Track 1}', 'Harmon [uenm8s] {Track 1}', 'Tropicana [nm5qfn] {Track 1}', 'Mandalay Bay [axwxsu] {Track 1}', 'Russell [zjjv3f] {Track 1}', 'Terminal 1 [5ugrgu] {Track 2}', 'Terminal 3 [sjsjk2] {Track 1}', 'Terminal 1 [5ugrgu] {Track 1}', 'Russell [zjjv3f] {Track 2}', 'Mandalay Bay [axwxsu] {Track 2}', 'Tropicana [nm5qfn] {Track 2}', 'Harmon [uenm8s] {Track 2}', 'Flamingo [csqzts] {Track 2}', 'Hard Rock [acf96n] {Track 2}', 'Sands [95f73j] {Track 2}', 'Encore [qjxxp4] {Track 2}', 'Convention Center [rv3zvq] {Track 2}', 'Sahara [kmve3g] {Track 2}', 'Wyoming [exrgvj] {Track 2}', 'Charleston [j6eey2] {Track 2}', 'Bonneville/Arts District [f95j8w] {Track 2}', 'Fremont [fpqy5b] {Track 2}', 'Bonanza [r35yrn] {Track 2}', 'Washington [w649cs] {Track 2}', 'Owens [nqykfy] {Track 2}', 'Lake Mead [n4gcz8] {Track 2}', 'Civic Center [ybndaa] {Track 2}', 'Evans [kn54bf] {Track 2}', 'Cheyenne [kp8aau] {Track 2}', 'Alexander [3e7cjd] {Track 2}'],
+    "RTC / Blue Line / Summerlin - Sunrise Manor": {
+        "F": ['Downtown Summerlin [vp4hvq] {Track 1}', 'Hualapai [78fwty] {Track 1}', 'Fort Apache [gdpsqy] {Track 2}', 'Durango [7s73n4] {Track 1}', 'Buffalo [hgk274] {Track 1}', 'Rainbow [v63da8] {Track 1}', 'Jones [j6emkc] {Track 1}', 'Decatur [udqju3] {Track 1}', 'Valley View [kjm95j] {Track 1}', 'Campbell [u3aanx] {Track 1}', 'University Medical Center [w7zeze] {Track 2}', 'Commerce [x6325v] {Track 1}', 'Charleston [j6eey2] {Track 3}', 'Charleston/Maryland [y7cz7h] {Track 4}', 'Bruce [dj96q8] {Track 2}', 'Five Points [c4vwvm] {Track 1}', 'Mojave [jkx4tp] {Track 2}', 'Pecos [cx7pre] {Track 2}', 'Purple Heart [2kdtw7] {Track 2}', 'Lamb [mfbvg8] {Track 2}', 'Arden [bpn7km] {Track 2}', 'Nellis [jz2r5f] {Track 1}', 'Arden [bpn7km] {Track 1}', 'Lamb [mfbvg8] {Track 1}', 'Purple Heart [2kdtw7] {Track 1}', 'Pecos [cx7pre] {Track 1}', 'Mojave [jkx4tp] {Track 1}', 'Five Points [c4vwvm] {Track 2}', 'Bruce [dj96q8] {Track 1}', 'Charleston/Maryland [y7cz7h] {Track 3}', 'Charleston [j6eey2] {Track 4}', 'Commerce [x6325v] {Track 2}', 'University Medical Center [w7zeze] {Track 1}', 'Campbell [u3aanx] {Track 2}', 'Valley View [kjm95j] {Track 2}', 'Decatur [udqju3] {Track 2}', 'Jones [j6emkc] {Track 2}', 'Rainbow [v63da8] {Track 2}', 'Buffalo [hgk274] {Track 2}', 'Durango [7s73n4] {Track 2}', 'Fort Apache [gdpsqy] {Track 1}', 'Hualapai [78fwty] {Track 2}'],
     },
     "RTC / Boulder City Line / North Las Vegas - Boulder City": {
         "F": ['Craig [cwgwu2] {Main}', 'Cheyenne [bjbypf] {Track 1}', 'North Las Vegas [u8v9uk] {Track 1}', 'Las Vegas Union Plaza [t46as7] {Track 1}', 'Sahara [nb36bt] {Track 1}', 'Flamingo [px23j4] {Track 1}', 'Hacienda [jyrx5v] {Track 1}', 'Airport Transfer [dtvduw] {Track 1}', 'Green Valley [bwwp82] {Track 1}', 'Henderson [nk6ea2] {Track 1}', 'Boulder City [7hndeb]', 'Henderson [nk6ea2] {Track 2}', 'Green Valley [bwwp82] {Track 2}', 'Airport Transfer [dtvduw] {Track 2}', 'Hacienda [jyrx5v] {Track 2}', 'Flamingo [px23j4] {Track 2}', 'Sahara [nb36bt] {Track 2}', 'Las Vegas Union Plaza [t46as7] {Track 2}', 'North Las Vegas [u8v9uk] {Track 2}', 'Cheyenne [bjbypf] {Track 2}'],
     },
-    "RTC / Charleston Line / Summerlin - Sunrise Manor": {
-        "F": ['Downtown Summerlin [vp4hvq] {Track 1}', 'Hualapai [78fwty] {Track 1}', 'Fort Apache [gdpsqy] {Track 2}', 'Durango [7s73n4] {Track 1}', 'Buffalo [hgk274] {Track 1}', 'Rainbow [v63da8] {Track 1}', 'Jones [j6emkc] {Track 1}', 'Decatur [udqju3] {Track 1}', 'Valley View [kjm95j] {Track 1}', 'Campbell [u3aanx] {Track 1}', 'University Medical Center [w7zeze] {Track 2}', 'Commerce [x6325v] {Track 1}', 'Charleston [j6eey2] {Track 3}', 'Charleston/Maryland [y7cz7h] {Track 4}', 'Bruce [dj96q8] {Track 2}', 'Five Points [c4vwvm] {Track 1}', 'Mojave [jkx4tp] {Track 2}', 'Pecos [cx7pre] {Track 2}', 'Purple Heart [2kdtw7] {Track 2}', 'Lamb [mfbvg8] {Track 2}', 'Arden [bpn7km] {Track 2}', 'Nellis [jz2r5f] {Track 1}', 'Arden [bpn7km] {Track 1}', 'Lamb [mfbvg8] {Track 1}', 'Purple Heart [2kdtw7] {Track 1}', 'Pecos [cx7pre] {Track 1}', 'Mojave [jkx4tp] {Track 1}', 'Five Points [c4vwvm] {Track 2}', 'Bruce [dj96q8] {Track 1}', 'Charleston/Maryland [y7cz7h] {Track 3}', 'Charleston [j6eey2] {Track 4}', 'Commerce [x6325v] {Track 2}', 'University Medical Center [w7zeze] {Track 1}', 'Campbell [u3aanx] {Track 2}', 'Valley View [kjm95j] {Track 2}', 'Decatur [udqju3] {Track 2}', 'Jones [j6emkc] {Track 2}', 'Rainbow [v63da8] {Track 2}', 'Buffalo [hgk274] {Track 2}', 'Durango [7s73n4] {Track 2}', 'Fort Apache [gdpsqy] {Track 1}', 'Hualapai [78fwty] {Track 2}'],
+    "RTC / Gold Line / North Las Vegas - Airport": {
+        "F": ['Craig [cwgwu2] {Track 1}', 'Alexander [3e7cjd] {Track 1}', 'Cheyenne [kp8aau] {Track 1}', 'Evans [kn54bf] {Track 1}', 'Civic Center [ybndaa] {Track 1}', 'Lake Mead [n4gcz8] {Track 1}', 'Owens [nqykfy] {Track 1}', 'Washington [w649cs] {Track 1}', 'Bonanza [r35yrn] {Track 1}', 'Fremont [fpqy5b] {Track 1}', 'Bonneville/Arts District [f95j8w] {Track 1}', 'Charleston [j6eey2] {Track 1}', 'Wyoming [exrgvj] {Track 1}', 'Sahara [kmve3g] {Track 1}', 'Convention Center [rv3zvq] {Track 1}', 'Encore [qjxxp4] {Track 1}', 'Sands [95f73j] {Track 1}', 'Hard Rock [acf96n] {Track 1}', 'Flamingo [csqzts] {Track 1}', 'Harmon [uenm8s] {Track 1}', 'Tropicana [nm5qfn] {Track 1}', 'Mandalay Bay [axwxsu] {Track 1}', 'Russell [zjjv3f] {Track 1}', 'Terminal 1 [5ugrgu] {Track 2}', 'Terminal 3 [sjsjk2] {Track 1}', 'Terminal 1 [5ugrgu] {Track 1}', 'Russell [zjjv3f] {Track 2}', 'Mandalay Bay [axwxsu] {Track 2}', 'Tropicana [nm5qfn] {Track 2}', 'Harmon [uenm8s] {Track 2}', 'Flamingo [csqzts] {Track 2}', 'Hard Rock [acf96n] {Track 2}', 'Sands [95f73j] {Track 2}', 'Encore [qjxxp4] {Track 2}', 'Convention Center [rv3zvq] {Track 2}', 'Sahara [kmve3g] {Track 2}', 'Wyoming [exrgvj] {Track 2}', 'Charleston [j6eey2] {Track 2}', 'Bonneville/Arts District [f95j8w] {Track 2}', 'Fremont [fpqy5b] {Track 2}', 'Bonanza [r35yrn] {Track 2}', 'Washington [w649cs] {Track 2}', 'Owens [nqykfy] {Track 2}', 'Lake Mead [n4gcz8] {Track 2}', 'Civic Center [ybndaa] {Track 2}', 'Evans [kn54bf] {Track 2}', 'Cheyenne [kp8aau] {Track 2}', 'Alexander [3e7cjd] {Track 2}'],
     },
-    "RTC / Maryland Line / Brightline Station - Beltway": {
+    "RTC / Red Line / Brightline Station - Beltway": {
         "F": ['Las Vegas Brightline Station [nzkyje] {Track 6}', 'Rental Car Center [n9m3sw] {Track 2}', 'Airport Transfer [dtvduw] {Track 4}', 'Terminal 1 [5ugrgu] {Track 4}', 'Terminal 3 [sjsjk2] {Track 3}', 'Hacienda [2ng269] {Track 2}', 'Tropicana [u47ggc] {Track 2}', 'UNLV [beyquz] {Track 2}', 'Flamingo [446sh4] {Track 2}', 'Twain [6sehb7] {Track 2}', 'Desert Inn [wpmryg] {Track 2}', 'Vegas Valley [bpmmja] {Track 2}', 'Sahara [pgadst] {Track 2}', 'Oakey [x5hdwr] {Track 2}', 'Charleston/Maryland [y7cz7h] {Track 2}', 'Bonneville/Arts District [f95j8w] {Track 4}', 'Bonneville Transit Center [g5hrsy] {Track 2}', 'Fremont/Union Plaza [mrnxzv] {Track 2}', 'Bonanza [uyhjjw] {Track 2}', 'Washington [ya8fhv] {Track 2}', 'Owens [gwjryp] {Track 2}', 'Lake Mead [uxm3gb] {Track 2}', 'Carey [subuac] {Track 2}', 'Brooks [z9qd8s] {Track 2}', 'Cheyenne [hvyurk] {Track 2}', 'Gowan [xzzdhp] {Track 2}', 'Alexander [zss6m5] {Track 2}', 'Craig [zaruuc] {Track 2}', 'Lone Mountain [yreybc] {Track 2}', 'Washburn [mwbuak] {Track 2}', 'Ann [79k8fc] {Track 2}', 'Tropical [vv5us9] {Track 2}', 'Centennial [bvwam6] {Track 2}', 'Deer Springs [xp3qm4] {Track 2}', 'Beltway [s9aaa4] {Track 2}', 'Deer Springs [xp3qm4] {Track 1}', 'Centennial [bvwam6] {Track 1}', 'Tropical [vv5us9] {Track 1}', 'Ann [79k8fc] {Track 1}', 'Washburn [mwbuak] {Track 1}', 'Lone Mountain [yreybc] {Track 1}', 'Craig [zaruuc] {Track 1}', 'Alexander [zss6m5] {Track 1}', 'Gowan [xzzdhp] {Track 1}', 'Cheyenne [hvyurk] {Track 1}', 'Brooks [z9qd8s] {Track 1}', 'Carey [subuac] {Track 1}', 'Lake Mead [uxm3gb] {Track 1}', 'Owens [gwjryp] {Track 1}', 'Washington [ya8fhv] {Track 1}', 'Bonanza [uyhjjw] {Track 1}', 'Fremont/Union Plaza [mrnxzv] {Track 1}', 'Bonneville Transit Center [g5hrsy] {Track 1}', 'Bonneville/Arts District [f95j8w] {Track 3}', 'Charleston/Maryland [y7cz7h] {Track 1}', 'Oakey [x5hdwr] {Track 1}', 'Sahara [pgadst] {Track 1}', 'Vegas Valley [bpmmja] {Track 1}', 'Desert Inn [wpmryg] {Track 1}', 'Twain [6sehb7] {Track 1}', 'Flamingo [446sh4] {Track 1}', 'UNLV [beyquz] {Track 1}', 'Tropicana [u47ggc] {Track 1}', 'Hacienda [2ng269] {Track 1}', 'Terminal 3 [sjsjk2] {Track 4}', 'Terminal 1 [5ugrgu] {Track 3}', 'Airport Transfer [dtvduw] {Track 3}', 'Rental Car Center [n9m3sw] {Track 1}'],
     },
-    "RTC / Pink Line / North Las Vegas - South Point": {
+    "RTC / Silver Line / North Las Vegas - South Point": {
         "F": ['Craig [cwgwu2] {Track 1}', 'Alexander [3e7cjd] {Track 1}', 'Cheyenne [kp8aau] {Track 1}', 'Evans [kn54bf] {Track 1}', 'Civic Center [ybndaa] {Track 1}', 'Lake Mead [n4gcz8] {Track 1}', 'Owens [nqykfy] {Track 1}', 'Washington [w649cs] {Track 1}', 'Bonanza [r35yrn] {Track 1}', 'Fremont [fpqy5b] {Track 1}', 'Bonneville/Arts District [f95j8w] {Track 1}', 'Charleston [j6eey2] {Track 1}', 'Wyoming [exrgvj] {Track 1}', 'Sahara [kmve3g] {Track 1}', 'Convention Center [rv3zvq] {Track 1}', 'Encore [qjxxp4] {Track 1}', 'Sands [95f73j] {Track 1}', 'Hard Rock [acf96n] {Track 1}', 'Flamingo [csqzts] {Track 1}', 'Harmon [uenm8s] {Track 1}', 'Tropicana [nm5qfn] {Track 1}', 'Mandalay Bay [axwxsu] {Track 1}', 'Russell [zjjv3f] {Track 1}', 'Town Square [5fh4ze] {Track 1}', 'Las Vegas Brightline Station [nzkyje] {Track 3}', 'Pebble [j4x37v] {Track 1}', 'South Point [ehvjmd] {Track 1}', 'Pebble [j4x37v] {Track 2}', 'Las Vegas Brightline Station [nzkyje] {Track 4}', 'Town Square [5fh4ze] {Track 2}', 'Russell [zjjv3f] {Track 2}', 'Mandalay Bay [axwxsu] {Track 2}', 'Tropicana [nm5qfn] {Track 2}', 'Harmon [uenm8s] {Track 2}', 'Flamingo [csqzts] {Track 2}', 'Hard Rock [acf96n] {Track 2}', 'Sands [95f73j] {Track 2}', 'Encore [qjxxp4] {Track 2}', 'Convention Center [rv3zvq] {Track 2}', 'Sahara [kmve3g] {Track 2}', 'Wyoming [exrgvj] {Track 2}', 'Charleston [j6eey2] {Track 2}', 'Bonneville/Arts District [f95j8w] {Track 2}', 'Fremont [fpqy5b] {Track 2}', 'Bonanza [r35yrn] {Track 2}', 'Washington [w649cs] {Track 2}', 'Owens [nqykfy] {Track 2}', 'Lake Mead [n4gcz8] {Track 2}', 'Civic Center [ybndaa] {Track 2}', 'Evans [kn54bf] {Track 2}', 'Cheyenne [kp8aau] {Track 2}', 'Alexander [3e7cjd] {Track 2}'],
     },
     "RTD / A Line / Union Station - Airport": {
@@ -5817,6 +7700,103 @@ Segments = {
     "RTD / W Line / Union Station - Jefferson County": {
         "F": ['Denver Union Station [2qtrdp] {Track 10}', 'Ball Arena/Elitch Gardens [6yxb2a] {Track 1}', 'Empower Field at Mile High [c93gsd] {Track 1}', 'Auraria West [9gd6nq] {Track 1}', 'Decatur-Federal [cs558z] {Track 1}', 'Knox [yd77ny] {Track 1}', 'Perry [qcpahw] {Track 1}', 'Sheridan [p56hfe] {Track 1}', 'Lamar [chquwj] {Track 2}', 'Lakewood-Wadsworth [mndkwp] {Track 1}', 'Garrison [capryt] {Track 1}', 'Oak [e8aeke] {Track 1}', 'Federal Center [fsey8y] {Track 2}', 'Red Rocks College [3rpev4] {Track 1}', 'Jefferson County Government Center [h8asgc] {Track 3}', 'Red Rocks College [3rpev4] {Track 2}', 'Federal Center [fsey8y] {Track 3}', 'Oak [e8aeke] {Track 2}', 'Garrison [capryt] {Track 2}', 'Lakewood-Wadsworth [mndkwp] {Track 2}', 'Lamar [chquwj] {Track 1}', 'Sheridan [p56hfe] {Track 2}', 'Perry [qcpahw] {Track 2}', 'Knox [yd77ny] {Track 2}', 'Decatur-Federal [cs558z] {Track 2}', 'Auraria West [9gd6nq] {Track 2}', 'Empower Field at Mile High [c93gsd] {Track 2}', 'Ball Arena/Elitch Gardens [6yxb2a] {Track 2}'],
     },
+    "RideKC / KC Streetcar / Riverfront - UMKC": {
+        "F": ['Riverfront [9x357s]'],
+    },
+    "Sound Transit / Sounder / Everett - Lakewood": {
+        "F": ['Everett [jejduq] {Track 1}'],
+    },
+    "WCAA / ExpressTram / Detroit Airport": {
+        "F": ['North Station [6cxmew]'],
+    },
+    "~ ADOA / Plane Train / Airside / Fantasy": {
+        "F": ['Domestic Terminal [q7uq9h]', 'T Gates [sh92uw]', 'A Gates [kyuyke]', 'B Gates [2a9dyq]', 'C Gates [dt58sh]', 'D Gates [t9nj3v]', 'E Gates [nd7eqz]', 'F Gates & International Terminal [3tw8ja]', 'E Gates [nd7eqz]', 'D Gates [t9nj3v]', 'C Gates [dt58sh]', 'B Gates [2a9dyq]', 'A Gates [kyuyke]', 'T Gates [sh92uw]'],
+    },
+    "~ ADOA / Plane Train / Airside / Present": {
+        "F": ['Domestic Terminal [q7uq9h]', 'T Gates [sh92uw]', 'A Gates [kyuyke]', 'B Gates [2a9dyq]', 'C Gates [dt58sh]', 'D Gates [t9nj3v]', 'E Gates [nd7eqz]', 'F Gates & International Terminal [3tw8ja]', 'E Gates [nd7eqz]', 'D Gates [t9nj3v]', 'C Gates [dt58sh]', 'B Gates [2a9dyq]', 'A Gates [kyuyke]', 'T Gates [sh92uw]'],
+    },
+    "~ ADOA / SkyTrain / Landside / Fantasy": {
+        "F": ['ADOA / SkyTrain / Landside'],
+        "Swap": [('Rental Car Center [wvppjh] {Track 2}', 'Rental Car Center [wvppjh] {Track 1}'), ('Rental Car Center [wvppjh] {Track 2}', '~ ADOA / SkyTrain / Landside / Fantasy +1'), ('GICC/Gateway Center [8axn6b] {Track 2}', '~ ADOA / SkyTrain / Landside / Fantasy +2'), ('Airport [uxprss] {Track 3}', '~ ADOA / SkyTrain / Landside / Fantasy +3')],
+    },
+    "~ ADOA / SkyTrain / Landside / Fantasy +1": {
+        "F": ['Rental Car Center [wvppjh] {Track 2}', 'GICC/Gateway Center [8axn6b] {Track 2}'],
+    },
+    "~ ADOA / SkyTrain / Landside / Fantasy +2": {
+        "F": ['GICC/Gateway Center [8axn6b] {Track 2}', 'Airport [uxprss] {Track 3}'],
+    },
+    "~ ADOA / SkyTrain / Landside / Fantasy +3": {
+        "F": ['Airport [uxprss] {Track 3}', 'GICC/Gateway Center [8axn6b] {Track 1}'],
+    },
+    "~ ADOA / SkyTrain / Landside / Present": {
+        "F": ['ADOA / SkyTrain / Landside'],
+        "Swap": [('Rental Car Center [wvppjh] {Track 2}', 'Rental Car Center [wvppjh] {Track 1}'), ('Rental Car Center [wvppjh] {Track 2}', '~ ADOA / SkyTrain / Landside / Present +1'), ('GICC/Gateway Center [8axn6b] {Track 2}', '~ ADOA / SkyTrain / Landside / Present +2'), ('Airport [uxprss] {Track 3}', '~ ADOA / SkyTrain / Landside / Present +3')],
+    },
+    "~ ADOA / SkyTrain / Landside / Present +1": {
+        "F": ['Rental Car Center [wvppjh] {Track 2}', 'GICC/Gateway Center [8axn6b] {Track 2}'],
+    },
+    "~ ADOA / SkyTrain / Landside / Present +2": {
+        "F": ['GICC/Gateway Center [8axn6b] {Track 2}', 'Airport [uxprss] {Track 3}'],
+    },
+    "~ ADOA / SkyTrain / Landside / Present +3": {
+        "F": ['Airport [uxprss] {Track 3}', 'GICC/Gateway Center [8axn6b] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 20}', 'New Buffalo [umgc8v]', 'Niles [965bd3] {Track 2}', 'Dowagiac [tsd64c] {Track 2}', 'Kalamazoo [x4tsad] {Track 2}', 'Battle Creek [ggxh3v] {Track 1}', 'East Lansing [579kgc] {Track 1}', 'Durand [np93w6] {Track 2}', 'Flint [t9qmf8] {Track 2}', 'Lapeer [b2rhve] {Track 2}', 'Port Huron [uzz9rp] {Track 1}', 'Lapeer [b2rhve] {Track 1}'],
+        "Swap": [('Lapeer [b2rhve] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +1'), ('Flint [t9qmf8] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +2'), ('Durand [np93w6] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +3'), ('East Lansing [579kgc] {Track 2}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +4'), ('Battle Creek [ggxh3v] {Track 2}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +5'), ('Kalamazoo [x4tsad] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +6'), ('Dowagiac [tsd64c] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +7'), ('Niles [965bd3] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +8')],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +1": {
+        "F": ['Lapeer [b2rhve] {Track 1}', 'Flint [t9qmf8] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +2": {
+        "F": ['Flint [t9qmf8] {Track 1}', 'Durand [np93w6] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +3": {
+        "F": ['Durand [np93w6] {Track 1}', 'East Lansing [579kgc] {Track 2}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +4": {
+        "F": ['East Lansing [579kgc] {Track 2}', 'Battle Creek [ggxh3v] {Track 2}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +5": {
+        "F": ['Battle Creek [ggxh3v] {Track 2}', 'Kalamazoo [x4tsad] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +6": {
+        "F": ['Kalamazoo [x4tsad] {Track 1}', 'Dowagiac [tsd64c] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +7": {
+        "F": ['Dowagiac [tsd64c] {Track 1}', 'Niles [965bd3] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +8": {
+        "F": ['Niles [965bd3] {Track 1}', 'New Buffalo [umgc8v]'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Present": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 20}', 'New Buffalo [umgc8v]', 'Niles [965bd3] {Track 2}', 'Dowagiac [tsd64c] {Track 2}', 'Kalamazoo [x4tsad] {Track 2}', 'Battle Creek [ggxh3v] {Track 1}', 'East Lansing [579kgc] {Track 1}', 'Durand [np93w6] {Track 2}', 'Flint [t9qmf8] {Track 2}', 'Lapeer [b2rhve] {Track 2}', 'Port Huron [uzz9rp] {Track 1}', 'Lapeer [b2rhve] {Track 1}'],
+        "Swap": [('Lapeer [b2rhve] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Present +1'), ('Flint [t9qmf8] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Present +2'), ('Durand [np93w6] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Present +3'), ('East Lansing [579kgc] {Track 2}', '~ Amtrak / Blue Water / Chicago - Port Huron / Present +4'), ('Battle Creek [ggxh3v] {Track 2}', '~ Amtrak / Blue Water / Chicago - Port Huron / Present +5'), ('Kalamazoo [x4tsad] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Present +6'), ('Dowagiac [tsd64c] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Present +7'), ('Niles [965bd3] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Present +8')],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Present +1": {
+        "F": ['Lapeer [b2rhve] {Track 1}', 'Flint [t9qmf8] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Present +2": {
+        "F": ['Flint [t9qmf8] {Track 1}', 'Durand [np93w6] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Present +3": {
+        "F": ['Durand [np93w6] {Track 1}', 'East Lansing [579kgc] {Track 2}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Present +4": {
+        "F": ['East Lansing [579kgc] {Track 2}', 'Battle Creek [ggxh3v] {Track 2}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Present +5": {
+        "F": ['Battle Creek [ggxh3v] {Track 2}', 'Kalamazoo [x4tsad] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Present +6": {
+        "F": ['Kalamazoo [x4tsad] {Track 1}', 'Dowagiac [tsd64c] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Present +7": {
+        "F": ['Dowagiac [tsd64c] {Track 1}', 'Niles [965bd3] {Track 1}'],
+    },
+    "~ Amtrak / Blue Water / Chicago - Port Huron / Present +8": {
+        "F": ['Niles [965bd3] {Track 1}', 'New Buffalo [umgc8v]'],
+    },
     "~ Amtrak / Borealis / Chicago - Minneapolis (via Madison) / Fantasy": {
         "F": ['Chicago Union Station [dfvd8t] {Track 19}', 'Glenview [tdy5ba] {Track 2}', 'Sturtevant [wbmj63] {Track 2}', 'Milwaukee Airport [t3c23j] {Track 2}', 'Milwaukee Intermodal Station [y7q39x] {Track 4}', 'Pewaukee [t3pa64]', 'Oconomowoc [wyu2kg]', 'Watertown [bht436]', 'Madison [kckegm]', 'Portage [y2qebm] {Track 1}', 'Wisconsin Dells [vy8wkt]', 'Black River Falls [3neh82]', 'Eau Claire [zzxu6q]', 'Menomonie [38ekhj]', 'Hudson [jzdwyh] {Track 2}', 'East St. Paul [3zduvg] {Track 1}', 'St. Paul Union Depot [5j8mhy] {Track 1}', 'East St. Paul [3zduvg] {Track 2}', 'Hudson [jzdwyh] {Track 1}', 'Menomonie [38ekhj]', 'Eau Claire [zzxu6q]', 'Black River Falls [3neh82]', 'Wisconsin Dells [vy8wkt]', 'Portage [y2qebm] {Track 2}', 'Madison [kckegm]', 'Watertown [bht436]', 'Oconomowoc [wyu2kg]', 'Pewaukee [t3pa64]', 'Milwaukee Intermodal Station [y7q39x] {Track 3}'],
         "Swap": [('Milwaukee Intermodal Station [y7q39x] {Track 3}', '~ Amtrak / Borealis / Chicago - Minneapolis (via Madison) / Fantasy +1'), ('Milwaukee Airport [t3c23j] {Track 1}', '~ Amtrak / Borealis / Chicago - Minneapolis (via Madison) / Fantasy +2'), ('Sturtevant [wbmj63] {Track 1}', '~ Amtrak / Borealis / Chicago - Minneapolis (via Madison) / Fantasy +3'), ('St. Paul Union Depot [5j8mhy] {Track 1}', '~ Amtrak / Borealis / Chicago - Minneapolis (via Madison) / Fantasy +4'), ('Minneapolis Target Field [4rs4vp]', '~ Amtrak / Borealis / Chicago - Minneapolis (via Madison) / Fantasy +5')],
@@ -5851,6 +7831,56 @@ Segments = {
     },
     "~ Amtrak / Illini/Saluki / Chicago - Carbondale / Present": {
         "F": ['Chicago Union Station [dfvd8t] {Track 18}', 'Homewood [p6grvx] {Track 1}', 'Kankakee [h54cbm]', 'Gilman [r74qt9] {Track 1}', 'Rantoul [2msn9f] {Track 1}', 'Champaign-Urbana [2yrut8]', 'Mattoon [rx5q8m] {Track 1}', 'Effingham [e8yuky]', 'Centralia [xfvf9k] {Track 1}', 'Du Quoin [mgxxjp] {Track 1}', 'Carbondale [g9hrmd]', 'Du Quoin [mgxxjp] {Track 2}', 'Centralia [xfvf9k] {Track 2}', 'Effingham [e8yuky]', 'Mattoon [rx5q8m] {Track 2}', 'Champaign-Urbana [2yrut8]', 'Rantoul [2msn9f] {Track 2}', 'Gilman [r74qt9] {Track 2}', 'Kankakee [h54cbm]', 'Homewood [p6grvx] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 16}', 'LaGrange Rd [ggtbsd] {Track 1}', 'Naperville [mpe4h3] {Track 1}', 'Plano [nhjy2y] {Track 1}', 'Mendota [h77kpb] {Track 1}', 'Princeton [r6xu3y] {Track 1}', 'Kewanee [me7rev] {Track 1}', 'Galesburg [c9canp] {Track 1}', 'Macomb [pqjte2]', 'Quincy [qvp9bq]', 'Macomb [pqjte2]', 'Galesburg [c9canp] {Track 2}'],
+        "Swap": [('Galesburg [c9canp] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +1'), ('Kewanee [me7rev] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +2'), ('Princeton [r6xu3y] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +3'), ('Mendota [h77kpb] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +4'), ('Plano [nhjy2y] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +5'), ('Naperville [mpe4h3] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +6'), ('Quincy [qvp9bq]', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +7'), ('Hannibal [25eeb2]', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +8')],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +1": {
+        "F": ['Galesburg [c9canp] {Track 2}', 'Kewanee [me7rev] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +2": {
+        "F": ['Kewanee [me7rev] {Track 2}', 'Princeton [r6xu3y] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +3": {
+        "F": ['Princeton [r6xu3y] {Track 2}', 'Mendota [h77kpb] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +4": {
+        "F": ['Mendota [h77kpb] {Track 2}', 'Plano [nhjy2y] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +5": {
+        "F": ['Plano [nhjy2y] {Track 2}', 'Naperville [mpe4h3] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +6": {
+        "F": ['Naperville [mpe4h3] {Track 2}', 'LaGrange Rd [ggtbsd] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +7": {
+        "F": ['Quincy [qvp9bq]', 'Hannibal [25eeb2]'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy +8": {
+        "F": ['Hannibal [25eeb2]', 'Quincy [qvp9bq]'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 16}', 'LaGrange Rd [ggtbsd] {Track 1}', 'Naperville [mpe4h3] {Track 1}', 'Plano [nhjy2y] {Track 1}', 'Mendota [h77kpb] {Track 1}', 'Princeton [r6xu3y] {Track 1}', 'Kewanee [me7rev] {Track 1}', 'Galesburg [c9canp] {Track 1}', 'Macomb [pqjte2]', 'Quincy [qvp9bq]', 'Macomb [pqjte2]', 'Galesburg [c9canp] {Track 2}'],
+        "Swap": [('Galesburg [c9canp] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +1'), ('Kewanee [me7rev] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +2'), ('Princeton [r6xu3y] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +3'), ('Mendota [h77kpb] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +4'), ('Plano [nhjy2y] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +5'), ('Naperville [mpe4h3] {Track 2}', '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +6')],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +1": {
+        "F": ['Galesburg [c9canp] {Track 2}', 'Kewanee [me7rev] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +2": {
+        "F": ['Kewanee [me7rev] {Track 2}', 'Princeton [r6xu3y] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +3": {
+        "F": ['Princeton [r6xu3y] {Track 2}', 'Mendota [h77kpb] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +4": {
+        "F": ['Mendota [h77kpb] {Track 2}', 'Plano [nhjy2y] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +5": {
+        "F": ['Plano [nhjy2y] {Track 2}', 'Naperville [mpe4h3] {Track 2}'],
+    },
+    "~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present +6": {
+        "F": ['Naperville [mpe4h3] {Track 2}', 'LaGrange Rd [ggtbsd] {Track 2}'],
     },
     "~ Amtrak / Lincoln Service / Chicago - St. Louis / Fantasy": {
         "F": ['Chicago Union Station [dfvd8t] {Track 22}', 'Summit [6ycmat] {Track 1}', 'Joliet [2mrjq8] {Track 1}', 'Dwight [s6u292]', 'Pontiac [gezf6y] {St. Louis Gateway Station}', 'Bloomington-Normal [8bha9r] {Track 1}', 'Lincoln [3jbkdb]', 'Springfield [qavzua] {Track 1}', 'Carlinville [87grch] {Track 1}', 'Alton [ew8ma5]', 'St. Louis Gateway Station [u8hdd4] {Track 3}', 'Alton [ew8ma5]', 'Carlinville [87grch] {Track 2}', 'Lincoln [3jbkdb]', 'Bloomington-Normal [8bha9r] {Track 2}', 'Pontiac [gezf6y] {St. Louis Gateway Station}', 'Dwight [s6u292]', 'Joliet [2mrjq8] {Track 2}', 'Summit [6ycmat] {Track 2}'],
@@ -5892,6 +7922,12 @@ Segments = {
     "~ Amtrak / Missouri River Runner / St. Louis - Kansas City / Present +3": {
         "F": ['Washington [tq5tyn] {Track 1}', 'Kirkwood [s2czbn] {Track 2}'],
     },
+    "~ Amtrak / Pere Marquette / Chicago - Grand Rapids / Fantasy": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 26}', 'St. Joseph [45ws7f]', 'Bangor [mv45vs]', 'Holland [rm5n3d]', 'Grand Rapids [xufjcg]', 'Holland [rm5n3d]', 'Bangor [mv45vs]', 'St. Joseph [45ws7f]'],
+    },
+    "~ Amtrak / Pere Marquette / Chicago - Grand Rapids / Present": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 26}', 'St. Joseph [45ws7f]', 'Bangor [mv45vs]', 'Holland [rm5n3d]', 'Grand Rapids [xufjcg]', 'Holland [rm5n3d]', 'Bangor [mv45vs]', 'St. Joseph [45ws7f]'],
+    },
     "~ Amtrak / Wolverine / Chicago - Pontiac / Fantasy": {
         "F": ['Chicago Union Station [dfvd8t] {Track 24}', 'Hammond-Whiting [8qc7p8]', 'New Buffalo [umgc8v]', 'Niles [965bd3] {Track 2}', 'Dowagiac [tsd64c] {Track 2}', 'Kalamazoo [x4tsad] {Track 2}', 'Battle Creek [ggxh3v] {Track 1}', 'Albion [kxwsky]', 'Jackson [g6f4dt] {Track 1}', 'Ann Arbor [xkrr4p]', 'Dearborn [kfne5w] {Track 2}', 'Detroit [whjbwc] {Track 1}', 'Royal Oak [pxrvpa] {Track 2}', 'Troy [83zyqq] {Track 2}', 'Pontiac [dkfekm]', 'Troy [83zyqq] {Track 1}', 'Royal Oak [pxrvpa] {Track 1}', 'Dearborn [kfne5w] {Track 1}', 'Ann Arbor [xkrr4p]', 'Jackson [g6f4dt] {Track 2}', 'Albion [kxwsky]', 'Battle Creek [ggxh3v] {Track 2}', 'Kalamazoo [x4tsad] {Track 1}', 'Dowagiac [tsd64c] {Track 1}', 'Niles [965bd3] {Track 1}', 'New Buffalo [umgc8v]', 'Hammond-Whiting [8qc7p8]'],
         "Skip": ['Detroit [whjbwc] {Track 1}', 'Pontiac [dkfekm]', 'Royal Oak [pxrvpa] {Track 1}', 'Royal Oak [pxrvpa] {Track 2}', 'Troy [83zyqq] {Track 1}', 'Troy [83zyqq] {Track 2}'],
@@ -5906,9 +7942,101 @@ Segments = {
     "~ Amtrak / Wolverine / Chicago - Pontiac / Fantasy +3": {
         "F": ['Windsor [jr5wqt]', 'Michigan Central Station [vryf7q] {Track 2}'],
     },
+    "~ CCDOA / Blue Line / Terminal 1 - D Gates / Fantasy": {
+        "F": ['CCDOA / Blue Line / Terminal 1 - D Gates'],
+        "Swap": [('Terminal 1 [yqgt8a] {Track 3}', '~ CCDOA / Blue Line / Terminal 1 - D Gates / Fantasy +1')],
+    },
+    "~ CCDOA / Blue Line / Terminal 1 - D Gates / Fantasy +1": {
+        "F": ['Terminal 1 [yqgt8a] {Track 3}', 'D Gates [73wnse] {Track 2}'],
+    },
+    "~ CCDOA / Blue Line / Terminal 1 - D Gates / Present": {
+        "F": ['CCDOA / Blue Line / Terminal 1 - D Gates'],
+        "Swap": [('Terminal 1 [yqgt8a] {Track 3}', '~ CCDOA / Blue Line / Terminal 1 - D Gates / Present +1')],
+    },
+    "~ CCDOA / Blue Line / Terminal 1 - D Gates / Present +1": {
+        "F": ['Terminal 1 [yqgt8a] {Track 3}', 'D Gates [73wnse] {Track 2}'],
+    },
+    "~ CCDOA / Green Line / Terminal 1 - C Gates / Fantasy": {
+        "F": ['CCDOA / Green Line / Terminal 1 - C Gates'],
+        "Swap": [('Terminal 1 [yqgt8a] {Track 2}', '~ CCDOA / Green Line / Terminal 1 - C Gates / Fantasy +1')],
+    },
+    "~ CCDOA / Green Line / Terminal 1 - C Gates / Fantasy +1": {
+        "F": ['Terminal 1 [yqgt8a] {Track 2}', 'C Gates [abcy58] {Track 2}'],
+    },
+    "~ CCDOA / Green Line / Terminal 1 - C Gates / Present": {
+        "F": ['CCDOA / Green Line / Terminal 1 - C Gates'],
+        "Swap": [('Terminal 1 [yqgt8a] {Track 2}', '~ CCDOA / Green Line / Terminal 1 - C Gates / Present +1')],
+    },
+    "~ CCDOA / Green Line / Terminal 1 - C Gates / Present +1": {
+        "F": ['Terminal 1 [yqgt8a] {Track 2}', 'C Gates [abcy58] {Track 2}'],
+    },
+    "~ CCDOA / Red Line / Terminal 3 - D Gates / Fantasy": {
+        "F": ['CCDOA / Red Line / Terminal 3 - D Gates'],
+        "Swap": [('Terminal 3 [qx99mt] {Track 1}', '~ CCDOA / Red Line / Terminal 3 - D Gates / Fantasy +1')],
+    },
+    "~ CCDOA / Red Line / Terminal 3 - D Gates / Fantasy +1": {
+        "F": ['Terminal 3 [qx99mt] {Track 1}', 'D Gates [73wnse] {Track 3}'],
+    },
+    "~ CCDOA / Red Line / Terminal 3 - D Gates / Present": {
+        "F": ['CCDOA / Red Line / Terminal 3 - D Gates'],
+        "Swap": [('Terminal 3 [qx99mt] {Track 1}', '~ CCDOA / Red Line / Terminal 3 - D Gates / Present +1')],
+    },
+    "~ CCDOA / Red Line / Terminal 3 - D Gates / Present +1": {
+        "F": ['Terminal 3 [qx99mt] {Track 1}', 'D Gates [73wnse] {Track 3}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Fantasy": {
+        "F": ["CDA / ATS / O'Hare Peoplemover"],
+        "Swap": [('MMF [dcy7z6] {Track 2}', 'MMF [dcy7z6] {Track 1}'), ('MMF [dcy7z6] {Track 2}', "~ CDA / ATS / O'Hare Peoplemover / Fantasy +1"), ('Terminal 5 [ugbnah] {Track 2}', "~ CDA / ATS / O'Hare Peoplemover / Fantasy +2"), ('Terminal 3 [ukkrtz] {Track 1}', "~ CDA / ATS / O'Hare Peoplemover / Fantasy +3"), ('Terminal 2 [3xgd55] {Track 2}', "~ CDA / ATS / O'Hare Peoplemover / Fantasy +4"), ('Terminal 1 [w9wy7r] {Track 2}', 'Terminal 1 [w9wy7r] {Track 1}'), ('Terminal 1 [w9wy7r] {Track 2}', "~ CDA / ATS / O'Hare Peoplemover / Fantasy +5"), ('Terminal 2 [3xgd55] {Track 1}', "~ CDA / ATS / O'Hare Peoplemover / Fantasy +6"), ('Terminal 3 [ukkrtz] {Track 2}', "~ CDA / ATS / O'Hare Peoplemover / Fantasy +7")],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Fantasy +1": {
+        "F": ['MMF [dcy7z6] {Track 2}', 'Terminal 5 [ugbnah] {Track 2}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Fantasy +2": {
+        "F": ['Terminal 5 [ugbnah] {Track 2}', 'Terminal 3 [ukkrtz] {Track 1}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Fantasy +3": {
+        "F": ['Terminal 3 [ukkrtz] {Track 1}', 'Terminal 2 [3xgd55] {Track 2}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Fantasy +4": {
+        "F": ['Terminal 2 [3xgd55] {Track 2}', 'Terminal 1 [w9wy7r] {Track 2}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Fantasy +5": {
+        "F": ['Terminal 1 [w9wy7r] {Track 2}', 'Terminal 2 [3xgd55] {Track 1}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Fantasy +6": {
+        "F": ['Terminal 2 [3xgd55] {Track 1}', 'Terminal 3 [ukkrtz] {Track 2}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Fantasy +7": {
+        "F": ['Terminal 3 [ukkrtz] {Track 2}', 'Terminal 5 [ugbnah] {Track 1}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Present": {
+        "F": ["CDA / ATS / O'Hare Peoplemover"],
+        "Swap": [('MMF [dcy7z6] {Track 2}', 'MMF [dcy7z6] {Track 1}'), ('MMF [dcy7z6] {Track 2}', "~ CDA / ATS / O'Hare Peoplemover / Present +1"), ('Terminal 5 [ugbnah] {Track 2}', "~ CDA / ATS / O'Hare Peoplemover / Present +2"), ('Terminal 3 [ukkrtz] {Track 1}', "~ CDA / ATS / O'Hare Peoplemover / Present +3"), ('Terminal 2 [3xgd55] {Track 2}', "~ CDA / ATS / O'Hare Peoplemover / Present +4"), ('Terminal 1 [w9wy7r] {Track 2}', 'Terminal 1 [w9wy7r] {Track 1}'), ('Terminal 1 [w9wy7r] {Track 2}', "~ CDA / ATS / O'Hare Peoplemover / Present +5"), ('Terminal 2 [3xgd55] {Track 1}', "~ CDA / ATS / O'Hare Peoplemover / Present +6"), ('Terminal 3 [ukkrtz] {Track 2}', "~ CDA / ATS / O'Hare Peoplemover / Present +7")],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Present +1": {
+        "F": ['MMF [dcy7z6] {Track 2}', 'Terminal 5 [ugbnah] {Track 2}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Present +2": {
+        "F": ['Terminal 5 [ugbnah] {Track 2}', 'Terminal 3 [ukkrtz] {Track 1}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Present +3": {
+        "F": ['Terminal 3 [ukkrtz] {Track 1}', 'Terminal 2 [3xgd55] {Track 2}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Present +4": {
+        "F": ['Terminal 2 [3xgd55] {Track 2}', 'Terminal 1 [w9wy7r] {Track 2}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Present +5": {
+        "F": ['Terminal 1 [w9wy7r] {Track 2}', 'Terminal 2 [3xgd55] {Track 1}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Present +6": {
+        "F": ['Terminal 2 [3xgd55] {Track 1}', 'Terminal 3 [ukkrtz] {Track 2}'],
+    },
+    "~ CDA / ATS / O'Hare Peoplemover / Present +7": {
+        "F": ['Terminal 3 [ukkrtz] {Track 2}', 'Terminal 5 [ugbnah] {Track 1}'],
+    },
     "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy": {
         "F": ["CTA / Blue Line / O'Hare - Forest Park"],
-        "Swap": [("O'Hare [vsmghv] {Track 3}", "O'Hare [vsmghv] {Track 1}"), ("O'Hare [vsmghv] {Track 3}", "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +1"), ('Rosemont [qdxvxk] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +2"), ('Cumberland [4dbhzq] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +3"), ('Harlem [9yurht] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +4"), ('Jefferson Park [qubhbd] {Track 4}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +5"), ('Montrose [x39n44] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +6"), ('Irving Park [c5c56s] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +7"), ('Addison [wytkfd] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +8"), ('Belmont [whds32] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +9"), ('Logan [t7nz85] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +10"), ('California [7u7wsc] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +11"), ('Western [592dck] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +12"), ('Damen [qscker] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +13"), ('Division [8rxuw3] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +14"), ('Chicago [24eusx] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +15"), ('Grand [x6wwpd] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +16"), ('Clark/Lake [pgdm83] {Track 4}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +17"), ('Washington [zsk695] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +18"), ('Monroe [eapcnj] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +19"), ('Jackson [95u38p] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +20"), ('LaSalle [atzcz8] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +21"), ('Clinton [fnghd3] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +22"), ('UIC-Halsted [pqybrk] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +23"), ('Racine [uj6jtj] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +24"), ('Illinois Medical District [4wsrnh] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +25"), ('Western [bkjgpp] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +26"), ('Kedzie-Homan [ym2k4h] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +27"), ('Pulaski [4tvvb6] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +28"), ('Cicero [fgsf9t] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +29"), ('Austin [acx38y] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +30"), ('Oak Park [t8cyz7] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +31"), ('Harlem [8dk76a] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +32"), ('Forest Park [rr7vjg] {Track 2}', 'Forest Park [rr7vjg] {Track 1}'), ('Forest Park [rr7vjg] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +33"), ('Harlem [8dk76a] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +34"), ('Oak Park [t8cyz7] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +35"), ('Austin [acx38y] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +36"), ('Cicero [fgsf9t] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +37"), ('Pulaski [4tvvb6] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +38"), ('Kedzie-Homan [ym2k4h] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +39"), ('Western [bkjgpp] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +40"), ('Illinois Medical District [4wsrnh] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +41"), ('Racine [uj6jtj] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +42"), ('UIC-Halsted [pqybrk] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +43"), ('Clinton [fnghd3] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +44"), ('LaSalle [atzcz8] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +45"), ('Jackson [95u38p] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +46"), ('Monroe [eapcnj] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +47"), ('Washington [zsk695] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +48"), ('Clark/Lake [pgdm83] {Track 3}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +49"), ('Grand [x6wwpd] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +50"), ('Chicago [24eusx] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +51"), ('Division [8rxuw3] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +52"), ('Damen [qscker] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +53"), ('Western [592dck] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +54"), ('California [7u7wsc] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +55"), ('Logan [t7nz85] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +56"), ('Belmont [whds32] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +57"), ('Addison [wytkfd] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +58"), ('Irving Park [c5c56s] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +59"), ('Montrose [x39n44] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +60"), ('Jefferson Park [qubhbd] {Track 5}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +61"), ('Harlem [9yurht] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +62"), ('Cumberland [4dbhzq] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +63")],
+        "Swap": [("O'Hare [vsmghv] {Track 3}", "O'Hare [vsmghv] {Track 1}"), ("O'Hare [vsmghv] {Track 3}", "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +1"), ('Rosemont [qdxvxk] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +2"), ('Cumberland [4dbhzq] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +3"), ('Harlem [9yurht] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +4"), ('Jefferson Park [qubhbd] {Track 3}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +5"), ('Montrose [x39n44] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +6"), ('Irving Park [c5c56s] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +7"), ('Addison [wytkfd] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +8"), ('Belmont [whds32] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +9"), ('Logan [t7nz85] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +10"), ('California [7u7wsc] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +11"), ('Western [592dck] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +12"), ('Damen [qscker] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +13"), ('Division [8rxuw3] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +14"), ('Chicago [24eusx] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +15"), ('Grand [x6wwpd] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +16"), ('Clark/Lake [pgdm83] {Track 4}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +17"), ('Washington [zsk695] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +18"), ('Monroe [eapcnj] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +19"), ('Jackson [95u38p] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +20"), ('LaSalle [atzcz8] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +21"), ('Clinton [fnghd3] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +22"), ('UIC-Halsted [pqybrk] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +23"), ('Racine [uj6jtj] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +24"), ('Illinois Medical District [4wsrnh] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +25"), ('Western [bkjgpp] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +26"), ('Kedzie-Homan [ym2k4h] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +27"), ('Pulaski [4tvvb6] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +28"), ('Cicero [fgsf9t] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +29"), ('Austin [acx38y] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +30"), ('Oak Park [t8cyz7] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +31"), ('Harlem [8dk76a] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +32"), ('Forest Park [rr7vjg] {Track 2}', 'Forest Park [rr7vjg] {Track 1}'), ('Forest Park [rr7vjg] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +33"), ('Harlem [8dk76a] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +34"), ('Oak Park [t8cyz7] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +35"), ('Austin [acx38y] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +36"), ('Cicero [fgsf9t] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +37"), ('Pulaski [4tvvb6] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +38"), ('Kedzie-Homan [ym2k4h] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +39"), ('Western [bkjgpp] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +40"), ('Illinois Medical District [4wsrnh] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +41"), ('Racine [uj6jtj] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +42"), ('UIC-Halsted [pqybrk] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +43"), ('Clinton [fnghd3] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +44"), ('LaSalle [atzcz8] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +45"), ('Jackson [95u38p] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +46"), ('Monroe [eapcnj] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +47"), ('Washington [zsk695] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +48"), ('Clark/Lake [pgdm83] {Track 3}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +49"), ('Grand [x6wwpd] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +50"), ('Chicago [24eusx] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +51"), ('Division [8rxuw3] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +52"), ('Damen [qscker] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +53"), ('Western [592dck] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +54"), ('California [7u7wsc] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +55"), ('Logan [t7nz85] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +56"), ('Belmont [whds32] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +57"), ('Addison [wytkfd] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +58"), ('Irving Park [c5c56s] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +59"), ('Montrose [x39n44] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +60"), ('Jefferson Park [qubhbd] {Track 4}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +61"), ('Harlem [9yurht] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +62"), ('Cumberland [4dbhzq] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +63")],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +1": {
         "F": ["O'Hare [vsmghv] {Track 3}", 'Rosemont [qdxvxk] {Track 2}'],
@@ -6010,7 +8138,7 @@ Segments = {
         "F": ['Kedzie-Homan [ym2k4h] {Track 2}', 'Western [bkjgpp] {Track 2}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +4": {
-        "F": ['Harlem [9yurht] {Track 2}', 'Jefferson Park [qubhbd] {Track 4}'],
+        "F": ['Harlem [9yurht] {Track 2}', 'Jefferson Park [qubhbd] {Track 3}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +40": {
         "F": ['Western [bkjgpp] {Track 2}', 'Illinois Medical District [4wsrnh] {Track 2}'],
@@ -6043,7 +8171,7 @@ Segments = {
         "F": ['Clark/Lake [pgdm83] {Track 3}', 'Grand [x6wwpd] {Track 2}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +5": {
-        "F": ['Jefferson Park [qubhbd] {Track 4}', 'Montrose [x39n44] {Track 1}'],
+        "F": ['Jefferson Park [qubhbd] {Track 3}', 'Montrose [x39n44] {Track 1}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +50": {
         "F": ['Grand [x6wwpd] {Track 2}', 'Chicago [24eusx] {Track 2}'],
@@ -6079,10 +8207,10 @@ Segments = {
         "F": ['Montrose [x39n44] {Track 1}', 'Irving Park [c5c56s] {Track 1}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +60": {
-        "F": ['Montrose [x39n44] {Track 2}', 'Jefferson Park [qubhbd] {Track 5}'],
+        "F": ['Montrose [x39n44] {Track 2}', 'Jefferson Park [qubhbd] {Track 4}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +61": {
-        "F": ['Jefferson Park [qubhbd] {Track 5}', 'Harlem [9yurht] {Track 1}'],
+        "F": ['Jefferson Park [qubhbd] {Track 4}', 'Harlem [9yurht] {Track 1}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy +62": {
         "F": ['Harlem [9yurht] {Track 1}', 'Cumberland [4dbhzq] {Track 1}'],
@@ -6101,7 +8229,7 @@ Segments = {
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Present": {
         "F": ["CTA / Blue Line / O'Hare - Forest Park"],
-        "Swap": [("O'Hare [vsmghv] {Track 3}", "O'Hare [vsmghv] {Track 1}"), ("O'Hare [vsmghv] {Track 3}", "~ CTA / Blue Line / O'Hare - Forest Park / Present +1"), ('Rosemont [qdxvxk] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +2"), ('Cumberland [4dbhzq] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +3"), ('Harlem [9yurht] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +4"), ('Jefferson Park [qubhbd] {Track 4}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +5"), ('Montrose [x39n44] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +6"), ('Irving Park [c5c56s] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +7"), ('Addison [wytkfd] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +8"), ('Belmont [whds32] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +9"), ('Logan [t7nz85] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +10"), ('California [7u7wsc] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +11"), ('Western [592dck] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +12"), ('Damen [qscker] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +13"), ('Division [8rxuw3] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +14"), ('Chicago [24eusx] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +15"), ('Grand [x6wwpd] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +16"), ('Clark/Lake [pgdm83] {Track 4}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +17"), ('Washington [zsk695] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +18"), ('Monroe [eapcnj] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +19"), ('Jackson [95u38p] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +20"), ('LaSalle [atzcz8] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +21"), ('Clinton [fnghd3] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +22"), ('UIC-Halsted [pqybrk] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +23"), ('Racine [uj6jtj] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +24"), ('Illinois Medical District [4wsrnh] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +25"), ('Western [bkjgpp] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +26"), ('Kedzie-Homan [ym2k4h] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +27"), ('Pulaski [4tvvb6] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +28"), ('Cicero [fgsf9t] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +29"), ('Austin [acx38y] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +30"), ('Oak Park [t8cyz7] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +31"), ('Harlem [8dk76a] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +32"), ('Forest Park [rr7vjg] {Track 2}', 'Forest Park [rr7vjg] {Track 1}'), ('Forest Park [rr7vjg] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +33"), ('Harlem [8dk76a] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +34"), ('Oak Park [t8cyz7] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +35"), ('Austin [acx38y] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +36"), ('Cicero [fgsf9t] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +37"), ('Pulaski [4tvvb6] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +38"), ('Kedzie-Homan [ym2k4h] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +39"), ('Western [bkjgpp] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +40"), ('Illinois Medical District [4wsrnh] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +41"), ('Racine [uj6jtj] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +42"), ('UIC-Halsted [pqybrk] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +43"), ('Clinton [fnghd3] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +44"), ('LaSalle [atzcz8] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +45"), ('Jackson [95u38p] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +46"), ('Monroe [eapcnj] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +47"), ('Washington [zsk695] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +48"), ('Clark/Lake [pgdm83] {Track 3}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +49"), ('Grand [x6wwpd] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +50"), ('Chicago [24eusx] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +51"), ('Division [8rxuw3] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +52"), ('Damen [qscker] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +53"), ('Western [592dck] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +54"), ('California [7u7wsc] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +55"), ('Logan [t7nz85] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +56"), ('Belmont [whds32] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +57"), ('Addison [wytkfd] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +58"), ('Irving Park [c5c56s] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +59"), ('Montrose [x39n44] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +60"), ('Jefferson Park [qubhbd] {Track 5}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +61"), ('Harlem [9yurht] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +62"), ('Cumberland [4dbhzq] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +63")],
+        "Swap": [("O'Hare [vsmghv] {Track 3}", "O'Hare [vsmghv] {Track 1}"), ("O'Hare [vsmghv] {Track 3}", "~ CTA / Blue Line / O'Hare - Forest Park / Present +1"), ('Rosemont [qdxvxk] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +2"), ('Cumberland [4dbhzq] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +3"), ('Harlem [9yurht] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +4"), ('Jefferson Park [qubhbd] {Track 3}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +5"), ('Montrose [x39n44] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +6"), ('Irving Park [c5c56s] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +7"), ('Addison [wytkfd] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +8"), ('Belmont [whds32] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +9"), ('Logan [t7nz85] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +10"), ('California [7u7wsc] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +11"), ('Western [592dck] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +12"), ('Damen [qscker] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +13"), ('Division [8rxuw3] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +14"), ('Chicago [24eusx] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +15"), ('Grand [x6wwpd] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +16"), ('Clark/Lake [pgdm83] {Track 4}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +17"), ('Washington [zsk695] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +18"), ('Monroe [eapcnj] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +19"), ('Jackson [95u38p] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +20"), ('LaSalle [atzcz8] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +21"), ('Clinton [fnghd3] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +22"), ('UIC-Halsted [pqybrk] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +23"), ('Racine [uj6jtj] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +24"), ('Illinois Medical District [4wsrnh] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +25"), ('Western [bkjgpp] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +26"), ('Kedzie-Homan [ym2k4h] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +27"), ('Pulaski [4tvvb6] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +28"), ('Cicero [fgsf9t] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +29"), ('Austin [acx38y] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +30"), ('Oak Park [t8cyz7] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +31"), ('Harlem [8dk76a] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +32"), ('Forest Park [rr7vjg] {Track 2}', 'Forest Park [rr7vjg] {Track 1}'), ('Forest Park [rr7vjg] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +33"), ('Harlem [8dk76a] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +34"), ('Oak Park [t8cyz7] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +35"), ('Austin [acx38y] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +36"), ('Cicero [fgsf9t] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +37"), ('Pulaski [4tvvb6] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +38"), ('Kedzie-Homan [ym2k4h] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +39"), ('Western [bkjgpp] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +40"), ('Illinois Medical District [4wsrnh] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +41"), ('Racine [uj6jtj] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +42"), ('UIC-Halsted [pqybrk] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +43"), ('Clinton [fnghd3] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +44"), ('LaSalle [atzcz8] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +45"), ('Jackson [95u38p] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +46"), ('Monroe [eapcnj] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +47"), ('Washington [zsk695] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +48"), ('Clark/Lake [pgdm83] {Track 3}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +49"), ('Grand [x6wwpd] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +50"), ('Chicago [24eusx] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +51"), ('Division [8rxuw3] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +52"), ('Damen [qscker] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +53"), ('Western [592dck] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +54"), ('California [7u7wsc] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +55"), ('Logan [t7nz85] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +56"), ('Belmont [whds32] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +57"), ('Addison [wytkfd] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +58"), ('Irving Park [c5c56s] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +59"), ('Montrose [x39n44] {Track 2}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +60"), ('Jefferson Park [qubhbd] {Track 4}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +61"), ('Harlem [9yurht] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +62"), ('Cumberland [4dbhzq] {Track 1}', "~ CTA / Blue Line / O'Hare - Forest Park / Present +63")],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Present +1": {
         "F": ["O'Hare [vsmghv] {Track 3}", 'Rosemont [qdxvxk] {Track 2}'],
@@ -6203,7 +8331,7 @@ Segments = {
         "F": ['Kedzie-Homan [ym2k4h] {Track 2}', 'Western [bkjgpp] {Track 2}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Present +4": {
-        "F": ['Harlem [9yurht] {Track 2}', 'Jefferson Park [qubhbd] {Track 4}'],
+        "F": ['Harlem [9yurht] {Track 2}', 'Jefferson Park [qubhbd] {Track 3}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Present +40": {
         "F": ['Western [bkjgpp] {Track 2}', 'Illinois Medical District [4wsrnh] {Track 2}'],
@@ -6236,7 +8364,7 @@ Segments = {
         "F": ['Clark/Lake [pgdm83] {Track 3}', 'Grand [x6wwpd] {Track 2}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Present +5": {
-        "F": ['Jefferson Park [qubhbd] {Track 4}', 'Montrose [x39n44] {Track 1}'],
+        "F": ['Jefferson Park [qubhbd] {Track 3}', 'Montrose [x39n44] {Track 1}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Present +50": {
         "F": ['Grand [x6wwpd] {Track 2}', 'Chicago [24eusx] {Track 2}'],
@@ -6272,10 +8400,10 @@ Segments = {
         "F": ['Montrose [x39n44] {Track 1}', 'Irving Park [c5c56s] {Track 1}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Present +60": {
-        "F": ['Montrose [x39n44] {Track 2}', 'Jefferson Park [qubhbd] {Track 5}'],
+        "F": ['Montrose [x39n44] {Track 2}', 'Jefferson Park [qubhbd] {Track 4}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Present +61": {
-        "F": ['Jefferson Park [qubhbd] {Track 5}', 'Harlem [9yurht] {Track 1}'],
+        "F": ['Jefferson Park [qubhbd] {Track 4}', 'Harlem [9yurht] {Track 1}'],
     },
     "~ CTA / Blue Line / O'Hare - Forest Park / Present +62": {
         "F": ['Harlem [9yurht] {Track 1}', 'Cumberland [4dbhzq] {Track 1}'],
@@ -8148,52 +10276,6 @@ Segments = {
     "~ LA Metro / K Line / Expo - Marine / Present +9": {
         "F": ['Aviation/Century [9ms6ma] {Track 1}', 'Mariposa [dw234k] {Track 1}'],
     },
-    "~ LAS Airport / Airport Trams / Terminal 1 - C Gates / Fantasy": {
-        "F": ['LAS Airport / Airport Trams / Terminal 1 - C Gates'],
-        "Skip": ['Terminal 1 [yqgt8a] {Track 2}'],
-    },
-    "~ LAS Airport / Blue Line / Terminal 1 - D Gates / Fantasy": {
-        "F": ['LAS Airport / Blue Line / Terminal 1 - D Gates'],
-        "Swap": [('Terminal 1 [yqgt8a] {Track 3}', '~ LAS Airport / Blue Line / Terminal 1 - D Gates / Fantasy +1')],
-    },
-    "~ LAS Airport / Blue Line / Terminal 1 - D Gates / Fantasy +1": {
-        "F": ['Terminal 1 [yqgt8a] {Track 3}', 'D Gates [73wnse] {Track 2}'],
-    },
-    "~ LAS Airport / Blue Line / Terminal 1 - D Gates / Present": {
-        "F": ['LAS Airport / Blue Line / Terminal 1 - D Gates'],
-        "Swap": [('Terminal 1 [yqgt8a] {Track 3}', '~ LAS Airport / Blue Line / Terminal 1 - D Gates / Present +1')],
-    },
-    "~ LAS Airport / Blue Line / Terminal 1 - D Gates / Present +1": {
-        "F": ['Terminal 1 [yqgt8a] {Track 3}', 'D Gates [73wnse] {Track 2}'],
-    },
-    "~ LAS Airport / Green Line / Terminal 1 - C Gates / Fantasy": {
-        "F": ['LAS Airport / Green Line / Terminal 1 - C Gates'],
-        "Swap": [('Terminal 1 [yqgt8a] {Track 2}', '~ LAS Airport / Green Line / Terminal 1 - C Gates / Fantasy +1')],
-    },
-    "~ LAS Airport / Green Line / Terminal 1 - C Gates / Fantasy +1": {
-        "F": ['Terminal 1 [yqgt8a] {Track 2}', 'C Gates [abcy58] {Track 2}'],
-    },
-    "~ LAS Airport / Green Line / Terminal 1 - C Gates / Present": {
-        "F": ['LAS Airport / Green Line / Terminal 1 - C Gates'],
-        "Swap": [('Terminal 1 [yqgt8a] {Track 2}', '~ LAS Airport / Green Line / Terminal 1 - C Gates / Present +1')],
-    },
-    "~ LAS Airport / Green Line / Terminal 1 - C Gates / Present +1": {
-        "F": ['Terminal 1 [yqgt8a] {Track 2}', 'C Gates [abcy58] {Track 2}'],
-    },
-    "~ LAS Airport / Red Line / Terminal 3 - D Gates / Fantasy": {
-        "F": ['LAS Airport / Red Line / Terminal 3 - D Gates'],
-        "Swap": [('Terminal 3 [qx99mt] {Track 1}', '~ LAS Airport / Red Line / Terminal 3 - D Gates / Fantasy +1')],
-    },
-    "~ LAS Airport / Red Line / Terminal 3 - D Gates / Fantasy +1": {
-        "F": ['Terminal 3 [qx99mt] {Track 1}', 'D Gates [73wnse] {Track 3}'],
-    },
-    "~ LAS Airport / Red Line / Terminal 3 - D Gates / Present": {
-        "F": ['LAS Airport / Red Line / Terminal 3 - D Gates'],
-        "Swap": [('Terminal 3 [qx99mt] {Track 1}', '~ LAS Airport / Red Line / Terminal 3 - D Gates / Present +1')],
-    },
-    "~ LAS Airport / Red Line / Terminal 3 - D Gates / Present +1": {
-        "F": ['Terminal 3 [qx99mt] {Track 1}', 'D Gates [73wnse] {Track 3}'],
-    },
     "~ MGM Resorts / ARIA Express / Park MGM - Bellagio / Fantasy": {
         "F": ['MGM Resorts / ARIA Express / Park MGM - Bellagio'],
         "Swap": [('Park MGM [ge9s59] {Track 2}', '~ MGM Resorts / ARIA Express / Park MGM - Bellagio / Fantasy +1'), ('The Crystals [4nme59] {Track 2}', '~ MGM Resorts / ARIA Express / Park MGM - Bellagio / Fantasy +2')],
@@ -8240,6 +10322,308 @@ Segments = {
     "~ MGM Resorts / Mandalay Bay Tram / Mandalay Bay - Excalibur / Present +3": {
         "F": ['Excalibur [pkbd8d] {Track 2}', 'Excalibur North [q5q789] {Track 2}'],
     },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy": {
+        "F": ['Metra / BNSF / Chicago - Aurora'],
+        "Swap": [('Chicago Union Station [dfvd8t] {Track 4}', 'Chicago Union Station [dfvd8t] {Track 12}'), ('Chicago Union Station [dfvd8t] {Track 4}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +1'), ('Halsted St [5k9fsr] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +2'), ('Western Ave [ym9eza] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +3'), ('Cicero [ph25jt] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +4'), ('LaVergne [kpptjj] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +5'), ('Berwyn [5abay7] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +6'), ('Harlem Ave [nbx4b6] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +7'), ('Riverside [yeqfrq] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +8'), ('Hollywood (Zoo Stop) [rmp4nh] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +9'), ('Brookfield [qj82v3] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +10'), ('Congress Park [xwqcfg] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +11'), ('LaGrange Rd [ggtbsd] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +12'), ('Stone Ave [x3hk5c] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +13'), ('Western Springs [ghcf2g] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +14'), ('Highlands [m4wskj] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +15'), ('Hinsdale [pz9pcm] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +16'), ('West Hinsdale [2qcvtt] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +17'), ('Clarendon Hills [3knxka] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +18'), ('Westmont [btadkm] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +19'), ('Fairview Ave [bhz6yu] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +20'), ('Downers Grove Main St [ft3nzb] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +21'), ('Belmont [ckvcqk] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +22'), ('Lisle [7jvutc] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +23'), ('Naperville [mpe4h3] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +24'), ('Route 59 [ury9fj] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +25'), ('Aurora [bb5tmg] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +26'), ('Route 59 [ury9fj] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +27'), ('Naperville [mpe4h3] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +28'), ('Lisle [7jvutc] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +29'), ('Belmont [ckvcqk] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +30'), ('Downers Grove Main St [ft3nzb] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +31'), ('Fairview Ave [bhz6yu] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +32'), ('Westmont [btadkm] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +33'), ('Clarendon Hills [3knxka] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +34'), ('West Hinsdale [2qcvtt] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +35'), ('Hinsdale [pz9pcm] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +36'), ('Highlands [m4wskj] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +37'), ('Western Springs [ghcf2g] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +38'), ('Stone Ave [x3hk5c] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +39'), ('LaGrange Rd [ggtbsd] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +40'), ('Congress Park [xwqcfg] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +41'), ('Brookfield [qj82v3] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +42'), ('Hollywood (Zoo Stop) [rmp4nh] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +43'), ('Riverside [yeqfrq] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +44'), ('Harlem Ave [nbx4b6] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +45'), ('Berwyn [5abay7] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +46'), ('LaVergne [kpptjj] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +47'), ('Cicero [ph25jt] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +48'), ('Western Ave [ym9eza] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Fantasy +49'), ('Halsted St [5k9fsr] {Track 2}', 'Halsted St [5k9fsr] {Track 1}')],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +1": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 4}', 'Halsted St [5k9fsr] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +10": {
+        "F": ['Brookfield [qj82v3] {Track 1}', 'Congress Park [xwqcfg] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +11": {
+        "F": ['Congress Park [xwqcfg] {Track 1}', 'LaGrange Rd [ggtbsd] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +12": {
+        "F": ['LaGrange Rd [ggtbsd] {Track 1}', 'Stone Ave [x3hk5c] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +13": {
+        "F": ['Stone Ave [x3hk5c] {Track 1}', 'Western Springs [ghcf2g] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +14": {
+        "F": ['Western Springs [ghcf2g] {Track 1}', 'Highlands [m4wskj] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +15": {
+        "F": ['Highlands [m4wskj] {Track 1}', 'Hinsdale [pz9pcm] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +16": {
+        "F": ['Hinsdale [pz9pcm] {Track 1}', 'West Hinsdale [2qcvtt] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +17": {
+        "F": ['West Hinsdale [2qcvtt] {Track 1}', 'Clarendon Hills [3knxka] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +18": {
+        "F": ['Clarendon Hills [3knxka] {Track 1}', 'Westmont [btadkm] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +19": {
+        "F": ['Westmont [btadkm] {Track 1}', 'Fairview Ave [bhz6yu] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +2": {
+        "F": ['Halsted St [5k9fsr] {Track 1}', 'Western Ave [ym9eza] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +20": {
+        "F": ['Fairview Ave [bhz6yu] {Track 1}', 'Downers Grove Main St [ft3nzb] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +21": {
+        "F": ['Downers Grove Main St [ft3nzb] {Track 1}', 'Belmont [ckvcqk] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +22": {
+        "F": ['Belmont [ckvcqk] {Track 1}', 'Lisle [7jvutc] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +23": {
+        "F": ['Lisle [7jvutc] {Track 1}', 'Naperville [mpe4h3] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +24": {
+        "F": ['Naperville [mpe4h3] {Track 1}', 'Route 59 [ury9fj] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +25": {
+        "F": ['Route 59 [ury9fj] {Track 1}', 'Aurora [bb5tmg] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +26": {
+        "F": ['Aurora [bb5tmg] {Track 2}', 'Route 59 [ury9fj] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +27": {
+        "F": ['Route 59 [ury9fj] {Track 2}', 'Naperville [mpe4h3] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +28": {
+        "F": ['Naperville [mpe4h3] {Track 2}', 'Lisle [7jvutc] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +29": {
+        "F": ['Lisle [7jvutc] {Track 2}', 'Belmont [ckvcqk] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +3": {
+        "F": ['Western Ave [ym9eza] {Track 1}', 'Cicero [ph25jt] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +30": {
+        "F": ['Belmont [ckvcqk] {Track 2}', 'Downers Grove Main St [ft3nzb] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +31": {
+        "F": ['Downers Grove Main St [ft3nzb] {Track 2}', 'Fairview Ave [bhz6yu] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +32": {
+        "F": ['Fairview Ave [bhz6yu] {Track 2}', 'Westmont [btadkm] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +33": {
+        "F": ['Westmont [btadkm] {Track 2}', 'Clarendon Hills [3knxka] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +34": {
+        "F": ['Clarendon Hills [3knxka] {Track 2}', 'West Hinsdale [2qcvtt] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +35": {
+        "F": ['West Hinsdale [2qcvtt] {Track 2}', 'Hinsdale [pz9pcm] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +36": {
+        "F": ['Hinsdale [pz9pcm] {Track 2}', 'Highlands [m4wskj] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +37": {
+        "F": ['Highlands [m4wskj] {Track 2}', 'Western Springs [ghcf2g] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +38": {
+        "F": ['Western Springs [ghcf2g] {Track 2}', 'Stone Ave [x3hk5c] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +39": {
+        "F": ['Stone Ave [x3hk5c] {Track 2}', 'LaGrange Rd [ggtbsd] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +4": {
+        "F": ['Cicero [ph25jt] {Track 1}', 'LaVergne [kpptjj] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +40": {
+        "F": ['LaGrange Rd [ggtbsd] {Track 2}', 'Congress Park [xwqcfg] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +41": {
+        "F": ['Congress Park [xwqcfg] {Track 2}', 'Brookfield [qj82v3] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +42": {
+        "F": ['Brookfield [qj82v3] {Track 2}', 'Hollywood (Zoo Stop) [rmp4nh] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +43": {
+        "F": ['Hollywood (Zoo Stop) [rmp4nh] {Track 2}', 'Riverside [yeqfrq] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +44": {
+        "F": ['Riverside [yeqfrq] {Track 2}', 'Harlem Ave [nbx4b6] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +45": {
+        "F": ['Harlem Ave [nbx4b6] {Track 2}', 'Berwyn [5abay7] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +46": {
+        "F": ['Berwyn [5abay7] {Track 2}', 'LaVergne [kpptjj] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +47": {
+        "F": ['LaVergne [kpptjj] {Track 2}', 'Cicero [ph25jt] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +48": {
+        "F": ['Cicero [ph25jt] {Track 2}', 'Western Ave [ym9eza] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +49": {
+        "F": ['Western Ave [ym9eza] {Track 2}', 'Halsted St [5k9fsr] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +5": {
+        "F": ['LaVergne [kpptjj] {Track 1}', 'Berwyn [5abay7] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +6": {
+        "F": ['Berwyn [5abay7] {Track 1}', 'Harlem Ave [nbx4b6] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +7": {
+        "F": ['Harlem Ave [nbx4b6] {Track 1}', 'Riverside [yeqfrq] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +8": {
+        "F": ['Riverside [yeqfrq] {Track 1}', 'Hollywood (Zoo Stop) [rmp4nh] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Fantasy +9": {
+        "F": ['Hollywood (Zoo Stop) [rmp4nh] {Track 1}', 'Brookfield [qj82v3] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present": {
+        "F": ['Metra / BNSF / Chicago - Aurora'],
+        "Swap": [('Chicago Union Station [dfvd8t] {Track 4}', 'Chicago Union Station [dfvd8t] {Track 12}'), ('Chicago Union Station [dfvd8t] {Track 4}', '~ Metra / BNSF / Chicago - Aurora / Present +1'), ('Halsted St [5k9fsr] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +2'), ('Western Ave [ym9eza] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +3'), ('Cicero [ph25jt] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +4'), ('LaVergne [kpptjj] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +5'), ('Berwyn [5abay7] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +6'), ('Harlem Ave [nbx4b6] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +7'), ('Riverside [yeqfrq] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +8'), ('Hollywood (Zoo Stop) [rmp4nh] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +9'), ('Brookfield [qj82v3] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +10'), ('Congress Park [xwqcfg] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +11'), ('LaGrange Rd [ggtbsd] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +12'), ('Stone Ave [x3hk5c] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +13'), ('Western Springs [ghcf2g] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +14'), ('Highlands [m4wskj] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +15'), ('Hinsdale [pz9pcm] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +16'), ('West Hinsdale [2qcvtt] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +17'), ('Clarendon Hills [3knxka] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +18'), ('Westmont [btadkm] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +19'), ('Fairview Ave [bhz6yu] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +20'), ('Downers Grove Main St [ft3nzb] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +21'), ('Belmont [ckvcqk] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +22'), ('Lisle [7jvutc] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +23'), ('Naperville [mpe4h3] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +24'), ('Route 59 [ury9fj] {Track 1}', '~ Metra / BNSF / Chicago - Aurora / Present +25'), ('Aurora [bb5tmg] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +26'), ('Route 59 [ury9fj] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +27'), ('Naperville [mpe4h3] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +28'), ('Lisle [7jvutc] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +29'), ('Belmont [ckvcqk] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +30'), ('Downers Grove Main St [ft3nzb] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +31'), ('Fairview Ave [bhz6yu] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +32'), ('Westmont [btadkm] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +33'), ('Clarendon Hills [3knxka] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +34'), ('West Hinsdale [2qcvtt] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +35'), ('Hinsdale [pz9pcm] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +36'), ('Highlands [m4wskj] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +37'), ('Western Springs [ghcf2g] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +38'), ('Stone Ave [x3hk5c] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +39'), ('LaGrange Rd [ggtbsd] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +40'), ('Congress Park [xwqcfg] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +41'), ('Brookfield [qj82v3] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +42'), ('Hollywood (Zoo Stop) [rmp4nh] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +43'), ('Riverside [yeqfrq] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +44'), ('Harlem Ave [nbx4b6] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +45'), ('Berwyn [5abay7] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +46'), ('LaVergne [kpptjj] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +47'), ('Cicero [ph25jt] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +48'), ('Western Ave [ym9eza] {Track 2}', '~ Metra / BNSF / Chicago - Aurora / Present +49'), ('Halsted St [5k9fsr] {Track 2}', 'Halsted St [5k9fsr] {Track 1}')],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +1": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 4}', 'Halsted St [5k9fsr] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +10": {
+        "F": ['Brookfield [qj82v3] {Track 1}', 'Congress Park [xwqcfg] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +11": {
+        "F": ['Congress Park [xwqcfg] {Track 1}', 'LaGrange Rd [ggtbsd] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +12": {
+        "F": ['LaGrange Rd [ggtbsd] {Track 1}', 'Stone Ave [x3hk5c] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +13": {
+        "F": ['Stone Ave [x3hk5c] {Track 1}', 'Western Springs [ghcf2g] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +14": {
+        "F": ['Western Springs [ghcf2g] {Track 1}', 'Highlands [m4wskj] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +15": {
+        "F": ['Highlands [m4wskj] {Track 1}', 'Hinsdale [pz9pcm] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +16": {
+        "F": ['Hinsdale [pz9pcm] {Track 1}', 'West Hinsdale [2qcvtt] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +17": {
+        "F": ['West Hinsdale [2qcvtt] {Track 1}', 'Clarendon Hills [3knxka] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +18": {
+        "F": ['Clarendon Hills [3knxka] {Track 1}', 'Westmont [btadkm] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +19": {
+        "F": ['Westmont [btadkm] {Track 1}', 'Fairview Ave [bhz6yu] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +2": {
+        "F": ['Halsted St [5k9fsr] {Track 1}', 'Western Ave [ym9eza] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +20": {
+        "F": ['Fairview Ave [bhz6yu] {Track 1}', 'Downers Grove Main St [ft3nzb] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +21": {
+        "F": ['Downers Grove Main St [ft3nzb] {Track 1}', 'Belmont [ckvcqk] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +22": {
+        "F": ['Belmont [ckvcqk] {Track 1}', 'Lisle [7jvutc] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +23": {
+        "F": ['Lisle [7jvutc] {Track 1}', 'Naperville [mpe4h3] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +24": {
+        "F": ['Naperville [mpe4h3] {Track 1}', 'Route 59 [ury9fj] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +25": {
+        "F": ['Route 59 [ury9fj] {Track 1}', 'Aurora [bb5tmg] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +26": {
+        "F": ['Aurora [bb5tmg] {Track 2}', 'Route 59 [ury9fj] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +27": {
+        "F": ['Route 59 [ury9fj] {Track 2}', 'Naperville [mpe4h3] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +28": {
+        "F": ['Naperville [mpe4h3] {Track 2}', 'Lisle [7jvutc] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +29": {
+        "F": ['Lisle [7jvutc] {Track 2}', 'Belmont [ckvcqk] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +3": {
+        "F": ['Western Ave [ym9eza] {Track 1}', 'Cicero [ph25jt] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +30": {
+        "F": ['Belmont [ckvcqk] {Track 2}', 'Downers Grove Main St [ft3nzb] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +31": {
+        "F": ['Downers Grove Main St [ft3nzb] {Track 2}', 'Fairview Ave [bhz6yu] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +32": {
+        "F": ['Fairview Ave [bhz6yu] {Track 2}', 'Westmont [btadkm] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +33": {
+        "F": ['Westmont [btadkm] {Track 2}', 'Clarendon Hills [3knxka] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +34": {
+        "F": ['Clarendon Hills [3knxka] {Track 2}', 'West Hinsdale [2qcvtt] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +35": {
+        "F": ['West Hinsdale [2qcvtt] {Track 2}', 'Hinsdale [pz9pcm] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +36": {
+        "F": ['Hinsdale [pz9pcm] {Track 2}', 'Highlands [m4wskj] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +37": {
+        "F": ['Highlands [m4wskj] {Track 2}', 'Western Springs [ghcf2g] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +38": {
+        "F": ['Western Springs [ghcf2g] {Track 2}', 'Stone Ave [x3hk5c] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +39": {
+        "F": ['Stone Ave [x3hk5c] {Track 2}', 'LaGrange Rd [ggtbsd] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +4": {
+        "F": ['Cicero [ph25jt] {Track 1}', 'LaVergne [kpptjj] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +40": {
+        "F": ['LaGrange Rd [ggtbsd] {Track 2}', 'Congress Park [xwqcfg] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +41": {
+        "F": ['Congress Park [xwqcfg] {Track 2}', 'Brookfield [qj82v3] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +42": {
+        "F": ['Brookfield [qj82v3] {Track 2}', 'Hollywood (Zoo Stop) [rmp4nh] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +43": {
+        "F": ['Hollywood (Zoo Stop) [rmp4nh] {Track 2}', 'Riverside [yeqfrq] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +44": {
+        "F": ['Riverside [yeqfrq] {Track 2}', 'Harlem Ave [nbx4b6] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +45": {
+        "F": ['Harlem Ave [nbx4b6] {Track 2}', 'Berwyn [5abay7] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +46": {
+        "F": ['Berwyn [5abay7] {Track 2}', 'LaVergne [kpptjj] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +47": {
+        "F": ['LaVergne [kpptjj] {Track 2}', 'Cicero [ph25jt] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +48": {
+        "F": ['Cicero [ph25jt] {Track 2}', 'Western Ave [ym9eza] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +49": {
+        "F": ['Western Ave [ym9eza] {Track 2}', 'Halsted St [5k9fsr] {Track 2}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +5": {
+        "F": ['LaVergne [kpptjj] {Track 1}', 'Berwyn [5abay7] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +6": {
+        "F": ['Berwyn [5abay7] {Track 1}', 'Harlem Ave [nbx4b6] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +7": {
+        "F": ['Harlem Ave [nbx4b6] {Track 1}', 'Riverside [yeqfrq] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +8": {
+        "F": ['Riverside [yeqfrq] {Track 1}', 'Hollywood (Zoo Stop) [rmp4nh] {Track 1}'],
+    },
+    "~ Metra / BNSF / Chicago - Aurora / Present +9": {
+        "F": ['Hollywood (Zoo Stop) [rmp4nh] {Track 1}', 'Brookfield [qj82v3] {Track 1}'],
+    },
     "~ Metra / HC / Chicago - Joliet / Fantasy": {
         "F": ['Chicago Union Station [dfvd8t] {Track 2}', 'Summit [6ycmat] {Track 1}', 'Willow Springs [s835wv] {Track 1}', 'Lemont [ekusfu] {Track 1}', 'Romeoville [8esx6p] {Track 2}', 'Lockport [2577yq] {Track 1}', 'Joliet [2mrjq8] {Track 1}', 'Lockport [2577yq] {Track 2}', 'Lemont [ekusfu] {Track 2}', 'Willow Springs [s835wv] {Track 2}', 'Summit [6ycmat] {Track 2}'],
         "Swap": [('Chicago Union Station [dfvd8t] {Track 2}', '~ Metra / HC / Chicago - Joliet / Fantasy +1'), ('Summit [6ycmat] {Track 2}', '~ Metra / HC / Chicago - Joliet / Fantasy +2')],
@@ -8253,333 +10637,1705 @@ Segments = {
     "~ Metra / HC / Chicago - Joliet / Present": {
         "F": ['Chicago Union Station [dfvd8t] {Track 2}', 'Summit [6ycmat] {Track 1}', 'Willow Springs [s835wv] {Track 1}', 'Lemont [ekusfu] {Track 1}', 'Romeoville [8esx6p] {Track 2}', 'Lockport [2577yq] {Track 1}', 'Joliet [2mrjq8] {Track 1}', 'Lockport [2577yq] {Track 2}', 'Lemont [ekusfu] {Track 2}', 'Willow Springs [s835wv] {Track 2}', 'Summit [6ycmat] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy": {
-        "F": ['Millennium Station [vbckv3] {Track 1}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}', '18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 1}', '79th St (Chatham) [t3mfcs] {Track 1}', '87th St (Woodruff) [qtnssv] {Track 1}', '91st St (Chesterfield) [3rez6a] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}', '103rd St (Rosemoor) [65xeu7] {Track 1}', '107th St [9jmfcc] {Track 1}', '111th St (Pullman) [zu643w] {Track 1}', 'Kensington (115th St) [vck2p9] {Track 1}', 'State St [cmgctn]', 'Stewart Ridge [nhw39m]', 'West Pullman [fekyq9] {Track 1}', 'Racine Ave [hr56rz]', 'Ashland Ave [ghz6p2]', 'Burr Oak [pn7ky9]', 'Blue Island [jcbbrd] {Track 1}', 'Burr Oak [pn7ky9]', 'Ashland Ave [ghz6p2]', 'Racine Ave [hr56rz]', 'West Pullman [fekyq9] {Track 2}', 'Stewart Ridge [nhw39m]', 'State St [cmgctn]', 'Kensington (115th St) [vck2p9] {Track 2}'],
-        "Swap": [('Kensington (115th St) [vck2p9] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +1'), ('111th St (Pullman) [zu643w] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +2'), ('107th St [9jmfcc] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +3'), ('103rd St (Rosemoor) [65xeu7] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +4'), ('95th St (Chicago State University) [cap9xq] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +5'), ('87th St (Woodruff) [qtnssv] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +6'), ('79th St (Chatham) [t3mfcs] {Track 1}', '~ Metra / ME / Millennium - Blue Island / Fantasy +7'), ('83rd St (Avalon Park) [vvd3nm] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +8'), ('79th St (Chatham) [t3mfcs] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +9'), ('75th St (Grand Crossing) [fpdh8x] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +10'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Fantasy +11'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +12'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Fantasy +13'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +14'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +15'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +16'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +17'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Fantasy +18'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Fantasy +19')],
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 9}', 'Western Ave [u767ct] {Track 2}', 'Healy [87g3tg] {Track 2}', 'Grayland [wx3yru] {Track 2}', 'Mayfair [h3saas] {Track 2}', 'Forest Glen [5nhmc2] {Track 2}', 'Edgebrook [hjrnd6] {Track 2}', 'Morton Grove [zqf8h2] {Track 2}', 'Golf [7g8frb] {Track 2}', 'Glenview [tdy5ba] {Track 2}', 'The Glen of North Glenview [tapggz] {Track 2}', 'Northbrook [7qnwea] {Track 2}', 'Lake Cook Rd [6qcwph] {Track 2}', 'Deerfield [thd8ym] {Track 2}', 'Lake Forest [9gdqhw] {Track 2}', 'Libertyville [4s3wrc]', 'Prairie Crossing [tarabs]', 'Grayslake [cgxajk] {Track 2}', 'Round Lake [7htw9f]', 'Long Lake [emj9zf]', 'Ingleside [p6ddbc]', 'Fox Lake [fxp6x8]', 'Ingleside [p6ddbc]', 'Long Lake [emj9zf]', 'Round Lake [7htw9f]', 'Grayslake [cgxajk] {Track 1}', 'Prairie Crossing [tarabs]', 'Libertyville [4s3wrc]', 'Lake Forest [9gdqhw] {Track 1}'],
+        "Swap": [('Lake Forest [9gdqhw] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +1'), ('Deerfield [thd8ym] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +2'), ('Lake Cook Rd [6qcwph] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +3'), ('Northbrook [7qnwea] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +4'), ('The Glen of North Glenview [tapggz] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +5'), ('Glenview [tdy5ba] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +6'), ('Golf [7g8frb] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +7'), ('Morton Grove [zqf8h2] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +8'), ('Edgebrook [hjrnd6] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +9'), ('Forest Glen [5nhmc2] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +10'), ('Mayfair [h3saas] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +11'), ('Grayland [wx3yru] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +12'), ('Healy [87g3tg] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Fantasy +13')],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +1": {
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +1": {
+        "F": ['Lake Forest [9gdqhw] {Track 1}', 'Deerfield [thd8ym] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +10": {
+        "F": ['Forest Glen [5nhmc2] {Track 1}', 'Mayfair [h3saas] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +11": {
+        "F": ['Mayfair [h3saas] {Track 1}', 'Grayland [wx3yru] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +12": {
+        "F": ['Grayland [wx3yru] {Track 1}', 'Healy [87g3tg] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +13": {
+        "F": ['Healy [87g3tg] {Track 1}', 'Western Ave [u767ct] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +2": {
+        "F": ['Deerfield [thd8ym] {Track 1}', 'Lake Cook Rd [6qcwph] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +3": {
+        "F": ['Lake Cook Rd [6qcwph] {Track 1}', 'Northbrook [7qnwea] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +4": {
+        "F": ['Northbrook [7qnwea] {Track 1}', 'The Glen of North Glenview [tapggz] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +5": {
+        "F": ['The Glen of North Glenview [tapggz] {Track 1}', 'Glenview [tdy5ba] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +6": {
+        "F": ['Glenview [tdy5ba] {Track 1}', 'Golf [7g8frb] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +7": {
+        "F": ['Golf [7g8frb] {Track 1}', 'Morton Grove [zqf8h2] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +8": {
+        "F": ['Morton Grove [zqf8h2] {Track 1}', 'Edgebrook [hjrnd6] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Fantasy +9": {
+        "F": ['Edgebrook [hjrnd6] {Track 1}', 'Forest Glen [5nhmc2] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 9}', 'Western Ave [u767ct] {Track 2}', 'Healy [87g3tg] {Track 2}', 'Grayland [wx3yru] {Track 2}', 'Mayfair [h3saas] {Track 2}', 'Forest Glen [5nhmc2] {Track 2}', 'Edgebrook [hjrnd6] {Track 2}', 'Morton Grove [zqf8h2] {Track 2}', 'Golf [7g8frb] {Track 2}', 'Glenview [tdy5ba] {Track 2}', 'The Glen of North Glenview [tapggz] {Track 2}', 'Northbrook [7qnwea] {Track 2}', 'Lake Cook Rd [6qcwph] {Track 2}', 'Deerfield [thd8ym] {Track 2}', 'Lake Forest [9gdqhw] {Track 2}', 'Libertyville [4s3wrc]', 'Prairie Crossing [tarabs]', 'Grayslake [cgxajk] {Track 2}', 'Round Lake [7htw9f]', 'Long Lake [emj9zf]', 'Ingleside [p6ddbc]', 'Fox Lake [fxp6x8]', 'Ingleside [p6ddbc]', 'Long Lake [emj9zf]', 'Round Lake [7htw9f]', 'Grayslake [cgxajk] {Track 1}', 'Prairie Crossing [tarabs]', 'Libertyville [4s3wrc]', 'Lake Forest [9gdqhw] {Track 1}'],
+        "Swap": [('Lake Forest [9gdqhw] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +1'), ('Deerfield [thd8ym] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +2'), ('Lake Cook Rd [6qcwph] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +3'), ('Northbrook [7qnwea] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +4'), ('The Glen of North Glenview [tapggz] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +5'), ('Glenview [tdy5ba] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +6'), ('Golf [7g8frb] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +7'), ('Morton Grove [zqf8h2] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +8'), ('Edgebrook [hjrnd6] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +9'), ('Forest Glen [5nhmc2] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +10'), ('Mayfair [h3saas] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +11'), ('Grayland [wx3yru] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +12'), ('Healy [87g3tg] {Track 1}', '~ Metra / MD-N / Chicago - Fox Lake / Present +13')],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +1": {
+        "F": ['Lake Forest [9gdqhw] {Track 1}', 'Deerfield [thd8ym] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +10": {
+        "F": ['Forest Glen [5nhmc2] {Track 1}', 'Mayfair [h3saas] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +11": {
+        "F": ['Mayfair [h3saas] {Track 1}', 'Grayland [wx3yru] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +12": {
+        "F": ['Grayland [wx3yru] {Track 1}', 'Healy [87g3tg] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +13": {
+        "F": ['Healy [87g3tg] {Track 1}', 'Western Ave [u767ct] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +2": {
+        "F": ['Deerfield [thd8ym] {Track 1}', 'Lake Cook Rd [6qcwph] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +3": {
+        "F": ['Lake Cook Rd [6qcwph] {Track 1}', 'Northbrook [7qnwea] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +4": {
+        "F": ['Northbrook [7qnwea] {Track 1}', 'The Glen of North Glenview [tapggz] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +5": {
+        "F": ['The Glen of North Glenview [tapggz] {Track 1}', 'Glenview [tdy5ba] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +6": {
+        "F": ['Glenview [tdy5ba] {Track 1}', 'Golf [7g8frb] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +7": {
+        "F": ['Golf [7g8frb] {Track 1}', 'Morton Grove [zqf8h2] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +8": {
+        "F": ['Morton Grove [zqf8h2] {Track 1}', 'Edgebrook [hjrnd6] {Track 1}'],
+    },
+    "~ Metra / MD-N / Chicago - Fox Lake / Present +9": {
+        "F": ['Edgebrook [hjrnd6] {Track 1}', 'Forest Glen [5nhmc2] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 5}', 'Western Ave [u767ct] {Track 2}', 'Grand/Cicero [py7hms] {Track 2}', 'Hanson Park [dtzhjs] {Track 1}', 'Galewood [wu3yb4] {Track 2}', 'Mars [aa4u5c] {Track 2}', 'Mont Care [2kcdes] {Track 2}', 'Elmwood Park [6tubgw] {Track 2}', 'River Grove [6eg8tp] {Track 2}', 'Franklin Park [khkmmk] {Track 2}', 'Mannheim [6s85vj] {Track 2}', 'Bensenville [8wn5g4] {Track 2}', 'Wood Dale [3s84hv] {Track 2}', 'Itasca [jpvz72] {Track 2}', 'Medinah [a957r5] {Track 2}', 'Roselle [yxr7r6] {Track 2}', 'Schaumburg [7vkwq2] {Track 1}', 'Hanover Park [ybtggt] {Track 2}', 'Bartlett [x8kbh2] {Track 2}', 'National St [uypmd8] {Track 2}', 'Elgin [fpassn] {Track 2}', 'Big Timber Rd [cewrhz] {Track 1}', 'Elgin [fpassn] {Track 1}'],
+        "Swap": [('Elgin [fpassn] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +1'), ('National St [uypmd8] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +2'), ('Bartlett [x8kbh2] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +3'), ('Hanover Park [ybtggt] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +4'), ('Schaumburg [7vkwq2] {Track 2}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +5'), ('Roselle [yxr7r6] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +6'), ('Medinah [a957r5] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +7'), ('Itasca [jpvz72] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +8'), ('Wood Dale [3s84hv] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +9'), ('Bensenville [8wn5g4] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +10'), ('Mannheim [6s85vj] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +11'), ('Franklin Park [khkmmk] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +12'), ('River Grove [6eg8tp] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +13'), ('Elmwood Park [6tubgw] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +14'), ('Mont Care [2kcdes] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +15'), ('Mars [aa4u5c] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +16'), ('Galewood [wu3yb4] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +17'), ('Hanson Park [dtzhjs] {Track 2}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +18'), ('Grand/Cicero [py7hms] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Fantasy +19')],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +1": {
+        "F": ['Elgin [fpassn] {Track 1}', 'National St [uypmd8] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +10": {
+        "F": ['Bensenville [8wn5g4] {Track 1}', 'Mannheim [6s85vj] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +11": {
+        "F": ['Mannheim [6s85vj] {Track 1}', 'Franklin Park [khkmmk] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +12": {
+        "F": ['Franklin Park [khkmmk] {Track 1}', 'River Grove [6eg8tp] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +13": {
+        "F": ['River Grove [6eg8tp] {Track 1}', 'Elmwood Park [6tubgw] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +14": {
+        "F": ['Elmwood Park [6tubgw] {Track 1}', 'Mont Care [2kcdes] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +15": {
+        "F": ['Mont Care [2kcdes] {Track 1}', 'Mars [aa4u5c] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +16": {
+        "F": ['Mars [aa4u5c] {Track 1}', 'Galewood [wu3yb4] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +17": {
+        "F": ['Galewood [wu3yb4] {Track 1}', 'Hanson Park [dtzhjs] {Track 2}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +18": {
+        "F": ['Hanson Park [dtzhjs] {Track 2}', 'Grand/Cicero [py7hms] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +19": {
+        "F": ['Grand/Cicero [py7hms] {Track 1}', 'Western Ave [u767ct] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +2": {
+        "F": ['National St [uypmd8] {Track 1}', 'Bartlett [x8kbh2] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +3": {
+        "F": ['Bartlett [x8kbh2] {Track 1}', 'Hanover Park [ybtggt] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +4": {
+        "F": ['Hanover Park [ybtggt] {Track 1}', 'Schaumburg [7vkwq2] {Track 2}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +5": {
+        "F": ['Schaumburg [7vkwq2] {Track 2}', 'Roselle [yxr7r6] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +6": {
+        "F": ['Roselle [yxr7r6] {Track 1}', 'Medinah [a957r5] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +7": {
+        "F": ['Medinah [a957r5] {Track 1}', 'Itasca [jpvz72] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +8": {
+        "F": ['Itasca [jpvz72] {Track 1}', 'Wood Dale [3s84hv] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Fantasy +9": {
+        "F": ['Wood Dale [3s84hv] {Track 1}', 'Bensenville [8wn5g4] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 5}', 'Western Ave [u767ct] {Track 2}', 'Grand/Cicero [py7hms] {Track 2}', 'Hanson Park [dtzhjs] {Track 1}', 'Galewood [wu3yb4] {Track 2}', 'Mars [aa4u5c] {Track 2}', 'Mont Care [2kcdes] {Track 2}', 'Elmwood Park [6tubgw] {Track 2}', 'River Grove [6eg8tp] {Track 2}', 'Franklin Park [khkmmk] {Track 2}', 'Mannheim [6s85vj] {Track 2}', 'Bensenville [8wn5g4] {Track 2}', 'Wood Dale [3s84hv] {Track 2}', 'Itasca [jpvz72] {Track 2}', 'Medinah [a957r5] {Track 2}', 'Roselle [yxr7r6] {Track 2}', 'Schaumburg [7vkwq2] {Track 1}', 'Hanover Park [ybtggt] {Track 2}', 'Bartlett [x8kbh2] {Track 2}', 'National St [uypmd8] {Track 2}', 'Elgin [fpassn] {Track 2}', 'Big Timber Rd [cewrhz] {Track 1}', 'Elgin [fpassn] {Track 1}'],
+        "Swap": [('Elgin [fpassn] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +1'), ('National St [uypmd8] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +2'), ('Bartlett [x8kbh2] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +3'), ('Hanover Park [ybtggt] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +4'), ('Schaumburg [7vkwq2] {Track 2}', '~ Metra / MD-W / Chicago - Elgin / Present +5'), ('Roselle [yxr7r6] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +6'), ('Medinah [a957r5] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +7'), ('Itasca [jpvz72] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +8'), ('Wood Dale [3s84hv] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +9'), ('Bensenville [8wn5g4] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +10'), ('Mannheim [6s85vj] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +11'), ('Franklin Park [khkmmk] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +12'), ('River Grove [6eg8tp] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +13'), ('Elmwood Park [6tubgw] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +14'), ('Mont Care [2kcdes] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +15'), ('Mars [aa4u5c] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +16'), ('Galewood [wu3yb4] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +17'), ('Hanson Park [dtzhjs] {Track 2}', '~ Metra / MD-W / Chicago - Elgin / Present +18'), ('Grand/Cicero [py7hms] {Track 1}', '~ Metra / MD-W / Chicago - Elgin / Present +19')],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +1": {
+        "F": ['Elgin [fpassn] {Track 1}', 'National St [uypmd8] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +10": {
+        "F": ['Bensenville [8wn5g4] {Track 1}', 'Mannheim [6s85vj] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +11": {
+        "F": ['Mannheim [6s85vj] {Track 1}', 'Franklin Park [khkmmk] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +12": {
+        "F": ['Franklin Park [khkmmk] {Track 1}', 'River Grove [6eg8tp] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +13": {
+        "F": ['River Grove [6eg8tp] {Track 1}', 'Elmwood Park [6tubgw] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +14": {
+        "F": ['Elmwood Park [6tubgw] {Track 1}', 'Mont Care [2kcdes] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +15": {
+        "F": ['Mont Care [2kcdes] {Track 1}', 'Mars [aa4u5c] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +16": {
+        "F": ['Mars [aa4u5c] {Track 1}', 'Galewood [wu3yb4] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +17": {
+        "F": ['Galewood [wu3yb4] {Track 1}', 'Hanson Park [dtzhjs] {Track 2}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +18": {
+        "F": ['Hanson Park [dtzhjs] {Track 2}', 'Grand/Cicero [py7hms] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +19": {
+        "F": ['Grand/Cicero [py7hms] {Track 1}', 'Western Ave [u767ct] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +2": {
+        "F": ['National St [uypmd8] {Track 1}', 'Bartlett [x8kbh2] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +3": {
+        "F": ['Bartlett [x8kbh2] {Track 1}', 'Hanover Park [ybtggt] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +4": {
+        "F": ['Hanover Park [ybtggt] {Track 1}', 'Schaumburg [7vkwq2] {Track 2}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +5": {
+        "F": ['Schaumburg [7vkwq2] {Track 2}', 'Roselle [yxr7r6] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +6": {
+        "F": ['Roselle [yxr7r6] {Track 1}', 'Medinah [a957r5] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +7": {
+        "F": ['Medinah [a957r5] {Track 1}', 'Itasca [jpvz72] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +8": {
+        "F": ['Itasca [jpvz72] {Track 1}', 'Wood Dale [3s84hv] {Track 1}'],
+    },
+    "~ Metra / MD-W / Chicago - Elgin / Present +9": {
+        "F": ['Wood Dale [3s84hv] {Track 1}', 'Bensenville [8wn5g4] {Track 1}'],
+    },
+    "~ Metra / ME / Chicago - Blue Island / Fantasy": {
+        "F": ['Millennium Station [vbckv3] {Track 1}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}', '18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 1}', '79th St (Chatham) [t3mfcs] {Track 1}', '87th St (Woodruff) [qtnssv] {Track 1}', '91st St (Chesterfield) [3rez6a] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}', '103rd St (Rosemoor) [65xeu7] {Track 1}', '107th St [9jmfcc] {Track 1}', '111th St (Pullman) [zu643w] {Track 1}', 'Kensington (115th St) [vck2p9] {Track 1}', 'State St [cmgctn]', 'Stewart Ridge [nhw39m]', 'West Pullman [fekyq9] {Track 1}', 'Racine Ave [hr56rz]', 'Ashland Ave [ghz6p2]', 'Burr Oak [pn7ky9]', 'Blue Island [jcbbrd] {Track 1}', 'Burr Oak [pn7ky9]', 'Ashland Ave [ghz6p2]', 'Racine Ave [hr56rz]', 'West Pullman [fekyq9] {Track 2}', 'Stewart Ridge [nhw39m]', 'State St [cmgctn]', 'Kensington (115th St) [vck2p9] {Track 2}'],
+        "Swap": [('Kensington (115th St) [vck2p9] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +1'), ('111th St (Pullman) [zu643w] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +2'), ('107th St [9jmfcc] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +3'), ('103rd St (Rosemoor) [65xeu7] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +4'), ('95th St (Chicago State University) [cap9xq] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +5'), ('87th St (Woodruff) [qtnssv] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +6'), ('79th St (Chatham) [t3mfcs] {Track 1}', '~ Metra / ME / Chicago - Blue Island / Fantasy +7'), ('83rd St (Avalon Park) [vvd3nm] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +8'), ('79th St (Chatham) [t3mfcs] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +9'), ('75th St (Grand Crossing) [fpdh8x] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +10'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Chicago - Blue Island / Fantasy +11'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +12'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Chicago - Blue Island / Fantasy +13'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +14'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +15'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +16'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +17'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Fantasy +18'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Chicago - Blue Island / Fantasy +19')],
+    },
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +1": {
         "F": ['Kensington (115th St) [vck2p9] {Track 2}', '111th St (Pullman) [zu643w] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +10": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +10": {
         "F": ['75th St (Grand Crossing) [fpdh8x] {Track 2}', '63rd St [yyf52j] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +11": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +11": {
         "F": ['63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +12": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +12": {
         "F": ['59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +13": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +13": {
         "F": ['55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +14": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +14": {
         "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +15": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +15": {
         "F": ['47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +16": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +16": {
         "F": ['27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +17": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +17": {
         "F": ['McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +18": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +18": {
         "F": ['18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +19": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +19": {
         "F": ['Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +2": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +2": {
         "F": ['111th St (Pullman) [zu643w] {Track 2}', '107th St [9jmfcc] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +3": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +3": {
         "F": ['107th St [9jmfcc] {Track 2}', '103rd St (Rosemoor) [65xeu7] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +4": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +4": {
         "F": ['103rd St (Rosemoor) [65xeu7] {Track 2}', '95th St (Chicago State University) [cap9xq] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +5": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +5": {
         "F": ['95th St (Chicago State University) [cap9xq] {Track 2}', '87th St (Woodruff) [qtnssv] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +6": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +6": {
         "F": ['87th St (Woodruff) [qtnssv] {Track 2}', '83rd St (Avalon Park) [vvd3nm] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +7": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +7": {
         "F": ['79th St (Chatham) [t3mfcs] {Track 1}', '83rd St (Avalon Park) [vvd3nm] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +8": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +8": {
         "F": ['83rd St (Avalon Park) [vvd3nm] {Track 2}', '79th St (Chatham) [t3mfcs] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Fantasy +9": {
+    "~ Metra / ME / Chicago - Blue Island / Fantasy +9": {
         "F": ['79th St (Chatham) [t3mfcs] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present": {
+    "~ Metra / ME / Chicago - Blue Island / Present": {
         "F": ['Millennium Station [vbckv3] {Track 1}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}', '18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 1}', '79th St (Chatham) [t3mfcs] {Track 1}', '87th St (Woodruff) [qtnssv] {Track 1}', '91st St (Chesterfield) [3rez6a] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}', '103rd St (Rosemoor) [65xeu7] {Track 1}', '107th St [9jmfcc] {Track 1}', '111th St (Pullman) [zu643w] {Track 1}', 'Kensington (115th St) [vck2p9] {Track 1}', 'State St [cmgctn]', 'Stewart Ridge [nhw39m]', 'West Pullman [fekyq9] {Track 1}', 'Racine Ave [hr56rz]', 'Ashland Ave [ghz6p2]', 'Burr Oak [pn7ky9]', 'Blue Island [jcbbrd] {Track 1}', 'Burr Oak [pn7ky9]', 'Ashland Ave [ghz6p2]', 'Racine Ave [hr56rz]', 'West Pullman [fekyq9] {Track 2}', 'Stewart Ridge [nhw39m]', 'State St [cmgctn]', 'Kensington (115th St) [vck2p9] {Track 2}'],
-        "Swap": [('Kensington (115th St) [vck2p9] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +1'), ('111th St (Pullman) [zu643w] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +2'), ('107th St [9jmfcc] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +3'), ('103rd St (Rosemoor) [65xeu7] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +4'), ('95th St (Chicago State University) [cap9xq] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +5'), ('87th St (Woodruff) [qtnssv] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +6'), ('79th St (Chatham) [t3mfcs] {Track 1}', '~ Metra / ME / Millennium - Blue Island / Present +7'), ('83rd St (Avalon Park) [vvd3nm] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +8'), ('79th St (Chatham) [t3mfcs] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +9'), ('75th St (Grand Crossing) [fpdh8x] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +10'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Present +11'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +12'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Present +13'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +14'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +15'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +16'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +17'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Millennium - Blue Island / Present +18'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Millennium - Blue Island / Present +19')],
+        "Swap": [('Kensington (115th St) [vck2p9] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +1'), ('111th St (Pullman) [zu643w] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +2'), ('107th St [9jmfcc] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +3'), ('103rd St (Rosemoor) [65xeu7] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +4'), ('95th St (Chicago State University) [cap9xq] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +5'), ('87th St (Woodruff) [qtnssv] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +6'), ('79th St (Chatham) [t3mfcs] {Track 1}', '~ Metra / ME / Chicago - Blue Island / Present +7'), ('83rd St (Avalon Park) [vvd3nm] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +8'), ('79th St (Chatham) [t3mfcs] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +9'), ('75th St (Grand Crossing) [fpdh8x] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +10'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Chicago - Blue Island / Present +11'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +12'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Chicago - Blue Island / Present +13'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +14'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +15'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +16'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +17'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Chicago - Blue Island / Present +18'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Chicago - Blue Island / Present +19')],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +1": {
+    "~ Metra / ME / Chicago - Blue Island / Present +1": {
         "F": ['Kensington (115th St) [vck2p9] {Track 2}', '111th St (Pullman) [zu643w] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +10": {
+    "~ Metra / ME / Chicago - Blue Island / Present +10": {
         "F": ['75th St (Grand Crossing) [fpdh8x] {Track 2}', '63rd St [yyf52j] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +11": {
+    "~ Metra / ME / Chicago - Blue Island / Present +11": {
         "F": ['63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +12": {
+    "~ Metra / ME / Chicago - Blue Island / Present +12": {
         "F": ['59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +13": {
+    "~ Metra / ME / Chicago - Blue Island / Present +13": {
         "F": ['55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +14": {
+    "~ Metra / ME / Chicago - Blue Island / Present +14": {
         "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +15": {
+    "~ Metra / ME / Chicago - Blue Island / Present +15": {
         "F": ['47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +16": {
+    "~ Metra / ME / Chicago - Blue Island / Present +16": {
         "F": ['27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +17": {
+    "~ Metra / ME / Chicago - Blue Island / Present +17": {
         "F": ['McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +18": {
+    "~ Metra / ME / Chicago - Blue Island / Present +18": {
         "F": ['18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +19": {
+    "~ Metra / ME / Chicago - Blue Island / Present +19": {
         "F": ['Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +2": {
+    "~ Metra / ME / Chicago - Blue Island / Present +2": {
         "F": ['111th St (Pullman) [zu643w] {Track 2}', '107th St [9jmfcc] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +3": {
+    "~ Metra / ME / Chicago - Blue Island / Present +3": {
         "F": ['107th St [9jmfcc] {Track 2}', '103rd St (Rosemoor) [65xeu7] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +4": {
+    "~ Metra / ME / Chicago - Blue Island / Present +4": {
         "F": ['103rd St (Rosemoor) [65xeu7] {Track 2}', '95th St (Chicago State University) [cap9xq] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +5": {
+    "~ Metra / ME / Chicago - Blue Island / Present +5": {
         "F": ['95th St (Chicago State University) [cap9xq] {Track 2}', '87th St (Woodruff) [qtnssv] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +6": {
+    "~ Metra / ME / Chicago - Blue Island / Present +6": {
         "F": ['87th St (Woodruff) [qtnssv] {Track 2}', '83rd St (Avalon Park) [vvd3nm] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +7": {
+    "~ Metra / ME / Chicago - Blue Island / Present +7": {
         "F": ['79th St (Chatham) [t3mfcs] {Track 1}', '83rd St (Avalon Park) [vvd3nm] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +8": {
+    "~ Metra / ME / Chicago - Blue Island / Present +8": {
         "F": ['83rd St (Avalon Park) [vvd3nm] {Track 2}', '79th St (Chatham) [t3mfcs] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - Blue Island / Present +9": {
+    "~ Metra / ME / Chicago - Blue Island / Present +9": {
         "F": ['79th St (Chatham) [t3mfcs] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy": {
         "F": ['Millennium Station [vbckv3] {Track 3}', '18th St [4g68ne] {Track 1}', '93rd St (South Chicago) [txnpkn] {Track 2}'],
-        "Swap": [('Millennium Station [vbckv3] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Fantasy +1'), ('Van Buren St [d2fd5a] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +2'), ('18th St [4g68ne] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +3'), ('McCormick Place [xpwzmb] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +4'), ('27th St [xdp9un] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +5'), ('47th St (Kenwood) [9ry686] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +6'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +7'), ('55th-56th-57th St [fjv8dk] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +8'), ('59th St (University of Chicago) [kx98kk] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +9'), ('63rd St [yyf52j] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +10'), ('Stony Island [kxgknj] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +11'), ('Bryn Mawr [gu5ukv] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +12'), ('South Shore [2bdrnh] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +13'), ('Windsor Park [2twpu2] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +14'), ('79th St (Cheltenham) [bwup8f] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +15'), ('83rd St (South Chicago) [78snfy] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +16'), ('93rd St (South Chicago) [txnpkn] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +17'), ('87th St (South Chicago) [p7a6x4] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +18'), ('83rd St (South Chicago) [78snfy] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +19'), ('Windsor Park [2twpu2] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +20'), ('South Shore [2bdrnh] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +21'), ('Bryn Mawr [gu5ukv] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +22'), ('Stony Island [kxgknj] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Fantasy +23'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Fantasy +24'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +25'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Fantasy +26'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +27'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +28'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +29'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +30'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Fantasy +31'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Fantasy +32')],
+        "Swap": [('Millennium Station [vbckv3] {Track 3}', '~ Metra / ME / Chicago - South Chicago / Fantasy +1'), ('Van Buren St [d2fd5a] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +2'), ('18th St [4g68ne] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +3'), ('McCormick Place [xpwzmb] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +4'), ('27th St [xdp9un] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +5'), ('47th St (Kenwood) [9ry686] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +6'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +7'), ('55th-56th-57th St [fjv8dk] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +8'), ('59th St (University of Chicago) [kx98kk] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +9'), ('63rd St [yyf52j] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +10'), ('Stony Island [kxgknj] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +11'), ('Bryn Mawr [gu5ukv] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +12'), ('South Shore [2bdrnh] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +13'), ('Windsor Park [2twpu2] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +14'), ('79th St (Cheltenham) [bwup8f] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +15'), ('83rd St (South Chicago) [78snfy] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +16'), ('93rd St (South Chicago) [txnpkn] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +17'), ('87th St (South Chicago) [p7a6x4] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +18'), ('83rd St (South Chicago) [78snfy] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +19'), ('Windsor Park [2twpu2] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +20'), ('South Shore [2bdrnh] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +21'), ('Bryn Mawr [gu5ukv] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +22'), ('Stony Island [kxgknj] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Fantasy +23'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Chicago - South Chicago / Fantasy +24'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +25'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Chicago - South Chicago / Fantasy +26'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +27'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +28'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +29'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +30'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Fantasy +31'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Chicago - South Chicago / Fantasy +32')],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +1": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +1": {
         "F": ['Millennium Station [vbckv3] {Track 3}', 'Van Buren St [d2fd5a] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +10": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +10": {
         "F": ['63rd St [yyf52j] {Track 2}', 'Stony Island [kxgknj] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +11": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +11": {
         "F": ['Stony Island [kxgknj] {Track 2}', 'Bryn Mawr [gu5ukv] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +12": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +12": {
         "F": ['Bryn Mawr [gu5ukv] {Track 2}', 'South Shore [2bdrnh] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +13": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +13": {
         "F": ['South Shore [2bdrnh] {Track 1}', 'Windsor Park [2twpu2] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +14": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +14": {
         "F": ['Windsor Park [2twpu2] {Track 1}', '79th St (Cheltenham) [bwup8f] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +15": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +15": {
         "F": ['79th St (Cheltenham) [bwup8f] {Track 1}', '83rd St (South Chicago) [78snfy] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +16": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +16": {
         "F": ['83rd St (South Chicago) [78snfy] {Track 1}', '87th St (South Chicago) [p7a6x4] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +17": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +17": {
         "F": ['93rd St (South Chicago) [txnpkn] {Track 2}', '87th St (South Chicago) [p7a6x4] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +18": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +18": {
         "F": ['87th St (South Chicago) [p7a6x4] {Track 2}', '83rd St (South Chicago) [78snfy] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +19": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +19": {
         "F": ['83rd St (South Chicago) [78snfy] {Track 2}', 'Windsor Park [2twpu2] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +2": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +2": {
         "F": ['Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +20": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +20": {
         "F": ['Windsor Park [2twpu2] {Track 2}', 'South Shore [2bdrnh] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +21": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +21": {
         "F": ['South Shore [2bdrnh] {Track 2}', 'Bryn Mawr [gu5ukv] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +22": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +22": {
         "F": ['Bryn Mawr [gu5ukv] {Track 1}', 'Stony Island [kxgknj] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +23": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +23": {
         "F": ['Stony Island [kxgknj] {Track 1}', '63rd St [yyf52j] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +24": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +24": {
         "F": ['63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +25": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +25": {
         "F": ['59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +26": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +26": {
         "F": ['55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +27": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +27": {
         "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +28": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +28": {
         "F": ['47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +29": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +29": {
         "F": ['27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +3": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +3": {
         "F": ['18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +30": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +30": {
         "F": ['McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +31": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +31": {
         "F": ['18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +32": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +32": {
         "F": ['Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +4": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +4": {
         "F": ['McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +5": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +5": {
         "F": ['27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +6": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +6": {
         "F": ['47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +7": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +7": {
         "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +8": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +8": {
         "F": ['55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Fantasy +9": {
+    "~ Metra / ME / Chicago - South Chicago / Fantasy +9": {
         "F": ['59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present": {
+    "~ Metra / ME / Chicago - South Chicago / Present": {
         "F": ['Millennium Station [vbckv3] {Track 3}', '18th St [4g68ne] {Track 1}', '93rd St (South Chicago) [txnpkn] {Track 2}'],
-        "Swap": [('Millennium Station [vbckv3] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Present +1'), ('Van Buren St [d2fd5a] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +2'), ('18th St [4g68ne] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +3'), ('McCormick Place [xpwzmb] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +4'), ('27th St [xdp9un] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +5'), ('47th St (Kenwood) [9ry686] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +6'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +7'), ('55th-56th-57th St [fjv8dk] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +8'), ('59th St (University of Chicago) [kx98kk] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +9'), ('63rd St [yyf52j] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +10'), ('Stony Island [kxgknj] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +11'), ('Bryn Mawr [gu5ukv] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +12'), ('South Shore [2bdrnh] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +13'), ('Windsor Park [2twpu2] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +14'), ('79th St (Cheltenham) [bwup8f] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +15'), ('83rd St (South Chicago) [78snfy] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +16'), ('93rd St (South Chicago) [txnpkn] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +17'), ('87th St (South Chicago) [p7a6x4] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +18'), ('83rd St (South Chicago) [78snfy] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +19'), ('Windsor Park [2twpu2] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +20'), ('South Shore [2bdrnh] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +21'), ('Bryn Mawr [gu5ukv] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +22'), ('Stony Island [kxgknj] {Track 1}', '~ Metra / ME / Millennium - South Chicago / Present +23'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Present +24'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +25'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Present +26'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +27'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +28'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +29'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +30'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Millennium - South Chicago / Present +31'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Millennium - South Chicago / Present +32')],
+        "Swap": [('Millennium Station [vbckv3] {Track 3}', '~ Metra / ME / Chicago - South Chicago / Present +1'), ('Van Buren St [d2fd5a] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +2'), ('18th St [4g68ne] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +3'), ('McCormick Place [xpwzmb] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +4'), ('27th St [xdp9un] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +5'), ('47th St (Kenwood) [9ry686] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +6'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +7'), ('55th-56th-57th St [fjv8dk] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +8'), ('59th St (University of Chicago) [kx98kk] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +9'), ('63rd St [yyf52j] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +10'), ('Stony Island [kxgknj] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +11'), ('Bryn Mawr [gu5ukv] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +12'), ('South Shore [2bdrnh] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +13'), ('Windsor Park [2twpu2] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +14'), ('79th St (Cheltenham) [bwup8f] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +15'), ('83rd St (South Chicago) [78snfy] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +16'), ('93rd St (South Chicago) [txnpkn] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +17'), ('87th St (South Chicago) [p7a6x4] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +18'), ('83rd St (South Chicago) [78snfy] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +19'), ('Windsor Park [2twpu2] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +20'), ('South Shore [2bdrnh] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +21'), ('Bryn Mawr [gu5ukv] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +22'), ('Stony Island [kxgknj] {Track 1}', '~ Metra / ME / Chicago - South Chicago / Present +23'), ('63rd St [yyf52j] {Track 3}', '~ Metra / ME / Chicago - South Chicago / Present +24'), ('59th St (University of Chicago) [kx98kk] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +25'), ('55th-56th-57th St [fjv8dk] {Track 3}', '~ Metra / ME / Chicago - South Chicago / Present +26'), ('51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +27'), ('47th St (Kenwood) [9ry686] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +28'), ('27th St [xdp9un] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +29'), ('McCormick Place [xpwzmb] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +30'), ('18th St [4g68ne] {Track 2}', '~ Metra / ME / Chicago - South Chicago / Present +31'), ('Museum Campus/11th St [uadyrj] {Track 3}', '~ Metra / ME / Chicago - South Chicago / Present +32')],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +1": {
+    "~ Metra / ME / Chicago - South Chicago / Present +1": {
         "F": ['Millennium Station [vbckv3] {Track 3}', 'Van Buren St [d2fd5a] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +10": {
+    "~ Metra / ME / Chicago - South Chicago / Present +10": {
         "F": ['63rd St [yyf52j] {Track 2}', 'Stony Island [kxgknj] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +11": {
+    "~ Metra / ME / Chicago - South Chicago / Present +11": {
         "F": ['Stony Island [kxgknj] {Track 2}', 'Bryn Mawr [gu5ukv] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +12": {
+    "~ Metra / ME / Chicago - South Chicago / Present +12": {
         "F": ['Bryn Mawr [gu5ukv] {Track 2}', 'South Shore [2bdrnh] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +13": {
+    "~ Metra / ME / Chicago - South Chicago / Present +13": {
         "F": ['South Shore [2bdrnh] {Track 1}', 'Windsor Park [2twpu2] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +14": {
+    "~ Metra / ME / Chicago - South Chicago / Present +14": {
         "F": ['Windsor Park [2twpu2] {Track 1}', '79th St (Cheltenham) [bwup8f] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +15": {
+    "~ Metra / ME / Chicago - South Chicago / Present +15": {
         "F": ['79th St (Cheltenham) [bwup8f] {Track 1}', '83rd St (South Chicago) [78snfy] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +16": {
+    "~ Metra / ME / Chicago - South Chicago / Present +16": {
         "F": ['83rd St (South Chicago) [78snfy] {Track 1}', '87th St (South Chicago) [p7a6x4] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +17": {
+    "~ Metra / ME / Chicago - South Chicago / Present +17": {
         "F": ['93rd St (South Chicago) [txnpkn] {Track 2}', '87th St (South Chicago) [p7a6x4] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +18": {
+    "~ Metra / ME / Chicago - South Chicago / Present +18": {
         "F": ['87th St (South Chicago) [p7a6x4] {Track 2}', '83rd St (South Chicago) [78snfy] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +19": {
+    "~ Metra / ME / Chicago - South Chicago / Present +19": {
         "F": ['83rd St (South Chicago) [78snfy] {Track 2}', 'Windsor Park [2twpu2] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +2": {
+    "~ Metra / ME / Chicago - South Chicago / Present +2": {
         "F": ['Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +20": {
+    "~ Metra / ME / Chicago - South Chicago / Present +20": {
         "F": ['Windsor Park [2twpu2] {Track 2}', 'South Shore [2bdrnh] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +21": {
+    "~ Metra / ME / Chicago - South Chicago / Present +21": {
         "F": ['South Shore [2bdrnh] {Track 2}', 'Bryn Mawr [gu5ukv] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +22": {
+    "~ Metra / ME / Chicago - South Chicago / Present +22": {
         "F": ['Bryn Mawr [gu5ukv] {Track 1}', 'Stony Island [kxgknj] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +23": {
+    "~ Metra / ME / Chicago - South Chicago / Present +23": {
         "F": ['Stony Island [kxgknj] {Track 1}', '63rd St [yyf52j] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +24": {
+    "~ Metra / ME / Chicago - South Chicago / Present +24": {
         "F": ['63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +25": {
+    "~ Metra / ME / Chicago - South Chicago / Present +25": {
         "F": ['59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +26": {
+    "~ Metra / ME / Chicago - South Chicago / Present +26": {
         "F": ['55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +27": {
+    "~ Metra / ME / Chicago - South Chicago / Present +27": {
         "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +28": {
+    "~ Metra / ME / Chicago - South Chicago / Present +28": {
         "F": ['47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +29": {
+    "~ Metra / ME / Chicago - South Chicago / Present +29": {
         "F": ['27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +3": {
+    "~ Metra / ME / Chicago - South Chicago / Present +3": {
         "F": ['18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +30": {
+    "~ Metra / ME / Chicago - South Chicago / Present +30": {
         "F": ['McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +31": {
+    "~ Metra / ME / Chicago - South Chicago / Present +31": {
         "F": ['18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +32": {
+    "~ Metra / ME / Chicago - South Chicago / Present +32": {
         "F": ['Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +4": {
+    "~ Metra / ME / Chicago - South Chicago / Present +4": {
         "F": ['McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +5": {
+    "~ Metra / ME / Chicago - South Chicago / Present +5": {
         "F": ['27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +6": {
+    "~ Metra / ME / Chicago - South Chicago / Present +6": {
         "F": ['47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +7": {
+    "~ Metra / ME / Chicago - South Chicago / Present +7": {
         "F": ['51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +8": {
+    "~ Metra / ME / Chicago - South Chicago / Present +8": {
         "F": ['55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - South Chicago / Present +9": {
+    "~ Metra / ME / Chicago - South Chicago / Present +9": {
         "F": ['59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}'],
     },
-    "~ Metra / ME / Millennium - University Park / Fantasy": {
+    "~ Metra / ME / Chicago - University Park / Fantasy": {
         "F": ['Millennium Station [vbckv3] {Track 2}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}', '18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 1}', '79th St (Chatham) [t3mfcs] {Track 1}', '83rd St (Avalon Park) [vvd3nm] {Track 1}', '87th St (Woodruff) [qtnssv] {Track 1}', '91st St (Chesterfield) [3rez6a] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}', '103rd St (Rosemoor) [65xeu7] {Track 1}', '107th St [9jmfcc] {Track 1}', '111th St (Pullman) [zu643w] {Track 1}', 'Kensington (115th St) [vck2p9] {Track 1}', 'Riverdale [v3scqf] {Track 1}', 'Ivanhoe [mm23t9] {Track 1}', '147th St (Sibley Blvd) [n85q7h] {Track 1}', 'Harvey [q6cmhy] {Track 1}', 'Hazel Crest [4hdqz5] {Track 1}', 'Calumet [qmnp9q] {Track 1}', 'Homewood [p6grvx] {Track 3}', 'Flossmoor [4vf5dk] {Track 1}', '211th St (Lincoln Hwy) [7ry6m7] {Track 1}', 'Matteson [a8ph5q] {Track 1}', 'Richton Park [stcs3b]', 'University Park [zgmdnn]', 'Richton Park [stcs3b]', 'Matteson [a8ph5q] {Track 2}', '211th St (Lincoln Hwy) [7ry6m7] {Track 2}', 'Flossmoor [4vf5dk] {Track 2}', 'Homewood [p6grvx] {Track 4}', 'Calumet [qmnp9q] {Track 2}', 'Hazel Crest [4hdqz5] {Track 2}', 'Harvey [q6cmhy] {Track 2}', '147th St (Sibley Blvd) [n85q7h] {Track 2}', 'Ivanhoe [mm23t9] {Track 2}', 'Riverdale [v3scqf] {Track 2}', 'Kensington (115th St) [vck2p9] {Track 2}', '111th St (Pullman) [zu643w] {Track 2}', '107th St [9jmfcc] {Track 2}', '103rd St (Rosemoor) [65xeu7] {Track 2}', '95th St (Chicago State University) [cap9xq] {Track 2}', '91st St (Chesterfield) [3rez6a] {Track 2}', '87th St (Woodruff) [qtnssv] {Track 2}', '83rd St (Avalon Park) [vvd3nm] {Track 2}', '79th St (Chatham) [t3mfcs] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 2}', '63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
     },
-    "~ Metra / ME / Millennium - University Park / Present": {
+    "~ Metra / ME / Chicago - University Park / Present": {
         "F": ['Millennium Station [vbckv3] {Track 2}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 2}', '18th St [4g68ne] {Track 1}', 'McCormick Place [xpwzmb] {Track 1}', '27th St [xdp9un] {Track 1}', '47th St (Kenwood) [9ry686] {Track 1}', '51st-53rd St (Hyde Park) [yhadbe] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 2}', '59th St (University of Chicago) [kx98kk] {Track 1}', '63rd St [yyf52j] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 1}', '79th St (Chatham) [t3mfcs] {Track 1}', '83rd St (Avalon Park) [vvd3nm] {Track 1}', '87th St (Woodruff) [qtnssv] {Track 1}', '91st St (Chesterfield) [3rez6a] {Track 1}', '95th St (Chicago State University) [cap9xq] {Track 1}', '103rd St (Rosemoor) [65xeu7] {Track 1}', '107th St [9jmfcc] {Track 1}', '111th St (Pullman) [zu643w] {Track 1}', 'Kensington (115th St) [vck2p9] {Track 1}', 'Riverdale [v3scqf] {Track 1}', 'Ivanhoe [mm23t9] {Track 1}', '147th St (Sibley Blvd) [n85q7h] {Track 1}', 'Harvey [q6cmhy] {Track 1}', 'Hazel Crest [4hdqz5] {Track 1}', 'Calumet [qmnp9q] {Track 1}', 'Homewood [p6grvx] {Track 3}', 'Flossmoor [4vf5dk] {Track 1}', '211th St (Lincoln Hwy) [7ry6m7] {Track 1}', 'Matteson [a8ph5q] {Track 1}', 'Richton Park [stcs3b]', 'University Park [zgmdnn]', 'Richton Park [stcs3b]', 'Matteson [a8ph5q] {Track 2}', '211th St (Lincoln Hwy) [7ry6m7] {Track 2}', 'Flossmoor [4vf5dk] {Track 2}', 'Homewood [p6grvx] {Track 4}', 'Calumet [qmnp9q] {Track 2}', 'Hazel Crest [4hdqz5] {Track 2}', 'Harvey [q6cmhy] {Track 2}', '147th St (Sibley Blvd) [n85q7h] {Track 2}', 'Ivanhoe [mm23t9] {Track 2}', 'Riverdale [v3scqf] {Track 2}', 'Kensington (115th St) [vck2p9] {Track 2}', '111th St (Pullman) [zu643w] {Track 2}', '107th St [9jmfcc] {Track 2}', '103rd St (Rosemoor) [65xeu7] {Track 2}', '95th St (Chicago State University) [cap9xq] {Track 2}', '91st St (Chesterfield) [3rez6a] {Track 2}', '87th St (Woodruff) [qtnssv] {Track 2}', '83rd St (Avalon Park) [vvd3nm] {Track 2}', '79th St (Chatham) [t3mfcs] {Track 2}', '75th St (Grand Crossing) [fpdh8x] {Track 2}', '63rd St [yyf52j] {Track 3}', '59th St (University of Chicago) [kx98kk] {Track 2}', '55th-56th-57th St [fjv8dk] {Track 3}', '51st-53rd St (Hyde Park) [yhadbe] {Track 2}', '47th St (Kenwood) [9ry686] {Track 2}', '27th St [xdp9un] {Track 2}', 'McCormick Place [xpwzmb] {Track 2}', '18th St [4g68ne] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 3}', 'Van Buren St [d2fd5a] {Track 1}'],
+    },
+    "~ Metra / NCS / Chicago - Antioch / Fantasy": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 7}', 'Western Ave [u767ct] {Track 2}', 'Grand/Cicero [py7hms] {Track 2}', 'Hanson Park [dtzhjs] {Track 1}', 'Galewood [wu3yb4] {Track 2}', 'Mars [aa4u5c] {Track 2}', 'Mont Care [2kcdes] {Track 2}', 'Elmwood Park [6tubgw] {Track 2}', 'River Grove [6eg8tp] {Track 2}', 'Belmont Ave (Franklin Park) [aq4f94] {Track 2}', 'Schiller Park [nyhq58] {Track 2}', 'Rosemont [sfynuy] {Track 2}', "O'Hare Transfer [hccmbu] {Track 2}", 'Prospect Heights [a95shd] {Track 2}', 'Wheeling [zmpy5x] {Track 2}', 'Buffalo Grove [rfy5k5] {Track 2}', 'Prairie View [cjpz7t] {Track 2}', 'Vernon Hills [2mrbch] {Track 2}', 'Mundelein [cbtzfw] {Track 2}', 'Prairie Crossing [285w72]', 'Washington St (Grayslake) [ddbszr]', 'Round Lake Beach [gnwb4r] {Track 2}', 'Lake Villa [aebyxn] {Track 2}', 'Antioch [qz76mu] {Track 1}', 'Lake Villa [aebyxn] {Track 1}', 'Round Lake Beach [gnwb4r] {Track 1}', 'Washington St (Grayslake) [ddbszr]', 'Prairie Crossing [285w72]', 'Mundelein [cbtzfw] {Track 1}', 'Vernon Hills [2mrbch] {Track 1}', 'Prairie View [cjpz7t] {Track 1}', 'Buffalo Grove [rfy5k5] {Track 1}', 'Wheeling [zmpy5x] {Track 1}', 'Prospect Heights [a95shd] {Track 1}', "O'Hare Transfer [hccmbu] {Track 1}", 'Rosemont [sfynuy] {Track 1}', 'Schiller Park [nyhq58] {Track 1}', 'Belmont Ave (Franklin Park) [aq4f94] {Track 1}', 'River Grove [6eg8tp] {Track 1}', 'Elmwood Park [6tubgw] {Track 1}', 'Mont Care [2kcdes] {Track 1}', 'Mars [aa4u5c] {Track 1}', 'Galewood [wu3yb4] {Track 1}', 'Hanson Park [dtzhjs] {Track 2}', 'Grand/Cicero [py7hms] {Track 1}', 'Western Ave [u767ct] {Track 1}'],
+    },
+    "~ Metra / NCS / Chicago - Antioch / Present": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 7}', 'Western Ave [u767ct] {Track 2}', 'Grand/Cicero [py7hms] {Track 2}', 'Hanson Park [dtzhjs] {Track 1}', 'Galewood [wu3yb4] {Track 2}', 'Mars [aa4u5c] {Track 2}', 'Mont Care [2kcdes] {Track 2}', 'Elmwood Park [6tubgw] {Track 2}', 'River Grove [6eg8tp] {Track 2}', 'Belmont Ave (Franklin Park) [aq4f94] {Track 2}', 'Schiller Park [nyhq58] {Track 2}', 'Rosemont [sfynuy] {Track 2}', "O'Hare Transfer [hccmbu] {Track 2}", 'Prospect Heights [a95shd] {Track 2}', 'Wheeling [zmpy5x] {Track 2}', 'Buffalo Grove [rfy5k5] {Track 2}', 'Prairie View [cjpz7t] {Track 2}', 'Vernon Hills [2mrbch] {Track 2}', 'Mundelein [cbtzfw] {Track 2}', 'Prairie Crossing [285w72]', 'Washington St (Grayslake) [ddbszr]', 'Round Lake Beach [gnwb4r] {Track 2}', 'Lake Villa [aebyxn] {Track 2}', 'Antioch [qz76mu] {Track 1}', 'Lake Villa [aebyxn] {Track 1}', 'Round Lake Beach [gnwb4r] {Track 1}', 'Washington St (Grayslake) [ddbszr]', 'Prairie Crossing [285w72]', 'Mundelein [cbtzfw] {Track 1}', 'Vernon Hills [2mrbch] {Track 1}', 'Prairie View [cjpz7t] {Track 1}', 'Buffalo Grove [rfy5k5] {Track 1}', 'Wheeling [zmpy5x] {Track 1}', 'Prospect Heights [a95shd] {Track 1}', "O'Hare Transfer [hccmbu] {Track 1}", 'Rosemont [sfynuy] {Track 1}', 'Schiller Park [nyhq58] {Track 1}', 'Belmont Ave (Franklin Park) [aq4f94] {Track 1}', 'River Grove [6eg8tp] {Track 1}', 'Elmwood Park [6tubgw] {Track 1}', 'Mont Care [2kcdes] {Track 1}', 'Mars [aa4u5c] {Track 1}', 'Galewood [wu3yb4] {Track 1}', 'Hanson Park [dtzhjs] {Track 2}', 'Grand/Cicero [py7hms] {Track 1}', 'Western Ave [u767ct] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy": {
+        "F": ['LaSalle St Station [xub5ad] {Track 2}'],
+        "Swap": [('LaSalle St Station [xub5ad] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +1'), ('35th St [3j82qp] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +2'), ('Gresham [m7ddgx] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +3'), ('Brainerd [c2bfkw] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +4'), ('91st St (Beverly Hills) [xbyjpq] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +5'), ('95st St (Beverly Hills) [vfz6q9] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +6'), ('99th St (Beverly Hills) [c5g7gw] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +7'), ('103rd St (Beverly Hills) [vvydws] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +8'), ('107th St (Beverly Hills) [4f7da8] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +9'), ('111th St (Morgan Park) [zwjfff] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +10'), ('115th St (Morgan Park [qhj26h] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +11'), ('119th St [puzzfh] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +12'), ('123rd St [wreygt] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +13'), ('Prairie St [pxt6qt] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Fantasy +14'), ('Blue Island (Vermont St) [qbcnte] {Track 4}', '~ Metra / RI / Chicago - Blue Island / Fantasy +15'), ('Prairie St [pxt6qt] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +16'), ('123rd St [wreygt] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +17'), ('119th St [puzzfh] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +18'), ('115th St (Morgan Park [qhj26h] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +19'), ('111th St (Morgan Park) [zwjfff] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +20'), ('107th St (Beverly Hills) [4f7da8] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +21'), ('103rd St (Beverly Hills) [vvydws] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +22'), ('99th St (Beverly Hills) [c5g7gw] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +23'), ('95st St (Beverly Hills) [vfz6q9] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +24'), ('91st St (Beverly Hills) [xbyjpq] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +25'), ('Brainerd [c2bfkw] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +26'), ('Gresham [m7ddgx] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Fantasy +27')],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +1": {
+        "F": ['LaSalle St Station [xub5ad] {Track 2}', '35th St [3j82qp] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +10": {
+        "F": ['111th St (Morgan Park) [zwjfff] {Track 1}', '115th St (Morgan Park [qhj26h] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +11": {
+        "F": ['115th St (Morgan Park [qhj26h] {Track 1}', '119th St [puzzfh] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +12": {
+        "F": ['119th St [puzzfh] {Track 1}', '123rd St [wreygt] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +13": {
+        "F": ['123rd St [wreygt] {Track 1}', 'Prairie St [pxt6qt] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +14": {
+        "F": ['Prairie St [pxt6qt] {Track 1}', 'Blue Island (Vermont St) [qbcnte] {Track 4}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +15": {
+        "F": ['Blue Island (Vermont St) [qbcnte] {Track 4}', 'Prairie St [pxt6qt] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +16": {
+        "F": ['Prairie St [pxt6qt] {Track 2}', '123rd St [wreygt] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +17": {
+        "F": ['123rd St [wreygt] {Track 2}', '119th St [puzzfh] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +18": {
+        "F": ['119th St [puzzfh] {Track 2}', '115th St (Morgan Park [qhj26h] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +19": {
+        "F": ['115th St (Morgan Park [qhj26h] {Track 2}', '111th St (Morgan Park) [zwjfff] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +2": {
+        "F": ['35th St [3j82qp] {Track 1}', 'Gresham [m7ddgx] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +20": {
+        "F": ['111th St (Morgan Park) [zwjfff] {Track 2}', '107th St (Beverly Hills) [4f7da8] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +21": {
+        "F": ['107th St (Beverly Hills) [4f7da8] {Track 2}', '103rd St (Beverly Hills) [vvydws] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +22": {
+        "F": ['103rd St (Beverly Hills) [vvydws] {Track 2}', '99th St (Beverly Hills) [c5g7gw] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +23": {
+        "F": ['99th St (Beverly Hills) [c5g7gw] {Track 2}', '95st St (Beverly Hills) [vfz6q9] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +24": {
+        "F": ['95st St (Beverly Hills) [vfz6q9] {Track 2}', '91st St (Beverly Hills) [xbyjpq] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +25": {
+        "F": ['91st St (Beverly Hills) [xbyjpq] {Track 2}', 'Brainerd [c2bfkw] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +26": {
+        "F": ['Brainerd [c2bfkw] {Track 2}', 'Gresham [m7ddgx] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +27": {
+        "F": ['Gresham [m7ddgx] {Track 2}', '35th St [3j82qp] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +3": {
+        "F": ['Gresham [m7ddgx] {Track 1}', 'Brainerd [c2bfkw] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +4": {
+        "F": ['Brainerd [c2bfkw] {Track 1}', '91st St (Beverly Hills) [xbyjpq] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +5": {
+        "F": ['91st St (Beverly Hills) [xbyjpq] {Track 1}', '95st St (Beverly Hills) [vfz6q9] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +6": {
+        "F": ['95st St (Beverly Hills) [vfz6q9] {Track 1}', '99th St (Beverly Hills) [c5g7gw] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +7": {
+        "F": ['99th St (Beverly Hills) [c5g7gw] {Track 1}', '103rd St (Beverly Hills) [vvydws] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +8": {
+        "F": ['103rd St (Beverly Hills) [vvydws] {Track 1}', '107th St (Beverly Hills) [4f7da8] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Fantasy +9": {
+        "F": ['107th St (Beverly Hills) [4f7da8] {Track 1}', '111th St (Morgan Park) [zwjfff] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present": {
+        "F": ['LaSalle St Station [xub5ad] {Track 2}'],
+        "Swap": [('LaSalle St Station [xub5ad] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +1'), ('35th St [3j82qp] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +2'), ('Gresham [m7ddgx] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +3'), ('Brainerd [c2bfkw] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +4'), ('91st St (Beverly Hills) [xbyjpq] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +5'), ('95st St (Beverly Hills) [vfz6q9] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +6'), ('99th St (Beverly Hills) [c5g7gw] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +7'), ('103rd St (Beverly Hills) [vvydws] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +8'), ('107th St (Beverly Hills) [4f7da8] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +9'), ('111th St (Morgan Park) [zwjfff] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +10'), ('115th St (Morgan Park [qhj26h] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +11'), ('119th St [puzzfh] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +12'), ('123rd St [wreygt] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +13'), ('Prairie St [pxt6qt] {Track 1}', '~ Metra / RI / Chicago - Blue Island / Present +14'), ('Blue Island (Vermont St) [qbcnte] {Track 4}', '~ Metra / RI / Chicago - Blue Island / Present +15'), ('Prairie St [pxt6qt] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +16'), ('123rd St [wreygt] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +17'), ('119th St [puzzfh] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +18'), ('115th St (Morgan Park [qhj26h] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +19'), ('111th St (Morgan Park) [zwjfff] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +20'), ('107th St (Beverly Hills) [4f7da8] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +21'), ('103rd St (Beverly Hills) [vvydws] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +22'), ('99th St (Beverly Hills) [c5g7gw] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +23'), ('95st St (Beverly Hills) [vfz6q9] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +24'), ('91st St (Beverly Hills) [xbyjpq] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +25'), ('Brainerd [c2bfkw] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +26'), ('Gresham [m7ddgx] {Track 2}', '~ Metra / RI / Chicago - Blue Island / Present +27')],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +1": {
+        "F": ['LaSalle St Station [xub5ad] {Track 2}', '35th St [3j82qp] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +10": {
+        "F": ['111th St (Morgan Park) [zwjfff] {Track 1}', '115th St (Morgan Park [qhj26h] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +11": {
+        "F": ['115th St (Morgan Park [qhj26h] {Track 1}', '119th St [puzzfh] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +12": {
+        "F": ['119th St [puzzfh] {Track 1}', '123rd St [wreygt] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +13": {
+        "F": ['123rd St [wreygt] {Track 1}', 'Prairie St [pxt6qt] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +14": {
+        "F": ['Prairie St [pxt6qt] {Track 1}', 'Blue Island (Vermont St) [qbcnte] {Track 4}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +15": {
+        "F": ['Blue Island (Vermont St) [qbcnte] {Track 4}', 'Prairie St [pxt6qt] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +16": {
+        "F": ['Prairie St [pxt6qt] {Track 2}', '123rd St [wreygt] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +17": {
+        "F": ['123rd St [wreygt] {Track 2}', '119th St [puzzfh] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +18": {
+        "F": ['119th St [puzzfh] {Track 2}', '115th St (Morgan Park [qhj26h] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +19": {
+        "F": ['115th St (Morgan Park [qhj26h] {Track 2}', '111th St (Morgan Park) [zwjfff] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +2": {
+        "F": ['35th St [3j82qp] {Track 1}', 'Gresham [m7ddgx] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +20": {
+        "F": ['111th St (Morgan Park) [zwjfff] {Track 2}', '107th St (Beverly Hills) [4f7da8] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +21": {
+        "F": ['107th St (Beverly Hills) [4f7da8] {Track 2}', '103rd St (Beverly Hills) [vvydws] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +22": {
+        "F": ['103rd St (Beverly Hills) [vvydws] {Track 2}', '99th St (Beverly Hills) [c5g7gw] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +23": {
+        "F": ['99th St (Beverly Hills) [c5g7gw] {Track 2}', '95st St (Beverly Hills) [vfz6q9] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +24": {
+        "F": ['95st St (Beverly Hills) [vfz6q9] {Track 2}', '91st St (Beverly Hills) [xbyjpq] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +25": {
+        "F": ['91st St (Beverly Hills) [xbyjpq] {Track 2}', 'Brainerd [c2bfkw] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +26": {
+        "F": ['Brainerd [c2bfkw] {Track 2}', 'Gresham [m7ddgx] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +27": {
+        "F": ['Gresham [m7ddgx] {Track 2}', '35th St [3j82qp] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +3": {
+        "F": ['Gresham [m7ddgx] {Track 1}', 'Brainerd [c2bfkw] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +4": {
+        "F": ['Brainerd [c2bfkw] {Track 1}', '91st St (Beverly Hills) [xbyjpq] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +5": {
+        "F": ['91st St (Beverly Hills) [xbyjpq] {Track 1}', '95st St (Beverly Hills) [vfz6q9] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +6": {
+        "F": ['95st St (Beverly Hills) [vfz6q9] {Track 1}', '99th St (Beverly Hills) [c5g7gw] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +7": {
+        "F": ['99th St (Beverly Hills) [c5g7gw] {Track 1}', '103rd St (Beverly Hills) [vvydws] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +8": {
+        "F": ['103rd St (Beverly Hills) [vvydws] {Track 1}', '107th St (Beverly Hills) [4f7da8] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Blue Island / Present +9": {
+        "F": ['107th St (Beverly Hills) [4f7da8] {Track 1}', '111th St (Morgan Park) [zwjfff] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy": {
+        "F": ['Metra / RI / Chicago - Joliet'],
+        "Swap": [('LaSalle St Station [xub5ad] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +1'), ('35th St [3j82qp] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +2'), ('Gresham [m7ddgx] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +3'), ('95th St (Longwood) [fgfv3w] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +4'), ('103rd St (Washington Heights) [6hmgwn] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +5'), ('Blue Island (Vermont St) [qbcnte] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +6'), ('Robbins [wce5g4] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +7'), ('Midlothian [2qfry8] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +8'), ('Oak Forest [2qa777] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +9'), ('Tinley Park [rd4xxk] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +10'), ('Tinley Park-80th Ave [qefwst] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +11'), ('Hickory Creek [arrj9s] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +12'), ('Mokena [zhnzex] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +13'), ('New Lenox [8s34x8] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +14'), ('Joliet [2mrjq8] {Track 3}', '~ Metra / RI / Chicago - Joliet / Fantasy +15'), ('New Lenox [8s34x8] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +16'), ('Mokena [zhnzex] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +17'), ('Hickory Creek [arrj9s] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +18'), ('Tinley Park-80th Ave [qefwst] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +19'), ('Tinley Park [rd4xxk] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +20'), ('Oak Forest [2qa777] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +21'), ('Midlothian [2qfry8] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +22'), ('Robbins [wce5g4] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +23'), ('Blue Island (Vermont St) [qbcnte] {Track 1}', '~ Metra / RI / Chicago - Joliet / Fantasy +24'), ('103rd St (Washington Heights) [6hmgwn] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +25'), ('95th St (Longwood) [fgfv3w] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +26'), ('Gresham [m7ddgx] {Track 2}', '~ Metra / RI / Chicago - Joliet / Fantasy +27')],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +1": {
+        "F": ['LaSalle St Station [xub5ad] {Track 1}', '35th St [3j82qp] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +10": {
+        "F": ['Tinley Park [rd4xxk] {Track 1}', 'Tinley Park-80th Ave [qefwst] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +11": {
+        "F": ['Tinley Park-80th Ave [qefwst] {Track 1}', 'Hickory Creek [arrj9s] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +12": {
+        "F": ['Hickory Creek [arrj9s] {Track 1}', 'Mokena [zhnzex] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +13": {
+        "F": ['Mokena [zhnzex] {Track 1}', 'New Lenox [8s34x8] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +14": {
+        "F": ['New Lenox [8s34x8] {Track 1}', 'Joliet [2mrjq8] {Track 3}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +15": {
+        "F": ['Joliet [2mrjq8] {Track 3}', 'New Lenox [8s34x8] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +16": {
+        "F": ['New Lenox [8s34x8] {Track 2}', 'Mokena [zhnzex] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +17": {
+        "F": ['Mokena [zhnzex] {Track 2}', 'Hickory Creek [arrj9s] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +18": {
+        "F": ['Hickory Creek [arrj9s] {Track 2}', 'Tinley Park-80th Ave [qefwst] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +19": {
+        "F": ['Tinley Park-80th Ave [qefwst] {Track 2}', 'Tinley Park [rd4xxk] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +2": {
+        "F": ['35th St [3j82qp] {Track 1}', 'Gresham [m7ddgx] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +20": {
+        "F": ['Tinley Park [rd4xxk] {Track 2}', 'Oak Forest [2qa777] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +21": {
+        "F": ['Oak Forest [2qa777] {Track 2}', 'Midlothian [2qfry8] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +22": {
+        "F": ['Midlothian [2qfry8] {Track 2}', 'Robbins [wce5g4] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +23": {
+        "F": ['Robbins [wce5g4] {Track 2}', 'Blue Island (Vermont St) [qbcnte] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +24": {
+        "F": ['Blue Island (Vermont St) [qbcnte] {Track 1}', '103rd St (Washington Heights) [6hmgwn] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +25": {
+        "F": ['103rd St (Washington Heights) [6hmgwn] {Track 2}', '95th St (Longwood) [fgfv3w] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +26": {
+        "F": ['95th St (Longwood) [fgfv3w] {Track 2}', 'Gresham [m7ddgx] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +27": {
+        "F": ['Gresham [m7ddgx] {Track 2}', '35th St [3j82qp] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +3": {
+        "F": ['Gresham [m7ddgx] {Track 1}', '95th St (Longwood) [fgfv3w] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +4": {
+        "F": ['95th St (Longwood) [fgfv3w] {Track 1}', '103rd St (Washington Heights) [6hmgwn] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +5": {
+        "F": ['103rd St (Washington Heights) [6hmgwn] {Track 1}', 'Blue Island (Vermont St) [qbcnte] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +6": {
+        "F": ['Blue Island (Vermont St) [qbcnte] {Track 2}', 'Robbins [wce5g4] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +7": {
+        "F": ['Robbins [wce5g4] {Track 1}', 'Midlothian [2qfry8] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +8": {
+        "F": ['Midlothian [2qfry8] {Track 1}', 'Oak Forest [2qa777] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Fantasy +9": {
+        "F": ['Oak Forest [2qa777] {Track 1}', 'Tinley Park [rd4xxk] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present": {
+        "F": ['Metra / RI / Chicago - Joliet'],
+        "Swap": [('LaSalle St Station [xub5ad] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +1'), ('35th St [3j82qp] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +2'), ('Gresham [m7ddgx] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +3'), ('95th St (Longwood) [fgfv3w] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +4'), ('103rd St (Washington Heights) [6hmgwn] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +5'), ('Blue Island (Vermont St) [qbcnte] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +6'), ('Robbins [wce5g4] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +7'), ('Midlothian [2qfry8] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +8'), ('Oak Forest [2qa777] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +9'), ('Tinley Park [rd4xxk] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +10'), ('Tinley Park-80th Ave [qefwst] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +11'), ('Hickory Creek [arrj9s] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +12'), ('Mokena [zhnzex] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +13'), ('New Lenox [8s34x8] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +14'), ('Joliet [2mrjq8] {Track 3}', '~ Metra / RI / Chicago - Joliet / Present +15'), ('New Lenox [8s34x8] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +16'), ('Mokena [zhnzex] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +17'), ('Hickory Creek [arrj9s] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +18'), ('Tinley Park-80th Ave [qefwst] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +19'), ('Tinley Park [rd4xxk] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +20'), ('Oak Forest [2qa777] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +21'), ('Midlothian [2qfry8] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +22'), ('Robbins [wce5g4] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +23'), ('Blue Island (Vermont St) [qbcnte] {Track 1}', '~ Metra / RI / Chicago - Joliet / Present +24'), ('103rd St (Washington Heights) [6hmgwn] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +25'), ('95th St (Longwood) [fgfv3w] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +26'), ('Gresham [m7ddgx] {Track 2}', '~ Metra / RI / Chicago - Joliet / Present +27')],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +1": {
+        "F": ['LaSalle St Station [xub5ad] {Track 1}', '35th St [3j82qp] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +10": {
+        "F": ['Tinley Park [rd4xxk] {Track 1}', 'Tinley Park-80th Ave [qefwst] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +11": {
+        "F": ['Tinley Park-80th Ave [qefwst] {Track 1}', 'Hickory Creek [arrj9s] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +12": {
+        "F": ['Hickory Creek [arrj9s] {Track 1}', 'Mokena [zhnzex] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +13": {
+        "F": ['Mokena [zhnzex] {Track 1}', 'New Lenox [8s34x8] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +14": {
+        "F": ['New Lenox [8s34x8] {Track 1}', 'Joliet [2mrjq8] {Track 3}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +15": {
+        "F": ['Joliet [2mrjq8] {Track 3}', 'New Lenox [8s34x8] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +16": {
+        "F": ['New Lenox [8s34x8] {Track 2}', 'Mokena [zhnzex] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +17": {
+        "F": ['Mokena [zhnzex] {Track 2}', 'Hickory Creek [arrj9s] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +18": {
+        "F": ['Hickory Creek [arrj9s] {Track 2}', 'Tinley Park-80th Ave [qefwst] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +19": {
+        "F": ['Tinley Park-80th Ave [qefwst] {Track 2}', 'Tinley Park [rd4xxk] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +2": {
+        "F": ['35th St [3j82qp] {Track 1}', 'Gresham [m7ddgx] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +20": {
+        "F": ['Tinley Park [rd4xxk] {Track 2}', 'Oak Forest [2qa777] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +21": {
+        "F": ['Oak Forest [2qa777] {Track 2}', 'Midlothian [2qfry8] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +22": {
+        "F": ['Midlothian [2qfry8] {Track 2}', 'Robbins [wce5g4] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +23": {
+        "F": ['Robbins [wce5g4] {Track 2}', 'Blue Island (Vermont St) [qbcnte] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +24": {
+        "F": ['Blue Island (Vermont St) [qbcnte] {Track 1}', '103rd St (Washington Heights) [6hmgwn] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +25": {
+        "F": ['103rd St (Washington Heights) [6hmgwn] {Track 2}', '95th St (Longwood) [fgfv3w] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +26": {
+        "F": ['95th St (Longwood) [fgfv3w] {Track 2}', 'Gresham [m7ddgx] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +27": {
+        "F": ['Gresham [m7ddgx] {Track 2}', '35th St [3j82qp] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +3": {
+        "F": ['Gresham [m7ddgx] {Track 1}', '95th St (Longwood) [fgfv3w] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +4": {
+        "F": ['95th St (Longwood) [fgfv3w] {Track 1}', '103rd St (Washington Heights) [6hmgwn] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +5": {
+        "F": ['103rd St (Washington Heights) [6hmgwn] {Track 1}', 'Blue Island (Vermont St) [qbcnte] {Track 2}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +6": {
+        "F": ['Blue Island (Vermont St) [qbcnte] {Track 2}', 'Robbins [wce5g4] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +7": {
+        "F": ['Robbins [wce5g4] {Track 1}', 'Midlothian [2qfry8] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +8": {
+        "F": ['Midlothian [2qfry8] {Track 1}', 'Oak Forest [2qa777] {Track 1}'],
+    },
+    "~ Metra / RI / Chicago - Joliet / Present +9": {
+        "F": ['Oak Forest [2qa777] {Track 1}', 'Tinley Park [rd4xxk] {Track 1}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Fantasy": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 4}', 'Wrightwood [u4e4ss] {Track 1}', 'Ashburn [hrbrqw] {Track 1}', 'Oak Lawn [hv87ft] {Track 1}', 'Chicago Ridge [5wn7f7] {Track 1}', 'Worth [pwgp8d] {Track 1}', 'Palos Heights [jba4m2] {Track 1}', 'Palos Park [w8w8z9] {Track 1}', 'Orland Park [4xg84g] {Track 1}', '153rd St (Orland Park) [b9xpvp]', '179th St (Orland Park) [hc9ywm]', 'Laraway Rd [y56yva]', 'Manhattan [hwbwr5]', 'Laraway Rd [y56yva]', '179th St (Orland Park) [hc9ywm]', '153rd St (Orland Park) [b9xpvp]', 'Orland Park [4xg84g] {Track 2}'],
+        "Swap": [('Orland Park [4xg84g] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Fantasy +1'), ('Palos Park [w8w8z9] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Fantasy +2'), ('Palos Heights [jba4m2] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Fantasy +3'), ('Worth [pwgp8d] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Fantasy +4'), ('Chicago Ridge [5wn7f7] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Fantasy +5'), ('Oak Lawn [hv87ft] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Fantasy +6'), ('Ashburn [hrbrqw] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Fantasy +7'), ('Wrightwood [u4e4ss] {Track 2}', 'Wrightwood [u4e4ss] {Track 1}')],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Fantasy +1": {
+        "F": ['Orland Park [4xg84g] {Track 2}', 'Palos Park [w8w8z9] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Fantasy +2": {
+        "F": ['Palos Park [w8w8z9] {Track 2}', 'Palos Heights [jba4m2] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Fantasy +3": {
+        "F": ['Palos Heights [jba4m2] {Track 2}', 'Worth [pwgp8d] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Fantasy +4": {
+        "F": ['Worth [pwgp8d] {Track 2}', 'Chicago Ridge [5wn7f7] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Fantasy +5": {
+        "F": ['Chicago Ridge [5wn7f7] {Track 2}', 'Oak Lawn [hv87ft] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Fantasy +6": {
+        "F": ['Oak Lawn [hv87ft] {Track 2}', 'Ashburn [hrbrqw] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Fantasy +7": {
+        "F": ['Ashburn [hrbrqw] {Track 2}', 'Wrightwood [u4e4ss] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Present": {
+        "F": ['Chicago Union Station [dfvd8t] {Track 4}', 'Wrightwood [u4e4ss] {Track 1}', 'Ashburn [hrbrqw] {Track 1}', 'Oak Lawn [hv87ft] {Track 1}', 'Chicago Ridge [5wn7f7] {Track 1}', 'Worth [pwgp8d] {Track 1}', 'Palos Heights [jba4m2] {Track 1}', 'Palos Park [w8w8z9] {Track 1}', 'Orland Park [4xg84g] {Track 1}', '153rd St (Orland Park) [b9xpvp]', '179th St (Orland Park) [hc9ywm]', 'Laraway Rd [y56yva]', 'Manhattan [hwbwr5]', 'Laraway Rd [y56yva]', '179th St (Orland Park) [hc9ywm]', '153rd St (Orland Park) [b9xpvp]', 'Orland Park [4xg84g] {Track 2}'],
+        "Swap": [('Orland Park [4xg84g] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Present +1'), ('Palos Park [w8w8z9] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Present +2'), ('Palos Heights [jba4m2] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Present +3'), ('Worth [pwgp8d] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Present +4'), ('Chicago Ridge [5wn7f7] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Present +5'), ('Oak Lawn [hv87ft] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Present +6'), ('Ashburn [hrbrqw] {Track 2}', '~ Metra / SWS / Chicago - Manhattan / Present +7'), ('Wrightwood [u4e4ss] {Track 2}', 'Wrightwood [u4e4ss] {Track 1}')],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Present +1": {
+        "F": ['Orland Park [4xg84g] {Track 2}', 'Palos Park [w8w8z9] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Present +2": {
+        "F": ['Palos Park [w8w8z9] {Track 2}', 'Palos Heights [jba4m2] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Present +3": {
+        "F": ['Palos Heights [jba4m2] {Track 2}', 'Worth [pwgp8d] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Present +4": {
+        "F": ['Worth [pwgp8d] {Track 2}', 'Chicago Ridge [5wn7f7] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Present +5": {
+        "F": ['Chicago Ridge [5wn7f7] {Track 2}', 'Oak Lawn [hv87ft] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Present +6": {
+        "F": ['Oak Lawn [hv87ft] {Track 2}', 'Ashburn [hrbrqw] {Track 2}'],
+    },
+    "~ Metra / SWS / Chicago - Manhattan / Present +7": {
+        "F": ['Ashburn [hrbrqw] {Track 2}', 'Wrightwood [u4e4ss] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy": {
+        "F": ['Metra / UP-N / Chicago - Kenosha'],
+        "Swap": [('Ogilvie Transportation Center [zxnfm7] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +1'), ('Clybourn [gdze3v] {Track 4}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +2'), ('Ravenswood [kbqzhf] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +3'), ('Peterson/Ridge [f724q4] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +4'), ('Rogers Park [5dfmh4] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +5'), ('Evanston Main St [dpk6zg] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +6'), ('Evanston Davis St [p2pfje] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +7'), ('Evanston Central St [maysht] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +8'), ('Wilmette [ny8y4z] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +9'), ('Kenilworth [x5tczd] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +10'), ('Indian Hill [pjk45n] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +11'), ('Winnetka [73hcjn] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +12'), ('Hubbard Woods [zjkuq8] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +13'), ('Glencoe [q4nnw7] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +14'), ('Braeside [hawp4x] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +15'), ('Ravinia Park [xwqp3x] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +16'), ('Ravinia [65g5h3] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +17'), ('Highland Park [va8dgc] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +18'), ('Highwood [34hh9c] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +19'), ('Fort Sheridan [nxen4d] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +20'), ('Lake Forest [jpy5nt] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +21'), ('Lake Bluff [enrhjv] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +22'), ('Great Lakes [g2x6kj] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +23'), ('North Chicago [e3xwz2] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +24'), ('Waukegan [n98chk] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +25'), ('Zion [v8nzt6] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +26'), ('Winthrop Harbor [etkwnw] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +27'), ('Kenosha [2yh4q3] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +28'), ('Winthrop Harbor [etkwnw] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +29'), ('Zion [v8nzt6] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +30'), ('Waukegan [n98chk] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +31'), ('North Chicago [e3xwz2] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +32'), ('Great Lakes [g2x6kj] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +33'), ('Lake Bluff [enrhjv] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +34'), ('Lake Forest [jpy5nt] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +35'), ('Fort Sheridan [nxen4d] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +36'), ('Highwood [34hh9c] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +37'), ('Highland Park [va8dgc] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +38'), ('Ravinia [65g5h3] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +39'), ('Ravinia Park [xwqp3x] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +40'), ('Braeside [hawp4x] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +41'), ('Glencoe [q4nnw7] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +42'), ('Hubbard Woods [zjkuq8] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +43'), ('Winnetka [73hcjn] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +44'), ('Indian Hill [pjk45n] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +45'), ('Kenilworth [x5tczd] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +46'), ('Wilmette [ny8y4z] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +47'), ('Evanston Central St [maysht] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +48'), ('Evanston Davis St [p2pfje] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +49'), ('Evanston Main St [dpk6zg] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +50'), ('Rogers Park [5dfmh4] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +51'), ('Peterson/Ridge [f724q4] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +52'), ('Ravenswood [kbqzhf] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Fantasy +53')],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +1": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 1}', 'Clybourn [gdze3v] {Track 4}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +10": {
+        "F": ['Kenilworth [x5tczd] {Track 2}', 'Indian Hill [pjk45n] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +11": {
+        "F": ['Indian Hill [pjk45n] {Track 2}', 'Winnetka [73hcjn] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +12": {
+        "F": ['Winnetka [73hcjn] {Track 2}', 'Hubbard Woods [zjkuq8] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +13": {
+        "F": ['Hubbard Woods [zjkuq8] {Track 2}', 'Glencoe [q4nnw7] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +14": {
+        "F": ['Glencoe [q4nnw7] {Track 2}', 'Braeside [hawp4x] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +15": {
+        "F": ['Braeside [hawp4x] {Track 2}', 'Ravinia Park [xwqp3x] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +16": {
+        "F": ['Ravinia Park [xwqp3x] {Track 2}', 'Ravinia [65g5h3] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +17": {
+        "F": ['Ravinia [65g5h3] {Track 2}', 'Highland Park [va8dgc] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +18": {
+        "F": ['Highland Park [va8dgc] {Track 2}', 'Highwood [34hh9c] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +19": {
+        "F": ['Highwood [34hh9c] {Track 2}', 'Fort Sheridan [nxen4d] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +2": {
+        "F": ['Clybourn [gdze3v] {Track 4}', 'Ravenswood [kbqzhf] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +20": {
+        "F": ['Fort Sheridan [nxen4d] {Track 2}', 'Lake Forest [jpy5nt] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +21": {
+        "F": ['Lake Forest [jpy5nt] {Track 2}', 'Lake Bluff [enrhjv] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +22": {
+        "F": ['Lake Bluff [enrhjv] {Track 2}', 'Great Lakes [g2x6kj] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +23": {
+        "F": ['Great Lakes [g2x6kj] {Track 2}', 'North Chicago [e3xwz2] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +24": {
+        "F": ['North Chicago [e3xwz2] {Track 2}', 'Waukegan [n98chk] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +25": {
+        "F": ['Waukegan [n98chk] {Track 2}', 'Zion [v8nzt6] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +26": {
+        "F": ['Zion [v8nzt6] {Track 2}', 'Winthrop Harbor [etkwnw] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +27": {
+        "F": ['Winthrop Harbor [etkwnw] {Track 2}', 'Kenosha [2yh4q3] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +28": {
+        "F": ['Kenosha [2yh4q3] {Track 2}', 'Winthrop Harbor [etkwnw] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +29": {
+        "F": ['Winthrop Harbor [etkwnw] {Track 1}', 'Zion [v8nzt6] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +3": {
+        "F": ['Ravenswood [kbqzhf] {Track 2}', 'Peterson/Ridge [f724q4] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +30": {
+        "F": ['Zion [v8nzt6] {Track 1}', 'Waukegan [n98chk] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +31": {
+        "F": ['Waukegan [n98chk] {Track 1}', 'North Chicago [e3xwz2] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +32": {
+        "F": ['North Chicago [e3xwz2] {Track 1}', 'Great Lakes [g2x6kj] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +33": {
+        "F": ['Great Lakes [g2x6kj] {Track 1}', 'Lake Bluff [enrhjv] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +34": {
+        "F": ['Lake Bluff [enrhjv] {Track 1}', 'Lake Forest [jpy5nt] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +35": {
+        "F": ['Lake Forest [jpy5nt] {Track 1}', 'Fort Sheridan [nxen4d] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +36": {
+        "F": ['Fort Sheridan [nxen4d] {Track 1}', 'Highwood [34hh9c] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +37": {
+        "F": ['Highwood [34hh9c] {Track 1}', 'Highland Park [va8dgc] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +38": {
+        "F": ['Highland Park [va8dgc] {Track 1}', 'Ravinia [65g5h3] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +39": {
+        "F": ['Ravinia [65g5h3] {Track 1}', 'Ravinia Park [xwqp3x] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +4": {
+        "F": ['Peterson/Ridge [f724q4] {Track 2}', 'Rogers Park [5dfmh4] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +40": {
+        "F": ['Ravinia Park [xwqp3x] {Track 1}', 'Braeside [hawp4x] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +41": {
+        "F": ['Braeside [hawp4x] {Track 1}', 'Glencoe [q4nnw7] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +42": {
+        "F": ['Glencoe [q4nnw7] {Track 1}', 'Hubbard Woods [zjkuq8] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +43": {
+        "F": ['Hubbard Woods [zjkuq8] {Track 1}', 'Winnetka [73hcjn] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +44": {
+        "F": ['Winnetka [73hcjn] {Track 1}', 'Indian Hill [pjk45n] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +45": {
+        "F": ['Indian Hill [pjk45n] {Track 1}', 'Kenilworth [x5tczd] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +46": {
+        "F": ['Kenilworth [x5tczd] {Track 1}', 'Wilmette [ny8y4z] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +47": {
+        "F": ['Wilmette [ny8y4z] {Track 1}', 'Evanston Central St [maysht] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +48": {
+        "F": ['Evanston Central St [maysht] {Track 1}', 'Evanston Davis St [p2pfje] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +49": {
+        "F": ['Evanston Davis St [p2pfje] {Track 1}', 'Evanston Main St [dpk6zg] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +5": {
+        "F": ['Rogers Park [5dfmh4] {Track 2}', 'Evanston Main St [dpk6zg] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +50": {
+        "F": ['Evanston Main St [dpk6zg] {Track 1}', 'Rogers Park [5dfmh4] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +51": {
+        "F": ['Rogers Park [5dfmh4] {Track 1}', 'Peterson/Ridge [f724q4] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +52": {
+        "F": ['Peterson/Ridge [f724q4] {Track 1}', 'Ravenswood [kbqzhf] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +53": {
+        "F": ['Ravenswood [kbqzhf] {Track 1}', 'Clybourn [gdze3v] {Track 3}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +6": {
+        "F": ['Evanston Main St [dpk6zg] {Track 2}', 'Evanston Davis St [p2pfje] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +7": {
+        "F": ['Evanston Davis St [p2pfje] {Track 2}', 'Evanston Central St [maysht] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +8": {
+        "F": ['Evanston Central St [maysht] {Track 2}', 'Wilmette [ny8y4z] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Fantasy +9": {
+        "F": ['Wilmette [ny8y4z] {Track 2}', 'Kenilworth [x5tczd] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present": {
+        "F": ['Metra / UP-N / Chicago - Kenosha'],
+        "Swap": [('Ogilvie Transportation Center [zxnfm7] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +1'), ('Clybourn [gdze3v] {Track 4}', '~ Metra / UP-N / Chicago - Kenosha / Present +2'), ('Ravenswood [kbqzhf] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +3'), ('Peterson/Ridge [f724q4] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +4'), ('Rogers Park [5dfmh4] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +5'), ('Evanston Main St [dpk6zg] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +6'), ('Evanston Davis St [p2pfje] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +7'), ('Evanston Central St [maysht] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +8'), ('Wilmette [ny8y4z] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +9'), ('Kenilworth [x5tczd] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +10'), ('Indian Hill [pjk45n] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +11'), ('Winnetka [73hcjn] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +12'), ('Hubbard Woods [zjkuq8] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +13'), ('Glencoe [q4nnw7] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +14'), ('Braeside [hawp4x] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +15'), ('Ravinia Park [xwqp3x] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +16'), ('Ravinia [65g5h3] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +17'), ('Highland Park [va8dgc] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +18'), ('Highwood [34hh9c] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +19'), ('Fort Sheridan [nxen4d] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +20'), ('Lake Forest [jpy5nt] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +21'), ('Lake Bluff [enrhjv] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +22'), ('Great Lakes [g2x6kj] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +23'), ('North Chicago [e3xwz2] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +24'), ('Waukegan [n98chk] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +25'), ('Zion [v8nzt6] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +26'), ('Winthrop Harbor [etkwnw] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +27'), ('Kenosha [2yh4q3] {Track 2}', '~ Metra / UP-N / Chicago - Kenosha / Present +28'), ('Winthrop Harbor [etkwnw] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +29'), ('Zion [v8nzt6] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +30'), ('Waukegan [n98chk] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +31'), ('North Chicago [e3xwz2] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +32'), ('Great Lakes [g2x6kj] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +33'), ('Lake Bluff [enrhjv] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +34'), ('Lake Forest [jpy5nt] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +35'), ('Fort Sheridan [nxen4d] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +36'), ('Highwood [34hh9c] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +37'), ('Highland Park [va8dgc] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +38'), ('Ravinia [65g5h3] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +39'), ('Ravinia Park [xwqp3x] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +40'), ('Braeside [hawp4x] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +41'), ('Glencoe [q4nnw7] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +42'), ('Hubbard Woods [zjkuq8] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +43'), ('Winnetka [73hcjn] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +44'), ('Indian Hill [pjk45n] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +45'), ('Kenilworth [x5tczd] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +46'), ('Wilmette [ny8y4z] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +47'), ('Evanston Central St [maysht] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +48'), ('Evanston Davis St [p2pfje] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +49'), ('Evanston Main St [dpk6zg] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +50'), ('Rogers Park [5dfmh4] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +51'), ('Peterson/Ridge [f724q4] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +52'), ('Ravenswood [kbqzhf] {Track 1}', '~ Metra / UP-N / Chicago - Kenosha / Present +53')],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +1": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 1}', 'Clybourn [gdze3v] {Track 4}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +10": {
+        "F": ['Kenilworth [x5tczd] {Track 2}', 'Indian Hill [pjk45n] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +11": {
+        "F": ['Indian Hill [pjk45n] {Track 2}', 'Winnetka [73hcjn] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +12": {
+        "F": ['Winnetka [73hcjn] {Track 2}', 'Hubbard Woods [zjkuq8] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +13": {
+        "F": ['Hubbard Woods [zjkuq8] {Track 2}', 'Glencoe [q4nnw7] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +14": {
+        "F": ['Glencoe [q4nnw7] {Track 2}', 'Braeside [hawp4x] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +15": {
+        "F": ['Braeside [hawp4x] {Track 2}', 'Ravinia Park [xwqp3x] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +16": {
+        "F": ['Ravinia Park [xwqp3x] {Track 2}', 'Ravinia [65g5h3] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +17": {
+        "F": ['Ravinia [65g5h3] {Track 2}', 'Highland Park [va8dgc] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +18": {
+        "F": ['Highland Park [va8dgc] {Track 2}', 'Highwood [34hh9c] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +19": {
+        "F": ['Highwood [34hh9c] {Track 2}', 'Fort Sheridan [nxen4d] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +2": {
+        "F": ['Clybourn [gdze3v] {Track 4}', 'Ravenswood [kbqzhf] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +20": {
+        "F": ['Fort Sheridan [nxen4d] {Track 2}', 'Lake Forest [jpy5nt] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +21": {
+        "F": ['Lake Forest [jpy5nt] {Track 2}', 'Lake Bluff [enrhjv] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +22": {
+        "F": ['Lake Bluff [enrhjv] {Track 2}', 'Great Lakes [g2x6kj] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +23": {
+        "F": ['Great Lakes [g2x6kj] {Track 2}', 'North Chicago [e3xwz2] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +24": {
+        "F": ['North Chicago [e3xwz2] {Track 2}', 'Waukegan [n98chk] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +25": {
+        "F": ['Waukegan [n98chk] {Track 2}', 'Zion [v8nzt6] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +26": {
+        "F": ['Zion [v8nzt6] {Track 2}', 'Winthrop Harbor [etkwnw] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +27": {
+        "F": ['Winthrop Harbor [etkwnw] {Track 2}', 'Kenosha [2yh4q3] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +28": {
+        "F": ['Kenosha [2yh4q3] {Track 2}', 'Winthrop Harbor [etkwnw] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +29": {
+        "F": ['Winthrop Harbor [etkwnw] {Track 1}', 'Zion [v8nzt6] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +3": {
+        "F": ['Ravenswood [kbqzhf] {Track 2}', 'Peterson/Ridge [f724q4] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +30": {
+        "F": ['Zion [v8nzt6] {Track 1}', 'Waukegan [n98chk] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +31": {
+        "F": ['Waukegan [n98chk] {Track 1}', 'North Chicago [e3xwz2] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +32": {
+        "F": ['North Chicago [e3xwz2] {Track 1}', 'Great Lakes [g2x6kj] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +33": {
+        "F": ['Great Lakes [g2x6kj] {Track 1}', 'Lake Bluff [enrhjv] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +34": {
+        "F": ['Lake Bluff [enrhjv] {Track 1}', 'Lake Forest [jpy5nt] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +35": {
+        "F": ['Lake Forest [jpy5nt] {Track 1}', 'Fort Sheridan [nxen4d] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +36": {
+        "F": ['Fort Sheridan [nxen4d] {Track 1}', 'Highwood [34hh9c] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +37": {
+        "F": ['Highwood [34hh9c] {Track 1}', 'Highland Park [va8dgc] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +38": {
+        "F": ['Highland Park [va8dgc] {Track 1}', 'Ravinia [65g5h3] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +39": {
+        "F": ['Ravinia [65g5h3] {Track 1}', 'Ravinia Park [xwqp3x] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +4": {
+        "F": ['Peterson/Ridge [f724q4] {Track 2}', 'Rogers Park [5dfmh4] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +40": {
+        "F": ['Ravinia Park [xwqp3x] {Track 1}', 'Braeside [hawp4x] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +41": {
+        "F": ['Braeside [hawp4x] {Track 1}', 'Glencoe [q4nnw7] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +42": {
+        "F": ['Glencoe [q4nnw7] {Track 1}', 'Hubbard Woods [zjkuq8] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +43": {
+        "F": ['Hubbard Woods [zjkuq8] {Track 1}', 'Winnetka [73hcjn] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +44": {
+        "F": ['Winnetka [73hcjn] {Track 1}', 'Indian Hill [pjk45n] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +45": {
+        "F": ['Indian Hill [pjk45n] {Track 1}', 'Kenilworth [x5tczd] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +46": {
+        "F": ['Kenilworth [x5tczd] {Track 1}', 'Wilmette [ny8y4z] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +47": {
+        "F": ['Wilmette [ny8y4z] {Track 1}', 'Evanston Central St [maysht] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +48": {
+        "F": ['Evanston Central St [maysht] {Track 1}', 'Evanston Davis St [p2pfje] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +49": {
+        "F": ['Evanston Davis St [p2pfje] {Track 1}', 'Evanston Main St [dpk6zg] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +5": {
+        "F": ['Rogers Park [5dfmh4] {Track 2}', 'Evanston Main St [dpk6zg] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +50": {
+        "F": ['Evanston Main St [dpk6zg] {Track 1}', 'Rogers Park [5dfmh4] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +51": {
+        "F": ['Rogers Park [5dfmh4] {Track 1}', 'Peterson/Ridge [f724q4] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +52": {
+        "F": ['Peterson/Ridge [f724q4] {Track 1}', 'Ravenswood [kbqzhf] {Track 1}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +53": {
+        "F": ['Ravenswood [kbqzhf] {Track 1}', 'Clybourn [gdze3v] {Track 3}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +6": {
+        "F": ['Evanston Main St [dpk6zg] {Track 2}', 'Evanston Davis St [p2pfje] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +7": {
+        "F": ['Evanston Davis St [p2pfje] {Track 2}', 'Evanston Central St [maysht] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +8": {
+        "F": ['Evanston Central St [maysht] {Track 2}', 'Wilmette [ny8y4z] {Track 2}'],
+    },
+    "~ Metra / UP-N / Chicago - Kenosha / Present +9": {
+        "F": ['Wilmette [ny8y4z] {Track 2}', 'Kenilworth [x5tczd] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - Harvard / Fantasy": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 2}', 'Clybourn [gdze3v] {Track 2}', 'Jefferson Park [qubhbd] {Track 2}', 'Gladstone Park [yqfy39] {Track 2}', 'Norwood Park [dna55z] {Track 2}', 'Edison Park [qbvysu] {Track 2}', 'Park Ridge [axv536] {Track 2}', 'Dee Rd [4fedvh] {Track 2}', 'Des Plaines [vms6yp] {Track 2}', 'Cumberland [ycnngf] {Track 2}', 'Mt. Prospect [u4n8xn] {Track 2}', 'Arlington Heights [t368n7] {Track 2}', 'Arlington Park [hmzzme] {Track 2}', 'Palatine [gbdnzq] {Track 2}', 'Barrington [dv9j7a] {Track 2}', 'Fox River Grove [gjn34d] {Track 2}', 'Cary [cfsjr2] {Track 2}', 'Pingree Rd [22mr45] {Track 2}', 'Crystal Lake [ta7ewn] {Track 2}', 'Woodstock [289yhq] {Track 2}', 'Harvard [hs6cc9] {Track 1}', 'Woodstock [289yhq] {Track 1}', 'Crystal Lake [ta7ewn] {Track 1}', 'Pingree Rd [22mr45] {Track 1}', 'Cary [cfsjr2] {Track 1}', 'Fox River Grove [gjn34d] {Track 1}', 'Barrington [dv9j7a] {Track 1}', 'Palatine [gbdnzq] {Track 1}', 'Arlington Park [hmzzme] {Track 1}', 'Arlington Heights [t368n7] {Track 1}', 'Mt. Prospect [u4n8xn] {Track 1}', 'Cumberland [ycnngf] {Track 1}', 'Des Plaines [vms6yp] {Track 1}', 'Dee Rd [4fedvh] {Track 1}', 'Park Ridge [axv536] {Track 1}', 'Edison Park [qbvysu] {Track 1}', 'Norwood Park [dna55z] {Track 1}', 'Gladstone Park [yqfy39] {Track 1}', 'Jefferson Park [qubhbd] {Track 1}', 'Clybourn [gdze3v] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - Harvard / Present": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 2}', 'Clybourn [gdze3v] {Track 2}', 'Jefferson Park [qubhbd] {Track 2}', 'Gladstone Park [yqfy39] {Track 2}', 'Norwood Park [dna55z] {Track 2}', 'Edison Park [qbvysu] {Track 2}', 'Park Ridge [axv536] {Track 2}', 'Dee Rd [4fedvh] {Track 2}', 'Des Plaines [vms6yp] {Track 2}', 'Cumberland [ycnngf] {Track 2}', 'Mt. Prospect [u4n8xn] {Track 2}', 'Arlington Heights [t368n7] {Track 2}', 'Arlington Park [hmzzme] {Track 2}', 'Palatine [gbdnzq] {Track 2}', 'Barrington [dv9j7a] {Track 2}', 'Fox River Grove [gjn34d] {Track 2}', 'Cary [cfsjr2] {Track 2}', 'Pingree Rd [22mr45] {Track 2}', 'Crystal Lake [ta7ewn] {Track 2}', 'Woodstock [289yhq] {Track 2}', 'Harvard [hs6cc9] {Track 1}', 'Woodstock [289yhq] {Track 1}', 'Crystal Lake [ta7ewn] {Track 1}', 'Pingree Rd [22mr45] {Track 1}', 'Cary [cfsjr2] {Track 1}', 'Fox River Grove [gjn34d] {Track 1}', 'Barrington [dv9j7a] {Track 1}', 'Palatine [gbdnzq] {Track 1}', 'Arlington Park [hmzzme] {Track 1}', 'Arlington Heights [t368n7] {Track 1}', 'Mt. Prospect [u4n8xn] {Track 1}', 'Cumberland [ycnngf] {Track 1}', 'Des Plaines [vms6yp] {Track 1}', 'Dee Rd [4fedvh] {Track 1}', 'Park Ridge [axv536] {Track 1}', 'Edison Park [qbvysu] {Track 1}', 'Norwood Park [dna55z] {Track 1}', 'Gladstone Park [yqfy39] {Track 1}', 'Jefferson Park [qubhbd] {Track 1}', 'Clybourn [gdze3v] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 2}'],
+        "Swap": [('Ogilvie Transportation Center [zxnfm7] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +1'), ('Clybourn [gdze3v] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +2'), ('Jefferson Park [qubhbd] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +3'), ('Gladstone Park [yqfy39] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +4'), ('Norwood Park [dna55z] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +5'), ('Edison Park [qbvysu] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +6'), ('Park Ridge [axv536] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +7'), ('Dee Rd [4fedvh] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +8'), ('Des Plaines [vms6yp] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +9'), ('Cumberland [ycnngf] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +10'), ('Mt. Prospect [u4n8xn] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +11'), ('Arlington Heights [t368n7] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +12'), ('Arlington Park [hmzzme] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +13'), ('Palatine [gbdnzq] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +14'), ('Barrington [dv9j7a] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +15'), ('Fox River Grove [gjn34d] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +16'), ('Cary [cfsjr2] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +17'), ('Pingree Rd [22mr45] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +18'), ('McHenry [q9kcc4]', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +19'), ('Pingree Rd [22mr45] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +20'), ('Cary [cfsjr2] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +21'), ('Fox River Grove [gjn34d] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +22'), ('Barrington [dv9j7a] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +23'), ('Palatine [gbdnzq] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +24'), ('Arlington Park [hmzzme] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +25'), ('Arlington Heights [t368n7] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +26'), ('Mt. Prospect [u4n8xn] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +27'), ('Cumberland [ycnngf] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +28'), ('Des Plaines [vms6yp] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +29'), ('Dee Rd [4fedvh] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +30'), ('Park Ridge [axv536] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +31'), ('Edison Park [qbvysu] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +32'), ('Norwood Park [dna55z] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +33'), ('Gladstone Park [yqfy39] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +34'), ('Jefferson Park [qubhbd] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Fantasy +35')],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +1": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 2}', 'Clybourn [gdze3v] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +10": {
+        "F": ['Cumberland [ycnngf] {Track 2}', 'Mt. Prospect [u4n8xn] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +11": {
+        "F": ['Mt. Prospect [u4n8xn] {Track 2}', 'Arlington Heights [t368n7] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +12": {
+        "F": ['Arlington Heights [t368n7] {Track 2}', 'Arlington Park [hmzzme] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +13": {
+        "F": ['Arlington Park [hmzzme] {Track 2}', 'Palatine [gbdnzq] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +14": {
+        "F": ['Palatine [gbdnzq] {Track 2}', 'Barrington [dv9j7a] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +15": {
+        "F": ['Barrington [dv9j7a] {Track 2}', 'Fox River Grove [gjn34d] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +16": {
+        "F": ['Fox River Grove [gjn34d] {Track 2}', 'Cary [cfsjr2] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +17": {
+        "F": ['Cary [cfsjr2] {Track 2}', 'Pingree Rd [22mr45] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +18": {
+        "F": ['Pingree Rd [22mr45] {Track 2}', 'McHenry [q9kcc4]'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +19": {
+        "F": ['McHenry [q9kcc4]', 'Pingree Rd [22mr45] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +2": {
+        "F": ['Clybourn [gdze3v] {Track 2}', 'Jefferson Park [qubhbd] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +20": {
+        "F": ['Pingree Rd [22mr45] {Track 1}', 'Cary [cfsjr2] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +21": {
+        "F": ['Cary [cfsjr2] {Track 1}', 'Fox River Grove [gjn34d] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +22": {
+        "F": ['Fox River Grove [gjn34d] {Track 1}', 'Barrington [dv9j7a] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +23": {
+        "F": ['Barrington [dv9j7a] {Track 1}', 'Palatine [gbdnzq] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +24": {
+        "F": ['Palatine [gbdnzq] {Track 1}', 'Arlington Park [hmzzme] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +25": {
+        "F": ['Arlington Park [hmzzme] {Track 1}', 'Arlington Heights [t368n7] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +26": {
+        "F": ['Arlington Heights [t368n7] {Track 1}', 'Mt. Prospect [u4n8xn] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +27": {
+        "F": ['Mt. Prospect [u4n8xn] {Track 1}', 'Cumberland [ycnngf] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +28": {
+        "F": ['Cumberland [ycnngf] {Track 1}', 'Des Plaines [vms6yp] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +29": {
+        "F": ['Des Plaines [vms6yp] {Track 1}', 'Dee Rd [4fedvh] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +3": {
+        "F": ['Jefferson Park [qubhbd] {Track 2}', 'Gladstone Park [yqfy39] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +30": {
+        "F": ['Dee Rd [4fedvh] {Track 1}', 'Park Ridge [axv536] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +31": {
+        "F": ['Park Ridge [axv536] {Track 1}', 'Edison Park [qbvysu] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +32": {
+        "F": ['Edison Park [qbvysu] {Track 1}', 'Norwood Park [dna55z] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +33": {
+        "F": ['Norwood Park [dna55z] {Track 1}', 'Gladstone Park [yqfy39] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +34": {
+        "F": ['Gladstone Park [yqfy39] {Track 1}', 'Jefferson Park [qubhbd] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +35": {
+        "F": ['Jefferson Park [qubhbd] {Track 1}', 'Clybourn [gdze3v] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +4": {
+        "F": ['Gladstone Park [yqfy39] {Track 2}', 'Norwood Park [dna55z] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +5": {
+        "F": ['Norwood Park [dna55z] {Track 2}', 'Edison Park [qbvysu] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +6": {
+        "F": ['Edison Park [qbvysu] {Track 2}', 'Park Ridge [axv536] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +7": {
+        "F": ['Park Ridge [axv536] {Track 2}', 'Dee Rd [4fedvh] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +8": {
+        "F": ['Dee Rd [4fedvh] {Track 2}', 'Des Plaines [vms6yp] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Fantasy +9": {
+        "F": ['Des Plaines [vms6yp] {Track 2}', 'Cumberland [ycnngf] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 2}'],
+        "Swap": [('Ogilvie Transportation Center [zxnfm7] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +1'), ('Clybourn [gdze3v] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +2'), ('Jefferson Park [qubhbd] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +3'), ('Gladstone Park [yqfy39] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +4'), ('Norwood Park [dna55z] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +5'), ('Edison Park [qbvysu] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +6'), ('Park Ridge [axv536] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +7'), ('Dee Rd [4fedvh] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +8'), ('Des Plaines [vms6yp] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +9'), ('Cumberland [ycnngf] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +10'), ('Mt. Prospect [u4n8xn] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +11'), ('Arlington Heights [t368n7] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +12'), ('Arlington Park [hmzzme] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +13'), ('Palatine [gbdnzq] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +14'), ('Barrington [dv9j7a] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +15'), ('Fox River Grove [gjn34d] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +16'), ('Cary [cfsjr2] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +17'), ('Pingree Rd [22mr45] {Track 2}', '~ Metra / UP-NW / Chicago - McHenry / Present +18'), ('McHenry [q9kcc4]', '~ Metra / UP-NW / Chicago - McHenry / Present +19'), ('Pingree Rd [22mr45] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +20'), ('Cary [cfsjr2] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +21'), ('Fox River Grove [gjn34d] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +22'), ('Barrington [dv9j7a] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +23'), ('Palatine [gbdnzq] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +24'), ('Arlington Park [hmzzme] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +25'), ('Arlington Heights [t368n7] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +26'), ('Mt. Prospect [u4n8xn] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +27'), ('Cumberland [ycnngf] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +28'), ('Des Plaines [vms6yp] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +29'), ('Dee Rd [4fedvh] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +30'), ('Park Ridge [axv536] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +31'), ('Edison Park [qbvysu] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +32'), ('Norwood Park [dna55z] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +33'), ('Gladstone Park [yqfy39] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +34'), ('Jefferson Park [qubhbd] {Track 1}', '~ Metra / UP-NW / Chicago - McHenry / Present +35')],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +1": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 2}', 'Clybourn [gdze3v] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +10": {
+        "F": ['Cumberland [ycnngf] {Track 2}', 'Mt. Prospect [u4n8xn] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +11": {
+        "F": ['Mt. Prospect [u4n8xn] {Track 2}', 'Arlington Heights [t368n7] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +12": {
+        "F": ['Arlington Heights [t368n7] {Track 2}', 'Arlington Park [hmzzme] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +13": {
+        "F": ['Arlington Park [hmzzme] {Track 2}', 'Palatine [gbdnzq] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +14": {
+        "F": ['Palatine [gbdnzq] {Track 2}', 'Barrington [dv9j7a] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +15": {
+        "F": ['Barrington [dv9j7a] {Track 2}', 'Fox River Grove [gjn34d] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +16": {
+        "F": ['Fox River Grove [gjn34d] {Track 2}', 'Cary [cfsjr2] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +17": {
+        "F": ['Cary [cfsjr2] {Track 2}', 'Pingree Rd [22mr45] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +18": {
+        "F": ['Pingree Rd [22mr45] {Track 2}', 'McHenry [q9kcc4]'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +19": {
+        "F": ['McHenry [q9kcc4]', 'Pingree Rd [22mr45] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +2": {
+        "F": ['Clybourn [gdze3v] {Track 2}', 'Jefferson Park [qubhbd] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +20": {
+        "F": ['Pingree Rd [22mr45] {Track 1}', 'Cary [cfsjr2] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +21": {
+        "F": ['Cary [cfsjr2] {Track 1}', 'Fox River Grove [gjn34d] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +22": {
+        "F": ['Fox River Grove [gjn34d] {Track 1}', 'Barrington [dv9j7a] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +23": {
+        "F": ['Barrington [dv9j7a] {Track 1}', 'Palatine [gbdnzq] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +24": {
+        "F": ['Palatine [gbdnzq] {Track 1}', 'Arlington Park [hmzzme] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +25": {
+        "F": ['Arlington Park [hmzzme] {Track 1}', 'Arlington Heights [t368n7] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +26": {
+        "F": ['Arlington Heights [t368n7] {Track 1}', 'Mt. Prospect [u4n8xn] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +27": {
+        "F": ['Mt. Prospect [u4n8xn] {Track 1}', 'Cumberland [ycnngf] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +28": {
+        "F": ['Cumberland [ycnngf] {Track 1}', 'Des Plaines [vms6yp] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +29": {
+        "F": ['Des Plaines [vms6yp] {Track 1}', 'Dee Rd [4fedvh] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +3": {
+        "F": ['Jefferson Park [qubhbd] {Track 2}', 'Gladstone Park [yqfy39] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +30": {
+        "F": ['Dee Rd [4fedvh] {Track 1}', 'Park Ridge [axv536] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +31": {
+        "F": ['Park Ridge [axv536] {Track 1}', 'Edison Park [qbvysu] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +32": {
+        "F": ['Edison Park [qbvysu] {Track 1}', 'Norwood Park [dna55z] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +33": {
+        "F": ['Norwood Park [dna55z] {Track 1}', 'Gladstone Park [yqfy39] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +34": {
+        "F": ['Gladstone Park [yqfy39] {Track 1}', 'Jefferson Park [qubhbd] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +35": {
+        "F": ['Jefferson Park [qubhbd] {Track 1}', 'Clybourn [gdze3v] {Track 1}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +4": {
+        "F": ['Gladstone Park [yqfy39] {Track 2}', 'Norwood Park [dna55z] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +5": {
+        "F": ['Norwood Park [dna55z] {Track 2}', 'Edison Park [qbvysu] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +6": {
+        "F": ['Edison Park [qbvysu] {Track 2}', 'Park Ridge [axv536] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +7": {
+        "F": ['Park Ridge [axv536] {Track 2}', 'Dee Rd [4fedvh] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +8": {
+        "F": ['Dee Rd [4fedvh] {Track 2}', 'Des Plaines [vms6yp] {Track 2}'],
+    },
+    "~ Metra / UP-NW / Chicago - McHenry / Present +9": {
+        "F": ['Des Plaines [vms6yp] {Track 2}', 'Cumberland [ycnngf] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy": {
+        "F": ['Metra / UP-W / Chicago - Elburn'],
+        "Swap": [('Ogilvie Transportation Center [zxnfm7] {Track 3}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +1'), ('Kedzie [8dhbgx] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +2'), ('Oak Park [s9g58g] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +3'), ('River Forest [99s8v7] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +4'), ('Maywood [8kjb63] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +5'), ('Melrose Park [bkdpze] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +6'), ('Bellwood [3yw5ax] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +7'), ('Berkeley [j2mmgt] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +8'), ('Elmhurst [5tu2gw] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +9'), ('Villa Park [nfzjnz] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +10'), ('Lombard [cg4mbs] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +11'), ('Glen Ellyn [qevmfj] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +12'), ('College Ave [mht9cn] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +13'), ('Wheaton [nd4rnd] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +14'), ('Winfield [vf5rhj] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +15'), ('West Chicago [7bumbe] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +16'), ('Geneva [63uwqk] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +17'), ('La Fox [cbjuw8] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +18'), ('Elburn [uxm4de]', '~ Metra / UP-W / Chicago - Elburn / Fantasy +19'), ('La Fox [cbjuw8] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +20'), ('Geneva [63uwqk] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +21'), ('West Chicago [7bumbe] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +22'), ('Winfield [vf5rhj] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +23'), ('Wheaton [nd4rnd] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +24'), ('College Ave [mht9cn] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +25'), ('Glen Ellyn [qevmfj] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +26'), ('Lombard [cg4mbs] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +27'), ('Villa Park [nfzjnz] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +28'), ('Elmhurst [5tu2gw] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +29'), ('Berkeley [j2mmgt] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +30'), ('Bellwood [3yw5ax] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +31'), ('Melrose Park [bkdpze] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +32'), ('Maywood [8kjb63] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +33'), ('River Forest [99s8v7] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +34'), ('Oak Park [s9g58g] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Fantasy +35')],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +1": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 3}', 'Kedzie [8dhbgx] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +10": {
+        "F": ['Villa Park [nfzjnz] {Track 1}', 'Lombard [cg4mbs] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +11": {
+        "F": ['Lombard [cg4mbs] {Track 1}', 'Glen Ellyn [qevmfj] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +12": {
+        "F": ['Glen Ellyn [qevmfj] {Track 1}', 'College Ave [mht9cn] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +13": {
+        "F": ['College Ave [mht9cn] {Track 1}', 'Wheaton [nd4rnd] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +14": {
+        "F": ['Wheaton [nd4rnd] {Track 2}', 'Winfield [vf5rhj] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +15": {
+        "F": ['Winfield [vf5rhj] {Track 2}', 'West Chicago [7bumbe] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +16": {
+        "F": ['West Chicago [7bumbe] {Track 2}', 'Geneva [63uwqk] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +17": {
+        "F": ['Geneva [63uwqk] {Track 1}', 'La Fox [cbjuw8] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +18": {
+        "F": ['La Fox [cbjuw8] {Track 2}', 'Elburn [uxm4de]'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +19": {
+        "F": ['Elburn [uxm4de]', 'La Fox [cbjuw8] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +2": {
+        "F": ['Kedzie [8dhbgx] {Track 1}', 'Oak Park [s9g58g] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +20": {
+        "F": ['La Fox [cbjuw8] {Track 1}', 'Geneva [63uwqk] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +21": {
+        "F": ['Geneva [63uwqk] {Track 2}', 'West Chicago [7bumbe] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +22": {
+        "F": ['West Chicago [7bumbe] {Track 1}', 'Winfield [vf5rhj] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +23": {
+        "F": ['Winfield [vf5rhj] {Track 1}', 'Wheaton [nd4rnd] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +24": {
+        "F": ['Wheaton [nd4rnd] {Track 1}', 'College Ave [mht9cn] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +25": {
+        "F": ['College Ave [mht9cn] {Track 2}', 'Glen Ellyn [qevmfj] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +26": {
+        "F": ['Glen Ellyn [qevmfj] {Track 2}', 'Lombard [cg4mbs] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +27": {
+        "F": ['Lombard [cg4mbs] {Track 2}', 'Villa Park [nfzjnz] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +28": {
+        "F": ['Villa Park [nfzjnz] {Track 2}', 'Elmhurst [5tu2gw] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +29": {
+        "F": ['Elmhurst [5tu2gw] {Track 1}', 'Berkeley [j2mmgt] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +3": {
+        "F": ['Oak Park [s9g58g] {Track 1}', 'River Forest [99s8v7] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +30": {
+        "F": ['Berkeley [j2mmgt] {Track 1}', 'Bellwood [3yw5ax] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +31": {
+        "F": ['Bellwood [3yw5ax] {Track 1}', 'Melrose Park [bkdpze] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +32": {
+        "F": ['Melrose Park [bkdpze] {Track 1}', 'Maywood [8kjb63] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +33": {
+        "F": ['Maywood [8kjb63] {Track 1}', 'River Forest [99s8v7] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +34": {
+        "F": ['River Forest [99s8v7] {Track 1}', 'Oak Park [s9g58g] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +35": {
+        "F": ['Oak Park [s9g58g] {Track 2}', 'Kedzie [8dhbgx] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +4": {
+        "F": ['River Forest [99s8v7] {Track 2}', 'Maywood [8kjb63] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +5": {
+        "F": ['Maywood [8kjb63] {Track 2}', 'Melrose Park [bkdpze] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +6": {
+        "F": ['Melrose Park [bkdpze] {Track 2}', 'Bellwood [3yw5ax] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +7": {
+        "F": ['Bellwood [3yw5ax] {Track 2}', 'Berkeley [j2mmgt] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +8": {
+        "F": ['Berkeley [j2mmgt] {Track 2}', 'Elmhurst [5tu2gw] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Fantasy +9": {
+        "F": ['Elmhurst [5tu2gw] {Track 2}', 'Villa Park [nfzjnz] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present": {
+        "F": ['Metra / UP-W / Chicago - Elburn'],
+        "Swap": [('Ogilvie Transportation Center [zxnfm7] {Track 3}', '~ Metra / UP-W / Chicago - Elburn / Present +1'), ('Kedzie [8dhbgx] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +2'), ('Oak Park [s9g58g] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +3'), ('River Forest [99s8v7] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +4'), ('Maywood [8kjb63] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +5'), ('Melrose Park [bkdpze] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +6'), ('Bellwood [3yw5ax] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +7'), ('Berkeley [j2mmgt] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +8'), ('Elmhurst [5tu2gw] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +9'), ('Villa Park [nfzjnz] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +10'), ('Lombard [cg4mbs] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +11'), ('Glen Ellyn [qevmfj] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +12'), ('College Ave [mht9cn] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +13'), ('Wheaton [nd4rnd] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +14'), ('Winfield [vf5rhj] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +15'), ('West Chicago [7bumbe] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +16'), ('Geneva [63uwqk] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +17'), ('La Fox [cbjuw8] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +18'), ('Elburn [uxm4de]', '~ Metra / UP-W / Chicago - Elburn / Present +19'), ('La Fox [cbjuw8] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +20'), ('Geneva [63uwqk] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +21'), ('West Chicago [7bumbe] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +22'), ('Winfield [vf5rhj] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +23'), ('Wheaton [nd4rnd] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +24'), ('College Ave [mht9cn] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +25'), ('Glen Ellyn [qevmfj] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +26'), ('Lombard [cg4mbs] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +27'), ('Villa Park [nfzjnz] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +28'), ('Elmhurst [5tu2gw] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +29'), ('Berkeley [j2mmgt] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +30'), ('Bellwood [3yw5ax] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +31'), ('Melrose Park [bkdpze] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +32'), ('Maywood [8kjb63] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +33'), ('River Forest [99s8v7] {Track 1}', '~ Metra / UP-W / Chicago - Elburn / Present +34'), ('Oak Park [s9g58g] {Track 2}', '~ Metra / UP-W / Chicago - Elburn / Present +35')],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +1": {
+        "F": ['Ogilvie Transportation Center [zxnfm7] {Track 3}', 'Kedzie [8dhbgx] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +10": {
+        "F": ['Villa Park [nfzjnz] {Track 1}', 'Lombard [cg4mbs] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +11": {
+        "F": ['Lombard [cg4mbs] {Track 1}', 'Glen Ellyn [qevmfj] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +12": {
+        "F": ['Glen Ellyn [qevmfj] {Track 1}', 'College Ave [mht9cn] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +13": {
+        "F": ['College Ave [mht9cn] {Track 1}', 'Wheaton [nd4rnd] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +14": {
+        "F": ['Wheaton [nd4rnd] {Track 2}', 'Winfield [vf5rhj] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +15": {
+        "F": ['Winfield [vf5rhj] {Track 2}', 'West Chicago [7bumbe] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +16": {
+        "F": ['West Chicago [7bumbe] {Track 2}', 'Geneva [63uwqk] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +17": {
+        "F": ['Geneva [63uwqk] {Track 1}', 'La Fox [cbjuw8] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +18": {
+        "F": ['La Fox [cbjuw8] {Track 2}', 'Elburn [uxm4de]'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +19": {
+        "F": ['Elburn [uxm4de]', 'La Fox [cbjuw8] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +2": {
+        "F": ['Kedzie [8dhbgx] {Track 1}', 'Oak Park [s9g58g] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +20": {
+        "F": ['La Fox [cbjuw8] {Track 1}', 'Geneva [63uwqk] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +21": {
+        "F": ['Geneva [63uwqk] {Track 2}', 'West Chicago [7bumbe] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +22": {
+        "F": ['West Chicago [7bumbe] {Track 1}', 'Winfield [vf5rhj] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +23": {
+        "F": ['Winfield [vf5rhj] {Track 1}', 'Wheaton [nd4rnd] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +24": {
+        "F": ['Wheaton [nd4rnd] {Track 1}', 'College Ave [mht9cn] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +25": {
+        "F": ['College Ave [mht9cn] {Track 2}', 'Glen Ellyn [qevmfj] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +26": {
+        "F": ['Glen Ellyn [qevmfj] {Track 2}', 'Lombard [cg4mbs] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +27": {
+        "F": ['Lombard [cg4mbs] {Track 2}', 'Villa Park [nfzjnz] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +28": {
+        "F": ['Villa Park [nfzjnz] {Track 2}', 'Elmhurst [5tu2gw] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +29": {
+        "F": ['Elmhurst [5tu2gw] {Track 1}', 'Berkeley [j2mmgt] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +3": {
+        "F": ['Oak Park [s9g58g] {Track 1}', 'River Forest [99s8v7] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +30": {
+        "F": ['Berkeley [j2mmgt] {Track 1}', 'Bellwood [3yw5ax] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +31": {
+        "F": ['Bellwood [3yw5ax] {Track 1}', 'Melrose Park [bkdpze] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +32": {
+        "F": ['Melrose Park [bkdpze] {Track 1}', 'Maywood [8kjb63] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +33": {
+        "F": ['Maywood [8kjb63] {Track 1}', 'River Forest [99s8v7] {Track 1}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +34": {
+        "F": ['River Forest [99s8v7] {Track 1}', 'Oak Park [s9g58g] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +35": {
+        "F": ['Oak Park [s9g58g] {Track 2}', 'Kedzie [8dhbgx] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +4": {
+        "F": ['River Forest [99s8v7] {Track 2}', 'Maywood [8kjb63] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +5": {
+        "F": ['Maywood [8kjb63] {Track 2}', 'Melrose Park [bkdpze] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +6": {
+        "F": ['Melrose Park [bkdpze] {Track 2}', 'Bellwood [3yw5ax] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +7": {
+        "F": ['Bellwood [3yw5ax] {Track 2}', 'Berkeley [j2mmgt] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +8": {
+        "F": ['Berkeley [j2mmgt] {Track 2}', 'Elmhurst [5tu2gw] {Track 2}'],
+    },
+    "~ Metra / UP-W / Chicago - Elburn / Present +9": {
+        "F": ['Elmhurst [5tu2gw] {Track 2}', 'Villa Park [nfzjnz] {Track 1}'],
     },
     "~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy": {
         "F": ['SouthWest Station [upxqfx] {Track 2}', 'Town Center [uz7hd6] {Track 2}', 'Golden Triangle [n6ph2v] {Track 2}', 'City West [7yw5fj] {Track 2}', 'Opus [u9mq73] {Track 2}', 'Shady Oak [vz9af3] {Track 2}', 'Downtown Hopkins [gzd7g5] {Track 2}', 'Blake Rd [qb7ac8] {Track 2}', 'Louisiana Ave [6dmcdz] {Track 2}', 'Wooddale Ave [7w45ss] {Track 2}', 'Beltline Blvd [5shw55] {Track 2}', 'West Lake St [pxsb87] {Track 2}', 'West 21st St [vu6d5s] {Track 2}', 'Bryn Mawr [cfkwgd] {Track 2}', 'Bassett Creek Valley [bnsxnx] {Track 2}', 'Royalston Ave [nqnshs] {Track 2}', 'Target Field [y9ptht] {Track 2}', 'Warehouse District/Hennepin Ave [392wcz] {Track 2}', 'Nicollet Mall [xjqc7y] {Track 2}', 'Government Plaza [hh387h] {Track 2}', 'US Bank Stadium [jvbydd] {Track 2}', 'West Bank [e79xhy] {Track 2}', 'East Bank [d28j5d] {Track 2}', 'Stadium Village [cg8swq] {Track 2 [2]}', 'Prospect Park [xgx59e] {Track 2 [2]}', 'Westgate [8dxdmc] {Track 2}', 'Raymond Ave [xhabsp] {Track 2}', 'Fairview Ave [6ab6ym] {Track 2}', 'Snelling Ave [mjded5] {Track 2 [2]}', 'Hamline Ave [8q4kk7] {Track 2}', 'Lexington Pkwy [gxcu6b] {Track 2}', 'Victoria St [5c39vs] {Track 2}', 'Dale St [paj2xb] {Track 2}', 'Western Ave [r3qr2q] {Track 2}', 'Capitol/Rice St [6kfkyd] {Track 2}', 'Robert St [sc2x35] {Track 2}', '10th St [89v65y] {Track 2}', 'Central Station [9njcxw] {Track 2}', 'Union Depot [8vckhh] {Track 2}', 'Central Station [9njcxw] {Track 1}', '10th St [89v65y] {Track 1}', 'Robert St [sc2x35] {Track 1}', 'Capitol/Rice St [6kfkyd] {Track 1}', 'Western Ave [r3qr2q] {Track 1}', 'Dale St [paj2xb] {Track 1}', 'Victoria St [5c39vs] {Track 1}', 'Lexington Pkwy [gxcu6b] {Track 1}', 'Hamline Ave [8q4kk7] {Track 1}'],
@@ -8668,6 +12424,646 @@ Segments = {
     },
     "~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +9": {
         "F": ['West Bank [e79xhy] {Track 1}', 'US Bank Stadium [jvbydd] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy": {
+        "F": ['MetroLink / Blue Line / Fairview Heights - Lansdowne Ave'],
+        "Swap": [('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +1'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +2'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +3'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +4'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +5'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +6'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +7'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +8'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +9'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +10'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +11'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +12'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +13'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +14'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +15'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +16'), ('Skinker [t3v42x] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +17'), ('University City-Big Bend [88xfq4] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +18'), ('Forsyth [t7n38v] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +19'), ('Clayton [fd752c] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +20'), ('Richmond [eegh3m] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +21'), ('Brentwood I-64 [farn6y] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +22'), ('Maplewood-Manchester [9xtv7w] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +23'), ('Sunnen [vqe4zg] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +24'), ('Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +25'), ('Sunnen [vqe4zg] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +26'), ('Maplewood-Manchester [9xtv7w] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +27'), ('Brentwood I-64 [farn6y] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +28'), ('Richmond [eegh3m] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +29'), ('Clayton [fd752c] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +30'), ('Forsyth [t7n38v] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +31'), ('University City-Big Bend [88xfq4] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +32'), ('Skinker [t3v42x] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +33'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +34'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +35'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +36'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +37'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +38'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +39'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +40'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +41'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +42'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +43'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +44'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +45'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +46'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +47'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +48')],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +1": {
+        "F": ['Fairview Heights [q7mpwc] {Track 2}', 'Washington Park [ybquwj] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +10": {
+        "F": ['Stadium [f7d9fu] {Track 1}', 'Civic Center [a42vqr] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +11": {
+        "F": ['Civic Center [a42vqr] {Track 2}', 'Union Station [tb95wa] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +12": {
+        "F": ['Union Station [tb95wa] {Track 2}', 'Grand [4pnyzj] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +13": {
+        "F": ['Grand [4pnyzj] {Track 2}', 'Cortex [2s8h57] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +14": {
+        "F": ['Cortex [2s8h57] {Track 2}', 'Central West End [f9qqxs] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +15": {
+        "F": ['Central West End [f9qqxs] {Track 2}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +16": {
+        "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 2}', 'Skinker [t3v42x] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +17": {
+        "F": ['Skinker [t3v42x] {Track 2}', 'University City-Big Bend [88xfq4] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +18": {
+        "F": ['University City-Big Bend [88xfq4] {Track 2}', 'Forsyth [t7n38v] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +19": {
+        "F": ['Forsyth [t7n38v] {Track 1}', 'Clayton [fd752c] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +2": {
+        "F": ['Washington Park [ybquwj] {Track 2}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +20": {
+        "F": ['Clayton [fd752c] {Track 1}', 'Richmond [eegh3m] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +21": {
+        "F": ['Richmond [eegh3m] {Track 1}', 'Brentwood I-64 [farn6y] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +22": {
+        "F": ['Brentwood I-64 [farn6y] {Track 1}', 'Maplewood-Manchester [9xtv7w] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +23": {
+        "F": ['Maplewood-Manchester [9xtv7w] {Track 1}', 'Sunnen [vqe4zg] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +24": {
+        "F": ['Sunnen [vqe4zg] {Track 1}', 'Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +25": {
+        "F": ['Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', 'Sunnen [vqe4zg] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +26": {
+        "F": ['Sunnen [vqe4zg] {Track 2}', 'Maplewood-Manchester [9xtv7w] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +27": {
+        "F": ['Maplewood-Manchester [9xtv7w] {Track 2}', 'Brentwood I-64 [farn6y] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +28": {
+        "F": ['Brentwood I-64 [farn6y] {Track 2}', 'Richmond [eegh3m] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +29": {
+        "F": ['Richmond [eegh3m] {Track 2}', 'Clayton [fd752c] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +3": {
+        "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', 'Emerson Park [zaqcse] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +30": {
+        "F": ['Clayton [fd752c] {Track 2}', 'Forsyth [t7n38v] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +31": {
+        "F": ['Forsyth [t7n38v] {Track 2}', 'University City-Big Bend [88xfq4] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +32": {
+        "F": ['University City-Big Bend [88xfq4] {Track 1}', 'Skinker [t3v42x] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +33": {
+        "F": ['Skinker [t3v42x] {Track 1}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +34": {
+        "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 1}', 'Central West End [f9qqxs] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +35": {
+        "F": ['Central West End [f9qqxs] {Track 1}', 'Cortex [2s8h57] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +36": {
+        "F": ['Cortex [2s8h57] {Track 1}', 'Grand [4pnyzj] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +37": {
+        "F": ['Grand [4pnyzj] {Track 1}', 'Union Station [tb95wa] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +38": {
+        "F": ['Union Station [tb95wa] {Track 1}', 'Civic Center [a42vqr] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +39": {
+        "F": ['Civic Center [a42vqr] {Track 1}', 'Stadium [f7d9fu] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +4": {
+        "F": ['Emerson Park [zaqcse] {Track 2}', '5th & Missouri [3csfzz] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +40": {
+        "F": ['Stadium [f7d9fu] {Track 2}', '8th & Pine [sym9bp] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +41": {
+        "F": ['8th & Pine [sym9bp] {Track 2}', 'Convention Center [v3nc5g] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +42": {
+        "F": ['Convention Center [v3nc5g] {Track 1}', "Laclede's Landing [by5tzc] {Track 1}"],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +43": {
+        "F": ["Laclede's Landing [by5tzc] {Track 1}", 'East Riverfront [9atd9r] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +44": {
+        "F": ['East Riverfront [9atd9r] {Track 1}', '5th & Missouri [3csfzz] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +45": {
+        "F": ['5th & Missouri [3csfzz] {Track 2}', 'Emerson Park [zaqcse] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +46": {
+        "F": ['Emerson Park [zaqcse] {Track 1}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +47": {
+        "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', 'Washington Park [ybquwj] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +48": {
+        "F": ['Washington Park [ybquwj] {Track 1}', 'Fairview Heights [q7mpwc] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +5": {
+        "F": ['5th & Missouri [3csfzz] {Track 1}', 'East Riverfront [9atd9r] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +6": {
+        "F": ['East Riverfront [9atd9r] {Track 2}', "Laclede's Landing [by5tzc] {Track 2}"],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +7": {
+        "F": ["Laclede's Landing [by5tzc] {Track 2}", 'Convention Center [v3nc5g] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +8": {
+        "F": ['Convention Center [v3nc5g] {Track 2}', '8th & Pine [sym9bp] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +9": {
+        "F": ['8th & Pine [sym9bp] {Track 1}', 'Stadium [f7d9fu] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present": {
+        "F": ['MetroLink / Blue Line / Fairview Heights - Lansdowne Ave'],
+        "Swap": [('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +1'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +2'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +3'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +4'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +5'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +6'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +7'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +8'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +9'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +10'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +11'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +12'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +13'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +14'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +15'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +16'), ('Skinker [t3v42x] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +17'), ('University City-Big Bend [88xfq4] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +18'), ('Forsyth [t7n38v] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +19'), ('Clayton [fd752c] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +20'), ('Richmond [eegh3m] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +21'), ('Brentwood I-64 [farn6y] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +22'), ('Maplewood-Manchester [9xtv7w] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +23'), ('Sunnen [vqe4zg] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +24'), ('Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +25'), ('Sunnen [vqe4zg] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +26'), ('Maplewood-Manchester [9xtv7w] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +27'), ('Brentwood I-64 [farn6y] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +28'), ('Richmond [eegh3m] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +29'), ('Clayton [fd752c] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +30'), ('Forsyth [t7n38v] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +31'), ('University City-Big Bend [88xfq4] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +32'), ('Skinker [t3v42x] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +33'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +34'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +35'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +36'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +37'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +38'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +39'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +40'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +41'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +42'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +43'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +44'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +45'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +46'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +47'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +48')],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +1": {
+        "F": ['Fairview Heights [q7mpwc] {Track 2}', 'Washington Park [ybquwj] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +10": {
+        "F": ['Stadium [f7d9fu] {Track 1}', 'Civic Center [a42vqr] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +11": {
+        "F": ['Civic Center [a42vqr] {Track 2}', 'Union Station [tb95wa] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +12": {
+        "F": ['Union Station [tb95wa] {Track 2}', 'Grand [4pnyzj] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +13": {
+        "F": ['Grand [4pnyzj] {Track 2}', 'Cortex [2s8h57] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +14": {
+        "F": ['Cortex [2s8h57] {Track 2}', 'Central West End [f9qqxs] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +15": {
+        "F": ['Central West End [f9qqxs] {Track 2}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +16": {
+        "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 2}', 'Skinker [t3v42x] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +17": {
+        "F": ['Skinker [t3v42x] {Track 2}', 'University City-Big Bend [88xfq4] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +18": {
+        "F": ['University City-Big Bend [88xfq4] {Track 2}', 'Forsyth [t7n38v] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +19": {
+        "F": ['Forsyth [t7n38v] {Track 1}', 'Clayton [fd752c] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +2": {
+        "F": ['Washington Park [ybquwj] {Track 2}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +20": {
+        "F": ['Clayton [fd752c] {Track 1}', 'Richmond [eegh3m] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +21": {
+        "F": ['Richmond [eegh3m] {Track 1}', 'Brentwood I-64 [farn6y] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +22": {
+        "F": ['Brentwood I-64 [farn6y] {Track 1}', 'Maplewood-Manchester [9xtv7w] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +23": {
+        "F": ['Maplewood-Manchester [9xtv7w] {Track 1}', 'Sunnen [vqe4zg] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +24": {
+        "F": ['Sunnen [vqe4zg] {Track 1}', 'Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +25": {
+        "F": ['Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', 'Sunnen [vqe4zg] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +26": {
+        "F": ['Sunnen [vqe4zg] {Track 2}', 'Maplewood-Manchester [9xtv7w] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +27": {
+        "F": ['Maplewood-Manchester [9xtv7w] {Track 2}', 'Brentwood I-64 [farn6y] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +28": {
+        "F": ['Brentwood I-64 [farn6y] {Track 2}', 'Richmond [eegh3m] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +29": {
+        "F": ['Richmond [eegh3m] {Track 2}', 'Clayton [fd752c] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +3": {
+        "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', 'Emerson Park [zaqcse] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +30": {
+        "F": ['Clayton [fd752c] {Track 2}', 'Forsyth [t7n38v] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +31": {
+        "F": ['Forsyth [t7n38v] {Track 2}', 'University City-Big Bend [88xfq4] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +32": {
+        "F": ['University City-Big Bend [88xfq4] {Track 1}', 'Skinker [t3v42x] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +33": {
+        "F": ['Skinker [t3v42x] {Track 1}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +34": {
+        "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 1}', 'Central West End [f9qqxs] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +35": {
+        "F": ['Central West End [f9qqxs] {Track 1}', 'Cortex [2s8h57] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +36": {
+        "F": ['Cortex [2s8h57] {Track 1}', 'Grand [4pnyzj] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +37": {
+        "F": ['Grand [4pnyzj] {Track 1}', 'Union Station [tb95wa] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +38": {
+        "F": ['Union Station [tb95wa] {Track 1}', 'Civic Center [a42vqr] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +39": {
+        "F": ['Civic Center [a42vqr] {Track 1}', 'Stadium [f7d9fu] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +4": {
+        "F": ['Emerson Park [zaqcse] {Track 2}', '5th & Missouri [3csfzz] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +40": {
+        "F": ['Stadium [f7d9fu] {Track 2}', '8th & Pine [sym9bp] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +41": {
+        "F": ['8th & Pine [sym9bp] {Track 2}', 'Convention Center [v3nc5g] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +42": {
+        "F": ['Convention Center [v3nc5g] {Track 1}', "Laclede's Landing [by5tzc] {Track 1}"],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +43": {
+        "F": ["Laclede's Landing [by5tzc] {Track 1}", 'East Riverfront [9atd9r] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +44": {
+        "F": ['East Riverfront [9atd9r] {Track 1}', '5th & Missouri [3csfzz] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +45": {
+        "F": ['5th & Missouri [3csfzz] {Track 2}', 'Emerson Park [zaqcse] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +46": {
+        "F": ['Emerson Park [zaqcse] {Track 1}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +47": {
+        "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', 'Washington Park [ybquwj] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +48": {
+        "F": ['Washington Park [ybquwj] {Track 1}', 'Fairview Heights [q7mpwc] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +5": {
+        "F": ['5th & Missouri [3csfzz] {Track 1}', 'East Riverfront [9atd9r] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +6": {
+        "F": ['East Riverfront [9atd9r] {Track 2}', "Laclede's Landing [by5tzc] {Track 2}"],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +7": {
+        "F": ["Laclede's Landing [by5tzc] {Track 2}", 'Convention Center [v3nc5g] {Track 2}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +8": {
+        "F": ['Convention Center [v3nc5g] {Track 2}', '8th & Pine [sym9bp] {Track 1}'],
+    },
+    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +9": {
+        "F": ['8th & Pine [sym9bp] {Track 1}', 'Stadium [f7d9fu] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy": {
+        "F": ['Lambert Airport Terminal 1 [h7bvkr] {Track 1}', 'Lambert Airport Terminal 2 [pu4kxr] {Track 1}'],
+        "Swap": [('Lambert Airport Terminal 2 [pu4kxr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +1'), ('North Hanley [r96rju] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +2'), ('USML North [6rve5x] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +3'), ('UMSL South [6w7u2p] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +4'), ('Rock Rd [hqfe9v] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +5'), ('Wellston [6aajwu] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +6'), ('Delmar Loop [tc6y7w] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +7'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +8'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +9'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +10'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +11'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +12'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +13'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +14'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +15'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +16'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +17'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +18'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +19'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +20'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +21'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +22'), ('Fairview Heights [q7mpwc] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +23'), ('Memorial Hospital [h2pppr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +24'), ('Swansea [rk4q52] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +25'), ('Belleville [b98yhw] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +26'), ('College [dexkum] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +27'), ('Shiloh-Scott [bp7rh8] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +28'), ('MidAmerica Airport [tv2rhs] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +29'), ('Shiloh-Scott [bp7rh8] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +30'), ('College [dexkum] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +31'), ('Belleville [b98yhw] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +32'), ('Swansea [rk4q52] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +33'), ('Memorial Hospital [h2pppr] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +34'), ('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +35'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +36'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +37'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +38'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +39'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +40'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +41'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +42'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +43'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +44'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +45'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +46'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +47'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +48'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +49'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +50'), ('Delmar Loop [tc6y7w] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +51'), ('Wellston [6aajwu] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +52'), ('Rock Rd [hqfe9v] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +53'), ('UMSL South [6w7u2p] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +54'), ('USML North [6rve5x] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +55'), ('North Hanley [r96rju] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +56')],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +1": {
+        "F": ['Lambert Airport Terminal 2 [pu4kxr] {Track 1}', 'North Hanley [r96rju] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +10": {
+        "F": ['Cortex [2s8h57] {Track 1}', 'Grand [4pnyzj] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +11": {
+        "F": ['Grand [4pnyzj] {Track 1}', 'Union Station [tb95wa] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +12": {
+        "F": ['Union Station [tb95wa] {Track 1}', 'Civic Center [a42vqr] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +13": {
+        "F": ['Civic Center [a42vqr] {Track 1}', 'Stadium [f7d9fu] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +14": {
+        "F": ['Stadium [f7d9fu] {Track 2}', '8th & Pine [sym9bp] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +15": {
+        "F": ['8th & Pine [sym9bp] {Track 2}', 'Convention Center [v3nc5g] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +16": {
+        "F": ['Convention Center [v3nc5g] {Track 1}', "Laclede's Landing [by5tzc] {Track 1}"],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +17": {
+        "F": ["Laclede's Landing [by5tzc] {Track 1}", 'East Riverfront [9atd9r] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +18": {
+        "F": ['East Riverfront [9atd9r] {Track 1}', '5th & Missouri [3csfzz] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +19": {
+        "F": ['5th & Missouri [3csfzz] {Track 2}', 'Emerson Park [zaqcse] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +2": {
+        "F": ['North Hanley [r96rju] {Track 1}', 'USML North [6rve5x] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +20": {
+        "F": ['Emerson Park [zaqcse] {Track 1}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +21": {
+        "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', 'Washington Park [ybquwj] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +22": {
+        "F": ['Washington Park [ybquwj] {Track 1}', 'Fairview Heights [q7mpwc] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +23": {
+        "F": ['Fairview Heights [q7mpwc] {Track 1}', 'Memorial Hospital [h2pppr] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +24": {
+        "F": ['Memorial Hospital [h2pppr] {Track 1}', 'Swansea [rk4q52] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +25": {
+        "F": ['Swansea [rk4q52] {Track 1}', 'Belleville [b98yhw] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +26": {
+        "F": ['Belleville [b98yhw] {Track 1}', 'College [dexkum] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +27": {
+        "F": ['College [dexkum] {Track 2}', 'Shiloh-Scott [bp7rh8] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +28": {
+        "F": ['Shiloh-Scott [bp7rh8] {Track 2}', 'MidAmerica Airport [tv2rhs] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +29": {
+        "F": ['MidAmerica Airport [tv2rhs] {Track 1}', 'Shiloh-Scott [bp7rh8] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +3": {
+        "F": ['USML North [6rve5x] {Track 1}', 'UMSL South [6w7u2p] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +30": {
+        "F": ['Shiloh-Scott [bp7rh8] {Track 1}', 'College [dexkum] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +31": {
+        "F": ['College [dexkum] {Track 1}', 'Belleville [b98yhw] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +32": {
+        "F": ['Belleville [b98yhw] {Track 2}', 'Swansea [rk4q52] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +33": {
+        "F": ['Swansea [rk4q52] {Track 2}', 'Memorial Hospital [h2pppr] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +34": {
+        "F": ['Memorial Hospital [h2pppr] {Track 2}', 'Fairview Heights [q7mpwc] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +35": {
+        "F": ['Fairview Heights [q7mpwc] {Track 2}', 'Washington Park [ybquwj] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +36": {
+        "F": ['Washington Park [ybquwj] {Track 2}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +37": {
+        "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', 'Emerson Park [zaqcse] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +38": {
+        "F": ['Emerson Park [zaqcse] {Track 2}', '5th & Missouri [3csfzz] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +39": {
+        "F": ['5th & Missouri [3csfzz] {Track 1}', 'East Riverfront [9atd9r] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +4": {
+        "F": ['UMSL South [6w7u2p] {Track 1}', 'Rock Rd [hqfe9v] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +40": {
+        "F": ['East Riverfront [9atd9r] {Track 2}', "Laclede's Landing [by5tzc] {Track 2}"],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +41": {
+        "F": ["Laclede's Landing [by5tzc] {Track 2}", 'Convention Center [v3nc5g] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +42": {
+        "F": ['Convention Center [v3nc5g] {Track 2}', '8th & Pine [sym9bp] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +43": {
+        "F": ['8th & Pine [sym9bp] {Track 1}', 'Stadium [f7d9fu] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +44": {
+        "F": ['Stadium [f7d9fu] {Track 1}', 'Civic Center [a42vqr] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +45": {
+        "F": ['Civic Center [a42vqr] {Track 2}', 'Union Station [tb95wa] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +46": {
+        "F": ['Union Station [tb95wa] {Track 2}', 'Grand [4pnyzj] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +47": {
+        "F": ['Grand [4pnyzj] {Track 2}', 'Cortex [2s8h57] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +48": {
+        "F": ['Cortex [2s8h57] {Track 2}', 'Central West End [f9qqxs] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +49": {
+        "F": ['Central West End [f9qqxs] {Track 2}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +5": {
+        "F": ['Rock Rd [hqfe9v] {Track 1}', 'Wellston [6aajwu] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +50": {
+        "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 2}', 'Delmar Loop [tc6y7w] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +51": {
+        "F": ['Delmar Loop [tc6y7w] {Track 2}', 'Wellston [6aajwu] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +52": {
+        "F": ['Wellston [6aajwu] {Track 2}', 'Rock Rd [hqfe9v] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +53": {
+        "F": ['Rock Rd [hqfe9v] {Track 2}', 'UMSL South [6w7u2p] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +54": {
+        "F": ['UMSL South [6w7u2p] {Track 2}', 'USML North [6rve5x] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +55": {
+        "F": ['USML North [6rve5x] {Track 2}', 'North Hanley [r96rju] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +56": {
+        "F": ['North Hanley [r96rju] {Track 2}', 'Lambert Airport Terminal 2 [pu4kxr] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +6": {
+        "F": ['Wellston [6aajwu] {Track 1}', 'Delmar Loop [tc6y7w] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +7": {
+        "F": ['Delmar Loop [tc6y7w] {Track 1}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +8": {
+        "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 1}', 'Central West End [f9qqxs] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +9": {
+        "F": ['Central West End [f9qqxs] {Track 1}', 'Cortex [2s8h57] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present": {
+        "F": ['Lambert Airport Terminal 1 [h7bvkr] {Track 1}', 'Lambert Airport Terminal 2 [pu4kxr] {Track 1}'],
+        "Swap": [('Lambert Airport Terminal 2 [pu4kxr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +1'), ('North Hanley [r96rju] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +2'), ('USML North [6rve5x] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +3'), ('UMSL South [6w7u2p] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +4'), ('Rock Rd [hqfe9v] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +5'), ('Wellston [6aajwu] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +6'), ('Delmar Loop [tc6y7w] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +7'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +8'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +9'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +10'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +11'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +12'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +13'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +14'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +15'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +16'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +17'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +18'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +19'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +20'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +21'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +22'), ('Fairview Heights [q7mpwc] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +23'), ('Memorial Hospital [h2pppr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +24'), ('Swansea [rk4q52] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +25'), ('Belleville [b98yhw] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +26'), ('College [dexkum] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +27'), ('Shiloh-Scott [bp7rh8] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +28'), ('MidAmerica Airport [tv2rhs] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +29'), ('Shiloh-Scott [bp7rh8] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +30'), ('College [dexkum] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +31'), ('Belleville [b98yhw] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +32'), ('Swansea [rk4q52] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +33'), ('Memorial Hospital [h2pppr] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +34'), ('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +35'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +36'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +37'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +38'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +39'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +40'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +41'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +42'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +43'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +44'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +45'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +46'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +47'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +48'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +49'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +50'), ('Delmar Loop [tc6y7w] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +51'), ('Wellston [6aajwu] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +52'), ('Rock Rd [hqfe9v] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +53'), ('UMSL South [6w7u2p] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +54'), ('USML North [6rve5x] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +55'), ('North Hanley [r96rju] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +56')],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +1": {
+        "F": ['Lambert Airport Terminal 2 [pu4kxr] {Track 1}', 'North Hanley [r96rju] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +10": {
+        "F": ['Cortex [2s8h57] {Track 1}', 'Grand [4pnyzj] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +11": {
+        "F": ['Grand [4pnyzj] {Track 1}', 'Union Station [tb95wa] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +12": {
+        "F": ['Union Station [tb95wa] {Track 1}', 'Civic Center [a42vqr] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +13": {
+        "F": ['Civic Center [a42vqr] {Track 1}', 'Stadium [f7d9fu] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +14": {
+        "F": ['Stadium [f7d9fu] {Track 2}', '8th & Pine [sym9bp] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +15": {
+        "F": ['8th & Pine [sym9bp] {Track 2}', 'Convention Center [v3nc5g] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +16": {
+        "F": ['Convention Center [v3nc5g] {Track 1}', "Laclede's Landing [by5tzc] {Track 1}"],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +17": {
+        "F": ["Laclede's Landing [by5tzc] {Track 1}", 'East Riverfront [9atd9r] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +18": {
+        "F": ['East Riverfront [9atd9r] {Track 1}', '5th & Missouri [3csfzz] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +19": {
+        "F": ['5th & Missouri [3csfzz] {Track 2}', 'Emerson Park [zaqcse] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +2": {
+        "F": ['North Hanley [r96rju] {Track 1}', 'USML North [6rve5x] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +20": {
+        "F": ['Emerson Park [zaqcse] {Track 1}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +21": {
+        "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', 'Washington Park [ybquwj] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +22": {
+        "F": ['Washington Park [ybquwj] {Track 1}', 'Fairview Heights [q7mpwc] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +23": {
+        "F": ['Fairview Heights [q7mpwc] {Track 1}', 'Memorial Hospital [h2pppr] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +24": {
+        "F": ['Memorial Hospital [h2pppr] {Track 1}', 'Swansea [rk4q52] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +25": {
+        "F": ['Swansea [rk4q52] {Track 1}', 'Belleville [b98yhw] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +26": {
+        "F": ['Belleville [b98yhw] {Track 1}', 'College [dexkum] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +27": {
+        "F": ['College [dexkum] {Track 2}', 'Shiloh-Scott [bp7rh8] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +28": {
+        "F": ['Shiloh-Scott [bp7rh8] {Track 2}', 'MidAmerica Airport [tv2rhs] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +29": {
+        "F": ['MidAmerica Airport [tv2rhs] {Track 1}', 'Shiloh-Scott [bp7rh8] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +3": {
+        "F": ['USML North [6rve5x] {Track 1}', 'UMSL South [6w7u2p] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +30": {
+        "F": ['Shiloh-Scott [bp7rh8] {Track 1}', 'College [dexkum] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +31": {
+        "F": ['College [dexkum] {Track 1}', 'Belleville [b98yhw] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +32": {
+        "F": ['Belleville [b98yhw] {Track 2}', 'Swansea [rk4q52] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +33": {
+        "F": ['Swansea [rk4q52] {Track 2}', 'Memorial Hospital [h2pppr] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +34": {
+        "F": ['Memorial Hospital [h2pppr] {Track 2}', 'Fairview Heights [q7mpwc] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +35": {
+        "F": ['Fairview Heights [q7mpwc] {Track 2}', 'Washington Park [ybquwj] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +36": {
+        "F": ['Washington Park [ybquwj] {Track 2}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +37": {
+        "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', 'Emerson Park [zaqcse] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +38": {
+        "F": ['Emerson Park [zaqcse] {Track 2}', '5th & Missouri [3csfzz] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +39": {
+        "F": ['5th & Missouri [3csfzz] {Track 1}', 'East Riverfront [9atd9r] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +4": {
+        "F": ['UMSL South [6w7u2p] {Track 1}', 'Rock Rd [hqfe9v] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +40": {
+        "F": ['East Riverfront [9atd9r] {Track 2}', "Laclede's Landing [by5tzc] {Track 2}"],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +41": {
+        "F": ["Laclede's Landing [by5tzc] {Track 2}", 'Convention Center [v3nc5g] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +42": {
+        "F": ['Convention Center [v3nc5g] {Track 2}', '8th & Pine [sym9bp] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +43": {
+        "F": ['8th & Pine [sym9bp] {Track 1}', 'Stadium [f7d9fu] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +44": {
+        "F": ['Stadium [f7d9fu] {Track 1}', 'Civic Center [a42vqr] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +45": {
+        "F": ['Civic Center [a42vqr] {Track 2}', 'Union Station [tb95wa] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +46": {
+        "F": ['Union Station [tb95wa] {Track 2}', 'Grand [4pnyzj] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +47": {
+        "F": ['Grand [4pnyzj] {Track 2}', 'Cortex [2s8h57] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +48": {
+        "F": ['Cortex [2s8h57] {Track 2}', 'Central West End [f9qqxs] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +49": {
+        "F": ['Central West End [f9qqxs] {Track 2}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +5": {
+        "F": ['Rock Rd [hqfe9v] {Track 1}', 'Wellston [6aajwu] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +50": {
+        "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 2}', 'Delmar Loop [tc6y7w] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +51": {
+        "F": ['Delmar Loop [tc6y7w] {Track 2}', 'Wellston [6aajwu] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +52": {
+        "F": ['Wellston [6aajwu] {Track 2}', 'Rock Rd [hqfe9v] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +53": {
+        "F": ['Rock Rd [hqfe9v] {Track 2}', 'UMSL South [6w7u2p] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +54": {
+        "F": ['UMSL South [6w7u2p] {Track 2}', 'USML North [6rve5x] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +55": {
+        "F": ['USML North [6rve5x] {Track 2}', 'North Hanley [r96rju] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +56": {
+        "F": ['North Hanley [r96rju] {Track 2}', 'Lambert Airport Terminal 2 [pu4kxr] {Track 2}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +6": {
+        "F": ['Wellston [6aajwu] {Track 1}', 'Delmar Loop [tc6y7w] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +7": {
+        "F": ['Delmar Loop [tc6y7w] {Track 1}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +8": {
+        "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 1}', 'Central West End [f9qqxs] {Track 1}'],
+    },
+    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +9": {
+        "F": ['Central West End [f9qqxs] {Track 1}', 'Cortex [2s8h57] {Track 1}'],
     },
     "~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy": {
         "F": ['Millennium Station [vbckv3] {Track 7}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 1}', '63rd St [yyf52j] {Track 1}', 'Hegewisch [cdpu4p] {Track 1}', 'Hammond Gateway [ahtdke] {Track 2}', 'East Chicago [ps5uzw] {Track 1}', 'Gary/Chicago Airport [6m3z9k] {Track 2}', 'Gary Metro Center [kw95hb] {Track 1}', 'Miller [qczcsp] {Track 2}', 'Portage/Ogden Dunes [xxyyma] {Track 2}', 'Dune Park [jx5rd5] {Track 2}', 'Beverly Shores [vm8d7w] {Track 2}', 'Michigan City-11th St [t96rxx] {Track 2}', 'Carroll Ave [wpurrp]', 'Hudson Lake [wtb7d4]', 'South Bend Airport [jkqbb4] {Track 2}', 'Hudson Lake [wtb7d4]', 'Carroll Ave [wpurrp]', 'Michigan City-11th St [t96rxx] {Track 1}', 'Beverly Shores [vm8d7w] {Track 1}', 'Dune Park [jx5rd5] {Track 1}', 'Portage/Ogden Dunes [xxyyma] {Track 1}', 'Miller [qczcsp] {Track 1}', 'Gary Metro Center [kw95hb] {Track 2}', 'Gary/Chicago Airport [6m3z9k] {Track 1}', 'Hammond Gateway [ahtdke] {Track 1}', 'Hegewisch [cdpu4p] {Track 2}', '63rd St [yyf52j] {Track 4}', '55th-56th-57th St [fjv8dk] {Track 4}', 'Museum Campus/11th St [uadyrj] {Track 4}'],
@@ -9519,13 +13915,265 @@ Segments = {
     "~ RTD / R Line / RidgeGate - Peoria / Present +9": {
         "F": ['Belleview [ht7ykd] {Track 2}', 'Dayton [5z6gbx] {Track 1}'],
     },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy": {
+        "F": ['RideKC / KC Streetcar / Riverfront - UMKC'],
+        "Swap": [('Riverfront [9x357s]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +1'), ('River Market [n3ptuq] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +2'), ('Delaware [kry7qr]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +3'), ('North Loop [hxc5b2] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +4'), ('Library [z7g3js] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +5'), ('Metro Center [9pz8s3] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +6'), ('Power and Light [5a4q4r] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +7'), ('Kauffman Center [kfzyj6] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +8'), ('Union Station [ksu7g5] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +9'), ('WWI Museum & Memorial [zfnu92] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +10'), ('Union Hill [nfhjg6] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +11'), ('Armour [ueffgm] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +12'), ('Westport [u8v2rv] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +13'), ('Southmoreland [2aeh8a] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +14'), ('Art Museums [us3d8j] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +15'), ('Plaza [mxb2xu] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +16'), ('UMKC [v83k4v] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +17'), ('Plaza [mxb2xu] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +18'), ('Art Museums [us3d8j] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +19'), ('Southmoreland [2aeh8a] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +20'), ('Westport [u8v2rv] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +21'), ('Armour [ueffgm] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +22'), ('Union Hill [nfhjg6] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +23'), ('WWI Museum & Memorial [zfnu92] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +24'), ('Union Station [ksu7g5] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +25'), ('Kauffman Center [kfzyj6] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +26'), ('Power and Light [5a4q4r] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +27'), ('Metro Center [9pz8s3] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +28'), ('Library [z7g3js] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +29'), ('North Loop [hxc5b2] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +30'), ('City Market [38m4zv]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +31')],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +1": {
+        "F": ['Riverfront [9x357s]', 'River Market [n3ptuq] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +10": {
+        "F": ['WWI Museum & Memorial [zfnu92] {Track 1}', 'Union Hill [nfhjg6] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +11": {
+        "F": ['Union Hill [nfhjg6] {Track 1}', 'Armour [ueffgm] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +12": {
+        "F": ['Armour [ueffgm] {Track 1}', 'Westport [u8v2rv] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +13": {
+        "F": ['Westport [u8v2rv] {Track 1}', 'Southmoreland [2aeh8a] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +14": {
+        "F": ['Southmoreland [2aeh8a] {Track 1}', 'Art Museums [us3d8j] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +15": {
+        "F": ['Art Museums [us3d8j] {Track 1}', 'Plaza [mxb2xu] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +16": {
+        "F": ['Plaza [mxb2xu] {Track 1}', 'UMKC [v83k4v] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +17": {
+        "F": ['UMKC [v83k4v] {Track 1}', 'Plaza [mxb2xu] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +18": {
+        "F": ['Plaza [mxb2xu] {Track 2}', 'Art Museums [us3d8j] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +19": {
+        "F": ['Art Museums [us3d8j] {Track 2}', 'Southmoreland [2aeh8a] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +2": {
+        "F": ['River Market [n3ptuq] {Track 1}', 'Delaware [kry7qr]'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +20": {
+        "F": ['Southmoreland [2aeh8a] {Track 2}', 'Westport [u8v2rv] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +21": {
+        "F": ['Westport [u8v2rv] {Track 2}', 'Armour [ueffgm] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +22": {
+        "F": ['Armour [ueffgm] {Track 2}', 'Union Hill [nfhjg6] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +23": {
+        "F": ['Union Hill [nfhjg6] {Track 2}', 'WWI Museum & Memorial [zfnu92] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +24": {
+        "F": ['WWI Museum & Memorial [zfnu92] {Track 2}', 'Union Station [ksu7g5] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +25": {
+        "F": ['Union Station [ksu7g5] {Track 2}', 'Kauffman Center [kfzyj6] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +26": {
+        "F": ['Kauffman Center [kfzyj6] {Track 2}', 'Power and Light [5a4q4r] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +27": {
+        "F": ['Power and Light [5a4q4r] {Track 2}', 'Metro Center [9pz8s3] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +28": {
+        "F": ['Metro Center [9pz8s3] {Track 2}', 'Library [z7g3js] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +29": {
+        "F": ['Library [z7g3js] {Track 2}', 'North Loop [hxc5b2] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +3": {
+        "F": ['Delaware [kry7qr]', 'North Loop [hxc5b2] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +30": {
+        "F": ['North Loop [hxc5b2] {Track 2}', 'City Market [38m4zv]'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +31": {
+        "F": ['City Market [38m4zv]', 'River Market [n3ptuq] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +4": {
+        "F": ['North Loop [hxc5b2] {Track 1}', 'Library [z7g3js] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +5": {
+        "F": ['Library [z7g3js] {Track 1}', 'Metro Center [9pz8s3] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +6": {
+        "F": ['Metro Center [9pz8s3] {Track 1}', 'Power and Light [5a4q4r] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +7": {
+        "F": ['Power and Light [5a4q4r] {Track 1}', 'Kauffman Center [kfzyj6] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +8": {
+        "F": ['Kauffman Center [kfzyj6] {Track 1}', 'Union Station [ksu7g5] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +9": {
+        "F": ['Union Station [ksu7g5] {Track 1}', 'WWI Museum & Memorial [zfnu92] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present": {
+        "F": ['RideKC / KC Streetcar / Riverfront - UMKC'],
+        "Swap": [('Riverfront [9x357s]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +1'), ('River Market [n3ptuq] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +2'), ('Delaware [kry7qr]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +3'), ('North Loop [hxc5b2] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +4'), ('Library [z7g3js] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +5'), ('Metro Center [9pz8s3] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +6'), ('Power and Light [5a4q4r] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +7'), ('Kauffman Center [kfzyj6] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +8'), ('Union Station [ksu7g5] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +9'), ('WWI Museum & Memorial [zfnu92] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +10'), ('Union Hill [nfhjg6] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +11'), ('Armour [ueffgm] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +12'), ('Westport [u8v2rv] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +13'), ('Southmoreland [2aeh8a] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +14'), ('Art Museums [us3d8j] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +15'), ('Plaza [mxb2xu] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +16'), ('UMKC [v83k4v] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +17'), ('Plaza [mxb2xu] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +18'), ('Art Museums [us3d8j] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +19'), ('Southmoreland [2aeh8a] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +20'), ('Westport [u8v2rv] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +21'), ('Armour [ueffgm] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +22'), ('Union Hill [nfhjg6] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +23'), ('WWI Museum & Memorial [zfnu92] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +24'), ('Union Station [ksu7g5] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +25'), ('Kauffman Center [kfzyj6] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +26'), ('Power and Light [5a4q4r] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +27'), ('Metro Center [9pz8s3] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +28'), ('Library [z7g3js] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +29'), ('North Loop [hxc5b2] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +30'), ('City Market [38m4zv]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +31')],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +1": {
+        "F": ['Riverfront [9x357s]', 'River Market [n3ptuq] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +10": {
+        "F": ['WWI Museum & Memorial [zfnu92] {Track 1}', 'Union Hill [nfhjg6] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +11": {
+        "F": ['Union Hill [nfhjg6] {Track 1}', 'Armour [ueffgm] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +12": {
+        "F": ['Armour [ueffgm] {Track 1}', 'Westport [u8v2rv] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +13": {
+        "F": ['Westport [u8v2rv] {Track 1}', 'Southmoreland [2aeh8a] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +14": {
+        "F": ['Southmoreland [2aeh8a] {Track 1}', 'Art Museums [us3d8j] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +15": {
+        "F": ['Art Museums [us3d8j] {Track 1}', 'Plaza [mxb2xu] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +16": {
+        "F": ['Plaza [mxb2xu] {Track 1}', 'UMKC [v83k4v] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +17": {
+        "F": ['UMKC [v83k4v] {Track 1}', 'Plaza [mxb2xu] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +18": {
+        "F": ['Plaza [mxb2xu] {Track 2}', 'Art Museums [us3d8j] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +19": {
+        "F": ['Art Museums [us3d8j] {Track 2}', 'Southmoreland [2aeh8a] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +2": {
+        "F": ['River Market [n3ptuq] {Track 1}', 'Delaware [kry7qr]'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +20": {
+        "F": ['Southmoreland [2aeh8a] {Track 2}', 'Westport [u8v2rv] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +21": {
+        "F": ['Westport [u8v2rv] {Track 2}', 'Armour [ueffgm] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +22": {
+        "F": ['Armour [ueffgm] {Track 2}', 'Union Hill [nfhjg6] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +23": {
+        "F": ['Union Hill [nfhjg6] {Track 2}', 'WWI Museum & Memorial [zfnu92] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +24": {
+        "F": ['WWI Museum & Memorial [zfnu92] {Track 2}', 'Union Station [ksu7g5] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +25": {
+        "F": ['Union Station [ksu7g5] {Track 2}', 'Kauffman Center [kfzyj6] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +26": {
+        "F": ['Kauffman Center [kfzyj6] {Track 2}', 'Power and Light [5a4q4r] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +27": {
+        "F": ['Power and Light [5a4q4r] {Track 2}', 'Metro Center [9pz8s3] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +28": {
+        "F": ['Metro Center [9pz8s3] {Track 2}', 'Library [z7g3js] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +29": {
+        "F": ['Library [z7g3js] {Track 2}', 'North Loop [hxc5b2] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +3": {
+        "F": ['Delaware [kry7qr]', 'North Loop [hxc5b2] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +30": {
+        "F": ['North Loop [hxc5b2] {Track 2}', 'City Market [38m4zv]'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +31": {
+        "F": ['City Market [38m4zv]', 'River Market [n3ptuq] {Track 2}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +4": {
+        "F": ['North Loop [hxc5b2] {Track 1}', 'Library [z7g3js] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +5": {
+        "F": ['Library [z7g3js] {Track 1}', 'Metro Center [9pz8s3] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +6": {
+        "F": ['Metro Center [9pz8s3] {Track 1}', 'Power and Light [5a4q4r] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +7": {
+        "F": ['Power and Light [5a4q4r] {Track 1}', 'Kauffman Center [kfzyj6] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +8": {
+        "F": ['Kauffman Center [kfzyj6] {Track 1}', 'Union Station [ksu7g5] {Track 1}'],
+    },
+    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +9": {
+        "F": ['Union Station [ksu7g5] {Track 1}', 'WWI Museum & Memorial [zfnu92] {Track 1}'],
+    },
+    "~ Sound Transit / Sounder / Everett - Lakewood / Fantasy": {
+        "F": ['Olympia [he2kzm]', 'Olympia-Lacey [dyub4z] {Track 2}', 'DuPont [qyq2p4]', 'Tillicum [xumvtn]', 'Lakewood [p3p72z]', 'South Tacoma [8xyw8t]', 'Tacoma Dome [qfmbjf] {Track 2}', 'Puyallup [fy9zu3] {Track 1}', 'Sumner [427xvc] {Track 2}', 'Auburn [9ygcy8] {Track 2}', 'Kent [pjbgs6] {Track 2}', 'Tukwila [ju5akb] {Track 2}', 'Boeing Access Rd [xmyg4k] {Track 3}', 'Seattle King St Station [e9nwtv] {Track 1}', 'Belltown [z4kbpm] {Track 2}', 'Interbay [hkanxb] {Track 2}', 'Edmonds [5djr7f]', 'Mukilteo [ap8wcd] {Track 2}', 'Everett [jejduq] {Track 1}', 'Snohomish [qxrxk4]', 'Monroe [g9a4qy]', 'Snohomish [qxrxk4]', 'Everett [jejduq] {Track 2}', 'Mukilteo [ap8wcd] {Track 1}', 'Edmonds [5djr7f]', 'Interbay [hkanxb] {Track 1}', 'Belltown [z4kbpm] {Track 1}', 'Seattle King St Station [e9nwtv] {Track 2}', 'Boeing Access Rd [xmyg4k] {Track 4}', 'Tukwila [ju5akb] {Track 1}', 'Kent [pjbgs6] {Track 1}', 'Auburn [9ygcy8] {Track 1}', 'Sumner [427xvc] {Track 1}', 'Puyallup [fy9zu3] {Track 2}', 'Tacoma Dome [qfmbjf] {Track 1}', 'South Tacoma [8xyw8t]', 'Lakewood [p3p72z]', 'Tillicum [xumvtn]', 'DuPont [qyq2p4]', 'Olympia-Lacey [dyub4z] {Track 1}'],
+    },
+    "~ Sound Transit / Sounder / Everett - Lakewood / Present": {
+        "F": ['Everett [jejduq] {Track 1}', 'Mukilteo [ap8wcd] {Track 1}', 'Edmonds [5djr7f]', 'Seattle King St Station [e9nwtv] {Track 2}', 'Tukwila [ju5akb] {Track 1}', 'Kent [pjbgs6] {Track 1}', 'Auburn [9ygcy8] {Track 1}', 'Sumner [427xvc] {Track 1}', 'Puyallup [fy9zu3] {Track 2}', 'Tacoma Dome [qfmbjf] {Track 1}', 'South Tacoma [8xyw8t]', 'Lakewood [p3p72z]', 'South Tacoma [8xyw8t]', 'Tacoma Dome [qfmbjf] {Track 2}', 'Puyallup [fy9zu3] {Track 1}', 'Sumner [427xvc] {Track 2}', 'Auburn [9ygcy8] {Track 2}', 'Kent [pjbgs6] {Track 2}', 'Tukwila [ju5akb] {Track 2}', 'Seattle King St Station [e9nwtv] {Track 1}', 'Edmonds [5djr7f]', 'Mukilteo [ap8wcd] {Track 2}'],
+    },
+    "~ WCAA / ExpressTram / Detroit Airport / Fantasy": {
+        "F": ['WCAA / ExpressTram / Detroit Airport'],
+        "Swap": [('North Station [6cxmew]', '~ WCAA / ExpressTram / Detroit Airport / Fantasy +1'), ('Terminal Station [znrgre] {Track 1}', '~ WCAA / ExpressTram / Detroit Airport / Fantasy +2'), ('South Station [wfpdj3]', '~ WCAA / ExpressTram / Detroit Airport / Fantasy +3')],
+    },
+    "~ WCAA / ExpressTram / Detroit Airport / Fantasy +1": {
+        "F": ['North Station [6cxmew]', 'Terminal Station [znrgre] {Track 1}'],
+    },
+    "~ WCAA / ExpressTram / Detroit Airport / Fantasy +2": {
+        "F": ['Terminal Station [znrgre] {Track 1}', 'South Station [wfpdj3]'],
+    },
+    "~ WCAA / ExpressTram / Detroit Airport / Fantasy +3": {
+        "F": ['South Station [wfpdj3]', 'Terminal Station [znrgre] {Track 2}'],
+    },
+    "~ WCAA / ExpressTram / Detroit Airport / Present": {
+        "F": ['WCAA / ExpressTram / Detroit Airport'],
+        "Swap": [('North Station [6cxmew]', '~ WCAA / ExpressTram / Detroit Airport / Present +1'), ('Terminal Station [znrgre] {Track 1}', '~ WCAA / ExpressTram / Detroit Airport / Present +2'), ('South Station [wfpdj3]', '~ WCAA / ExpressTram / Detroit Airport / Present +3')],
+    },
+    "~ WCAA / ExpressTram / Detroit Airport / Present +1": {
+        "F": ['North Station [6cxmew]', 'Terminal Station [znrgre] {Track 1}'],
+    },
+    "~ WCAA / ExpressTram / Detroit Airport / Present +2": {
+        "F": ['Terminal Station [znrgre] {Track 1}', 'South Station [wfpdj3]'],
+    },
+    "~ WCAA / ExpressTram / Detroit Airport / Present +3": {
+        "F": ['South Station [wfpdj3]', 'Terminal Station [znrgre] {Track 2}'],
+    },
 }
 
 Lines = {
+    "ADOA": {
+        "Plane Train": {
+            "Fantasy": {
+                "Airside": {'Mode': 'Peoplemover', 'Stations': '~ ADOA / Plane Train / Airside / Fantasy', 'Color': '#D31145'},
+            },
+            "Present": {
+                "Airside": {'Mode': 'Peoplemover', 'Stations': '~ ADOA / Plane Train / Airside / Present', 'Color': '#D31145'},
+            },
+        },
+        "SkyTrain": {
+            "Fantasy": {
+                "Landside": {'Mode': 'Peoplemover', 'Stations': '~ ADOA / SkyTrain / Landside / Fantasy', 'Color': '#231F20', 'Alt': [['Rental Car Center [wvppjh] {Track 1}', 'Rental Car Center [wvppjh] {Track 2}'], ['Airport [uxprss] {Track 3}', 'Airport [uxprss] {Track 4}']]},
+            },
+            "Present": {
+                "Landside": {'Mode': 'Peoplemover', 'Stations': '~ ADOA / SkyTrain / Landside / Present', 'Color': '#231F20', 'Alt': [['Rental Car Center [wvppjh] {Track 1}', 'Rental Car Center [wvppjh] {Track 2}'], ['Airport [uxprss] {Track 3}', 'Airport [uxprss] {Track 4}']]},
+            },
+        },
+    },
     "Amtrak": {
         "Alexandrian": {
             "Fantasy": {
                 "Minneapolis - Fargo": {'Mode': 'Intercity Rail', 'Stations': 'Amtrak / Alexandrian / Minneapolis - Fargo'},
+            },
+        },
+        "Blue Water": {
+            "Fantasy": {
+                "Chicago - Port Huron": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy', 'Alt': [['Port Huron [uzz9rp] {Track 1}', 'Port Huron [uzz9rp] {Track 2}']]},
+            },
+            "Present": {
+                "Chicago - Port Huron": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Blue Water / Chicago - Port Huron / Present', 'Alt': [['Port Huron [uzz9rp] {Track 1}', 'Port Huron [uzz9rp] {Track 2}']]},
             },
         },
         "Borealis": {
@@ -9549,7 +14197,7 @@ Lines = {
         },
         "Columbine": {
             "Fantasy": {
-                "Fort Collins - Pueblo": {'Mode': 'Intercity Rail', 'Stations': 'Amtrak / Columbine / Fort Collins - Pueblo'},
+                "Fort Collins - Pueblo": {'Mode': 'Intercity Rail', 'Stations': 'Amtrak / Columbine / Fort Collins - Pueblo', 'Color': '#00205B'},
             },
         },
         "Erie": {
@@ -9577,6 +14225,14 @@ Lines = {
             },
             "Present": {
                 "Chicago - Carbondale": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Illini/Saluki / Chicago - Carbondale / Present'},
+            },
+        },
+        "Illinois Zephyr": {
+            "Fantasy": {
+                "Chicago - Quincy": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Fantasy', 'Name': 'Chicago - Hannibal'},
+            },
+            "Present": {
+                "Chicago - Quincy": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Illinois Zephyr / Chicago - Quincy / Present'},
             },
         },
         "Lincoln Service": {
@@ -9610,6 +14266,14 @@ Lines = {
                 "Minneapolis - Duluth": {'Mode': 'Intercity Rail', 'Stations': 'Amtrak / Northern Lights Express / Minneapolis - Duluth'},
             },
         },
+        "Pere Marquette": {
+            "Fantasy": {
+                "Chicago - Grand Rapids": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Pere Marquette / Chicago - Grand Rapids / Fantasy'},
+            },
+            "Present": {
+                "Chicago - Grand Rapids": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Pere Marquette / Chicago - Grand Rapids / Present'},
+            },
+        },
         "Winnipegger": {
             "Fantasy": {
                 "Minneapolis - Winnipeg": {'Mode': 'Intercity Rail', 'Stations': 'Amtrak / Winnipegger / Minneapolis - Winnipeg'},
@@ -9629,6 +14293,42 @@ Lines = {
             },
         },
     },
+    "CCDOA": {
+        "Blue Line": {
+            "Fantasy": {
+                "Terminal 1 - D Gates": {'Mode': 'Peoplemover', 'Stations': '~ CCDOA / Blue Line / Terminal 1 - D Gates / Fantasy', 'Shuttle': True, 'Alt': [['Terminal 1 [yqgt8a] {Track 3}', 'Terminal 1 [yqgt8a] {Track 4}'], ['D Gates [73wnse] {Track 2}', 'D Gates [73wnse] {Track 1}']]},
+            },
+            "Present": {
+                "Terminal 1 - D Gates": {'Mode': 'Peoplemover', 'Stations': '~ CCDOA / Blue Line / Terminal 1 - D Gates / Present', 'Shuttle': True, 'Alt': [['Terminal 1 [yqgt8a] {Track 3}', 'Terminal 1 [yqgt8a] {Track 4}'], ['D Gates [73wnse] {Track 2}', 'D Gates [73wnse] {Track 1}']]},
+            },
+        },
+        "Green Line": {
+            "Fantasy": {
+                "Terminal 1 - C Gates": {'Mode': 'Peoplemover', 'Stations': '~ CCDOA / Green Line / Terminal 1 - C Gates / Fantasy', 'Shuttle': True, 'Alt': [['Terminal 1 [yqgt8a] {Track 2}', 'Terminal 1 [yqgt8a] {Track 1}'], ['C Gates [abcy58] {Track 2}', 'C Gates [abcy58] {Track 1}']]},
+            },
+            "Present": {
+                "Terminal 1 - C Gates": {'Mode': 'Peoplemover', 'Stations': '~ CCDOA / Green Line / Terminal 1 - C Gates / Present', 'Shuttle': True, 'Alt': [['Terminal 1 [yqgt8a] {Track 2}', 'Terminal 1 [yqgt8a] {Track 1}'], ['C Gates [abcy58] {Track 2}', 'C Gates [abcy58] {Track 1}']]},
+            },
+        },
+        "Red Line": {
+            "Fantasy": {
+                "Terminal 3 - D Gates": {'Mode': 'Peoplemover', 'Stations': '~ CCDOA / Red Line / Terminal 3 - D Gates / Fantasy', 'Shuttle': True, 'Alt': [['Terminal 3 [qx99mt] {Track 1}', 'Terminal 3 [qx99mt] {Track 2}'], ['D Gates [73wnse] {Track 3}', 'D Gates [73wnse] {Track 4}']]},
+            },
+            "Present": {
+                "Terminal 3 - D Gates": {'Mode': 'Peoplemover', 'Stations': '~ CCDOA / Red Line / Terminal 3 - D Gates / Present', 'Shuttle': True, 'Alt': [['Terminal 3 [qx99mt] {Track 1}', 'Terminal 3 [qx99mt] {Track 2}'], ['D Gates [73wnse] {Track 3}', 'D Gates [73wnse] {Track 4}']]},
+            },
+        },
+    },
+    "CDA": {
+        "ATS": {
+            "Fantasy": {
+                "O'Hare Peoplemover": {'Mode': 'Peoplemover', 'Stations': "~ CDA / ATS / O'Hare Peoplemover / Fantasy", 'Alt': [['MMF [dcy7z6] {Track 1}', 'MMF [dcy7z6] {Track 2}'], ['Terminal 1 [w9wy7r] {Track 1}', 'Terminal 1 [w9wy7r] {Track 2}']], 'Color': '#02389B'},
+            },
+            "Present": {
+                "O'Hare Peoplemover": {'Mode': 'Peoplemover', 'Stations': "~ CDA / ATS / O'Hare Peoplemover / Present", 'Alt': [['MMF [dcy7z6] {Track 1}', 'MMF [dcy7z6] {Track 2}'], ['Terminal 1 [w9wy7r] {Track 1}', 'Terminal 1 [w9wy7r] {Track 2}']], 'Color': '#02389B'},
+            },
+        },
+    },
     "COTA": {
         "Line 1": {
             "Fantasy": {
@@ -9639,268 +14339,329 @@ Lines = {
     "CTA": {
         "Blue Line": {
             "Fantasy": {
-                "O'Hare - Forest Park": {'Mode': 'Heavy Metro', 'Stations': "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy", 'Alt': [["O'Hare [vsmghv] {Track 1}", "O'Hare [vsmghv] {Track 2}", "O'Hare [vsmghv] {Track 3}"], ['Forest Park [rr7vjg] {Track 1}', 'Forest Park [rr7vjg] {Track 2}']]},
+                "O'Hare - Forest Park": {'Mode': 'Heavy Metro', 'Stations': "~ CTA / Blue Line / O'Hare - Forest Park / Fantasy", 'Alt': [["O'Hare [vsmghv] {Track 1}", "O'Hare [vsmghv] {Track 2}", "O'Hare [vsmghv] {Track 3}"], ['Forest Park [rr7vjg] {Track 1}', 'Forest Park [rr7vjg] {Track 2}']], 'Color': '#17A0DB'},
             },
             "Present": {
-                "O'Hare - Forest Park": {'Mode': 'Heavy Metro', 'Stations': "~ CTA / Blue Line / O'Hare - Forest Park / Present", 'Alt': [["O'Hare [vsmghv] {Track 1}", "O'Hare [vsmghv] {Track 2}", "O'Hare [vsmghv] {Track 3}"], ['Forest Park [rr7vjg] {Track 1}', 'Forest Park [rr7vjg] {Track 2}']]},
+                "O'Hare - Forest Park": {'Mode': 'Heavy Metro', 'Stations': "~ CTA / Blue Line / O'Hare - Forest Park / Present", 'Alt': [["O'Hare [vsmghv] {Track 1}", "O'Hare [vsmghv] {Track 2}", "O'Hare [vsmghv] {Track 3}"], ['Forest Park [rr7vjg] {Track 1}', 'Forest Park [rr7vjg] {Track 2}']], 'Color': '#17A0DB'},
             },
         },
         "Brown Line": {
             "Fantasy": {
-                "Kimball - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Brown Line / Kimball - Loop / Fantasy', 'Alt': [['Kimball [2qvzmq] {Track 1}', 'Kimball [2qvzmq] {Track 2}']]},
+                "Kimball - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Brown Line / Kimball - Loop / Fantasy', 'Alt': [['Kimball [2qvzmq] {Track 1}', 'Kimball [2qvzmq] {Track 2}']], 'Color': '#62361C'},
             },
             "Present": {
-                "Kimball - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Brown Line / Kimball - Loop / Present', 'Alt': [['Kimball [2qvzmq] {Track 1}', 'Kimball [2qvzmq] {Track 2}']]},
+                "Kimball - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Brown Line / Kimball - Loop / Present', 'Alt': [['Kimball [2qvzmq] {Track 1}', 'Kimball [2qvzmq] {Track 2}']], 'Color': '#62361C'},
             },
         },
         "Green Line": {
             "Fantasy": {
-                "Harlem/Lake - Ashland/63rd": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Green Line / Harlem/Lake - Ashland/63rd / Fantasy', 'Alt': [['Harlem/Lake [uxpmm9] {Track 1}', 'Harlem/Lake [uxpmm9] {Track 2}'], ['Ashland/63rd [pggq3t] {Track 1}', 'Ashland/63rd [pggq3t] {Track 2}']]},
-                "Harlem/Lake - Cottage Grove": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Green Line / Harlem/Lake - Cottage Grove / Fantasy', 'Alt': [['Harlem/Lake [uxpmm9] {Track 1}', 'Harlem/Lake [uxpmm9] {Track 2}'], ['Cottage Grove [wssv9z] {Track 1}', 'Cottage Grove [wssv9z] {Track 2}']]},
+                "Harlem/Lake - Ashland/63rd": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Green Line / Harlem/Lake - Ashland/63rd / Fantasy', 'Alt': [['Harlem/Lake [uxpmm9] {Track 1}', 'Harlem/Lake [uxpmm9] {Track 2}'], ['Ashland/63rd [pggq3t] {Track 1}', 'Ashland/63rd [pggq3t] {Track 2}']], 'Color': '#109D49'},
+                "Harlem/Lake - Cottage Grove": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Green Line / Harlem/Lake - Cottage Grove / Fantasy', 'Alt': [['Harlem/Lake [uxpmm9] {Track 1}', 'Harlem/Lake [uxpmm9] {Track 2}'], ['Cottage Grove [wssv9z] {Track 1}', 'Cottage Grove [wssv9z] {Track 2}']], 'Color': '#109D49'},
             },
             "Present": {
-                "Harlem/Lake - Ashland/63rd": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Green Line / Harlem/Lake - Ashland/63rd / Present', 'Alt': [['Harlem/Lake [uxpmm9] {Track 1}', 'Harlem/Lake [uxpmm9] {Track 2}'], ['Ashland/63rd [pggq3t] {Track 1}', 'Ashland/63rd [pggq3t] {Track 2}']]},
-                "Harlem/Lake - Cottage Grove": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Green Line / Harlem/Lake - Cottage Grove / Present', 'Alt': [['Harlem/Lake [uxpmm9] {Track 1}', 'Harlem/Lake [uxpmm9] {Track 2}'], ['Cottage Grove [wssv9z] {Track 1}', 'Cottage Grove [wssv9z] {Track 2}']]},
+                "Harlem/Lake - Ashland/63rd": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Green Line / Harlem/Lake - Ashland/63rd / Present', 'Alt': [['Harlem/Lake [uxpmm9] {Track 1}', 'Harlem/Lake [uxpmm9] {Track 2}'], ['Ashland/63rd [pggq3t] {Track 1}', 'Ashland/63rd [pggq3t] {Track 2}']], 'Color': '#109D49'},
+                "Harlem/Lake - Cottage Grove": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Green Line / Harlem/Lake - Cottage Grove / Present', 'Alt': [['Harlem/Lake [uxpmm9] {Track 1}', 'Harlem/Lake [uxpmm9] {Track 2}'], ['Cottage Grove [wssv9z] {Track 1}', 'Cottage Grove [wssv9z] {Track 2}']], 'Color': '#109D49'},
             },
         },
         "Orange Line": {
             "Fantasy": {
-                "Midway - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Orange Line / Midway - Loop / Fantasy', 'Alt': [['Midway [9ggmf8] {Track 1}', 'Midway [9ggmf8] {Track 2}', 'Midway [9ggmf8] {Track 3}']]},
+                "Midway - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Orange Line / Midway - Loop / Fantasy', 'Alt': [['Midway [9ggmf8] {Track 1}', 'Midway [9ggmf8] {Track 2}', 'Midway [9ggmf8] {Track 3}']], 'Color': '#EF4925'},
             },
             "Present": {
-                "Midway - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Orange Line / Midway - Loop / Present', 'Alt': [['Midway [9ggmf8] {Track 1}', 'Midway [9ggmf8] {Track 2}', 'Midway [9ggmf8] {Track 3}']]},
+                "Midway - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Orange Line / Midway - Loop / Present', 'Alt': [['Midway [9ggmf8] {Track 1}', 'Midway [9ggmf8] {Track 2}', 'Midway [9ggmf8] {Track 3}']], 'Color': '#EF4925'},
             },
         },
         "Pink Line": {
             "Fantasy": {
-                "54th/Cermak - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Pink Line / 54th/Cermak - Loop / Fantasy'},
+                "54th/Cermak - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Pink Line / 54th/Cermak - Loop / Fantasy', 'Color': '#E37FA7'},
             },
             "Present": {
-                "54th/Cermak - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Pink Line / 54th/Cermak - Loop / Present'},
+                "54th/Cermak - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Pink Line / 54th/Cermak - Loop / Present', 'Color': '#E37FA7'},
             },
         },
         "Purple Line": {
             "Fantasy": {
-                "Linden - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Purple Line / Linden - Loop / Fantasy'},
+                "Linden - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Purple Line / Linden - Loop / Fantasy', 'Color': '#542E91'},
             },
             "Present": {
-                "Linden - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Purple Line / Linden - Loop / Present'},
+                "Linden - Loop": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Purple Line / Linden - Loop / Present', 'Color': '#542E91'},
             },
         },
         "Red Line": {
             "Fantasy": {
-                "Howard - 95th/Dan Ryan": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Red Line / Howard - 95th/Dan Ryan / Fantasy', 'Alt': [['Howard [qdu3j4] {Track 3}', 'Howard [qdu3j4] {Track 4}'], ['95th/Dan Ryan [4j4gu7] {Track 1}', '95th/Dan Ryan [4j4gu7] {Track 2}']]},
+                "Howard - 95th/Dan Ryan": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Red Line / Howard - 95th/Dan Ryan / Fantasy', 'Alt': [['Howard [qdu3j4] {Track 3}', 'Howard [qdu3j4] {Track 4}'], ['95th/Dan Ryan [4j4gu7] {Track 1}', '95th/Dan Ryan [4j4gu7] {Track 2}']], 'Color': '#C82032'},
             },
             "Present": {
-                "Howard - 95th/Dan Ryan": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Red Line / Howard - 95th/Dan Ryan / Present', 'Alt': [['Howard [qdu3j4] {Track 3}', 'Howard [qdu3j4] {Track 4}'], ['95th/Dan Ryan [4j4gu7] {Track 1}', '95th/Dan Ryan [4j4gu7] {Track 2}']]},
+                "Howard - 95th/Dan Ryan": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Red Line / Howard - 95th/Dan Ryan / Present', 'Alt': [['Howard [qdu3j4] {Track 3}', 'Howard [qdu3j4] {Track 4}'], ['95th/Dan Ryan [4j4gu7] {Track 1}', '95th/Dan Ryan [4j4gu7] {Track 2}']], 'Color': '#C82032'},
             },
         },
         "Yellow Line": {
             "Fantasy": {
-                "Howard - Dempster-Skokie": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Yellow Line / Howard - Dempster-Skokie / Fantasy', 'Alt': [['Dempster-Skokie [ydfkjs] {Track 1}', 'Dempster-Skokie [ydfkjs] {Track 2}']]},
+                "Howard - Dempster-Skokie": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Yellow Line / Howard - Dempster-Skokie / Fantasy', 'Alt': [['Dempster-Skokie [ydfkjs] {Track 1}', 'Dempster-Skokie [ydfkjs] {Track 2}']], 'Color': '#F5E50B'},
             },
             "Present": {
-                "Howard - Dempster-Skokie": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Yellow Line / Howard - Dempster-Skokie / Present', 'Alt': [['Dempster-Skokie [ydfkjs] {Track 1}', 'Dempster-Skokie [ydfkjs] {Track 2}']]},
+                "Howard - Dempster-Skokie": {'Mode': 'Heavy Metro', 'Stations': '~ CTA / Yellow Line / Howard - Dempster-Skokie / Present', 'Alt': [['Dempster-Skokie [ydfkjs] {Track 1}', 'Dempster-Skokie [ydfkjs] {Track 2}']], 'Color': '#F5E50B'},
             },
         },
     },
     "Cincinnati Streetcar": {
         "Connector": {
             "Fantasy": {
-                "Downtown Circulator": {'Mode': 'Streetcar', 'Stations': 'Cincinnati Streetcar / Connector / Downtown Circulator'},
+                "Downtown Circulator": {'Mode': 'Streetcar', 'Stations': 'Cincinnati Streetcar / Connector / Downtown Circulator', 'Color': '#006AA6'},
             },
             "Present": {
-                "Downtown Circulator": {'Mode': 'Streetcar', 'Stations': 'Cincinnati Streetcar / Connector / Downtown Circulator'},
+                "Downtown Circulator": {'Mode': 'Streetcar', 'Stations': 'Cincinnati Streetcar / Connector / Downtown Circulator', 'Color': '#006AA6'},
             },
         },
     },
     "DEN Airport": {
         "AGTS": {
             "Fantasy": {
-                "Terminal - Gates": {'Mode': 'Peoplemover', 'Stations': '~ DEN Airport / AGTS / Terminal - Gates / Fantasy', 'Shuttle': True, 'Alt': [['Jeppesen Terminal [kywr5z] {Track 2}', 'Jeppesen Terminal [kywr5z] {Track 1}'], ['A Gates [6k33yt] {Track 2}', 'A Gates [6k33yt] {Track 1}'], ['B Gates [d4hpnc] {Track 2}', 'B Gates [d4hpnc] {Track 1}'], ['C Gates [nt82mf] {Track 2}', 'C Gates [nt82mf] {Track 1}']]},
+                "Terminal - Gates": {'Mode': 'Peoplemover', 'Stations': '~ DEN Airport / AGTS / Terminal - Gates / Fantasy', 'Shuttle': True, 'Alt': [['Jeppesen Terminal [kywr5z] {Track 2}', 'Jeppesen Terminal [kywr5z] {Track 1}'], ['A Gates [6k33yt] {Track 2}', 'A Gates [6k33yt] {Track 1}'], ['B Gates [d4hpnc] {Track 2}', 'B Gates [d4hpnc] {Track 1}'], ['C Gates [nt82mf] {Track 2}', 'C Gates [nt82mf] {Track 1}']], 'Color': '#585858'},
             },
             "Present": {
-                "Terminal - Gates": {'Mode': 'Peoplemover', 'Stations': '~ DEN Airport / AGTS / Terminal - Gates / Present', 'Shuttle': True, 'Alt': [['Jeppesen Terminal [kywr5z] {Track 2}', 'Jeppesen Terminal [kywr5z] {Track 1}'], ['A Gates [6k33yt] {Track 2}', 'A Gates [6k33yt] {Track 1}'], ['B Gates [d4hpnc] {Track 2}', 'B Gates [d4hpnc] {Track 1}'], ['C Gates [nt82mf] {Track 2}', 'C Gates [nt82mf] {Track 1}']]},
+                "Terminal - Gates": {'Mode': 'Peoplemover', 'Stations': '~ DEN Airport / AGTS / Terminal - Gates / Present', 'Shuttle': True, 'Alt': [['Jeppesen Terminal [kywr5z] {Track 2}', 'Jeppesen Terminal [kywr5z] {Track 1}'], ['A Gates [6k33yt] {Track 2}', 'A Gates [6k33yt] {Track 1}'], ['B Gates [d4hpnc] {Track 2}', 'B Gates [d4hpnc] {Track 1}'], ['C Gates [nt82mf] {Track 2}', 'C Gates [nt82mf] {Track 1}']], 'Color': '#585858'},
             },
         },
     },
     "DTC": {
         "Detroit Peoplemover": {
             "Fantasy": {
-                "Downtown Loop": {'Mode': 'Peoplemover', 'Stations': 'DTC / Detroit Peoplemover / Downtown Loop'},
+                "Downtown Loop": {'Mode': 'Peoplemover', 'Stations': 'DTC / Detroit Peoplemover / Downtown Loop', 'Color': '#85318C'},
             },
             "Present": {
-                "Downtown Loop": {'Mode': 'Peoplemover', 'Stations': 'DTC / Detroit Peoplemover / Downtown Loop'},
+                "Downtown Loop": {'Mode': 'Peoplemover', 'Stations': 'DTC / Detroit Peoplemover / Downtown Loop', 'Color': '#85318C'},
             },
         },
     },
     "LA Metro": {
         "A Line": {
             "Fantasy": {
-                "Pomona - Long Beach": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / A Line / Pomona - Long Beach / Fantasy', 'Alt': [['Memorial Park [c66537] {Track 1}', 'Memorial Park [c66537] {Track 2}'], ['Downtown Long Beach [cc2q36] {Track 1}', 'Downtown Long Beach [cc2q36] {Track 2}']], 'Name': 'Pasadena - Long Beach'},
+                "Pomona - Long Beach": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / A Line / Pomona - Long Beach / Fantasy', 'Alt': [['Memorial Park [c66537] {Track 1}', 'Memorial Park [c66537] {Track 2}'], ['Downtown Long Beach [cc2q36] {Track 1}', 'Downtown Long Beach [cc2q36] {Track 2}']], 'Name': 'Pasadena - Long Beach', 'Color': '#0172B9'},
             },
             "Present": {
-                "Pomona - Long Beach": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / A Line / Pomona - Long Beach / Present', 'Alt': [['Pomona-North [g9kbp6] {Track 3}', 'Pomona-North [g9kbp6] {Track 4}'], ['Downtown Long Beach [cc2q36] {Track 1}', 'Downtown Long Beach [cc2q36] {Track 2}']]},
+                "Pomona - Long Beach": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / A Line / Pomona - Long Beach / Present', 'Alt': [['Pomona-North [g9kbp6] {Track 3}', 'Pomona-North [g9kbp6] {Track 4}'], ['Downtown Long Beach [cc2q36] {Track 1}', 'Downtown Long Beach [cc2q36] {Track 2}']], 'Color': '#0172B9'},
             },
         },
         "B Line": {
             "Fantasy": {
-                "Arts District - North Hollywood": {'Mode': 'Heavy Metro', 'Stations': 'LA Metro / B Line / Arts District - North Hollywood'},
+                "Arts District - North Hollywood": {'Mode': 'Heavy Metro', 'Stations': 'LA Metro / B Line / Arts District - North Hollywood', 'Color': '#EE1B24'},
             },
             "Present": {
-                "Arts District - North Hollywood": {'Mode': 'Heavy Metro', 'Stations': '~ LA Metro / B Line / Arts District - North Hollywood / Present'},
+                "Arts District - North Hollywood": {'Mode': 'Heavy Metro', 'Stations': '~ LA Metro / B Line / Arts District - North Hollywood / Present', 'Color': '#EE1B24'},
             },
         },
         "C Line": {
             "Fantasy": {
-                "LAX - Norwalk": {'Mode': 'Light Metro', 'Stations': '~ LA Metro / C Line / LAX - Norwalk / Fantasy'},
+                "LAX - Norwalk": {'Mode': 'Light Metro', 'Stations': '~ LA Metro / C Line / LAX - Norwalk / Fantasy', 'Color': '#6CC169'},
             },
             "Present": {
-                "LAX - Norwalk": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / C Line / LAX - Norwalk / Present'},
+                "LAX - Norwalk": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / C Line / LAX - Norwalk / Present', 'Color': '#6CC169'},
             },
         },
         "D Line": {
             "Fantasy": {
-                "Arts District - VA Hospital": {'Mode': 'Heavy Metro', 'Stations': '~ LA Metro / D Line / Arts District - VA Hospital / Fantasy', 'Alt': [['Westwood/VA Hospital [8znva7] {Track 1}', 'Westwood/VA Hospital [8znva7] {Track 2}']]},
+                "Arts District - VA Hospital": {'Mode': 'Heavy Metro', 'Stations': '~ LA Metro / D Line / Arts District - VA Hospital / Fantasy', 'Alt': [['Westwood/VA Hospital [8znva7] {Track 1}', 'Westwood/VA Hospital [8znva7] {Track 2}']], 'Color': '#9F60A3'},
             },
             "Present": {
-                "Arts District - VA Hospital": {'Mode': 'Heavy Metro', 'Stations': '~ LA Metro / D Line / Arts District - VA Hospital / Present', 'Alt': [['Los Angeles Union Station [ktwfay] {Subway 1}', 'Los Angeles Union Station [ktwfay] {Subway 2}'], ['WIlshire/La Cienega [7ed4jt] {Track 1}', 'WIlshire/La Cienega [7ed4jt] {Track 2}']]},
+                "Arts District - VA Hospital": {'Mode': 'Heavy Metro', 'Stations': '~ LA Metro / D Line / Arts District - VA Hospital / Present', 'Alt': [['Los Angeles Union Station [ktwfay] {Subway 1}', 'Los Angeles Union Station [ktwfay] {Subway 2}'], ['WIlshire/La Cienega [7ed4jt] {Track 1}', 'WIlshire/La Cienega [7ed4jt] {Track 2}']], 'Color': '#9F60A3'},
             },
         },
         "E Line": {
             "Fantasy": {
-                "East LA - Santa Monica": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / E Line / East LA - Santa Monica / Fantasy', 'Alt': [['Atlantic [gj9w8d] {Track 1}', 'Atlantic [gj9w8d] {Track 2}'], ['Downtown Santa Monica [5xd6k7] {Track 1}', 'Downtown Santa Monica [5xd6k7] {Track 2}', 'Downtown Santa Monica [5xd6k7] {Track 3}']]},
+                "East LA - Santa Monica": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / E Line / East LA - Santa Monica / Fantasy', 'Alt': [['Atlantic [gj9w8d] {Track 1}', 'Atlantic [gj9w8d] {Track 2}'], ['Downtown Santa Monica [5xd6k7] {Track 1}', 'Downtown Santa Monica [5xd6k7] {Track 2}', 'Downtown Santa Monica [5xd6k7] {Track 3}']], 'Color': '#29C1EB'},
             },
             "Present": {
-                "East LA - Santa Monica": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / E Line / East LA - Santa Monica / Present', 'Alt': [['Atlantic [gj9w8d] {Track 1}', 'Atlantic [gj9w8d] {Track 2}'], ['Downtown Santa Monica [5xd6k7] {Track 1}', 'Downtown Santa Monica [5xd6k7] {Track 2}', 'Downtown Santa Monica [5xd6k7] {Track 3}']]},
+                "East LA - Santa Monica": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / E Line / East LA - Santa Monica / Present', 'Alt': [['Atlantic [gj9w8d] {Track 1}', 'Atlantic [gj9w8d] {Track 2}'], ['Downtown Santa Monica [5xd6k7] {Track 1}', 'Downtown Santa Monica [5xd6k7] {Track 2}', 'Downtown Santa Monica [5xd6k7] {Track 3}']], 'Color': '#29C1EB'},
             },
         },
         "K Line": {
             "Fantasy": {
-                "Expo - Marine": {'Mode': 'Light Metro', 'Stations': '~ LA Metro / K Line / Expo - Marine / Fantasy', 'Alt': [['Redondo Beach [ag2qke] {Track 1}', 'Redondo Beach [ag2qke] {Track 2}']], 'Name': 'Hollywood Bowl - Marine'},
+                "Expo - Marine": {'Mode': 'Light Metro', 'Stations': '~ LA Metro / K Line / Expo - Marine / Fantasy', 'Alt': [['Redondo Beach [ag2qke] {Track 1}', 'Redondo Beach [ag2qke] {Track 2}']], 'Name': 'Hollywood Bowl - Marine', 'Color': '#E96BB0'},
             },
             "Present": {
-                "Expo - Marine": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / K Line / Expo - Marine / Present', 'Alt': [['Expo/Crenshaw [pbj8xs] {Track 3}', 'Expo/Crenshaw [pbj8xs] {Track 4}'], ['Redondo Beach [ag2qke] {Track 1}', 'Redondo Beach [ag2qke] {Track 2}']]},
+                "Expo - Marine": {'Mode': 'Light Rail', 'Stations': '~ LA Metro / K Line / Expo - Marine / Present', 'Alt': [['Expo/Crenshaw [pbj8xs] {Track 3}', 'Expo/Crenshaw [pbj8xs] {Track 4}'], ['Redondo Beach [ag2qke] {Track 1}', 'Redondo Beach [ag2qke] {Track 2}']], 'Color': '#E96BB0'},
             },
         },
         "L Line": {
             "Fantasy": {
-                "Union Station - Pomona": {'Mode': 'Light Rail', 'Stations': 'LA Metro / L Line / Union Station - Pomona', 'Alt': [['Los Angeles Union Station [ktwfay] {Track 1}', 'Los Angeles Union Station [ktwfay] {Track 2}'], ['Pomona-North [g9kbp6] {Track 3}', 'Pomona-North [g9kbp6] {Track 4}']]},
-            },
-        },
-    },
-    "LAS Airport": {
-        "Airport Trams": {
-            "Fantasy": {
-                "Terminal 1 - C Gates": {'Mode': 'Peoplemover', 'Stations': '~ LAS Airport / Airport Trams / Terminal 1 - C Gates / Fantasy', 'Shuttle': True},
-                "Terminal 1 - D Gates": {'Mode': 'Peoplemover', 'Stations': 'LAS Airport / Airport Trams / Terminal 1 - D Gates'},
-                "Terminal 3 - D Gates": {'Mode': 'Peoplemover', 'Stations': 'LAS Airport / Airport Trams / Terminal 3 - D Gates'},
-            },
-        },
-        "Blue Line": {
-            "Fantasy": {
-                "Terminal 1 - D Gates": {'Mode': 'Peoplemover', 'Stations': '~ LAS Airport / Blue Line / Terminal 1 - D Gates / Fantasy', 'Shuttle': True, 'Alt': [['Terminal 1 [yqgt8a] {Track 3}', 'Terminal 1 [yqgt8a] {Track 4}'], ['D Gates [73wnse] {Track 2}', 'D Gates [73wnse] {Track 1}']]},
-            },
-            "Present": {
-                "Terminal 1 - D Gates": {'Mode': 'Peoplemover', 'Stations': '~ LAS Airport / Blue Line / Terminal 1 - D Gates / Present', 'Shuttle': True, 'Alt': [['Terminal 1 [yqgt8a] {Track 3}', 'Terminal 1 [yqgt8a] {Track 4}'], ['D Gates [73wnse] {Track 2}', 'D Gates [73wnse] {Track 1}']]},
-            },
-        },
-        "Green Line": {
-            "Fantasy": {
-                "Terminal 1 - C Gates": {'Mode': 'Peoplemover', 'Stations': '~ LAS Airport / Green Line / Terminal 1 - C Gates / Fantasy', 'Shuttle': True, 'Alt': [['Terminal 1 [yqgt8a] {Track 2}', 'Terminal 1 [yqgt8a] {Track 1}'], ['C Gates [abcy58] {Track 2}', 'C Gates [abcy58] {Track 1}']]},
-            },
-            "Present": {
-                "Terminal 1 - C Gates": {'Mode': 'Peoplemover', 'Stations': '~ LAS Airport / Green Line / Terminal 1 - C Gates / Present', 'Shuttle': True, 'Alt': [['Terminal 1 [yqgt8a] {Track 2}', 'Terminal 1 [yqgt8a] {Track 1}'], ['C Gates [abcy58] {Track 2}', 'C Gates [abcy58] {Track 1}']]},
-            },
-        },
-        "Red Line": {
-            "Fantasy": {
-                "Terminal 3 - D Gates": {'Mode': 'Peoplemover', 'Stations': '~ LAS Airport / Red Line / Terminal 3 - D Gates / Fantasy', 'Shuttle': True, 'Alt': [['Terminal 3 [qx99mt] {Track 1}', 'Terminal 3 [qx99mt] {Track 2}'], ['D Gates [73wnse] {Track 3}', 'D Gates [73wnse] {Track 4}']]},
-            },
-            "Present": {
-                "Terminal 3 - D Gates": {'Mode': 'Peoplemover', 'Stations': '~ LAS Airport / Red Line / Terminal 3 - D Gates / Present', 'Shuttle': True, 'Alt': [['Terminal 3 [qx99mt] {Track 1}', 'Terminal 3 [qx99mt] {Track 2}'], ['D Gates [73wnse] {Track 3}', 'D Gates [73wnse] {Track 4}']]},
+                "Union Station - Pomona": {'Mode': 'Light Rail', 'Stations': 'LA Metro / L Line / Union Station - Pomona', 'Alt': [['Los Angeles Union Station [ktwfay] {Track 1}', 'Los Angeles Union Station [ktwfay] {Track 2}'], ['Pomona-North [g9kbp6] {Track 3}', 'Pomona-North [g9kbp6] {Track 4}']], 'Color': '#FDB913'},
             },
         },
     },
     "LAWA": {
         "SkyLink": {
             "Fantasy": {
-                "LAX Peoplemover": {'Mode': 'Peoplemover', 'Stations': 'LAWA / SkyLink / LAX Peoplemover', 'Alt': [['Rental Car Center [8xju54] {Track 1}', 'Rental Car Center [8xju54] {Track 2}'], ['TBIT, Terminals 3 & 4 [wk4z2n] {Track 1}', 'TBIT, Terminals 3 & 4 [wk4z2n] {Track 2}']]},
+                "LAX Peoplemover": {'Mode': 'Peoplemover', 'Stations': 'LAWA / SkyLink / LAX Peoplemover', 'Alt': [['Rental Car Center [8xju54] {Track 1}', 'Rental Car Center [8xju54] {Track 2}'], ['TBIT, Terminals 3 & 4 [wk4z2n] {Track 1}', 'TBIT, Terminals 3 & 4 [wk4z2n] {Track 2}']], 'Color': '#001848'},
             },
         },
     },
     "MGM Resorts": {
         "ARIA Express": {
             "Fantasy": {
-                "Park MGM - Bellagio": {'Mode': 'Peoplemover', 'Stations': '~ MGM Resorts / ARIA Express / Park MGM - Bellagio / Fantasy', 'Shuttle': True, 'Alt': [['Park MGM [ge9s59] {Track 2}', 'Park MGM [ge9s59] {Track 1}'], ['The Crystals [4nme59] {Track 2}', 'The Crystals [4nme59] {Track 1}'], ['Bellagio [9hqnzb] {Track 2}', 'Bellagio [9hqnzb] {Track 1}']]},
+                "Park MGM - Bellagio": {'Mode': 'Peoplemover', 'Stations': '~ MGM Resorts / ARIA Express / Park MGM - Bellagio / Fantasy', 'Shuttle': True, 'Alt': [['Park MGM [ge9s59] {Track 2}', 'Park MGM [ge9s59] {Track 1}'], ['The Crystals [4nme59] {Track 2}', 'The Crystals [4nme59] {Track 1}'], ['Bellagio [9hqnzb] {Track 2}', 'Bellagio [9hqnzb] {Track 1}']], 'Color': '#005480'},
             },
             "Present": {
-                "Park MGM - Bellagio": {'Mode': 'Peoplemover', 'Stations': '~ MGM Resorts / ARIA Express / Park MGM - Bellagio / Present', 'Shuttle': True, 'Alt': [['Park MGM [ge9s59] {Track 2}', 'Park MGM [ge9s59] {Track 1}'], ['The Crystals [4nme59] {Track 2}', 'The Crystals [4nme59] {Track 1}'], ['Bellagio [9hqnzb] {Track 2}', 'Bellagio [9hqnzb] {Track 1}']]},
+                "Park MGM - Bellagio": {'Mode': 'Peoplemover', 'Stations': '~ MGM Resorts / ARIA Express / Park MGM - Bellagio / Present', 'Shuttle': True, 'Alt': [['Park MGM [ge9s59] {Track 2}', 'Park MGM [ge9s59] {Track 1}'], ['The Crystals [4nme59] {Track 2}', 'The Crystals [4nme59] {Track 1}'], ['Bellagio [9hqnzb] {Track 2}', 'Bellagio [9hqnzb] {Track 1}']], 'Color': '#005480'},
             },
         },
         "Mandalay Bay Tram": {
             "Fantasy": {
-                "Mandalay Bay - Excalibur": {'Mode': 'Peoplemover', 'Stations': '~ MGM Resorts / Mandalay Bay Tram / Mandalay Bay - Excalibur / Fantasy', 'Shuttle': True, 'Alt': [['Mandalay Bay [qmn7fh] {Track 2}', 'Mandalay Bay [qmn7fh] {Track 1}'], ['Luxor [zaf5he] {Track 2}', 'Luxor [zaf5he] {Track 1}'], ['Excalibur [pkbd8d] {Track 2}', 'Excalibur [pkbd8d] {Track 1}'], ['Excalibur North [q5q789] {Track 2}', 'Excalibur North [q5q789] {Track 1}']]},
+                "Mandalay Bay - Excalibur": {'Mode': 'Peoplemover', 'Stations': '~ MGM Resorts / Mandalay Bay Tram / Mandalay Bay - Excalibur / Fantasy', 'Shuttle': True, 'Alt': [['Mandalay Bay [qmn7fh] {Track 2}', 'Mandalay Bay [qmn7fh] {Track 1}'], ['Luxor [zaf5he] {Track 2}', 'Luxor [zaf5he] {Track 1}'], ['Excalibur [pkbd8d] {Track 2}', 'Excalibur [pkbd8d] {Track 1}'], ['Excalibur North [q5q789] {Track 2}', 'Excalibur North [q5q789] {Track 1}']], 'Color': '#C8AD49'},
             },
             "Present": {
-                "Mandalay Bay - Excalibur": {'Mode': 'Peoplemover', 'Stations': '~ MGM Resorts / Mandalay Bay Tram / Mandalay Bay - Excalibur / Present', 'Shuttle': True, 'Alt': [['Mandalay Bay [qmn7fh] {Track 2}', 'Mandalay Bay [qmn7fh] {Track 1}'], ['Luxor [zaf5he] {Track 2}', 'Luxor [zaf5he] {Track 1}'], ['Excalibur [pkbd8d] {Track 2}', 'Excalibur [pkbd8d] {Track 1}'], ['Excalibur North [q5q789] {Track 2}', 'Excalibur North [q5q789] {Track 1}']]},
+                "Mandalay Bay - Excalibur": {'Mode': 'Peoplemover', 'Stations': '~ MGM Resorts / Mandalay Bay Tram / Mandalay Bay - Excalibur / Present', 'Shuttle': True, 'Alt': [['Mandalay Bay [qmn7fh] {Track 2}', 'Mandalay Bay [qmn7fh] {Track 1}'], ['Luxor [zaf5he] {Track 2}', 'Luxor [zaf5he] {Track 1}'], ['Excalibur [pkbd8d] {Track 2}', 'Excalibur [pkbd8d] {Track 1}'], ['Excalibur North [q5q789] {Track 2}', 'Excalibur North [q5q789] {Track 1}']], 'Color': '#C8AD49'},
             },
         },
     },
     "Metra": {
-        "HC": {
+        "BNSF": {
             "Fantasy": {
-                "Chicago - Joliet": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / HC / Chicago - Joliet / Fantasy'},
+                "Chicago - Aurora": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / BNSF / Chicago - Aurora / Fantasy', 'Color': '#57AE4C'},
             },
             "Present": {
-                "Chicago - Joliet": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / HC / Chicago - Joliet / Present'},
+                "Chicago - Aurora": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / BNSF / Chicago - Aurora / Present', 'Color': '#57AE4C'},
+            },
+        },
+        "HC": {
+            "Fantasy": {
+                "Chicago - Joliet": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / HC / Chicago - Joliet / Fantasy', 'Color': '#7E2243'},
+            },
+            "Present": {
+                "Chicago - Joliet": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / HC / Chicago - Joliet / Present', 'Color': '#7E2243'},
+            },
+        },
+        "MD-N": {
+            "Fantasy": {
+                "Chicago - Fox Lake": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / MD-N / Chicago - Fox Lake / Fantasy', 'Color': '#DB7834'},
+            },
+            "Present": {
+                "Chicago - Fox Lake": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / MD-N / Chicago - Fox Lake / Present', 'Color': '#DB7834'},
+            },
+        },
+        "MD-W": {
+            "Fantasy": {
+                "Chicago - Elgin": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / MD-W / Chicago - Elgin / Fantasy', 'Alt': [['Big Timber Rd [cewrhz] {Track 1}', 'Big Timber Rd [cewrhz] {Track 2}']], 'Color': '#ECBE55'},
+            },
+            "Present": {
+                "Chicago - Elgin": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / MD-W / Chicago - Elgin / Present', 'Alt': [['Big Timber Rd [cewrhz] {Track 1}', 'Big Timber Rd [cewrhz] {Track 2}']], 'Color': '#ECBE55'},
             },
         },
         "ME": {
             "Fantasy": {
-                "Millennium - Blue Island": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - Blue Island / Fantasy', 'Alt': [['Blue Island [jcbbrd] {Track 1}', 'Blue Island [jcbbrd] {Track 2}']]},
-                "Millennium - South Chicago": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - South Chicago / Fantasy'},
-                "Millennium - University Park": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - University Park / Fantasy'},
+                "Chicago - Blue Island": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Chicago - Blue Island / Fantasy', 'Alt': [['Blue Island [jcbbrd] {Track 1}', 'Blue Island [jcbbrd] {Track 2}']], 'Color': '#DC5833'},
+                "Chicago - South Chicago": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Chicago - South Chicago / Fantasy', 'Color': '#DC5833'},
+                "Chicago - University Park": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Chicago - University Park / Fantasy', 'Color': '#DC5833'},
             },
             "Present": {
-                "Millennium - Blue Island": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - Blue Island / Present', 'Alt': [['Blue Island [jcbbrd] {Track 1}', 'Blue Island [jcbbrd] {Track 2}']]},
-                "Millennium - South Chicago": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - South Chicago / Present'},
-                "Millennium - University Park": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Millennium - University Park / Present'},
+                "Chicago - Blue Island": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Chicago - Blue Island / Present', 'Alt': [['Blue Island [jcbbrd] {Track 1}', 'Blue Island [jcbbrd] {Track 2}']], 'Color': '#DC5833'},
+                "Chicago - South Chicago": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Chicago - South Chicago / Present', 'Color': '#DC5833'},
+                "Chicago - University Park": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / ME / Chicago - University Park / Present', 'Color': '#DC5833'},
+            },
+        },
+        "NCS": {
+            "Fantasy": {
+                "Chicago - Antioch": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / NCS / Chicago - Antioch / Fantasy', 'Alt': [['Antioch [qz76mu] {Track 1}', 'Antioch [qz76mu] {Track 2}']]},
+            },
+            "Present": {
+                "Chicago - Antioch": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / NCS / Chicago - Antioch / Present', 'Alt': [['Antioch [qz76mu] {Track 1}', 'Antioch [qz76mu] {Track 2}']]},
+            },
+        },
+        "RI": {
+            "Fantasy": {
+                "Chicago - Blue Island": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / RI / Chicago - Blue Island / Fantasy', 'Color': '#B7453C'},
+                "Chicago - Joliet": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / RI / Chicago - Joliet / Fantasy', 'Color': '#B7453C'},
+            },
+            "Present": {
+                "Chicago - Blue Island": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / RI / Chicago - Blue Island / Present', 'Color': '#B7453C'},
+                "Chicago - Joliet": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / RI / Chicago - Joliet / Present', 'Color': '#B7453C'},
+            },
+        },
+        "SWS": {
+            "Fantasy": {
+                "Chicago - Manhattan": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / SWS / Chicago - Manhattan / Fantasy', 'Color': '#2F5EAD'},
+            },
+            "Present": {
+                "Chicago - Manhattan": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / SWS / Chicago - Manhattan / Present', 'Color': '#2F5EAD'},
+            },
+        },
+        "UP-N": {
+            "Fantasy": {
+                "Chicago - Kenosha": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / UP-N / Chicago - Kenosha / Fantasy', 'Color': '#358446'},
+            },
+            "Present": {
+                "Chicago - Kenosha": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / UP-N / Chicago - Kenosha / Present', 'Color': '#358446'},
+            },
+        },
+        "UP-NW": {
+            "Fantasy": {
+                "Chicago - Harvard": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / UP-NW / Chicago - Harvard / Fantasy', 'Color': '#F0EB60'},
+                "Chicago - McHenry": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / UP-NW / Chicago - McHenry / Fantasy', 'Color': '#F0EB60'},
+            },
+            "Present": {
+                "Chicago - Harvard": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / UP-NW / Chicago - Harvard / Present', 'Color': '#F0EB60'},
+                "Chicago - McHenry": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / UP-NW / Chicago - McHenry / Present', 'Color': '#F0EB60'},
+            },
+        },
+        "UP-W": {
+            "Fantasy": {
+                "Chicago - Elburn": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / UP-W / Chicago - Elburn / Fantasy', 'Color': '#EEB1B9'},
+            },
+            "Present": {
+                "Chicago - Elburn": {'Mode': 'Heavy Rail', 'Stations': '~ Metra / UP-W / Chicago - Elburn / Present', 'Color': '#EEB1B9'},
             },
         },
     },
     "Metro Transit": {
         "Blue Line": {
             "Fantasy": {
-                "Target Field - Mall of America": {'Mode': 'Light Rail', 'Stations': 'Metro Transit / Blue Line / Anoka Station - Apple Valley', 'Name': 'Anoka Station - Apple Valley'},
+                "Target Field - Mall of America": {'Mode': 'Light Rail', 'Stations': 'Metro Transit / Blue Line / Anoka Station - Apple Valley', 'Name': 'Anoka Station - Apple Valley', 'Color': '#00539F'},
             },
             "Present": {
-                "Target Field - Mall of America": {'Mode': 'Light Rail', 'Stations': 'Metro Transit / Blue Line / Target Field - Mall of America', 'Alt': [['Target Field [y9ptht] {Track 2}', 'Target Field [y9ptht] {Track 1}'], ['Mall of America [yhfqaj] {Track 2}', 'Mall of America [yhfqaj] {Track 1}']]},
+                "Target Field - Mall of America": {'Mode': 'Light Rail', 'Stations': 'Metro Transit / Blue Line / Target Field - Mall of America', 'Alt': [['Target Field [y9ptht] {Track 2}', 'Target Field [y9ptht] {Track 1}'], ['Mall of America [yhfqaj] {Track 2}', 'Mall of America [yhfqaj] {Track 1}']], 'Color': '#00539F'},
             },
         },
         "Green Line": {
             "Fantasy": {
-                "Target Field - Union Depot": {'Mode': 'Light Rail', 'Stations': '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy', 'Alt': [['SouthWest Station [upxqfx] {Track 2}', 'SouthWest Station [upxqfx] {Track 1}'], ['Union Depot [8vckhh] {Track 2}', 'Union Depot [8vckhh] {Track 1}']], 'Name': 'SouthWest Station - Union Depot'},
+                "Target Field - Union Depot": {'Mode': 'Light Rail', 'Stations': '~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy', 'Alt': [['SouthWest Station [upxqfx] {Track 2}', 'SouthWest Station [upxqfx] {Track 1}'], ['Union Depot [8vckhh] {Track 2}', 'Union Depot [8vckhh] {Track 1}']], 'Name': 'SouthWest Station - Union Depot', 'Color': '#008144'},
             },
             "Present": {
-                "Target Field - Union Depot": {'Mode': 'Light Rail', 'Stations': 'Metro Transit / Green Line / Target Field - Union Depot', 'Alt': [['Target Field [y9ptht] {Track 2}', 'Target Field [y9ptht] {Track 1}'], ['Union Depot [8vckhh] {Track 2}', 'Union Depot [8vckhh] {Track 1}']]},
+                "Target Field - Union Depot": {'Mode': 'Light Rail', 'Stations': 'Metro Transit / Green Line / Target Field - Union Depot', 'Alt': [['Target Field [y9ptht] {Track 2}', 'Target Field [y9ptht] {Track 1}'], ['Union Depot [8vckhh] {Track 2}', 'Union Depot [8vckhh] {Track 1}']], 'Color': '#008144'},
             },
         },
         "Northstar": {
             "Fantasy": {
-                "Minneapolis - St. Cloud": {'Mode': 'Heavy Rail', 'Stations': 'Metro Transit / Northstar / Minneapolis - St. Cloud'},
+                "Minneapolis - St. Cloud": {'Mode': 'Heavy Rail', 'Stations': 'Metro Transit / Northstar / Minneapolis - St. Cloud', 'Color': '#FDD904'},
+            },
+        },
+    },
+    "MetroLink": {
+        "Blue Line": {
+            "Fantasy": {
+                "Fairview Heights - Lansdowne Ave": {'Mode': 'Light Rail', 'Stations': '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy', 'Alt': [['Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', 'Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 2}']], 'Color': '#0D1E57'},
+            },
+            "Present": {
+                "Fairview Heights - Lansdowne Ave": {'Mode': 'Light Rail', 'Stations': '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present', 'Alt': [['Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', 'Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 2}']], 'Color': '#0D1E57'},
+            },
+        },
+        "Red Line": {
+            "Fantasy": {
+                "Lambert Airport - MidAmerica Airport": {'Mode': 'Light Rail', 'Stations': '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy', 'Color': '#D13F37', 'Alt': [['Lambert Airport Terminal 1 [h7bvkr] {Track 1}', 'Lambert Airport Terminal 1 [h7bvkr] {Track 2}'], ['MidAmerica Airport [tv2rhs] {Track 1}', 'MidAmerica Airport [tv2rhs] {Track 2}']]},
+            },
+            "Present": {
+                "Lambert Airport - MidAmerica Airport": {'Mode': 'Light Rail', 'Stations': '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present', 'Color': '#D13F37', 'Alt': [['Lambert Airport Terminal 1 [h7bvkr] {Track 1}', 'Lambert Airport Terminal 1 [h7bvkr] {Track 2}'], ['MidAmerica Airport [tv2rhs] {Track 1}', 'MidAmerica Airport [tv2rhs] {Track 2}']]},
             },
         },
     },
     "NICTD": {
         "South Shore Line": {
             "Fantasy": {
-                "Millennium - South Bend Airport": {'Mode': 'Heavy Rail', 'Stations': '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy'},
-                "Millenniumn - Dyer": {'Mode': 'Heavy Rail', 'Stations': 'NICTD / South Shore Line / Millenniumn - Dyer'},
+                "Millennium - South Bend Airport": {'Mode': 'Heavy Rail', 'Stations': '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy', 'Color': '#551012'},
+                "Millenniumn - Dyer": {'Mode': 'Heavy Rail', 'Stations': 'NICTD / South Shore Line / Millenniumn - Dyer', 'Color': '#551012'},
             },
             "Present": {
-                "Millennium - South Bend Airport": {'Mode': 'Heavy Rail', 'Stations': '~ NICTD / South Shore Line / Millennium - South Bend Airport / Present'},
-                "Millenniumn - Dyer": {'Mode': 'Heavy Rail', 'Stations': '~ NICTD / South Shore Line / Millenniumn - Dyer / Present'},
+                "Millennium - South Bend Airport": {'Mode': 'Heavy Rail', 'Stations': '~ NICTD / South Shore Line / Millennium - South Bend Airport / Present', 'Color': '#551012'},
+                "Millenniumn - Dyer": {'Mode': 'Heavy Rail', 'Stations': '~ NICTD / South Shore Line / Millenniumn - Dyer / Present', 'Color': '#551012'},
             },
         },
     },
@@ -9933,17 +14694,17 @@ Lines = {
     "RTASM": {
         "QLINE": {
             "Fantasy": {
-                "Downtown Detroit": {'Mode': 'Streetcar', 'Stations': 'RTASM / QLINE / Downtown Detroit'},
+                "Downtown Detroit": {'Mode': 'Streetcar', 'Stations': 'RTASM / QLINE / Downtown Detroit', 'Color': '#D4232A'},
             },
             "Present": {
-                "Downtown Detroit": {'Mode': 'Streetcar', 'Stations': 'RTASM / QLINE / Downtown Detroit'},
+                "Downtown Detroit": {'Mode': 'Streetcar', 'Stations': 'RTASM / QLINE / Downtown Detroit', 'Color': '#D4232A'},
             },
         },
     },
     "RTC": {
         "Blue Line": {
             "Fantasy": {
-                "North Las Vegas - Airport": {'Mode': 'Heavy Metro', 'Stations': 'RTC / Blue Line / North Las Vegas - Airport'},
+                "Summerlin - Sunrise Manor": {'Mode': 'Light Rail', 'Stations': 'RTC / Blue Line / Summerlin - Sunrise Manor'},
             },
         },
         "Boulder City Line": {
@@ -9951,105 +14712,135 @@ Lines = {
                 "North Las Vegas - Boulder City": {'Mode': 'Heavy Rail', 'Stations': 'RTC / Boulder City Line / North Las Vegas - Boulder City'},
             },
         },
-        "Charleston Line": {
+        "Gold Line": {
             "Fantasy": {
-                "Summerlin - Sunrise Manor": {'Mode': 'Light Rail', 'Stations': 'RTC / Charleston Line / Summerlin - Sunrise Manor'},
+                "North Las Vegas - Airport": {'Mode': 'Heavy Metro', 'Stations': 'RTC / Gold Line / North Las Vegas - Airport'},
             },
         },
-        "Maryland Line": {
+        "Red Line": {
             "Fantasy": {
-                "Brightline Station - Beltway": {'Mode': 'Light Rail', 'Stations': 'RTC / Maryland Line / Brightline Station - Beltway'},
+                "Brightline Station - Beltway": {'Mode': 'Light Rail', 'Stations': 'RTC / Red Line / Brightline Station - Beltway', 'Color': '#BF2D31'},
             },
         },
-        "Pink Line": {
+        "Silver Line": {
             "Fantasy": {
-                "North Las Vegas - South Point": {'Mode': 'Heavy Metro', 'Stations': 'RTC / Pink Line / North Las Vegas - South Point'},
+                "North Las Vegas - South Point": {'Mode': 'Heavy Metro', 'Stations': 'RTC / Silver Line / North Las Vegas - South Point'},
             },
         },
     },
     "RTD": {
         "A Line": {
             "Fantasy": {
-                "Union Station - Airport": {'Mode': 'Heavy Rail', 'Stations': '~ RTD / A Line / Union Station - Airport / Fantasy', 'Alt': [['Denver Airport [suqyp8] {Track 1}', 'Denver Airport [suqyp8] {Track 2}']]},
+                "Union Station - Airport": {'Mode': 'Heavy Rail', 'Stations': '~ RTD / A Line / Union Station - Airport / Fantasy', 'Alt': [['Denver Airport [suqyp8] {Track 1}', 'Denver Airport [suqyp8] {Track 2}']], 'Color': '#54C0E7'},
             },
             "Present": {
-                "Union Station - Airport": {'Mode': 'Heavy Rail', 'Stations': '~ RTD / A Line / Union Station - Airport / Present', 'Alt': [['Denver Airport [suqyp8] {Track 1}', 'Denver Airport [suqyp8] {Track 2}']]},
+                "Union Station - Airport": {'Mode': 'Heavy Rail', 'Stations': '~ RTD / A Line / Union Station - Airport / Present', 'Alt': [['Denver Airport [suqyp8] {Track 1}', 'Denver Airport [suqyp8] {Track 2}']], 'Color': '#54C0E7'},
             },
         },
         "B Line": {
             "Fantasy": {
-                "Union Station - Westminster": {'Mode': 'Heavy Rail', 'Stations': '~ RTD / B Line / Union Station - Westminster / Fantasy', 'Name': 'Sterling Ranch - Longmont'},
+                "Union Station - Westminster": {'Mode': 'Heavy Rail', 'Stations': '~ RTD / B Line / Union Station - Westminster / Fantasy', 'Name': 'Sterling Ranch - Longmont', 'Color': '#4D9C2D'},
             },
             "Present": {
-                "Union Station - Westminster": {'Mode': 'Heavy Rail', 'Stations': 'RTD / B Line / Union Station - Westminster'},
+                "Union Station - Westminster": {'Mode': 'Heavy Rail', 'Stations': 'RTD / B Line / Union Station - Westminster', 'Color': '#4D9C2D'},
             },
         },
         "C Line": {
             "Fantasy": {
-                "Union Station - Littleton": {'Mode': 'Heavy Rail', 'Stations': 'RTD / C Line / Sterling Ranch - Golden', 'Name': 'Sterling Ranch - Golden'},
+                "Union Station - Littleton": {'Mode': 'Heavy Rail', 'Stations': 'RTD / C Line / Sterling Ranch - Golden', 'Name': 'Sterling Ranch - Golden', 'Color': '#CD5435'},
             },
             "Present": {
-                "Union Station - Littleton": {'Mode': 'Light Rail', 'Stations': 'RTD / C Line / Union Station - Littleton', 'Alt': [['Denver Union Station [2qtrdp] {Track 10}', 'Denver Union Station [2qtrdp] {Track 9}']]},
+                "Union Station - Littleton": {'Mode': 'Light Rail', 'Stations': 'RTD / C Line / Union Station - Littleton', 'Alt': [['Denver Union Station [2qtrdp] {Track 10}', 'Denver Union Station [2qtrdp] {Track 9}']], 'Color': '#CD5435'},
             },
         },
         "D Line": {
             "Present": {
-                "Littleton - Loop": {'Mode': 'Light Rail', 'Stations': 'RTD / D Line / Littleton - Loop', 'Alt': [['I-25 & Broadway [yydegq] {Track 2}', 'I-25 & Broadway [yydegq] {Track 3}']]},
+                "Littleton - Loop": {'Mode': 'Light Rail', 'Stations': 'RTD / D Line / Littleton - Loop', 'Alt': [['I-25 & Broadway [yydegq] {Track 2}', 'I-25 & Broadway [yydegq] {Track 3}']], 'Color': '#037A3D'},
             },
         },
         "E Line": {
             "Present": {
-                "Union Station - RidgeGate": {'Mode': 'Light Rail', 'Stations': 'RTD / E Line / Union Station - RidgeGate', 'Alt': [['Denver Union Station [2qtrdp] {Track 9}', 'Denver Union Station [2qtrdp] {Track 10}']]},
+                "Union Station - RidgeGate": {'Mode': 'Light Rail', 'Stations': 'RTD / E Line / Union Station - RidgeGate', 'Alt': [['Denver Union Station [2qtrdp] {Track 9}', 'Denver Union Station [2qtrdp] {Track 10}']], 'Color': '#691E74'},
             },
         },
         "F Line": {
             "Fantasy": {
-                "RidgeGate - Loop": {'Mode': 'Light Rail', 'Stations': 'RTD / F Line / RidgeGate - Loop'},
+                "RidgeGate - Loop": {'Mode': 'Light Rail', 'Stations': 'RTD / F Line / RidgeGate - Loop', 'Color': '#DF4F49'},
             },
         },
         "G Line": {
             "Present": {
-                "Union Station - Wheat Ridge": {'Mode': 'Heavy Rail', 'Stations': 'RTD / G Line / Union Station - Wheat Ridge', 'Alt': [['Wheat Ridge & Ward [h8d65e] {Track 1}', 'Wheat Ridge & Ward [h8d65e] {Track 2}']]},
+                "Union Station - Wheat Ridge": {'Mode': 'Heavy Rail', 'Stations': 'RTD / G Line / Union Station - Wheat Ridge', 'Alt': [['Wheat Ridge & Ward [h8d65e] {Track 1}', 'Wheat Ridge & Ward [h8d65e] {Track 2}']], 'Color': '#F4B121'},
             },
         },
         "H Line": {
             "Fantasy": {
-                "Florida - Loop": {'Mode': 'Light Rail', 'Stations': '~ RTD / H Line / Florida - Loop / Fantasy', 'Alt': [['Florida [m3fu3n] {Track 1}', 'Florida [m3fu3n] {Track 2}']]},
+                "Florida - Loop": {'Mode': 'Light Rail', 'Stations': '~ RTD / H Line / Florida - Loop / Fantasy', 'Alt': [['Florida [m3fu3n] {Track 1}', 'Florida [m3fu3n] {Track 2}']], 'Color': '#0155B8'},
             },
             "Present": {
-                "Florida - Loop": {'Mode': 'Light Rail', 'Stations': '~ RTD / H Line / Florida - Loop / Present', 'Alt': [['Florida [m3fu3n] {Track 1}', 'Florida [m3fu3n] {Track 2}']]},
+                "Florida - Loop": {'Mode': 'Light Rail', 'Stations': '~ RTD / H Line / Florida - Loop / Present', 'Alt': [['Florida [m3fu3n] {Track 1}', 'Florida [m3fu3n] {Track 2}']], 'Color': '#0155B8'},
             },
         },
         "L Line": {
             "Fantasy": {
-                "30th & Downing - Loop": {'Mode': 'Streetcar', 'Stations': 'RTD / L Line / 38th & Blake - Loop', 'Name': '38th & Blake - Loop'},
+                "30th & Downing - Loop": {'Mode': 'Streetcar', 'Stations': 'RTD / L Line / 38th & Blake - Loop', 'Name': '38th & Blake - Loop', 'Color': '#FFCD01'},
             },
             "Present": {
-                "30th & Downing - Loop": {'Mode': 'Streetcar', 'Stations': 'RTD / L Line / 30th & Downing - Loop', 'Alt': [['30th & Downing [2qhp6g] {Track 2}', '30th & Downing [2qhp6g] {Track 1}']]},
+                "30th & Downing - Loop": {'Mode': 'Streetcar', 'Stations': 'RTD / L Line / 30th & Downing - Loop', 'Alt': [['30th & Downing [2qhp6g] {Track 2}', '30th & Downing [2qhp6g] {Track 1}']], 'Color': '#FFCD01'},
             },
         },
         "N Line": {
             "Fantasy": {
-                "Union Station - Eastlake": {'Mode': 'Heavy Rail', 'Stations': 'RTD / N Line / Union Station - North Thornton', 'Name': 'Union Station - North Thornton'},
+                "Union Station - Eastlake": {'Mode': 'Heavy Rail', 'Stations': 'RTD / N Line / Union Station - North Thornton', 'Name': 'Union Station - North Thornton', 'Color': '#904297'},
             },
             "Present": {
-                "Union Station - Eastlake": {'Mode': 'Heavy Rail', 'Stations': 'RTD / N Line / Union Station - Eastlake', 'Alt': [['Eastlake & 124th [d4j54s] {Track 1}', 'Eastlake & 124th [d4j54s] {Track 2}']]},
+                "Union Station - Eastlake": {'Mode': 'Heavy Rail', 'Stations': 'RTD / N Line / Union Station - Eastlake', 'Alt': [['Eastlake & 124th [d4j54s] {Track 1}', 'Eastlake & 124th [d4j54s] {Track 2}']], 'Color': '#904297'},
             },
         },
         "R Line": {
             "Fantasy": {
-                "RidgeGate - Peoria": {'Mode': 'Light Rail', 'Stations': '~ RTD / R Line / RidgeGate - Peoria / Fantasy'},
+                "RidgeGate - Peoria": {'Mode': 'Light Rail', 'Stations': '~ RTD / R Line / RidgeGate - Peoria / Fantasy', 'Color': '#C2D500'},
             },
             "Present": {
-                "RidgeGate - Peoria": {'Mode': 'Light Rail', 'Stations': '~ RTD / R Line / RidgeGate - Peoria / Present'},
+                "RidgeGate - Peoria": {'Mode': 'Light Rail', 'Stations': '~ RTD / R Line / RidgeGate - Peoria / Present', 'Color': '#C2D500'},
             },
         },
         "W Line": {
             "Fantasy": {
-                "Union Station - Jefferson County": {'Mode': 'Light Rail', 'Stations': 'RTD / W Line / Jefferson County - Loop', 'Alt': [['Jefferson County Government Center [h8asgc] {Track 2}', 'Jefferson County Government Center [h8asgc] {Track 3}']], 'Name': 'Jefferson County - Loop'},
+                "Union Station - Jefferson County": {'Mode': 'Light Rail', 'Stations': 'RTD / W Line / Jefferson County - Loop', 'Alt': [['Jefferson County Government Center [h8asgc] {Track 2}', 'Jefferson County Government Center [h8asgc] {Track 3}']], 'Name': 'Jefferson County - Loop', 'Color': '#0191B3'},
             },
             "Present": {
-                "Union Station - Jefferson County": {'Mode': 'Light Rail', 'Stations': 'RTD / W Line / Union Station - Jefferson County', 'Alt': [['Denver Union Station [2qtrdp] {Track 10}', 'Denver Union Station [2qtrdp] {Track 9}'], ['Federal Center [fsey8y] {Track 2}', 'Federal Center [fsey8y] {Track 1}'], ['Jefferson County Government Center [h8asgc] {Track 3}', 'Jefferson County Government Center [h8asgc] {Track 2}'], ['Federal Center [fsey8y] {Track 3}', 'Federal Center [fsey8y] {Track 2}']]},
+                "Union Station - Jefferson County": {'Mode': 'Light Rail', 'Stations': 'RTD / W Line / Union Station - Jefferson County', 'Alt': [['Denver Union Station [2qtrdp] {Track 10}', 'Denver Union Station [2qtrdp] {Track 9}'], ['Federal Center [fsey8y] {Track 2}', 'Federal Center [fsey8y] {Track 1}'], ['Jefferson County Government Center [h8asgc] {Track 3}', 'Jefferson County Government Center [h8asgc] {Track 2}'], ['Federal Center [fsey8y] {Track 3}', 'Federal Center [fsey8y] {Track 2}']], 'Color': '#0191B3'},
+            },
+        },
+    },
+    "RideKC": {
+        "KC Streetcar": {
+            "Fantasy": {
+                "Riverfront - UMKC": {'Mode': 'Streetcar', 'Stations': '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy', 'Color': '#0082D6', 'Alt': [['UMKC [v83k4v] {Track 1}', 'UMKC [v83k4v] {Track 2}']]},
+            },
+            "Present": {
+                "Riverfront - UMKC": {'Mode': 'Streetcar', 'Stations': '~ RideKC / KC Streetcar / Riverfront - UMKC / Present', 'Color': '#0082D6', 'Alt': [['UMKC [v83k4v] {Track 1}', 'UMKC [v83k4v] {Track 2}']]},
+            },
+        },
+    },
+    "Sound Transit": {
+        "Sounder": {
+            "Fantasy": {
+                "Everett - Lakewood": {'Mode': 'Heavy Rail', 'Stations': '~ Sound Transit / Sounder / Everett - Lakewood / Fantasy', 'Name': 'Olympia - Monroe', 'Color': '#2B376E'},
+            },
+            "Present": {
+                "Everett - Lakewood": {'Mode': 'Heavy Rail', 'Stations': '~ Sound Transit / Sounder / Everett - Lakewood / Present', 'Color': '#2B376E'},
+            },
+        },
+    },
+    "WCAA": {
+        "ExpressTram": {
+            "Fantasy": {
+                "Detroit Airport": {'Mode': 'Peoplemover', 'Stations': '~ WCAA / ExpressTram / Detroit Airport / Fantasy', 'Color': '#E31836'},
+            },
+            "Present": {
+                "Detroit Airport": {'Mode': 'Peoplemover', 'Stations': '~ WCAA / ExpressTram / Detroit Airport / Present', 'Color': '#E31836'},
             },
         },
     },
@@ -10058,9 +14849,9 @@ Lines = {
 Destinations = {
     'Airports': {
         '(ABQ) Albuquerque International Sunport': {"Location": (35.04053, -106.60979), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.abqsunport.com/wp-content/uploads/2020/08/Sunport-Observation-Deck2.jpg'},
-        '(ATL) Hartsfield-Jackson Atlanta International Airport': {"Location": (33.63241, -84.43331), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.remitly.com/blog/wp-content/uploads/2025/09/shutterstock_1749923102-1.jpg'},
+        '(ATL) Hartsfield-Jackson Atlanta International Airport': {"Location": (33.63241, -84.43331), "Stations": ['Airport [uxprss]'], "FutureStations": ['Airport [uxprss]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.remitly.com/blog/wp-content/uploads/2025/09/shutterstock_1749923102-1.jpg'},
         '(AUS) Austin-Bergstrom International Airport': {"Location": (30.19408, -97.67108), "Exists": ['Present', 'Fantasy'], "Image": 'https://guidetoaustinarchitecture.com/wp-content/uploads/2021/12/ABIA-01-Tim-Griffith.jpg'},
-        '(BLV) St. Louis MidAmerica Airport': {"Location": (38.54748, -89.81574), "Exists": ['Present', 'Fantasy'], "Image": 'https://flymidamerica.com/wp-content/uploads/2021/01/BLV-Terminal.jpg'},
+        '(BLV) St. Louis MidAmerica Airport': {"Location": (38.54748, -89.81574), "Stations": ['MidAmerica Airport [tv2rhs]'], "FutureStations": ['MidAmerica Airport [tv2rhs]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://flymidamerica.com/wp-content/uploads/2021/01/BLV-Terminal.jpg'},
         '(BNA) Nashville International Airport': {"Location": (36.12488, -86.67621), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdECNr231lbTMTKyE0E0t5Kyb9uS3CHg-D3ZMGKFHtjgtE-K220TgWlMGm&s=10'},
         '(BOS) Boston Logan International Airport': {"Location": (42.36560, -71.00961), "Exists": ['Fantasy'], "Image": 'https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/JN7DYCZSKFE7FMDZWVZEDLMDQM.JPG?auth=fbf94a49125a7ec7fbacc0c5af76faaa0e8687c48831e78706ece0ca2312e13c&width=1440'},
         '(BUR) Hollywood Burbank Airport': {"Location": (34.19831, -118.35740), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.burbankca.gov/documents/173607/0/Rendering.png/3264f33c-c7a8-143d-c5f4-bb350e2143c5?t=1697663786552&download=true'},
@@ -10105,8 +14896,9 @@ Destinations = {
         '(OKC) Oklahoma City Will Rogers International Airport': {"Location": (35.38884, -97.60011), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2022/05/14_03021_00_N15_print.jpg'},
         '(OMA) Omaha Eppley Airfield': {"Location": (41.30147, -95.89452), "Exists": ['Present', 'Fantasy'], "Image": 'https://i0.wp.com/omahaexploration.com/wp-content/uploads/2025/01/eppley-central-security-2_rendering.webp?resize=1600%2C900&ssl=1'},
         '(ONT) Ontario International Airport': {"Location": (34.05599, -117.59809), "Exists": ['Fantasy'], "Image": 'https://metrolinktrains.com/globalassets/explore/san-bernardino/flyont-.jpeg'},
-        "(ORD) Chicago O'Hare International Airport": {"Location": (41.98025, -87.90898), "Stations": ["O'Hare [vsmghv]"], "FutureStations": ["O'Hare [vsmghv]"], "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/aurorail/chicago-terminals-engin-yapici-unsplash_80C0BC46-FD99-EF94-4BE7658DE66E3A51-80c0bb3bd91ffcc_80c0c7ac-a122-221c-8f9cfbfd6e0fa2ee.jpg'},
+        "(ORD) Chicago O'Hare International Airport": {"Location": (41.98025, -87.90898), "Stations": ["O'Hare Transfer [hccmbu]", "O'Hare [vsmghv]"], "FutureStations": ["O'Hare Transfer [hccmbu]", "O'Hare [vsmghv]"], "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/aurorail/chicago-terminals-engin-yapici-unsplash_80C0BC46-FD99-EF94-4BE7658DE66E3A51-80c0bb3bd91ffcc_80c0c7ac-a122-221c-8f9cfbfd6e0fa2ee.jpg'},
         '(ORF) Norfolk International Airport': {"Location": (36.89351, -76.19937), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkECqT-Hdt9c7T34jM1yphJo82tIdFaOSwn-8lZ4KuJQ&s'},
+        '(PAE) Seattle Paine Field International Airport': {"Location": (47.90814, -122.28139), "Exists": ['Present', 'Fantasy'], "Image": 'https://populous.com/uploads/2025/07/PAE_Passenger-waiting-Mike-Siegel-The-Seattle-Times.jpg'},
         '(PBI) West Palm Beach International Airport': {"Location": (26.68574, -80.09281), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.thepalmbeaches.com/wp-content/uploads/2022/11/PBIA_1_0.jpg'},
         '(PDX) Portland International Airport': {"Location": (45.58526, -122.59171), "Exists": ['Present', 'Fantasy'], "Image": 'https://imgproxy.divecdn.com/flexFEVbGDwX-x5J4eytAhuQE4jkthMtoFmGhEnI3X8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9QRFhfQWlycG9ydF9NYWluX1Rlcm1pbmFsLmpwZw==.webp'},
         '(PHL) Philadelphia International Airport': {"Location": (39.87297, -75.24369), "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/PHL_AIRPORT_%287507146218%29.jpg/330px-PHL_AIRPORT_%287507146218%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail'},
@@ -10128,7 +14920,7 @@ Destinations = {
         '(SMF) Sacramento International Airport': {"Location": (38.69440, -121.58881), "Exists": ['Present', 'Fantasy'], "Image": 'https://s28477.pcdn.co/wp-content/uploads/2020/06/Sacramento_2-984x554.jpg'},
         '(SNA) John Wayne Airport': {"Location": (33.67468, -117.86924), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.newportbeachindy.com/wp-content/uploads/2019/10/artscapes-JWA-call-for-artists-Terminal-B-Baggage-Claim-web.jpg'},
         '(SNS) Southern Nevada Supplemental Airport': {"Location": (35.68893, -115.35979), "Exists": ['Fantasy'], "Image": 'https://nevadacurrent.com/wp-content/uploads/2025/08/airport2-1.png'},
-        '(STL) St. Louis Lambert International Airport': {"Location": (38.74994, -90.37481), "Exists": ['Present', 'Fantasy'], "Image": 'https://rbld.studio/wp-content/uploads/2016/11/lambert_terminal-hero.jpg'},
+        '(STL) St. Louis Lambert International Airport': {"Location": (38.74994, -90.37481), "Stations": ['Lambert Airport Terminal 1 [h7bvkr]', 'Lambert Airport Terminal 2 [pu4kxr]'], "FutureStations": ['Lambert Airport Terminal 1 [h7bvkr]', 'Lambert Airport Terminal 2 [pu4kxr]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://rbld.studio/wp-content/uploads/2016/11/lambert_terminal-hero.jpg'},
         '(TIJ) Aeropuerto Internacional de Tijuana': {"Location": (32.54084, -116.96905), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPiphDN2zIC79SqIy_SdHe9mcIjXlxZU5VOCS1IWuMxkiFqFjMCq0YWRz5&s=10'},
         '(TPA) Tampa International Airport': {"Location": (27.97686, -82.53028), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2019/05/Tampa-International-Airport-Expansion-Interior-2-1900-1600x1069.jpg'},
         '(YEG) Edmonton International Airport': {"Location": (53.30265, -113.57688), "Exists": ['Present', 'Fantasy'], "Image": 'https://edifyedmonton.com/wp-content/uploads/EIA_InteriorTerminal.jpg'},
@@ -10150,6 +14942,8 @@ Destinations = {
         'Arkansas State University': {"Location": (35.84284, -90.67701), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.astate.edu/images/astate-reng-student-union-hero.webp'},
         'Auburn University': {"Location": (32.60478, -85.48524), "Exists": ['Present', 'Fantasy'], "Image": 'https://auburn.edu/admissions/_assets/images/samford-hall.jpg'},
         'Augsburg University': {"Location": (44.96548, -93.24139), "Stations": ['Cedar-Riverside [wbvsya]', 'Franklin Ave [5qbhk2]', 'West Bank [e79xhy]'], "FutureStations": ['Cedar-Riverside [wbvsya]', 'Franklin Ave [5qbhk2]', 'West Bank [e79xhy]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.augsburg.edu/firstyear/wp-content/uploads/sites/23/2021/08/City-1-1024x600.png'},
+        'Augusta University': {"Location": (33.47090, -81.98988), "Exists": ['Present', 'Fantasy'], "Image": 'https://jagwire.augusta.edu/wp-content/uploads/sites/15/2020/05/chog-08-15-2-NEW-BRANDING-NO-BG-716x401.jpg'},
+        'Augusta University - Summerville Campus': {"Location": (33.47567, -82.02245), "Exists": ['Present', 'Fantasy'], "Image": 'https://jagnation.augusta.edu/wp-content/uploads/sites/27/2020/04/AU-Virtual-Tour.jpg'},
         'Azusa Pacific University': {"Location": (34.13007, -117.88835), "Stations": ['APU/Citrus College [ucmh6n]'], "FutureStations": ['APU/Citrus College [ucmh6n]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.apu.edu/_resources/images/_default.webp'},
         'Baylor University': {"Location": (31.55008, -97.11354), "Exists": ['Present', 'Fantasy'], "Image": 'https://news.web.baylor.edu/sites/g/files/ecbvkj1396/files/2024-09/campus_aerial_20230413_mm_27005.jpg'},
         'Bethany Lutheran College': {"Location": (44.16675, -93.99129), "Exists": ['Present', 'Fantasy'], "Image": 'https://studyminnesota.us/wp-content/uploads/2021/06/Main-Photo1.png'},
@@ -10179,6 +14973,7 @@ Destinations = {
         'Carleton University': {"Location": (45.38670, -75.69522), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.studies-overseas.com/Carleton_University_Desktop_984x398_Header_Banner_1a74e587ed.webp'},
         'Carnegie Mellon University': {"Location": (40.44320, -79.94284), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoACNvdCq52OSaabTE_DbRpijqZ7eIi0og6IT7MF7HNoM9Qkbg8T7c5qk&s=10'},
         'Case Western Reserve University': {"Location": (41.50434, -81.60838), "Stations": ['Cedar-University [ju8mjm]'], "FutureStations": ['Cedar-University [ju8mjm]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.appily.com/sites/default/files/styles/max_1200/public/images/hero/college/201645_hero.jpg?itok=Y5aOJCef'},
+        'Cedarville University': {"Location": (39.74937, -83.81287), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.cedarville.edu/images/default-source/campus-news/news/2025/cedarville-university-858.jpg?sfvrsn=fcde1bd2_1'},
         'Central Washington University': {"Location": (47.00731, -120.53628), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.cwu.edu/_images/hero-images/cwu-masthead-placeholder.jpg'},
         'Chapman University': {"Location": (33.79432, -117.85184), "Exists": ['Present', 'Fantasy'], "Image": 'https://news.chapman.edu/wp-content/uploads/2024/07/Schmid-Gate-3.jpg'},
         'Cheyney University of Pennsylvania': {"Location": (39.93326, -75.52954), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.bucks.edu/academics/transferplanning/agreements/cheyney.jpeg'},
@@ -10224,6 +15019,7 @@ Destinations = {
         'Indiana State University': {"Location": (39.47139, -87.40828), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.indianastate.edu/sites/default/files/2023-06/studentlife-2_up_panel.jpg'},
         'Iowa State University': {"Location": (42.02665, -93.64645), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjNDSsn8ZulgOaB4BwbGPNikLYuENcWnJdJQSJbKhRn9bIyMLfqumMrKw&s=10'},
         'Johns Hopkins University': {"Location": (39.32990, -76.62051), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMzShbuyHFT3a0dzUQfvlZbenVAtlEAgB0UW_YCVIajNPaVHA8CrTAk37X&s=10'},
+        'Kansas City University': {"Location": (39.10728, -94.56097), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvkQps3iy1VwNhTZFkvHRKZsUYb0QfkyvS5C4-hYyAmavp08iIav8Zh8E&s=10'},
         'Kent State University': {"Location": (41.14602, -81.33947), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6ZgeQb6L3SDDK17PVKAIusZZIgAL1rqzZwA_krGY9--HTWUSD43bEW1Y&s=10'},
         'Kentucky State University': {"Location": (38.19997, -84.85653), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwt5vT4PHtdrft8xy8yUxNa3T389ZajlcIAE35tb0UFt_9HeBeFxqseeo&s=10'},
         'Liberty University': {"Location": (37.35206, -79.17538), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaC68B8PzdAKoS91rZqa-6Huid7Nhfb_YoxAY7khF7aiDoLHk0tCqyBk5Z&s=10'},
@@ -10245,9 +15041,10 @@ Destinations = {
         'McGill University-Macdonald Campus': {"Location": (45.41108, -73.94147), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.mcgill.ca/president/sites/president/files/styles/wms_classic_536/public/2026-05/mac-campus.png?h=2e111cc1&itok=unTkAumg'},
         'McMaster University': {"Location": (43.26135, -79.91970), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBgKQP4dLaigQ6EUlgY5NORp3NYWuuJ4IE5S7U1eMtIkVbanuTsaraJs1z&s=10'},
         'Medical College of Wisconsin': {"Location": (43.04357, -88.02178), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/milwaukee/VM_MedicalCollegeofWisconsin_Exterior0-8dbf0d225056a36_8dbf0e89-5056-a36f-23175186489c34d2.jpg'},
+        'Mercer University': {"Location": (32.82848, -83.64969), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.mercer.edu/wp-content/uploads/2025/09/admin-bldg-2025.jpg'},
         'Metropolitan State University of Denver': {"Location": (39.74391, -105.00468), "Stations": ['Auraria West [9gd6nq]', 'Colfax at Auraria [kq97u9]'], "FutureStations": ['Auraria West [2x8ua3]', 'Colfax at Auraria [kq97u9]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.msudenver.edu/wp-content/uploads/2021/06/Campus_Summer_Buildings1304ms_20180621_cc-1-scaled-e1694445871722.jpg'},
         'Miami University': {"Location": (39.51058, -84.73161), "Exists": ['Present', 'Fantasy'], "Image": 'https://miamioh.edu/_home-files/images/2020/10/uncommon-grounds-aerial-campus.jpg'},
-        'Michigan State University': {"Location": (42.72507, -84.47908), "Exists": ['Present', 'Fantasy'], "Image": 'https://msu-p-001.sitecorecontenthub.cloud/api/public/content/story-open-graph-83c75697e5dd480ab11f024d1ae73791?v=2bd87e42'},
+        'Michigan State University': {"Location": (42.72507, -84.47908), "Stations": ['East Lansing [579kgc]'], "FutureStations": ['East Lansing [579kgc]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://msu-p-001.sitecorecontenthub.cloud/api/public/content/story-open-graph-83c75697e5dd480ab11f024d1ae73791?v=2bd87e42'},
         'Midland University': {"Location": (41.43737, -96.49002), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.midlandu.edu/wp-content/uploads/Campus-on-a-bright-sunny-day.jpg'},
         'Minnesota State University, Mankato': {"Location": (44.14555, -93.99916), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.mnsu.edu/globalassets/maverick/visit-campus/on-campus-open-house/msu_fountain.jpg'},
         'Montana State University': {"Location": (45.66735, -111.05462), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.montana.edu/marketing/about-msu/history/images/campus-in-2020_1060x480.jpg'},
@@ -10281,8 +15078,9 @@ Destinations = {
         'Santa Ana College': {"Location": (33.75797, -117.88888), "Exists": ['Present', 'Fantasy'], "Image": 'https://ik.imagekit.io/eduKudu/wsh4/logos/cb99b5b1-bf7e-418b-bc0a-c341910bddd9.jpg'},
         'Seneca Polytechnic Newnham Campus': {"Location": (43.79602, -79.34858), "Exists": ['Present', 'Fantasy'], "Image": 'https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F520873329%2F327880201965%2F1%2Foriginal.20230523-163938?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C139%2C724%2C362&s=0f38b8807213e6569fccb654d814fa17'},
         'Simon Fraser University': {"Location": (49.27908, -122.92017), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMpyn3KZJLFQRPr2rztm9cenJ8oOC0VSTdlgjj3yA3bR7-3OKAiKwbWOQ&s=10'},
+        'Sinclair Community College': {"Location": (39.75726, -84.19939), "FutureStations": ['Dayton Union Station [67m7yg]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://pa-hrsuite-production.s3.amazonaws.com/613/docs/486519.jpg'},
         'South Dakota School of Mines & Technology': {"Location": (44.07309, -103.20628), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.sdsmt.edu/about/assets/photos-about/Aerial%20campus%20photo.jpg'},
-        'Southwestern Illinois College': {"Location": (38.51669, -89.92334), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_hENcC2ZMVCfhZQFEGrz32MYiEF1DefMfi_fq3GYr2ckFYSyETiEafvQ&s=10'},
+        'Southwestern Illinois College': {"Location": (38.51669, -89.92334), "Stations": ['College [dexkum]'], "FutureStations": ['College [dexkum]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_hENcC2ZMVCfhZQFEGrz32MYiEF1DefMfi_fq3GYr2ckFYSyETiEafvQ&s=10'},
         'Southwestern University': {"Location": (30.63692, -97.66285), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHl-gb2yxEVGU_oeviLvjQadt3pZ9EweOfK35CA29pKYEUn4M40pAtqro&s=10'},
         'Spalding University': {"Location": (38.24239, -85.75805), "Exists": ['Present', 'Fantasy'], "Image": 'https://spalding.edu/wp-content/uploads/2020/09/SpaldingU_downtown_Louisville.jpg'},
         'St. Catherine University': {"Location": (44.92481, -93.18233), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.stkate.edu/sites/default/files/background-image/2024-03/about_hero.jpg'},
@@ -10372,8 +15170,8 @@ Destinations = {
         'University of Minnesota Duluth': {"Location": (46.81877, -92.08433), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.commonapp.org/static/23bdd9d0827c2767e0799ed2ed5d4850/university-minnesota-duluth_828.jpg'},
         'University of Minnesota Rochester': {"Location": (44.02240, -92.46350), "Exists": ['Present', 'Fantasy'], "Image": 'https://collegevine.imgix.net/5bc13345-6b10-4d02-b83b-1898b019aac3.jpg'},
         'University of Minnesota Twin Cities': {"Location": (44.97535, -93.23307), "Stations": ['East Bank [d28j5d]', 'West Bank [e79xhy]'], "FutureStations": ['East Bank [d28j5d]', 'West Bank [e79xhy]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://housing.umn.edu/sites/housing.umn.edu/files/2021-02/Aerial.jpg', "Source": 'Minnesota Alumni'},
-        'University of Missouri-Kansas City': {"Location": (39.03330, -94.57754), "Exists": ['Present', 'Fantasy'], "Image": 'https://npr.brightspotcdn.com/dims4/default/da9e6ea/2147483647/strip/true/crop/1024x683+0+0/resize/880x587!/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Flegacy%2Fsites%2Fkcur%2Ffiles%2F201507%2FUMKC.jpg'},
-        'University of Missouri-St. Louis': {"Location": (38.70921, -90.30832), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgx_suFuV-YLgN4LdnUY6sPUUx8LcarMshh9qiH4MHdqzpMGwn8M9pUXY&s=10'},
+        'University of Missouri-Kansas City': {"Location": (39.03330, -94.57754), "Stations": ['UMKC [v83k4v]'], "FutureStations": ['UMKC [v83k4v]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://npr.brightspotcdn.com/dims4/default/da9e6ea/2147483647/strip/true/crop/1024x683+0+0/resize/880x587!/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Flegacy%2Fsites%2Fkcur%2Ffiles%2F201507%2FUMKC.jpg'},
+        'University of Missouri-St. Louis': {"Location": (38.70921, -90.30832), "Stations": ['UMSL South [6w7u2p]', 'USML North [6rve5x]'], "FutureStations": ['UMSL South [6w7u2p]', 'USML North [6rve5x]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgx_suFuV-YLgN4LdnUY6sPUUx8LcarMshh9qiH4MHdqzpMGwn8M9pUXY&s=10'},
         'University of Nebraska Lincoln': {"Location": (40.82019, -96.70047), "Exists": ['Present', 'Fantasy'], "Image": 'https://its.unl.edu/sites/unl.edu.information-technology-services/files/media/image/AdobeStock_503378044.jpeg'},
         'University of Nevada': {"Location": (39.54856, -119.81569), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.studyusa.com/school/cdn_GTIS6k5Zrnpv_bHpHL7y3A3aplP71RXr.jpg?format=webp'},
         'University of Nevada, Las Vegas': {"Location": (36.10792, -115.14276), "FutureStations": ['UNLV [beyquz]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.unlv.edu/sites/default/files/styles/large/public/media/image/2026-01/llb-D76280_009-2000x1333.jpg?itok=2-uMe_dt'},
@@ -10421,7 +15219,9 @@ Destinations = {
         'Vanderbilt University': {"Location": (36.14470, -86.80265), "Exists": ['Present', 'Fantasy'], "Image": 'https://admissions.vanderbilt.edu/wp-content/uploads/sites/4/2021/06/20181108JR003-scaled.jpg'},
         'Villanova University': {"Location": (40.03689, -75.34257), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEXZ8I-pP0BjLAPeXdBMN0y4PitTjo04ymRFrwh_W37BCxbrr8XeIB58ru&s=10'},
         'Vincennes University': {"Location": (38.68782, -87.52157), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.vinu.edu/_resources/images/campus-activity-photos/vincennes/One%20of%20Americas%20Most%20Historically%20Significant%20Universities.jpg'},
-        'Washington University in St. Louis': {"Location": (38.64878, -90.31079), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.squarespace-cdn.com/content/v1/54734291e4b0a7be4111f6b8/1418850507560-GW50YWFEFNNRY7DUU8P0/washuext3.jpg'},
+        'Virginia Polytechnic Institute': {"Location": (37.22838, -80.42341), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.cnn.com/api/v1/images/stellar/prod/200814210354-virginia-tech-campus-stock.jpg?q=w_1600,h_1068,x_0,y_0,c_fill/w_860'},
+        'Washington University in St. Louis': {"Location": (38.64878, -90.31079), "Stations": ['Skinker [t3v42x]', 'University City-Big Bend [88xfq4]'], "FutureStations": ['Skinker [t3v42x]', 'University City-Big Bend [88xfq4]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://images.squarespace-cdn.com/content/v1/54734291e4b0a7be4111f6b8/1418850507560-GW50YWFEFNNRY7DUU8P0/washuext3.jpg'},
+        'Washington University in St. Louis North Campus': {"Location": (38.65821, -90.29767), "Stations": ['Delmar Loop [tc6y7w]'], "FutureStations": ['Delmar Loop [tc6y7w]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://meet.wustl.edu/app/uploads/2017/04/North-Building.jpg'},
         'West Virginia University': {"Location": (39.64803, -79.96971), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.wvu.edu/36081%20xx%20KPN%200007_4851587954234737536_hu_94058ce8896057c.webp'},
         'Western Michigan University': {"Location": (42.28317, -85.61521), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.usnews.com/dims4/USNEWS/e67dad4/17177859217/resize/800x540%3E/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2Fa8%2F10%2Fc2b434c54af2b17186217b05396a%2Fhero-image-1920x760.jpg'},
         'Western University': {"Location": (43.00959, -81.27373), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.uwo.ca/img/about/bnr/about_western_mobile.jpg'},
@@ -10455,7 +15255,7 @@ Destinations = {
         'AlumniFi Field (Under Construction)': {"Location": (42.32983, -83.08454), "FutureStations": ['Michigan Central Station [vryf7q]'], "Exists": ['Fantasy'], "Image": 'https://www.alumnififield.com/wp-content/uploads/2026/01/DCFC_Renderings_Web-02-1920x1080.jpg', "Teams": ['Detroit City FC']},
         'Amerant Bank Arena': {"Location": (26.15849, -80.32552), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSW7GO3RwWzY4RLl0hOD6ae0sTJF5NJF6E0CMPH_gpJxccyzcovM6wqa8&s=10', "Teams": ['Florida Panthers']},
         'America First Field': {"Location": (40.58279, -111.89340), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.mlssoccer.com/image/private/t_editorial_landscape_12_desktop/prd-league/slcyh4chwynttdppzmnu.png', "Teams": ['Real Salt Lake', 'Utah Royals']},
-        "America's Center Convention Complex": {"Location": (38.63089, -90.19144), "Exists": ['Present', 'Fantasy'], "Image": 'https://ik.imgkit.net/3vlqs5axxjf/external/http://images.ntmllc.com/v4/conv-center/197/1976616/1976616_EXT1_Americas-ctr_Z45F8D.jpg?tr=w-1200%2Cfo-auto'},
+        "America's Center Convention Complex": {"Location": (38.63089, -90.19144), "Stations": ['Convention Center [v3nc5g]'], "FutureStations": ['Convention Center [v3nc5g]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://ik.imgkit.net/3vlqs5axxjf/external/http://images.ntmllc.com/v4/conv-center/197/1976616/1976616_EXT1_Americas-ctr_Z45F8D.jpg?tr=w-1200%2Cfo-auto'},
         'American Airlines Center': {"Location": (32.79039, -96.81025), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAGKGjryoqU-EllC2eAaqb35bVtEQDasyCz9Osf7tp04VYzzmEmAEdZq0&s=10', "Teams": ['Dallas Mavericks', 'Dallas Stars']},
         'American Family Field': {"Location": (43.02842, -87.97164), "Exists": ['Present', 'Fantasy'], "Image": 'https://d3631dqpbz5qlb.cloudfront.net/monthly_2022_05/Miller_park_USATSI_13031581_168390264_lowres_900.jpg.48bc15898dd08e5a31354a73880ee236.jpg', "Teams": ['Milwaukee Brewers']},
         'American Legion Memorial Stadium': {"Location": (35.21823, -80.82820), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.newsobserver.com/public/latest-news/d4h63z/picture252310778/alternates/FREE_1200/Stadium_1970.JPG', "Teams": ['Carolina Ascent FC']},
@@ -10488,6 +15288,7 @@ Destinations = {
         'Beaver Stadium': {"Location": (40.81132, -77.85503), "Exists": ['Present', 'Fantasy'], "Image": 'https://venuecoalition.com/wp-content/uploads/2020/04/Beaver-Stadium.jpg'},
         'Ben Hill Griffin Stadium': {"Location": (29.65083, -82.34860), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMKD-3ey-I5nADAg3iOl9TOhfQMnQjfMivjlFscjTEJfsAo84-O5FCoQ&s=10'},
         'Benchmark International Arena': {"Location": (27.94273, -82.45177), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.tampabay.com/resizer/v2/KQ42GP2XJRD43C4Z4TSX2WV3TA.JPG?auth=e426576f5e44a85cdc377c7bb57e9291256737ff98670b381dbc183e726fef11', "Teams": ['Tampa Bay Lightning']},
+        'Berglund Center': {"Location": (37.28012, -79.93581), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/q_75/v1/crm/roanoke/BC1_6AA80E82-928F-6C18-5837170FE07117B8-6aa80b4ef7a8fcb_6aa81503-ffe8-d327-744c275d243b6021.jpg'},
         'Beyond Bancard Field': {"Location": (26.08198, -80.24632), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReoHDN8Ng5H49apMjXxQaRfwSdlg83HN6O4dIL0PERWuJyx7Z7OzAHoU5n&s=10', "Teams": ['Fort Lauderdale United FC']},
         'Blue Cross Arena': {"Location": (43.15383, -77.61088), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.wixstatic.com/media/7468a6_beedb881de0c4629a894b78534c2ac31~mv2.jpg/v1/fill/w_1280,h_720,al_c,q_85/2026-25%20Blue%20Cross%20Arena-web.jpg', "Teams": ['Rochester Americans']},
         'Blue FCU Arena': {"Location": (40.44415, -104.98949), "Exists": ['Present'], "Image": 'https://static.wixstatic.com/media/9bb46d_7d00a5c8f0924d39a805fa2a8f198cde~mv2.webp', "Teams": ['Colorado Eagles']},
@@ -10501,14 +15302,14 @@ Destinations = {
         'Bryant-Denny Stadium': {"Location": (33.20792, -87.55034), "Exists": ['Present', 'Fantasy'], "Image": 'https://sodsolutionspro.com/wp-content/uploads/2024/06/AlabamaHeader.jpg'},
         'Bud Walton Arena': {"Location": (36.06153, -94.17813), "Exists": ['Present', 'Fantasy'], "Image": 'https://arkansasrazorbacks.com/wp-content/uploads/2015/06/Bud-Walton-Exterior-from-SW.png'},
         'Buffalo Convention Center': {"Location": (42.88706, -78.87614), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYvxUK_V_vBBvLw7eSYWGj0k8c2pnmXP0bWTvhboOfVJevagtv5kcSGlrG&s=10'},
-        'Busch Stadium': {"Location": (38.62261, -90.19282), "Stations": ['St. Louis Gateway Station [u8hdd4]'], "FutureStations": ['St. Louis Gateway Station [u8hdd4]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Busch_Stadium_2022.jpg/1280px-Busch_Stadium_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail', "Teams": ['St. Louis Cardinals']},
+        'Busch Stadium': {"Location": (38.62261, -90.19282), "Stations": ['Stadium [f7d9fu]'], "FutureStations": ['Stadium [f7d9fu]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Busch_Stadium_2022.jpg/1280px-Busch_Stadium_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail', "Teams": ['St. Louis Cardinals']},
         'CAA Arena': {"Location": (44.18806, -77.38359), "Exists": ['Present', 'Fantasy'], "Image": 'https://bellevillesens.com/wp-content/uploads/2023/07/CAA-Arena.jpeg', "Teams": ['Belleville Senators']},
         'CAA Centre': {"Location": (43.66730, -79.70765), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/74/82/3e/powerade-centre.jpg?w=1200&h=-1&s=1', "Teams": ['Brampton Steelheads']},
         'CFG Bank Arena': {"Location": (39.28857, -76.61870), "Exists": ['Present', 'Fantasy'], "Image": 'https://ecsuvikings.com/images/2023/6/8/DSC_6215.jpg'},
         'CHI Health Center': {"Location": (41.26272, -95.92816), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.wixstatic.com/media/669cfa_d020525b2aca4379a1ef56198c4435db~mv2.jpeg/v1/fill/w_900,h_392,al_c,q_80/669cfa_d020525b2aca4379a1ef56198c4435db~mv2.jpeg'},
         'CHS Field': {"Location": (44.95046, -93.08515), "Stations": ['Union Depot [8vckhh]'], "FutureStations": ['Union Depot [8vckhh]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://images.squarespace-cdn.com/content/v1/545a67eee4b0eb18b9b6cf53/1627345659235-EZYA0AMHKHUXJ1CBJL0I/CHS.jpg'},
         'CN Centre': {"Location": (53.90444, -122.80216), "Exists": ['Present', 'Fantasy'], "Image": 'https://venuecoalition.com/wp-content/uploads/2018/01/CN-Centre-Prince-George-British-Columbia-1.jpg', "Teams": ['Prince George Cougars']},
-        'CPKC Stadium': {"Location": (39.11962, -94.56650), "Exists": ['Present', 'Fantasy'], "Image": 'https://cpkcstadium.com/wp-content/uploads/team-popup-bg-image.webp', "Teams": ['Kansas City Current']},
+        'CPKC Stadium': {"Location": (39.11962, -94.56650), "Stations": ['Riverfront [9x357s]'], "FutureStations": ['Riverfront [9x357s]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://cpkcstadium.com/wp-content/uploads/team-popup-bg-image.webp', "Teams": ['Kansas City Current']},
         'CURE Insurance Arena': {"Location": (40.21272, -74.75765), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRFkvZyEk1qRJNQKJf9QuSX6SL6fAmn6T8-X1RJXlaqQ&s'},
         'Caesars Superdome': {"Location": (29.95114, -90.08109), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.clubs.nfl.com/image/private/t_editorial_landscape_12_desktop/saints/zrn739jy429rxy9n6l5h', "Teams": ['New Orleans Saints']},
         'Calgary TELUS Convention Centre': {"Location": (51.04574, -114.06165), "Exists": ['Present', 'Fantasy'], "Image": 'https://calgary-convention.com/wp-content/uploads/2026/03/CTCC-Contact-Us-Hero-Exterior-scaled.jpg'},
@@ -10525,6 +15326,7 @@ Destinations = {
         'Cascadia Colorado': {"Location": (40.40507, -104.90347), "Image": 'https://media.9news.com/assets/KUSA/images/ae506903-16a4-44c1-a1ff-ae0596555edd/20250411T234631/ae506903-16a4-44c1-a1ff-ae0596555edd_1920x1080.jpg', "Teams": ['Colorado Eagles']},
         "Casey's Center": {"Location": (41.59264, -93.62112), "Exists": ['Present', 'Fantasy'], "Image": 'https://blog.caseys.com/media/cms/CaseysArialView.jpg', "Teams": ['Iowa Wild']},
         'Cashman Complex': {"Location": (36.17936, -115.13037), "FutureStations": ['Washington [w649cs]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/9/99/Aerial_Cashman_Field.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original', "Teams": ['Las Vegas Lights FC']},
+        'Cassell Coliseum': {"Location": (37.22263, -80.41903), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx-xHgRwWawSOPyMoY57tNOG-D7DebK9PRBxz-VuGMqehORN8R2ad2Y10&s=10'},
         'Centennial Stadium': {"Location": (39.58276, -104.82921), "Exists": ['Present'], "Image": 'https://static.wixstatic.com/media/ca8cc2_d9cbc415a3d44fc2ba6d67b4d1fb56e2~mv2.jpg/v1/fill/w_1262,h_947,al_c,q_85,enc_auto/ca8cc2_d9cbc415a3d44fc2ba6d67b4d1fb56e2~mv2.jpg', "Teams": ['Denver Summit FC']},
         'Centre 200': {"Location": (46.13675, -60.19024), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR22Aiz-89Jv5QeyDD0uZeeeRatxLIRFMiQ-ZOaSqwS3A&s=10', "Teams": ['Cape Breton Eagles']},
         'Centre Agnico Eagle': {"Location": (48.10503, -77.78507), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/3/3d/Centre_Air_Creebec.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original', "Teams": ["Val-d'Or Foreurs"]},
@@ -10572,6 +15374,7 @@ Destinations = {
         'Darrell K Royal-Texas Memorial Stadium': {"Location": (30.28354, -97.73251), "Exists": ['Present', 'Fantasy'], "Image": 'https://as2.ftcdn.net/jpg/05/49/06/07/1000_F_549060704_QjDWxMVkLyyEyKfKI4g03Kqm9IYZqgue.jpg'},
         'David L. Lawrence Convention Center': {"Location": (40.44554, -79.99628), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.axios.com/ypzsn-N9Obj24YS54aeVb98ZWxM=/0x0:1920x1080/1366x768/2026/05/18/1779124048651.jpeg'},
         'Day Air Ballpark': {"Location": (39.76428, -84.18512), "Exists": ['Present', 'Fantasy'], "Image": 'https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w2208/mlb/kywrgxbhwvxx8wxo1daj'},
+        'Dayton Convention Center': {"Location": (39.75677, -84.19025), "FutureStations": ['Dayton Union Station [67m7yg]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://lmnarchitects.com/wp-content/uploads/2025/10/Dayton-CC-Reno_N20.jpg'},
         'Daytona International Speedway': {"Location": (29.19192, -81.06786), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/daytonabeach/DAYTONA-500-Flyover-2017---USAF-Thunderbirdss_sm-e4d8c493dac4c7d_e4d8c5e5-bdd9-12e4-ce8cbd772c93512c.jpg'},
         'Delta Center': {"Location": (40.76826, -111.90108), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,g_xy_center,h_360,q_75,w_640,x_2481,y_1547/v1/clients/saltlake/DeltaCenter_WestEntry_b556ff99-c02e-4bde-b4e4-85962bfcf66e.jpg', "Teams": ['Utah Jazz', 'Utah Mammoth']},
         'Desert Diamond Arena': {"Location": (33.53207, -112.26121), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/9a/58/b6/gila-river-arena.jpg?w=1200&h=-1&s=1'},
@@ -10592,8 +15395,8 @@ Destinations = {
         'El Paso Convention Center': {"Location": (31.75774, -106.49182), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.elpasotimes.com/gcdn/-mm-/324a7da905d6ff0136704e49b203246beb281bf6/c=84-0-1916-1035/local/-/media/2016/12/19/TXNMGroup/ElPaso/636177659277347180-Civic-Center-Main.jpg'},
         'Empower Field at Mile High': {"Location": (39.74390, -105.02014), "Stations": ['Empower Field at Mile High [c93gsd]'], "Exists": ['Present'], "Image": 'https://www.cpr.org/cdn-cgi/image/width=3840,quality=75,format=auto/https://wp-cpr.s3.amazonaws.com/uploads/2022/12/220126-EMPOWER-FIELD-AT-MILE-HIGH-STADIUM-SUN-VALLEY-SPORTS-DRONE-KEVINJBEATY-01.jpg', "Teams": ['Denver Broncos']},
         'Enercare Center': {"Location": (43.63507, -79.41236), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6gEZJpc94SInlL4j1h1NX3NzIkkrx-G28f4PeEJVNCgcE6NcwwzV6L7I&s=10'},
-        'Energizer Park': {"Location": (38.63065, -90.21060), "Stations": ['St. Louis Gateway Station [u8hdd4]'], "FutureStations": ['St. Louis Gateway Station [u8hdd4]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2024/10/CITYPARK-Prix-Versailles-Sports-2024.jpg', "Teams": ['St. Louis City SC']},
-        'Enterprise Center': {"Location": (38.62684, -90.20267), "Stations": ['St. Louis Gateway Station [u8hdd4]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.enterprisecenter.com/assets/img/EC-ext-23-24-cda5731a02.jpg', "Teams": ['St. Louis Blues']},
+        'Energizer Park': {"Location": (38.63065, -90.21060), "Stations": ['Union Station [tb95wa]'], "FutureStations": ['Union Station [tb95wa]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2024/10/CITYPARK-Prix-Versailles-Sports-2024.jpg', "Teams": ['St. Louis City SC']},
+        'Enterprise Center': {"Location": (38.62684, -90.20267), "Stations": ['Civic Center [a42vqr]', 'Union Station [tb95wa]'], "FutureStations": ['Civic Center [a42vqr]', 'Union Station [tb95wa]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.enterprisecenter.com/assets/img/EC-ext-23-24-cda5731a02.jpg', "Teams": ['St. Louis Blues']},
         'Erie Insurance Arena': {"Location": (42.12797, -80.08086), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/05/24/3f/photo2jpg.jpg?w=1200&h=-1&s=1', "Teams": ['Erie Otters']},
         'Estadio Akron': {"Location": (20.68177, -103.46264), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/0f/c9/77/caption.jpg?w=1200&h=1200&s=1', "Teams": ['CD Guadalajara']},
         'Estadio Alfonso Lastras': {"Location": (22.13882, -100.95099), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-f9b9BqfQM0YyXyqBXkW-FQRdIsFUGI7-4PosjfRXUsgEMywtkLQWOjah&s=10', "Teams": ['Atlético San Luis']},
@@ -10640,7 +15443,7 @@ Destinations = {
         'Future Denver Football Stadium': {"Location": (39.73355, -105.00733), "FutureStations": ['10th & Osage [x5mzpq]', 'Lincoln Park [dakcqj]'], "Exists": ['Fantasy'], "Image": 'https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/broncos/xyohkpizo2ywbg7fag1g', "Teams": ['Denver Broncos']},
         'Future Denver Soccer Stadium': {"Location": (39.70269, -104.99319), "FutureStations": ['I-25 & Broadway [yydegq]'], "Exists": ['Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJeDgGkik8CpLN4whuXjCKNy14YMQHvtgMDqpu9goPdJLsHPU7lQ4idSk&s=10', "Teams": ['Denver Summit FC']},
         'Future Indianapolis Soccer Stadium': {"Location": (39.76215, -86.16989), "Exists": ['Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdcTEml4bURHPG6I8kp0F3GNivR8Bb40YvN1U5_OrhDWPWdPeZH0DZZsk&s=10', "Teams": ['Indy Eleven']},
-        'Future Kansas City Baseball Stadium': {"Location": (39.08505, -94.58211), "FutureStations": ['Kansas City Union Station [4b7n48]'], "Exists": ['Fantasy'], "Image": 'https://s7d2.scene7.com/is/image/TWCNews/new_royals_stadium_kc_stl_0213', "Teams": ['Kansas City Royals']},
+        'Future Kansas City Baseball Stadium': {"Location": (39.08505, -94.58211), "FutureStations": ['Kansas City Union Station [4b7n48]', 'Union Station [ksu7g5]'], "Exists": ['Fantasy'], "Image": 'https://s7d2.scene7.com/is/image/TWCNews/new_royals_stadium_kc_stl_0213', "Teams": ['Kansas City Royals']},
         'Future Kansas City Football Stadium': {"Location": (39.11464, -94.81515), "Exists": ['Fantasy'], "Image": 'https://mmx.prnewswire.com/media/MS1891013/4-Chiefs-New-Stadium-Exterior_2.jpg?id=OA2779514&p=facebook', "Teams": ['Kansas City Chiefs']},
         'Future Las Vegas Baseball Stadium': {"Location": (36.09944, -115.17000), "FutureStations": ['Excalibur North [q5q789]', 'Tropicana [nm5qfn]'], "Exists": ['Fantasy'], "Image": 'https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/lmx6pqiss08o0w967thx.jpg', "Teams": ["Las Vegas A's"]},
         'Future Minneapolis Arena': {"Location": (44.98218, -93.28417), "FutureStations": ['Royalston Ave [nqnshs]'], "Exists": ['Fantasy'], "Image": 'https://cloudfront-us-east-1.images.arcpublishing.com/startribunemedia/DMSXXYAVMJEANECGNR3RWELVGE.jpg', "Teams": ['Minnesota Lynx', 'Minnesota Timberwolves']},
@@ -10654,8 +15457,10 @@ Destinations = {
         'GFL Memorial Gardens': {"Location": (46.51350, -84.33702), "Exists": ['Present', 'Fantasy'], "Image": 'https://integrateddesign.ca/wp-content/uploads/2021/03/gfl-memorial-garden-idea-architecture-project-ontario-canada-3.jpg', "Teams": ['Sault Ste. Marie Greyhounds']},
         'GMC Stadium': {"Location": (51.03370, -114.05526), "Exists": ['Present'], "Image": 'https://i.redd.it/55938v5fabsc1.jpeg'},
         'Gainbridge Fieldhouse': {"Location": (39.76404, -86.15553), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.gainbridgefieldhouse.com/assets/img/Aerial_Gainbridge_2-871808ddcf.jpg', "Teams": ['Indiana Fever', 'Indiana Pacers']},
+        'Gateway Center Arena': {"Location": (33.64688, -84.45963), "Stations": ['GICC/Gateway Center [8axn6b]'], "FutureStations": ['GICC/Gateway Center [8axn6b]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=1280/https://media-production.lp-cdn.com/media/779b602e-ee83-4eb5-abc1-b7eac1597dd6'},
         'Gaylord Family - Oklahoma Memorial Stadium': {"Location": (35.20585, -97.44231), "Exists": ['Present', 'Fantasy'], "Image": 'https://bloximages.newyork1.vip.townnews.com/oudaily.com/content/tncms/assets/v3/editorial/3/06/30662ccb-d738-4707-ab01-3659ebc441ce/6920ab77c5fe6.image.jpg?resize=1200%2C746'},
         'George R. Brown Convention Center': {"Location": (29.75183, -95.35830), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,g_center,h_216,q_60,w_640/v1/clients/houston/579_0601_square_fb_01_2k_6e664eb8-541c-400b-9318-23f62a84c82e.jpg'},
+        'Georgia International Convention Center': {"Location": (33.64562, -84.45753), "Stations": ['GICC/Gateway Center [8axn6b]'], "FutureStations": ['GICC/Gateway Center [8axn6b]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTGGHYJl64jFzlqJgB1rY_XghlINVQmfdf6vg-2ZUpW4pEYxgxnUJETHg&s=10'},
         'Georgia World Congress Center': {"Location": (33.75823, -84.39710), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.gwcc.com/wp-content/uploads/2026/03/Building-C-and-MBS-web_1-p-1600.jpg'},
         'Giant Center': {"Location": (40.28642, -76.66909), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH8fn4NBDqGXLghfIoeYA1mmk375DeM8hFVeQXsebfDd-O9gtHu0L75kw&s=10', "Teams": ['Hershey Bears']},
         'Gill Coliseum': {"Location": (44.56126, -123.28056), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Foregonstate.sidearmsports.com%2Fimages%2F2016%2F10%2F20%2F0186_OSU_1618WEB.jpg&height=300&type=webp'},
@@ -10670,6 +15475,7 @@ Destinations = {
         'Greater Richmond Convention Center': {"Location": (37.54507, -77.43683), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLdzP8yWfTnRFrWelBV__P3tBQtbxVpfTGnWz_EfGzQDLbraK_mGlsFaI&s=10'},
         'Grossinger Motors Arena': {"Location": (40.47814, -88.99687), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ouJKNMK4_hEfVS4pFTu-V0K4jGyCLQPmX5HF0W1Fxjpn1Z1LwHZNqi7v&s=10'},
         'H-E-B Center at Cedar Park': {"Location": (30.54151, -97.81978), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/cedarparktx/HEB-Entrance-2025_D79D3250-D1C7-A7F5-4838B66ABE5E557F-d79d30fdb0d3c79_d79d38b4-0c7e-4d61-9305bf2527e3bb36.jpg', "Teams": ['Texas Stars']},
+        'Hale Arena': {"Location": (39.08996, -94.60451), "Exists": ['Present', 'Fantasy'], "Image": 'https://kcconvention.com/wp-content/uploads/2015/01/Hale-Arena_Complex.jpg'},
         'Hamilton Stadium': {"Location": (43.25271, -79.83004), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCKechH3HWfbGNnQsG5OxERQH5Z159SjZLjfRt9kITU0zaFR9qPv8A3HHx&s=10', "Teams": ['Hamilton Tiger-Cats']},
         'Harbor Park': {"Location": (36.84318, -76.27945), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3X-CaGreWP55zxVBYlSF2RBXnxaz7vLf6sDibGAzE5A&s=10'},
         'Hard Rock Stadium': {"Location": (25.95786, -80.23895), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwTg6zErb3Gp5v7lB8aqmXi5Gwgd9kgLn1t4UI209zRrXE-KcxFLHJA40&s=10', "Teams": ['Miami Dolphins']},
@@ -10690,6 +15496,7 @@ Destinations = {
         'Huntington Park': {"Location": (39.96866, -83.01113), "FutureStations": ['Columbus Union Station [ppr3tr]', 'Union Station/Convention Center [3x35dc]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/columbus/816-400x300_6d8a5ad6-5056-a348-3ac08630d920670a.jpg'},
         'Huntington Place': {"Location": (42.32661, -83.04942), "Stations": ['Huntington Place [m43c56]'], "FutureStations": ['Huntington Place [m43c56]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7J11DqUzY92LzQn7xxAAHQqcBQ4NM7MsMOsMMv6CFBUOMiWzzCD9Fmo4&s=10'},
         'Husky Stadium': {"Location": (47.65031, -122.30161), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.seattletimes.com/wp-content/uploads/2026/03/03132026_Husky_Stadium-2024-KL_105249.jpg?d=2040x1530'},
+        'Hyvee Arena': {"Location": (39.09177, -94.60595), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.visitkc.com/uploads/2025/02/0d1a354a-928e-424e-96fe-7fd341286296-scaled.jpg'},
         'INTRUST Bank Arena': {"Location": (37.68327, -97.33206), "Exists": ['Present', 'Fantasy'], "Image": 'https://wdmarchitects.com/wp-content/uploads/2023/10/Community-Architecture-Intrust-Bank-Arena-Project-WDM-Architects.jpg'},
         'Indianapolis Motor Speedway': {"Location": (39.79031, -86.23366), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.visitindy.com/imager/cmsimages/blogs/1178952/Indy_Sports_Indianapolis_Motor_Speedway_39677b18-a53b-47b9-8146-d3ed7de03dbf_91852798b59be8b28fc00edfe4aec23a.jpg'},
         'InfoCision Stadium': {"Location": (41.07258, -81.50835), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6cYV9owX6FCUSt7iD4OBkhgQ9ddfXaXljbEoy6FevvQrJTSQX6s1LQcsS&s=10'},
@@ -10704,9 +15511,10 @@ Destinations = {
         'Jordan-Hare Stadium': {"Location": (32.60220, -85.48912), "Exists": ['Present', 'Fantasy'], "Image": 'https://auburntigers.com/imgproxy/viXEfrLguntMDIiju99QBdePnkxkzI4lJRsrK1KXpVI/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2F1YnVybi1wcm9kLzIwMjUvMTAvMTcvTjBYSEhYN0J4bFNVYXlHM0VYNmM3ZDZJTUdTWlBmOTdIZk1SQjF6RS5qcGc.jpg'},
         'Joseph A. Floreano Rochester Riverside Convention Center': {"Location": (43.15587, -77.60905), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBxEe0yThiLU585wemprJ1dMZBJro-5UuYTRXUp4n9B5wjLg5bAN5AGUg&s=10'},
         'KFC Yum! Center': {"Location": (38.25782, -85.75386), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.kfcyumcenter.com/assets/img/IMG_1663-2-8b5290f11b.jpg'},
-        'Kansas City Convention Center': {"Location": (39.09825, -94.58748), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj3QwrHFPXNnMoG-KJYDEnQUxH5xCRd8VW3DLMhMoOWgSAEXP68nQb0hA&s=10'},
+        'Kansas City Convention Center': {"Location": (39.09796, -94.58638), "Stations": ['Power and Light [5a4q4r]'], "FutureStations": ['Power and Light [5a4q4r]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj3QwrHFPXNnMoG-KJYDEnQUxH5xCRd8VW3DLMhMoOWgSAEXP68nQb0hA&s=10'},
         'Kansas Speedway': {"Location": (39.11698, -94.83438), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.visitkc.com/uploads/2025/02/c9a02c92-3396-4872-85c5-1488b5fe872d-1200x800.jpg'},
         'Kaseya Center': {"Location": (25.78140, -80.18696), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,w_1000/f_auto/crm/miamifl/KaseyaCenter-1440x900_0F71613E-5056-A36A-0B7D0F7DE9A9333B-0f7160585056a36_0f716470-5056-a36a-0b95bc37137a21e9.jpg', "Teams": ['Miami Heat']},
+        'Kauffman Center for the Performing Arts': {"Location": (39.09410, -94.58762), "Stations": ['Kauffman Center [kfzyj6]'], "FutureStations": ['Kauffman Center [kfzyj6]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.kauffmancenter.org/wp-content/uploads/2013/09/KANSAS-CITY-kaufman-center-for-the-performing-arts-interior-002-FIF-copy.jpg'},
         'Kauffman Stadium': {"Location": (39.05148, -94.48049), "Exists": ['Present'], "Image": 'https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w2208/mlb/icwln6y1ldimjkji8k86.jpg', "Teams": ['Kansas City Royals']},
         'Kay Bailey Hutchison Convention Center Dallas': {"Location": (32.77450, -96.80060), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.dallasconventioncenter.com/assets/img/c03-c332d0c469.jpg'},
         'Keesler Federal Park': {"Location": (30.39489, -88.89260), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5O8djwLm_rkAU7Sj3yH7wRpAyHJhjqg5ieeNqKmhq7KxZ5WaROlNyMPEu&s=10'},
@@ -10725,6 +15533,7 @@ Destinations = {
         'LaVell Edwards Stadium': {"Location": (40.25728, -111.65461), "Exists": ['Present', 'Fantasy'], "Image": 'https://byucougars.com/imgproxy/EXrL9DwAjfXBFu317IsmmKGrJg10iSusYTNexOPm83c/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2J5dWNvdWdhcnMtcHJvZC8yMDIzLzA3LzE4LzhpOXdkY05iQk5UbThNdG1HWVJpTEpCSFlBZkIwTXdpQXRoRUE2SlUucG5n.png'},
         'Lambeau Field': {"Location": (44.50134, -88.06220), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/pxicaca3n8keqfihnwrn', "Teams": ['Green Bay Packers']},
         'Lamport Stadium': {"Location": (43.63898, -79.42323), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRj0dX5u2G64R6ysoH9yQvxDFtisRhlK2HmBuFyehNhM9mfj7sBD6v20&s=10'},
+        'Lane Stadium': {"Location": (37.21998, -80.41806), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ87uNvCjGTybWQUne3X-zWSW4DrgYaBAllUu5kpZ44z33NF85MlsbsQqU&s=10'},
         'Langley Events Centre': {"Location": (49.14585, -122.66645), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx2wZmwzIs1j72fXn2GkKGBAOPkeOs5GOUuwXhig0INg&s=10', "Teams": ['Vancouver Giants']},
         'Las Vegas Ballpark': {"Location": (36.15280, -115.32967), "FutureStations": ['Downtown Summerlin [vp4hvq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://summerlin.com/wp-content/uploads/2026/05/Summerlin_Explore-Prefessional-Sports.webp'},
         'Las Vegas Convention Center': {"Location": (36.13361, -115.15733), "FutureStations": ['Convention Center [rv3zvq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewcms.com/simpleview/image/fetch/c_limit,q_75,w_1200/https://lasvegas.simpleviewcrm.com/images/listings/original_LVCC-WH-Entrance-OptB_JeffGreen_April-2021_86A553A6-EEA2-AB11-39337D11F666639F-86a552abee02db1.jpg'},
@@ -10743,7 +15552,7 @@ Destinations = {
         'Los Angeles Convention Center': {"Location": (34.04032, -118.26956), "Stations": ['Pico [7pjk4n]'], "FutureStations": ['Pico [7pjk4n]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.dailynews.com/wp-content/uploads/2023/12/LDN-L-SB-SIGNS-0204-01.jpg?w=1600&resize=1600,900'},
         'Louisville Slugger Field': {"Location": (38.25613, -85.74466), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkaiDyo6bY5kqjwkqZdvoj_fC3OEZtDsf4rVGn8XZFiXqgNg8N-2hN0rs&s=10'},
         'Lucas Oil Stadium': {"Location": (39.76010, -86.16388), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.adsttc.com/media/images/55e8/8c73/e258/46a8/1e00/0008/newsletter/09454_067.jpg?1441303659', "Teams": ['Indianapolis Colts']},
-        'Lumen Field': {"Location": (47.59515, -122.33163), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.clubs.nfl.com/image/private/t_landscape_tablet/seahawks/tldx20ompmg1lbzoavkp.jpg', "Teams": ['Seattle Reign FC', 'Seattle Seahawks', 'Seattle Sounders FC']},
+        'Lumen Field': {"Location": (47.59515, -122.33163), "Stations": ['Seattle King St Station [e9nwtv]'], "FutureStations": ['Seattle King St Station [e9nwtv]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://static.clubs.nfl.com/image/private/t_landscape_tablet/seahawks/tldx20ompmg1lbzoavkp.jpg', "Teams": ['Seattle Reign FC', 'Seattle Seahawks', 'Seattle Sounders FC']},
         'Lynn Family Stadium': {"Location": (38.25970, -85.73311), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSogDUaxwj7FKqh3P09-DAtT7p1bu387hzi25ypalujye8RDIuxJdj2BmY&s=10', "Teams": ['Louisville City FC', 'Racing Louisville FC']},
         'M&T Bank Stadium': {"Location": (39.27796, -76.62270), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.gilbaneco.com/wp-content/uploads/2024/08/Ravens_01.jpg', "Teams": ['Baltimore Ravens']},
         'MGM Grand Garden Arena': {"Location": (36.10476, -115.16860), "FutureStations": ['Tropicana [nm5qfn]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://thelibrary.mgmresorts.com/transform/EBmnvmRO0d32/MGM103869519.tif'},
@@ -10794,6 +15603,7 @@ Destinations = {
         'Northwestern Medicine Field at Martin Stadium': {"Location": (42.05842, -87.67077), "Stations": ['Noyes [gx9qcy]'], "FutureStations": ['Noyes [gx9qcy]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzn35cAKQ278Dre4Vte8QGjLZWiQp-Iqq7ILmXrQpq64WZvtKeBAEfn5I&s=10', "Teams": ['Chicago Stars']},
         'Notre Dame Stadium': {"Location": (41.69839, -86.23391), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.networkworld.com/wp-content/uploads/2025/03/3816709-0-63773500-1742292632-Notre-Dame-stadium.jpg?quality=50&strip=all'},
         'Nu Stadium': {"Location": (25.79224, -80.25944), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.mlssoccer.com/image/private/t_landscape_tablet/mls-mia/bx7wqwuu4thhjpcan4es.jpg', "Teams": ['Inter Miami CF']},
+        'Nutter Center': {"Location": (39.78135, -84.05241), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.thenationals.net/air-force/nutter-center/nutter-center.jpg'},
         'Oakland Arena': {"Location": (37.75033, -122.20304), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.theoaklandarena.com/assets/img/new-c29ea3473d.PNG'},
         'Oakland-Alameda County Coliseum': {"Location": (37.75141, -122.20091), "Exists": ['Present', 'Fantasy'], "Image": 'https://oaklandside.org/wp-content/uploads/2024/10/large-OaklandColiseum_Drone-4.jpg', "Teams": ['Oakland Roots SC']},
         'Ohio Stadium': {"Location": (40.00235, -83.01968), "FutureStations": ['University District [bwbpxa]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://ohiostatefb.io-media.com/web/images/VV_fbshareicon_Retina.jpg'},
@@ -10840,7 +15650,7 @@ Destinations = {
         'Q2 Stadium': {"Location": (30.38772, -97.71946), "Exists": ['Present', 'Fantasy'], "Image": 'https://s.hdnux.com/photos/01/52/20/05/27853166/6/ratio3x2_1920.jpg', "Teams": ['Austin FC']},
         'RBC Convention Centre Winnipeg': {"Location": (49.88813, -97.14424), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRd0AGKA76XGJqomJwh65lBFT9xRlQ5Fyj6an4B5wRvkwEbUCJWyKkhnro&s=10'},
         'RGCU Field at Isotopes Park': {"Location": (35.06919, -106.62997), "Exists": ['Present', 'Fantasy'], "Image": 'https://suiteview.com/tour/isotopes/indexdata/thumbnail.jpg', "Teams": ['New Mexico United']},
-        'Rate Field': {"Location": (41.83018, -87.63423), "Exists": ['Present', 'Fantasy'], "Image": 'https://ballparkratings.com/wp-content/uploads/1-1-8-3.jpeg', "Teams": ['Chicago White Sox']},
+        'Rate Field': {"Location": (41.83018, -87.63423), "Stations": ['35th St [3j82qp]', 'Sox-35th [9zp9xd]'], "FutureStations": ['35th St [3j82qp]', 'Sox-35th [9zp9xd]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://ballparkratings.com/wp-content/uploads/1-1-8-3.jpeg', "Teams": ['Chicago White Sox']},
         'Raymond James Stadium': {"Location": (27.97709, -82.50258), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHV_1Sy7VZW9dJ8NUiS4lqWur3ZvR2wOaPjpz-3bR7IgdlEGqdzchGD1o3&s=10', "Teams": ['Tampa Bay Buccaneers']},
         'Reed Arena': {"Location": (30.60600, -96.34623), "Exists": ['Present', 'Fantasy'], "Image": 'https://bloximages.chicago2.vip.townnews.com/myaggienation.com/content/tncms/assets/v3/editorial/b/54/b5410388-9a85-11e3-b3e9-001a4bcf887a/52179962170dd.image.jpg'},
         'Regions Field': {"Location": (33.50745, -86.81050), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/af/5a/98/regions-field.jpg?w=600&h=600&s=1'},
@@ -10903,8 +15713,8 @@ Destinations = {
         'Sudbury Community Arena': {"Location": (46.48869, -80.99234), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU04pdoEkjGqyk9dAf8YstpdwzmPkC3_kQ8bK6-r0uaQ&s=10', "Teams": ['Sudbury Wolves']},
         'Sun Bowl': {"Location": (31.77334, -106.50792), "Exists": ['Present', 'Fantasy'], "Image": 'https://utepminers.com/images/2023/5/11/DJI_0953.jpg'},
         'T-Mobile Arena': {"Location": (36.10281, -115.17819), "Stations": ['Excalibur North [q5q789]', 'Park MGM [ge9s59]'], "FutureStations": ['Excalibur North [q5q789]', 'Park MGM [ge9s59]', 'Tropicana [nm5qfn]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewcms.com/simpleview/image/fetch/c_limit,q_75,w_1200/https://lasvegas.simpleviewcrm.com/images/listings/original_T-Mobile-1600x1200_736FB6C5-BEC0-9F80-59C1D88A9D9CE5F5-736fb53fd902107.jpg', "Teams": ['Vegas Golden Knights']},
-        'T-Mobile Center': {"Location": (39.09746, -94.58015), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.t-mobile.com/news/_admin/uploads/2020/07/nr-T-Mobile-Center-7-8-20.png'},
-        'T-Mobile Park': {"Location": (47.59147, -122.33258), "Exists": ['Present', 'Fantasy'], "Image": 'https://blog.ticketmaster.com/wp-content/uploads/step-inside-t-mobile-park.png', "Teams": ['Seattle Mariners']},
+        'T-Mobile Center': {"Location": (39.09746, -94.58015), "Stations": ['Power and Light [5a4q4r]'], "FutureStations": ['Power and Light [5a4q4r]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.t-mobile.com/news/_admin/uploads/2020/07/nr-T-Mobile-Center-7-8-20.png'},
+        'T-Mobile Park': {"Location": (47.59147, -122.33258), "Stations": ['Seattle King St Station [e9nwtv]'], "FutureStations": ['Seattle King St Station [e9nwtv]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://blog.ticketmaster.com/wp-content/uploads/step-inside-t-mobile-park.png', "Teams": ['Seattle Mariners']},
         'TD Civic Centre': {"Location": (43.13555, -80.26472), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.chl.ca/wp-content/uploads/sites/29/2025/10/02145509/54827888205_05555a6052_c.jpg', "Teams": ['Brantford Bulldogs']},
         'TD Coliseum': {"Location": (43.25913, -79.87220), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.sanity.io/images/yruapmhq/production/a57e6d8eab1f339aaf9c773829fcd282d296f49e-1800x1200.jpg', "Teams": ['Hamilton Hammers']},
         'TD Garden': {"Location": (42.36619, -71.06214), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLp6rbsSiVPr0FcEpybMK3JAspIsaVYT-9E3v9b3j9wwiaYY-__Ta5bJ0&s=10', "Teams": ['Boston Bruins', 'Boston Celtics']},
@@ -10912,14 +15722,14 @@ Destinations = {
         'TD Station': {"Location": (45.27651, -66.06415), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNuA4dqMdaXJYMx-QYj_iYMPmMc8taOSjL6ggnruFaCg&s', "Teams": ['Saint John Sea Dogs']},
         'TDECU Stadium': {"Location": (29.72191, -95.34911), "Exists": ['Present', 'Fantasy'], "Image": 'https://walterpmoore.imgix.net/images/M031203000_N6_large.jpg?auto=format%2Ccompress&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=1687&w=3000&s=c362ac7adb8a0a8a11c6307f6dc66847'},
         'TQL Stadium': {"Location": (39.11092, -84.52231), "Stations": ['14th & Elm [cmuu2h]', 'Liberty & Elm [5ssv55]'], "FutureStations": ['14th & Elm [cmuu2h]', 'Liberty & Elm [5ssv55]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.tql.com/getContentAsset/cbe5269a-1a70-4ee6-ae02-240c4ed0003d/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/TQLStadium_4.jpg?language=en', "Teams": ['FC Cincinnati']},
-        'Tacoma Dome': {"Location": (47.23655, -122.42680), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.historylink.org/Content/Media/Photos/Large/Tacoma-Dome-and-Mount-Rainier-ca-1982.jpg'},
+        'Tacoma Dome': {"Location": (47.23655, -122.42680), "Stations": ['Tacoma Dome [qfmbjf]'], "FutureStations": ['Tacoma Dome [qfmbjf]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.historylink.org/Content/Media/Photos/Large/Tacoma-Dome-and-Mount-Rainier-ca-1982.jpg'},
         'Tampa Convention Center': {"Location": (27.94095, -82.45598), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9BvJb8H9p6noVZBQB1YI0tIgcm5H3ZgjO6cneQq2d4x92u5NbNBJm4Jz5&s=10'},
         'Target Center': {"Location": (44.97946, -93.27609), "Stations": ['Warehouse District/Hennepin Ave [392wcz]'], "Exists": ['Present'], "Image": 'https://www.minneapolis.org/imager/cmsimages/465601/Hero-Image-Target-Center-Exterior_91852798b59be8b28fc00edfe4aec23a.jpg', "Teams": ['Minnesota Lynx', 'Minnesota Timberwolves']},
         'Target Field': {"Location": (44.98174, -93.27762), "Stations": ['Target Field [y9ptht]'], "FutureStations": ['Minneapolis Target Field [4rs4vp]', 'Target Field [y9ptht]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://img2.10bestmedia.com/Images/Photos/411197/Target-Field_54_990x660.jpg?auto=webp&width=3840&quality=75', "Teams": ['Minnesota Twins']},
         'Tech CU Arena': {"Location": (37.31838, -121.86392), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vg2t8mraxvo8x5ddbiqo', "Teams": ['San Jose Barracuda']},
         'Temple Gardens Centre': {"Location": (50.39060, -105.53875), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.ca.kayak.com/rimg/himg/e1/3d/2e/expediav2-95413-f40393-629864.jpg?width=836&height=607&crop=true', "Teams": ['Moose Jaw Warroirs']},
         'The Ballpark at America First Square': {"Location": (40.54972, -112.02298), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.theballparkatafs.com/_next/image?url=https%3A%2F%2Fmedia.theballparkatafs.com%2Fwp-content%2Fuploads%2F20250726_DIG_3852_MAS.jpg&w=1920&q=75'},
-        "The Dome at America's Center": {"Location": (38.63282, -90.18850), "Exists": ['Present', 'Fantasy'], "Image": 'https://explorestlouis.com/wp-content/uploads/2023/05/The-Dome-at-Americas-Center-on-Event-Day.jpg'},
+        "The Dome at America's Center": {"Location": (38.63282, -90.18850), "Stations": ['Convention Center [v3nc5g]'], "FutureStations": ['Convention Center [v3nc5g]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://explorestlouis.com/wp-content/uploads/2023/05/The-Dome-at-Americas-Center-on-Event-Day.jpg'},
         'The Liacouras Center': {"Location": (39.97987, -75.15855), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS7IzLxlo3eg2Pr0usuw1pewk1ca_2Taaqhxm24tMX43myHG5EvP4JQvd4&s=10'},
         'The Prime F. Osborn III Convention Center': {"Location": (30.32807, -81.67207), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,g_xy_center,h_360,q_65,w_640,x_3582,y_1354/v1/clients/asm-jacksonville/temp_bb2c0491-e8e4-4650-88ae-d00b73ddf4d8.jpg'},
         'The Schottenstein Center': {"Location": (40.00759, -83.02480), "FutureStations": ['University District [bwbpxa]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.schottensteincenter.com/assets/img/Schott-exterior_SE-night-33fdb9189e.jpg'},
