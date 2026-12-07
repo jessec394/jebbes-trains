@@ -749,6 +749,14 @@ Stations = {
             'Track 2 Heavy': {'Location': (39.70826, -104.99297), 'Span': [(39.70863, -104.99330), (39.70789, -104.99264)]},
         },
     },
+    "Albany [xqg94e]": {'Location': (44.63033, -123.10254), 'Region': ['Albany', 'Oregon', 'USA'], 'Span': [(44.62882, -123.10425), (44.63167, -123.10057)]},
+    "Albina/Mississippi [wfz4cz]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53953, -122.67553), 'Span': [(45.53938, -122.67523), (45.53969, -122.67584)]},
+            'Track 2': {'Location': (45.53958, -122.67548), 'Span': [(45.53943, -122.67518), (45.53974, -122.67579)]},
+        },
+    },
     "Albion [kxwsky]": {'Location': (42.24734, -84.75563), 'Region': ['Albion', 'Michigan', 'USA'], 'Span': [(42.24743, -84.75591), (42.24725, -84.75536)]},
     "Alburuqerue Alvarado TC [ytwa5e]": {
         'Major': True, 'Region': ['Albuquerque', 'New Mexico', 'USA'],
@@ -867,6 +875,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (36.15901, -115.07345), 'Span': [(36.15901, -115.07390), (36.15901, -115.07301)]},
             'Track 2': {'Location': (36.15897, -115.07345), 'Span': [(36.15897, -115.07390), (36.15897, -115.07301)]},
+        },
+    },
+    "Argentine [9cfdvj]": {
+        'Region': ['Kansas City', 'Kansas', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (39.07578, -94.65715), 'Span': [(39.07558, -94.65632), (39.07599, -94.65797)]},
+            'Track 2': {'Location': (39.07586, -94.65711), 'Span': [(39.07566, -94.65629), (39.07606, -94.65794)]},
         },
     },
     "Argyle [u4stqj]": {
@@ -1168,6 +1183,28 @@ Stations = {
             'Track 2': {'Location': (47.57916, -122.31140), 'Span': [(47.57895, -122.31207), (47.57937, -122.31073)]},
         },
     },
+    "Beaverton Central [ya8m5t]": {
+        'Region': ['Beaverton', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.49048, -122.80714), 'Span': [(45.49040, -122.80749), (45.49056, -122.80679)]},
+            'Track 2': {'Location': (45.49045, -122.80711), 'Span': [(45.49036, -122.80747), (45.49054, -122.80676)]},
+        },
+    },
+    "Beaverton Creek [qfrg8g]": {
+        'Region': ['Beaverton', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50040, -122.83311), 'Span': [(45.50024, -122.83280), (45.50056, -122.83341)]},
+            'Track 2': {'Location': (45.50046, -122.83303), 'Span': [(45.50030, -122.83273), (45.50062, -122.83334)]},
+        },
+    },
+    "Beaverton Transit Center [j7dbu2]": {
+        'Region': ['Beaverton', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.49153, -122.80150), 'Span': [(45.49132, -122.80173), (45.49174, -122.80127)]},
+            'Track 2': {'Location': (45.49151, -122.80146), 'Span': [(45.49130, -122.80169), (45.49172, -122.80123)]},
+            'Track 3': {'Location': (45.49146, -122.80137), 'Span': [(45.49125, -122.80160), (45.49167, -122.80114)]},
+        },
+    },
     "Becker [nxtuwm]": {
         'Region': ['Becker', 'Minnesota', 'USA'],
         'Platforms': {
@@ -1216,6 +1253,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (47.61521, -122.19191), 'Span': [(47.61521, -122.19114), (47.61522, -122.19268)]},
             'Track 2': {'Location': (47.61526, -122.19191), 'Span': [(47.61526, -122.19114), (47.61526, -122.19268)]},
+        },
+    },
+    "Bellingham Fairhaven [n97h55]": {
+        'Region': ['Bellingham', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (48.72064, -122.51126), 'Span': [(48.72032, -122.51207), (48.72096, -122.51046)]},
+            'Track 2': {'Location': (48.72060, -122.51123), 'Span': [(48.72028, -122.51203), (48.72093, -122.51043)]},
         },
     },
     "Belltown [z4kbpm]": {
@@ -1441,7 +1485,9 @@ Stations = {
     },
     "Brewery District [rryk44]": {'Location': (39.11714, -84.52034), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.11723, -84.52036), (39.11705, -84.52032)]},
     "Bricktown [p6mdae]": {'Location': (42.33329, -83.04122), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.33340, -83.04130), (42.33317, -83.04115)]},
+    "Broadway & 15th St [cgz83r]": {'Location': (45.63295, -122.67049), 'Region': ['Vancouver', 'Washington', 'USA'], 'Span': [(45.63269, -122.67049), (45.63321, -122.67049)]},
     "Broadway & Denny [whz6vg]": {'Location': (47.61806, -122.32094), 'Region': ['Seattle', 'Washington', 'USA'], 'Span': [(47.61816, -122.32095), (47.61796, -122.32094)]},
+    "Broadway & Evergreen [ujetex]": {'Location': (45.62838, -122.67057), 'Region': ['Vancouver', 'Washington', 'USA'], 'Span': [(45.62811, -122.67057), (45.62864, -122.67056)]},
     "Broadway & Marion [patvng]": {
         'Region': ['Seattle', 'Washington', 'USA'],
         'Platforms': {
@@ -1669,6 +1715,13 @@ Stations = {
             'Track 2': {'Location': (42.20939, -88.24193), 'Span': [(42.20884, -88.24085), (42.20995, -88.24301)]},
         },
     },
+    "Cascades [g4aaqs]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.57223, -122.55803), 'Span': [(45.57209, -122.55769), (45.57236, -122.55837)]},
+            'Track 2': {'Location': (45.57226, -122.55800), 'Span': [(45.57213, -122.55766), (45.57239, -122.55834)]},
+        },
+    },
     "Castle Rock [7znh82]": {
         'Region': ['Castle Rock', 'Colorado', 'USA'],
         'Platforms': {
@@ -1746,6 +1799,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (42.06389, -87.68572), 'Span': [(42.06334, -87.68541), (42.06445, -87.68603)]},
             'Track 2': {'Location': (42.06392, -87.68563), 'Span': [(42.06337, -87.68532), (42.06448, -87.68594)]},
+        },
+    },
+    "Centralia [vyknsk]": {
+        'Region': ['Centralia', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (46.71744, -122.95265), 'Span': [(46.71612, -122.95326), (46.71876, -122.95211)]},
+            'Track 2': {'Location': (46.71742, -122.95262), 'Span': [(46.71611, -122.95320), (46.71874, -122.95204)]},
         },
     },
     "Centralia [xfvf9k]": {
@@ -1928,6 +1988,7 @@ Stations = {
             'Track 2': {'Location': (39.11002, -84.53850), 'Span': [(39.11128, -84.53851), (39.10876, -84.53849)]},
         },
     },
+    "City Hall/SW 5th & Jefferson [pasug5]": {'Location': (45.51514, -122.67959), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51539, -122.67946), (45.51490, -122.67972)]},
     "City Market [38m4zv]": {'Location': (39.10849, -94.58201), 'Region': ['Kansas City', 'Missouri', 'USA'], 'Span': [(39.10846, -94.58214), (39.10851, -94.58188)]},
     "City West [7yw5fj]": {
         'Region': ['Eden Prairie', 'Minnesota', 'USA'],
@@ -1964,6 +2025,20 @@ Stations = {
             'Track 2': {'Location': (34.05486, -118.24604), 'Span': [(34.05438, -118.24648), (34.05534, -118.24559)]},
         },
     },
+    "Civic Dr [kfqkkw]": {
+        'Region': ['Gresham', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50811, -122.44158), 'Span': [(45.50797, -122.44125), (45.50825, -122.44191)]},
+            'Track 2': {'Location': (45.50814, -122.44155), 'Span': [(45.50801, -122.44122), (45.50828, -122.44189)]},
+        },
+    },
+    "Clackamas Town Center [9xmabd]": {
+        'Region': ['Happy Valley', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.43573, -122.56782), 'Span': [(45.43546, -122.56776), (45.43600, -122.56789)]},
+            'Track 2': {'Location': (45.43574, -122.56772), 'Span': [(45.43547, -122.56767), (45.43601, -122.56779)]},
+        },
+    },
     "Clarendon Hills [3knxka]": {
         'Region': ['Clarendon Hills', 'Illinois', 'USA'],
         'Platforms': {
@@ -1971,6 +2046,7 @@ Stations = {
             'Track 2': {'Location': (41.79753, -87.95221), 'Span': [(41.79719, -87.95370), (41.79786, -87.95071)]},
         },
     },
+    "Clark College [xp9ygb]": {'Location': (45.63350, -122.65929), 'Region': ['Vancouver', 'Washington', 'USA'], 'Span': [(45.63340, -122.65894), (45.63361, -122.65964)]},
     "Clark/Division [57rr3d]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -2010,6 +2086,13 @@ Stations = {
             'Track 2': {'Location': (41.41359, -81.82861), 'Span': [(41.41302, -81.82909), (41.41416, -81.82813)]},
         },
     },
+    "Cleveland Ave [fe9hnf]": {
+        'Region': ['Gresham', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50174, -122.41851), 'Span': [(45.50166, -122.41806), (45.50183, -122.41897)]},
+            'Track 2': {'Location': (45.50181, -122.41848), 'Span': [(45.50173, -122.41803), (45.50190, -122.41894)]},
+        },
+    },
     "Cleveland [nh47en]": {
         'Major': True, 'Region': ['Cleveland', 'Ohio', 'USA'],
         'Platforms': {
@@ -2022,6 +2105,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.79009, -93.22131), 'Span': [(44.78974, -93.22120), (44.79044, -93.22141)]},
             'Track 2': {'Location': (44.79008, -93.22137), 'Span': [(44.79043, -93.22147), (44.78973, -93.22126)]},
+        },
+    },
+    "Clinton St/SE 12th Ave [57ymqp]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50276, -122.65330), 'Span': [(45.50259, -122.65300), (45.50293, -122.65360)]},
+            'Track 2': {'Location': (45.50282, -122.65323), 'Span': [(45.50265, -122.65293), (45.50299, -122.65353)]},
         },
     },
     "Clinton [7tspsm]": {
@@ -2172,6 +2262,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (36.13655, -115.16208), 'Span': [(36.13589, -115.16252), (36.13722, -115.16164)]},
             'Track 2': {'Location': (36.13653, -115.16204), 'Span': [(36.13587, -115.16247), (36.13720, -115.16160)]},
+        },
+    },
+    "Convention Center [rz3jup]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53008, -122.66223), 'Span': [(45.53007, -122.66188), (45.53008, -122.66258)]},
+            'Track 2': {'Location': (45.53011, -122.66222), 'Span': [(45.53011, -122.66187), (45.53011, -122.66258)]},
         },
     },
     "Convention Center [v3nc5g]": {
@@ -2345,6 +2442,13 @@ Stations = {
             'Track 2': {'Location': (39.64304, -104.87798), 'Span': [(39.64278, -104.87851), (39.64329, -104.87746)]},
         },
     },
+    "De Soto [r6t4ec]": {
+        'Region': ['De Soto', 'Kansas', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.98141, -94.97111), 'Span': [(38.98140, -94.97198), (38.98141, -94.97025)]},
+            'Track 2': {'Location': (38.98137, -94.97111), 'Span': [(38.98136, -94.97198), (38.98137, -94.97025)]},
+        },
+    },
     "Dearborn [kfne5w]": {
         'Region': ['Dearborn', 'Michigan', 'USA'],
         'Platforms': {
@@ -2422,6 +2526,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.91139, -82.99539), 'Span': [(39.91064, -82.99539), (39.91214, -82.99539)]},
             'Track 2': {'Location': (39.91139, -82.99534), 'Span': [(39.91064, -82.99534), (39.91214, -82.99533)]},
+        },
+    },
+    "Delta Park/Vanport [cxu4cf]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.59613, -122.68566), 'Span': [(45.59587, -122.68574), (45.59639, -122.68559)]},
+            'Track 2': {'Location': (45.59612, -122.68561), 'Span': [(45.59586, -122.68568), (45.59638, -122.68554)]},
         },
     },
     "Dempster [kwqnm4]": {
@@ -2680,6 +2791,48 @@ Stations = {
     },
     "Dwight [s6u292]": {'Location': (41.09021, -88.43083), 'Region': ['Dwight', 'Illinois', 'USA'], 'Span': [(41.09070, -88.43021), (41.08972, -88.43144)]},
     "Dyer [wygpjy]": {'Location': (41.51565, -87.51805), 'Region': ['Dyer', 'Indiana', 'USA'], 'Span': [(41.51639, -87.51805), (41.51490, -87.51805)]},
+    "E 102nd Ave [ng94t5]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52262, -122.55761), 'Span': [(45.52262, -122.55724), (45.52262, -122.55799)]},
+            'Track 2': {'Location': (45.52267, -122.55899), 'Span': [(45.52266, -122.55862), (45.52267, -122.55936)]},
+        },
+    },
+    "E 122nd Ave [vm9ucd]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52247, -122.53710), 'Span': [(45.52247, -122.53676), (45.52248, -122.53744)]},
+            'Track 2': {'Location': (45.52252, -122.53843), 'Span': [(45.52252, -122.53808), (45.52253, -122.53877)]},
+        },
+    },
+    "E 148th Ave [2mxerc]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52227, -122.51000), 'Span': [(45.52227, -122.50964), (45.52227, -122.51035)]},
+            'Track 2': {'Location': (45.52232, -122.51132), 'Span': [(45.52231, -122.51098), (45.52232, -122.51166)]},
+        },
+    },
+    "E 162nd Ave [87a2vg]": {
+        'Region': ['Gresham', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52215, -122.49580), 'Span': [(45.52215, -122.49545), (45.52215, -122.49614)]},
+            'Track 2': {'Location': (45.52220, -122.49713), 'Span': [(45.52220, -122.49679), (45.52220, -122.49746)]},
+        },
+    },
+    "E 172nd Ave [3n69qh]": {
+        'Region': ['Gresham', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52207, -122.48549), 'Span': [(45.52206, -122.48514), (45.52207, -122.48584)]},
+            'Track 2': {'Location': (45.52212, -122.48681), 'Span': [(45.52211, -122.48646), (45.52212, -122.48716)]},
+        },
+    },
+    "E 181st Ave [cxrbe7]": {
+        'Region': ['Gresham', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52197, -122.47646), 'Span': [(45.52194, -122.47611), (45.52199, -122.47680)]},
+            'Track 2': {'Location': (45.52204, -122.47778), 'Span': [(45.52203, -122.47745), (45.52204, -122.47812)]},
+        },
+    },
     "E Gates [nd7eqz]": {'Location': (33.64081, -84.42643), 'Region': ['College Park', 'Georgia', 'USA'], 'Span': [(33.64081, -84.42616), (33.64081, -84.42670)]},
     "East 105th St [mcz98a]": {
         'Region': ['Bratenahl', 'Ohio', 'USA'],
@@ -2875,6 +3028,13 @@ Stations = {
             'Track 2': {'Location': (41.89964, -87.94037), 'Span': [(41.89948, -87.93890), (41.89979, -87.94184)]},
         },
     },
+    "Elmonica/SW 170th Ave [vwb6xs]": {
+        'Region': ['Beaverton', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50995, -122.85149), 'Span': [(45.50980, -122.85119), (45.51010, -122.85179)]},
+            'Track 2': {'Location': (45.50999, -122.85147), 'Span': [(45.50984, -122.85116), (45.51014, -122.85177)]},
+        },
+    },
     "Elmwood Park [6tubgw]": {
         'Region': ['Elmwood Park', 'Illinois', 'USA'],
         'Platforms': {
@@ -2938,6 +3098,14 @@ Stations = {
             'Track 2': {'Location': (41.58698, -81.52545), 'Span': [(41.58660, -81.52619), (41.58736, -81.52471)]},
         },
     },
+    "Eudora [t8eptu]": {
+        'Region': ['Eudora', 'Kansas', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (38.94869, -95.09999), 'Span': [(38.94857, -95.10084), (38.94879, -95.09913)]},
+            'Track 2': {'Location': (38.94865, -95.09998), 'Span': [(38.94853, -95.10084), (38.94875, -95.09913)]},
+        },
+    },
+    "Eugene [k3kuf8]": {'Location': (44.05547, -123.09352), 'Region': ['Eugene', 'Oregon', 'USA'], 'Span': [(44.05518, -123.09135), (44.05573, -123.09569)]},
     "Evans [kn54bf]": {
         'Region': ['North Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -2996,6 +3164,14 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (36.09836, -115.17422), 'Span': [(36.09826, -115.17422), (36.09846, -115.17422)]},
             'Track 2': {'Location': (36.09836, -115.17418), 'Span': [(36.09826, -115.17418), (36.09846, -115.17418)]},
+        },
+    },
+    "Expo Center [5xg7v8]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.60546, -122.68563), 'Span': [(45.60521, -122.68578), (45.60570, -122.68548)]},
+            'Track 2': {'Location': (45.60545, -122.68558), 'Span': [(45.60520, -122.68573), (45.60569, -122.68543)]},
+            'Track 3': {'Location': (45.60542, -122.68550), 'Span': [(45.60517, -122.68564), (45.60566, -122.68534)]},
         },
     },
     "Expo Park/USC [xr3nn4]": {
@@ -3397,6 +3573,8 @@ Stations = {
             'Track 2': {'Location': (41.91658, -87.78650), 'Span': [(41.91646, -87.78535), (41.91683, -87.78762)]},
         },
     },
+    "Galleria/SW 10th Ave [t4wdk7]": {'Location': (45.51986, -122.68162), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51977, -122.68128), (45.51996, -122.68197)]},
+    "Galleria/SW 9th Ave [nn9gmh]": {'Location': (45.51923, -122.68197), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51914, -122.68164), (45.51932, -122.68231)]},
     "Garfield [p3x42y]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -3443,6 +3621,22 @@ Stations = {
     "Gate C12 [2vpk2z]": {'Location': (44.88238, -93.20532), 'Region': ['Minneapolis', 'Minnesota', 'USA'], 'Span': [(44.88244, -93.20547), (44.88233, -93.20517)]},
     "Gate C27 [6n5cq2]": {'Location': (44.88054, -93.20123), 'Region': ['Minneapolis', 'Minnesota', 'USA'], 'Span': [(44.88047, -93.20109), (44.88061, -93.20137)]},
     "Gate C8 [kmmhk2]": {'Location': (44.88270, -93.20595), 'Region': ['Minneapolis', 'Minnesota', 'USA'], 'Span': [(44.88264, -93.20580), (44.88276, -93.20610)]},
+    "Gateway North [ahzgv5]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Parkrose/Sumner Transit Center': {'Location': (45.53255, -122.56378), 'Span': [(45.53228, -122.56379), (45.53281, -122.56377)]},
+            'Track 1': {'Location': (45.55905, -122.56569), 'Span': [(45.55883, -122.56592), (45.55926, -122.56544)]},
+            'Track 2': {'Location': (45.55899, -122.56558), 'Span': [(45.55878, -122.56582), (45.55921, -122.56535)]},
+        },
+    },
+    "Gateway/NE 99th Ave Transit Center [de5hzj]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53065, -122.56370), 'Span': [(45.53035, -122.56358), (45.53095, -122.56381)]},
+            'Track 2': {'Location': (45.53063, -122.56363), 'Span': [(45.53030, -122.56351), (45.53096, -122.56375)]},
+            'Track 3': {'Location': (45.53065, -122.56352), 'Span': [(45.53032, -122.56339), (45.53098, -122.56364)]},
+        },
+    },
     "Geneva [63uwqk]": {
         'Region': ['Geneva', 'Illinois', 'USA'],
         'Platforms': {
@@ -3519,6 +3713,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (42.05842, -87.79724), 'Span': [(42.05800, -87.79703), (42.05883, -87.79746)]},
             'Track 2': {'Location': (42.05838, -87.79717), 'Span': [(42.05793, -87.79694), (42.05883, -87.79741)]},
+        },
+    },
+    "Goose Hollow/SW Jefferson St [pj6sfq]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.51810, -122.69384), 'Span': [(45.51800, -122.69349), (45.51819, -122.69420)]},
+            'Track 2': {'Location': (45.51813, -122.69382), 'Span': [(45.51803, -122.69347), (45.51823, -122.69418)]},
         },
     },
     "Government Plaza [hh387h]": {
@@ -3658,6 +3859,20 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (36.05288, -115.08427), 'Span': [(36.05268, -115.08347), (36.05308, -115.08506)]},
             'Track 2': {'Location': (36.05292, -115.08425), 'Span': [(36.05271, -115.08346), (36.05312, -115.08505)]},
+        },
+    },
+    "Gresham Central Transit Center [48nsmp]": {
+        'Region': ['Gresham', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50258, -122.42702), 'Span': [(45.50249, -122.42657), (45.50267, -122.42747)]},
+            'Track 2': {'Location': (45.50261, -122.42696), 'Span': [(45.50254, -122.42660), (45.50268, -122.42733)]},
+        },
+    },
+    "Gresham City Hall [3qy7wd]": {
+        'Region': ['Gresham', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50582, -122.43608), 'Span': [(45.50569, -122.43577), (45.50595, -122.43640)]},
+            'Track 2': {'Location': (45.50585, -122.43606), 'Span': [(45.50572, -122.43574), (45.50599, -122.43637)]},
         },
     },
     "Gresham [m7ddgx]": {
@@ -3839,11 +4054,33 @@ Stations = {
             'Track 2': {'Location': (41.60908, -87.64336), 'Span': [(41.60853, -87.64365), (41.60962, -87.64307)]},
         },
     },
+    "Hatfield Government Center [uu8nw3]": {
+        'Region': ['Hillsboro', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52215, -122.99110), 'Span': [(45.52189, -122.99110), (45.52241, -122.99109)]},
+            'Track 2': {'Location': (45.52219, -122.99100), 'Span': [(45.52194, -122.99101), (45.52244, -122.99100)]},
+            'Track 3': {'Location': (45.52229, -122.99095), 'Span': [(45.52204, -122.99096), (45.52254, -122.99095)]},
+        },
+    },
+    "Hawthorn Farm [55sqz2]": {
+        'Region': ['Hillsboro', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53001, -122.93078), 'Span': [(45.52994, -122.93115), (45.53008, -122.93041)]},
+            'Track 2': {'Location': (45.52994, -122.93075), 'Span': [(45.52986, -122.93112), (45.53001, -122.93038)]},
+        },
+    },
     "Hawthorne/Lennox [jcjq2r]": {
         'Region': ['Lennox', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (33.93337, -118.35159), 'Span': [(33.93327, -118.35115), (33.93345, -118.35203)]},
             'Track 2': {'Location': (33.93346, -118.35156), 'Span': [(33.93337, -118.35112), (33.93354, -118.35201)]},
+        },
+    },
+    "Hayden Island [bgt732]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.61119, -122.68119), 'Span': [(45.61094, -122.68133), (45.61143, -122.68105)]},
+            'Track 2': {'Location': (45.61117, -122.68113), 'Span': [(45.61093, -122.68128), (45.61142, -122.68099)]},
         },
     },
     "Hayden [7s4ukp]": {'Location': (40.49701, -107.25649), 'Region': ['Hayden', 'Colorado', 'USA'], 'Span': [(40.49681, -107.25806), (40.49722, -107.25491)]},
@@ -3931,6 +4168,27 @@ Stations = {
             'Track 2': {'Location': (42.20332, -87.81066), 'Span': [(42.20278, -87.81026), (42.20386, -87.81106)]},
         },
     },
+    "Hillsboro Airport/Fairgrounds [yaw9s3]": {
+        'Region': ['Hillsboro', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52702, -122.94618), 'Span': [(45.52694, -122.94655), (45.52710, -122.94582)]},
+            'Track 2': {'Location': (45.52695, -122.94615), 'Span': [(45.52687, -122.94652), (45.52703, -122.94578)]},
+        },
+    },
+    "Hillsboro Central/SE 3rd Ave [afmc2a]": {
+        'Region': ['Hillsboro', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52134, -122.98530), 'Span': [(45.52134, -122.98491), (45.52135, -122.98569)]},
+            'Track 2': {'Location': (45.52141, -122.98530), 'Span': [(45.52140, -122.98491), (45.52141, -122.98569)]},
+        },
+    },
+    "Hillsboro Health District [2ba4yz]": {
+        'Region': ['Hillsboro', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52127, -122.97838), 'Span': [(45.52127, -122.97799), (45.52128, -122.97877)]},
+            'Track 2': {'Location': (45.52134, -122.97838), 'Span': [(45.52133, -122.97799), (45.52134, -122.97877)]},
+        },
+    },
     "Hilltop District [zwques]": {
         'Region': ['Tacoma', 'Washington', 'USA'],
         'Platforms': {
@@ -3982,6 +4240,13 @@ Stations = {
             'Track 2': {'Location': (34.10152, -118.33982), 'Span': [(34.10151, -118.34073), (34.10152, -118.33891)]},
             'Track 3': {'Location': (34.10110, -118.33877), 'Span': [(34.10074, -118.33876), (34.10146, -118.33877)]},
             'Track 4': {'Location': (34.10110, -118.33867), 'Span': [(34.10074, -118.33867), (34.10146, -118.33867)]},
+        },
+    },
+    "Hollywood/NE 42nd Ave [3qjuj7]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53285, -122.62109), 'Span': [(45.53276, -122.62070), (45.53293, -122.62148)]},
+            'Track 2': {'Location': (45.53291, -122.62106), 'Span': [(45.53282, -122.62067), (45.53300, -122.62145)]},
         },
     },
     "Hollywood/Vine [nas4tu]": {
@@ -4155,6 +4420,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (47.59832, -122.32806), 'Span': [(47.59780, -122.32806), (47.59884, -122.32805)]},
             'Track 2': {'Location': (47.59832, -122.32795), 'Span': [(47.59780, -122.32795), (47.59884, -122.32795)]},
+        },
+    },
+    "Interstate/Rose Quarter [aw36mq]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53017, -122.66785), 'Span': [(45.53003, -122.66753), (45.53031, -122.66817)]},
+            'Track 2': {'Location': (45.53020, -122.66782), 'Span': [(45.53006, -122.66750), (45.53034, -122.66814)]},
         },
     },
     "Irving Park [2pmkjg]": {
@@ -4360,6 +4632,13 @@ Stations = {
             'Track 2': {'Location': (41.87412, -87.70837), 'Span': [(41.87408, -87.70947), (41.87423, -87.70728)]},
         },
     },
+    "Kelso-Longview [yaqp2m]": {
+        'Region': ['Kelso', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (46.14230, -122.91346), 'Span': [(46.14153, -122.91374), (46.14306, -122.91318)]},
+            'Track 2': {'Location': (46.14229, -122.91341), 'Span': [(46.14152, -122.91368), (46.14305, -122.91313)]},
+        },
+    },
     "Kenilworth [x5tczd]": {
         'Region': ['Kenilworth', 'Illinois', 'USA'],
         'Platforms': {
@@ -4410,6 +4689,13 @@ Stations = {
         },
     },
     "Kenton [wvuz6g]": {'Location': (40.64470, -83.61272), 'Region': ['Kenton', 'Ohio', 'USA'], 'Span': [(40.64472, -83.61332), (40.64468, -83.61213)]},
+    "Kenton/North Denver Ave [es54wp]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.58385, -122.68594), 'Span': [(45.58371, -122.68562), (45.58398, -122.68627)]},
+            'Track 2': {'Location': (45.58388, -122.68592), 'Span': [(45.58374, -122.68559), (45.58402, -122.68624)]},
+        },
+    },
     "Kewa Pueblo [ehbcat]": {'Location': (35.51107, -106.32188), 'Region': ['Domingo', 'New Mexico', 'USA'], 'Span': [(35.51111, -106.32232), (35.51103, -106.32145)]},
     "Kewanee [me7rev]": {
         'Region': ['Kewanee', 'Illinois', 'USA'],
@@ -4738,6 +5024,7 @@ Stations = {
             'Track 2': {'Location': (41.96936, -87.65841), 'Span': [(41.96858, -87.65839), (41.97013, -87.65843)]},
         },
     },
+    "Lawrence [whtkaw]": {'Location': (38.97136, -95.23028), 'Region': ['Lawrence', 'Kansas', 'USA'], 'Span': [(38.97080, -95.22942), (38.97192, -95.23113)]},
     "Lee's Summit [jrq2uu]": {'Location': (38.91273, -94.37828), 'Region': ["Lee's Summit", 'Missouri', 'USA'], 'Span': [(38.91309, -94.37853), (38.91236, -94.37803)]},
     "Lee-Shaker [hkxq9c]": {
         'Region': ['Shaker Heights', 'Ohio', 'USA'],
@@ -4774,6 +5061,13 @@ Stations = {
             'Track 2': {'Location': (33.84562, -84.35756), 'Span': [(33.84521, -84.35837), (33.84603, -84.35676)]},
         },
     },
+    "Lents Town Center/SE Foster Rd [4btwht]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.48044, -122.56686), 'Span': [(45.48016, -122.56691), (45.48071, -122.56681)]},
+            'Track 2': {'Location': (45.48043, -122.56677), 'Span': [(45.48015, -122.56682), (45.48070, -122.56672)]},
+        },
+    },
     "Lexington Pkwy [gxcu6b]": {
         'Region': ['St. Paul', 'Minnesota', 'USA'],
         'Platforms': {
@@ -4797,6 +5091,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.73112, -105.00809), 'Span': [(39.73157, -105.00809), (39.73067, -105.00809)]},
             'Track 2': {'Location': (39.73112, -105.00804), 'Span': [(39.73067, -105.00804), (39.73157, -105.00804)]},
+        },
+    },
+    "Lincoln St/SW 3rd Ave [596m6d]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50789, -122.68054), 'Span': [(45.50788, -122.68015), (45.50790, -122.68093)]},
+            'Track 2': {'Location': (45.50796, -122.68054), 'Span': [(45.50795, -122.68015), (45.50797, -122.68092)]},
         },
     },
     "Lincoln [3jbkdb]": {'Location': (40.14818, -89.36342), 'Region': ['Lincoln', 'Illinois', 'USA'], 'Span': [(40.14847, -89.36309), (40.14789, -89.36375)]},
@@ -4869,6 +5170,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (42.32429, -83.11465), 'Span': [(42.32416, -83.11554), (42.32441, -83.11375)]},
             'Track 2': {'Location': (42.32426, -83.11464), 'Span': [(42.32413, -83.11553), (42.32437, -83.11374)]},
+        },
+    },
+    "Lloyd Center/NE 11th Ave [vndeeb]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53005, -122.65399), 'Span': [(45.53005, -122.65361), (45.53005, -122.65438)]},
+            'Track 2': {'Location': (45.53012, -122.65401), 'Span': [(45.53012, -122.65363), (45.53011, -122.65438)]},
         },
     },
     "Lockport [2577yq]": {
@@ -5245,6 +5553,13 @@ Stations = {
             'Track 2': {'Location': (41.88877, -87.63399), 'Span': [(41.88817, -87.63396), (41.88938, -87.63401)]},
         },
     },
+    "Merlo Rd/SW 158th Ave [neawan]": {
+        'Region': ['Beaverton', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50521, -122.84220), 'Span': [(45.50505, -122.84189), (45.50536, -122.84251)]},
+            'Track 2': {'Location': (45.50527, -122.84213), 'Span': [(45.50512, -122.84183), (45.50543, -122.84244)]},
+        },
+    },
     "Metro Center [9pz8s3]": {
         'Region': ['Kansas City', 'Missouri', 'USA'],
         'Platforms': {
@@ -5327,6 +5642,13 @@ Stations = {
             'Track 2': {'Location': (41.59762, -87.26899), 'Span': [(41.59762, -87.27026), (41.59762, -87.26771)]},
         },
     },
+    "Millikan Way [pmkdu7]": {
+        'Region': ['Beaverton', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.49526, -122.82157), 'Span': [(45.49512, -122.82124), (45.49539, -122.82191)]},
+            'Track 2': {'Location': (45.49529, -122.82155), 'Span': [(45.49516, -122.82121), (45.49543, -122.82188)]},
+        },
+    },
     "Milwaukee Airport [t3c23j]": {
         'Airport': 'True', 'Region': ['Milwaukee', 'Wisconsin', 'USA'],
         'Platforms': {
@@ -5342,6 +5664,13 @@ Stations = {
             'Track 3': {'Location': (43.03396, -87.91847), 'Span': [(43.03396, -87.91663), (43.03396, -87.92031)]},
             'Track 4': {'Location': (43.03404, -87.91847), 'Span': [(43.03404, -87.92031), (43.03404, -87.91663)]},
             'Track 5': {'Location': (43.03408, -87.91768), 'Span': [(43.03408, -87.91663), (43.03408, -87.91873)]},
+        },
+    },
+    "Milwaukie/Main St [8285pv]": {
+        'Region': ['Milwaukie', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.44121, -122.64000), 'Span': [(45.44095, -122.64013), (45.44146, -122.63987)]},
+            'Track 2': {'Location': (45.44119, -122.63991), 'Span': [(45.44093, -122.64004), (45.44144, -122.63978)]},
         },
     },
     "Minneapolis Target Field [4rs4vp]": {'Location': (44.98334, -93.27723), 'Major': True, 'Region': ['Minneapolis', 'Minnesota', 'USA'], 'Span': [(44.98293, -93.27786), (44.98376, -93.27661)]},
@@ -5430,6 +5759,7 @@ Stations = {
             'Track 2': {'Location': (41.88559, -87.65153), 'Span': [(41.88557, -87.65230), (41.88560, -87.65075)]},
         },
     },
+    "Morrison/SW 3rd Ave [awgfga]": {'Location': (45.51811, -122.67507), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51820, -122.67541), (45.51803, -122.67473)]},
     "Morse [wsh9br]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -5465,6 +5795,13 @@ Stations = {
             'Track 2': {'Location': (47.78500, -122.31472), 'Span': [(47.78448, -122.31471), (47.78552, -122.31472)]},
         },
     },
+    "Mt. Hood Ave [99j9da]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.57710, -122.56718), 'Span': [(45.57684, -122.56711), (45.57737, -122.56725)]},
+            'Track 2': {'Location': (45.57711, -122.56713), 'Span': [(45.57685, -122.56705), (45.57738, -122.56720)]},
+        },
+    },
     "Mt. Prospect [u4n8xn]": {
         'Region': ['Mt. Prospect', 'Illinois', 'USA'],
         'Platforms': {
@@ -5472,6 +5809,7 @@ Stations = {
             'Track 2': {'Location': (42.06254, -87.93512), 'Span': [(42.06186, -87.93360), (42.06321, -87.93664)]},
         },
     },
+    "Mt. Vernon [tu84qv]": {'Location': (48.41859, -122.33521), 'Region': ['Mt. Vernon', 'Washington', 'USA'], 'Span': [(48.41769, -122.33522), (48.41948, -122.33519)]},
     "Mukilteo [ap8wcd]": {
         'Region': ['Mukilteo', 'Washington', 'USA'],
         'Platforms': {
@@ -5498,6 +5836,29 @@ Stations = {
         },
     },
     "N Gates [e52kvg]": {'Location': (47.44838, -122.30283), 'Region': ['SeaTac', 'Washington', 'USA'], 'Span': [(47.44843, -122.30292), (47.44832, -122.30275)]},
+    "NE 60th Ave [r3vvja]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52865, -122.60307), 'Span': [(45.52849, -122.60342), (45.52882, -122.60274)]},
+            'Track 2': {'Location': (45.52859, -122.60301), 'Span': [(45.52843, -122.60336), (45.52876, -122.60268)]},
+        },
+    },
+    "NE 7th Ave [vmpa7n]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53008, -122.65806), 'Span': [(45.53008, -122.65770), (45.53008, -122.65842)]},
+            'Track 2': {'Location': (45.53011, -122.65805), 'Span': [(45.53011, -122.65765), (45.53011, -122.65845)]},
+        },
+    },
+    "NE 82nd Ave [56g8yr]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53332, -122.57815), 'Span': [(45.53319, -122.57778), (45.53344, -122.57851)]},
+            'Track 2': {'Location': (45.53339, -122.57810), 'Span': [(45.53326, -122.57773), (45.53351, -122.57846)]},
+        },
+    },
+    "NW 5th & Couch [6fm33d]": {'Location': (45.52416, -122.67547), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52442, -122.67547), (45.52390, -122.67546)]},
+    "NW 6th & Davis [hz8p24]": {'Location': (45.52414, -122.67645), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52440, -122.67646), (45.52387, -122.67644)]},
     "Naperville [mpe4h3]": {
         'Region': ['Naperville', 'Illinois', 'USA'],
         'Platforms': {
@@ -5590,6 +5951,13 @@ Stations = {
             'Track 2': {'Location': (34.16884, -118.37694), 'Span': [(34.16817, -118.37654), (34.16950, -118.37734)]},
         },
     },
+    "North Killingsworth St [34p2nw]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.56227, -122.68227), 'Span': [(45.56202, -122.68227), (45.56252, -122.68227)]},
+            'Track 2': {'Location': (45.56307, -122.68220), 'Span': [(45.56281, -122.68221), (45.56334, -122.68220)]},
+        },
+    },
     "North Las Vegas [u8v9uk]": {
         'Region': ['North Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -5597,11 +5965,25 @@ Stations = {
             'Track 2': {'Location': (36.20227, -115.13635), 'Span': [(36.20169, -115.13678), (36.20285, -115.13593)]},
         },
     },
+    "North Lombard Transit Center [6fxr68]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.57664, -122.68213), 'Span': [(45.57638, -122.68213), (45.57691, -122.68213)]},
+            'Track 2': {'Location': (45.57759, -122.68207), 'Span': [(45.57733, -122.68207), (45.57786, -122.68206)]},
+        },
+    },
     "North Loop [hxc5b2]": {
         'Region': ['Kansas City', 'Missouri', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (39.10524, -94.58312), 'Span': [(39.10513, -94.58312), (39.10535, -94.58312)]},
             'Track 2': {'Location': (39.10525, -94.58295), 'Span': [(39.10515, -94.58295), (39.10536, -94.58294)]},
+        },
+    },
+    "North Prescott St [y8cfeb]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.55519, -122.68236), 'Span': [(45.55493, -122.68234), (45.55544, -122.68235)]},
+            'Track 2': {'Location': (45.55519, -122.68226), 'Span': [(45.55494, -122.68224), (45.55544, -122.68227)]},
         },
     },
     "North Ridgeville [z975g7]": {
@@ -5694,6 +6076,13 @@ Stations = {
             'Track 3': {'Location': (41.97849, -87.90230), 'Span': [(41.97781, -87.90309), (41.97917, -87.90151)]},
         },
     },
+    "OMSI/SE Water [338bjn]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50647, -122.66287), 'Span': [(45.50646, -122.66249), (45.50647, -122.66325)]},
+            'Track 2': {'Location': (45.50664, -122.66265), 'Span': [(45.50663, -122.66228), (45.50664, -122.66303)]},
+        },
+    },
     "Oak Creek [eep9rx]": {'Location': (40.27538, -106.96105), 'Region': ['Oak Creek', 'Colorado', 'USA'], 'Span': [(40.27536, -106.96028), (40.27537, -106.96181)]},
     "Oak Forest [2qa777]": {
         'Region': ['Oak Forest', 'Illinois', 'USA'],
@@ -5735,6 +6124,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.87206, -87.79156), 'Span': [(41.87197, -87.79046), (41.87215, -87.79265)]},
             'Track 2': {'Location': (41.87212, -87.79155), 'Span': [(41.87203, -87.79045), (41.87221, -87.79264)]},
+        },
+    },
+    "Oak St/SW 1st Ave [whjz8m]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52007, -122.67236), 'Span': [(45.51983, -122.67249), (45.52031, -122.67223)]},
+            'Track 2': {'Location': (45.52006, -122.67231), 'Span': [(45.51982, -122.67244), (45.52030, -122.67218)]},
         },
     },
     "Oak [e8aeke]": {
@@ -5810,6 +6206,13 @@ Stations = {
             'Track 2': {'Location': (44.84073, -93.24424), 'Span': [(44.84104, -93.24450), (44.84042, -93.24398)]},
         },
     },
+    "Old Town/Chinatown [hgpar5]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52494, -122.67144), 'Span': [(45.52469, -122.67143), (45.52519, -122.67145)]},
+            'Track 2': {'Location': (45.52494, -122.67138), 'Span': [(45.52469, -122.67137), (45.52519, -122.67139)]},
+        },
+    },
     "Olde Town Arvada [j86kez]": {'Location': (39.79900, -105.08026), 'Region': ['Arvada', 'Colorado', 'USA'], 'Span': [(39.79910, -105.07993), (39.79889, -105.08060)]},
     "Olentangy Village [5y55th]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
@@ -5854,6 +6257,14 @@ Stations = {
             'Track 2': {'Location': (39.61355, -104.89614), 'Span': [(39.61316, -104.89593), (39.61393, -104.89635)]},
         },
     },
+    "Oregon City [qsg8y2]": {'Location': (45.36600, -122.59629), 'Region': ['Oregon City', 'Oregon', 'USA'], 'Span': [(45.36674, -122.59541), (45.36526, -122.59717)]},
+    "Orenco [evh96g]": {
+        'Region': ['Hillsboro', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53032, -122.91585), 'Span': [(45.53032, -122.91623), (45.53032, -122.91547)]},
+            'Track 2': {'Location': (45.53024, -122.91585), 'Span': [(45.53024, -122.91623), (45.53024, -122.91547)]},
+        },
+    },
     "Original Thornton & 88th [znyudf]": {'Location': (39.85883, -104.95312), 'Region': ['Thornton', 'Colorado', 'USA'], 'Span': [(39.85842, -104.95340), (39.85924, -104.95284)]},
     "Orland Park [4xg84g]": {
         'Region': ['Orland Park', 'Illinois', 'USA'],
@@ -5875,6 +6286,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (47.63633, -122.13896), 'Span': [(47.63596, -122.13950), (47.63670, -122.13842)]},
             'Track 2': {'Location': (47.63630, -122.13891), 'Span': [(47.63593, -122.13946), (47.63667, -122.13837)]},
+        },
+    },
+    "Overlook Park [eub3r3]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.54919, -122.68103), 'Span': [(45.54892, -122.68103), (45.54945, -122.68103)]},
+            'Track 2': {'Location': (45.54825, -122.68098), 'Span': [(45.54798, -122.68098), (45.54852, -122.68098)]},
         },
     },
     "Owens [gwjryp]": {
@@ -5899,6 +6317,9 @@ Stations = {
             'Track 2': {'Location': (39.64294, -105.00478), 'Span': [(39.64248, -105.00496), (39.64341, -105.00460)]},
         },
     },
+    "PSU South/SW 5th & Jackson [g3m6kf]": {'Location': (45.50916, -122.68289), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.50940, -122.68275), (45.50891, -122.68303)]},
+    "PSU South/SW 6th & College [bg5vcr]": {'Location': (45.50938, -122.68374), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.50963, -122.68363), (45.50912, -122.68383)]},
+    "PSU Urban Center/SW 6th & Montgomery [tdq7qe]": {'Location': (45.51140, -122.68270), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51115, -122.68284), (45.51166, -122.68257)]},
     "Pacific Ave [wu9sej]": {'Location': (33.77226, -118.19372), 'Region': ['Long Beach', 'California', 'USA'], 'Span': [(33.77263, -118.19371), (33.77188, -118.19372)]},
     "Pacific Coast Hwy [985k5u]": {
         'Region': ['Long Beach', 'California', 'USA'],
@@ -6060,6 +6481,10 @@ Stations = {
             'Track 2': {'Location': (42.23443, -88.29859), 'Span': [(42.23373, -88.29727), (42.23513, -88.29991)]},
         },
     },
+    "Pioneer Courthouse/SW 6th Ave [efx3zt]": {'Location': (45.51873, -122.67876), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51848, -122.67891), (45.51899, -122.67863)]},
+    "Pioneer Place/SW 5th Ave [e2yexx]": {'Location': (45.51848, -122.67780), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51823, -122.67794), (45.51872, -122.67767)]},
+    "Pioneer Square North [3nazrs]": {'Location': (45.51920, -122.67914), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51929, -122.67947), (45.51911, -122.67880)]},
+    "Pioneer Square South [gbjqpy]": {'Location': (45.51856, -122.67948), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51865, -122.67982), (45.51847, -122.67914)]},
     "Pioneer Square [6ttj38]": {
         'Region': ['Seattle', 'Washington', 'USA'],
         'Platforms': {
@@ -6141,6 +6566,22 @@ Stations = {
             'Track 2': {'Location': (41.61727, -87.18684), 'Span': [(41.61712, -87.18786), (41.61742, -87.18582)]},
         },
     },
+    "Portland International Airport [xmdkpq]": {
+        'Airport': 'True', 'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.58743, -122.59306), 'Span': [(45.58717, -122.59279), (45.58769, -122.59331)]},
+            'Track 2': {'Location': (45.58747, -122.59296), 'Span': [(45.58721, -122.59271), (45.58772, -122.59322)]},
+        },
+    },
+    "Portland Union Station [n2kk4b]": {
+        'Major': True, 'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52983, -122.67723), 'Span': [(45.52804, -122.67511), (45.53161, -122.67935)]},
+            'Track 2': {'Location': (45.52988, -122.67714), 'Span': [(45.52809, -122.67502), (45.53166, -122.67927)]},
+            'Track 3': {'Location': (45.53007, -122.67731), 'Span': [(45.52807, -122.67493), (45.53207, -122.67969)]},
+            'Track 4': {'Location': (45.53012, -122.67722), 'Span': [(45.52812, -122.67484), (45.53212, -122.67960)]},
+        },
+    },
     "Power and Light [5a4q4r]": {
         'Region': ['Kansas City', 'Missouri', 'USA'],
         'Platforms': {
@@ -6185,6 +6626,13 @@ Stations = {
             'Track 1 [2]': {'Location': (44.97136, -93.21614), 'Span': [(44.97119, -93.21570), (44.97154, -93.21658)]},
             'Track 2': {'Location': (44.97174, -93.21532), 'Span': [(44.97211, -93.21532), (44.97137, -93.21532)]},
             'Track 2 [2]': {'Location': (44.97133, -93.21617), 'Span': [(44.97151, -93.21660), (44.97115, -93.21573)]},
+        },
+    },
+    "Providence Park [au6hb2]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52181, -122.68980), 'Span': [(45.52175, -122.69016), (45.52186, -122.68945)]},
+            'Track 2': {'Location': (45.52134, -122.68984), 'Span': [(45.52143, -122.69016), (45.52126, -122.68951)]},
         },
     },
     "Public Library [xfjbw4]": {'Location': (39.10541, -84.51240), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.10550, -84.51242), (39.10532, -84.51238)]},
@@ -6238,6 +6686,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (47.19269, -122.29569), 'Span': [(47.19247, -122.29442), (47.19291, -122.29696)]},
             'Track 2': {'Location': (47.19272, -122.29557), 'Span': [(47.19252, -122.29440), (47.19293, -122.29674)]},
+        },
+    },
+    "Quatama [t9e4rr]": {
+        'Region': ['Hillsboro', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52317, -122.88885), 'Span': [(45.52306, -122.88850), (45.52328, -122.88921)]},
+            'Track 2': {'Location': (45.52324, -122.88880), 'Span': [(45.52313, -122.88845), (45.52335, -122.88916)]},
         },
     },
     "Quincy [qvp9bq]": {'Location': (39.95685, -91.36833), 'Region': ['Quincy', 'Illinois', 'USA'], 'Span': [(39.95667, -91.36861), (39.95702, -91.36805)]},
@@ -6449,6 +6904,13 @@ Stations = {
             'Track 2': {'Location': (41.96618, -87.69504), 'Span': [(41.96618, -87.69582), (41.96619, -87.69425)]},
         },
     },
+    "Rockwood/E 188th Ave [m2e97u]": {
+        'Region': ['Gresham', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52055, -122.47084), 'Span': [(45.52041, -122.47052), (45.52069, -122.47117)]},
+            'Track 2': {'Location': (45.52058, -122.47082), 'Span': [(45.52044, -122.47049), (45.52072, -122.47114)]},
+        },
+    },
     "Rogers Park [5dfmh4]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -6477,6 +6939,21 @@ Stations = {
             'Track 2': {'Location': (41.86736, -87.62660), 'Span': [(41.86668, -87.62657), (41.86803, -87.62665)]},
             'Track 3': {'Location': (41.86832, -87.62751), 'Span': [(41.86742, -87.62748), (41.86921, -87.62753)]},
             'Track 4': {'Location': (41.86832, -87.62743), 'Span': [(41.86742, -87.62741), (41.86921, -87.62744)]},
+        },
+    },
+    "Rosa Parks [b7ka4b]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.56939, -122.68219), 'Span': [(45.56912, -122.68219), (45.56965, -122.68219)]},
+            'Track 2': {'Location': (45.57037, -122.68213), 'Span': [(45.57010, -122.68212), (45.57064, -122.68212)]},
+        },
+    },
+    "Rose Quarter Transit Center [wdf9jj]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53009, -122.66526), 'Span': [(45.53008, -122.66490), (45.53009, -122.66561)]},
+            'Track 2': {'Location': (45.53016, -122.66526), 'Span': [(45.53016, -122.66490), (45.53016, -122.66561)]},
+            'Track 3': {'Location': (45.53020, -122.66526), 'Span': [(45.53020, -122.66491), (45.53020, -122.66561)]},
         },
     },
     "Roselle [yxr7r6]": {
@@ -6529,6 +7006,13 @@ Stations = {
             'Track 2': {'Location': (44.98136, -93.28299), 'Span': [(44.98091, -93.28299), (44.98181, -93.28298)]},
         },
     },
+    "Ruby Junction/E 197th Ave [999vew]": {
+        'Region': ['Gresham', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.51573, -122.45946), 'Span': [(45.51560, -122.45916), (45.51585, -122.45976)]},
+            'Track 2': {'Location': (45.51638, -122.46089), 'Span': [(45.51625, -122.46059), (45.51650, -122.46119)]},
+        },
+    },
     "Russell [zjjv3f]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
@@ -6537,6 +7021,84 @@ Stations = {
         },
     },
     "S Gates [7quujv]": {'Location': (47.43894, -122.30268), 'Region': ['SeaTac', 'Washington', 'USA'], 'Span': [(47.43892, -122.30279), (47.43896, -122.30257)]},
+    "SE 17th Ave & Holgate Blvd [d23ngh]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.49090, -122.64858), 'Span': [(45.49063, -122.64859), (45.49117, -122.64857)]},
+            'Track 2': {'Location': (45.49090, -122.64846), 'Span': [(45.49063, -122.64848), (45.49117, -122.64844)]},
+        },
+    },
+    "SE 17th Ave & Rhine St [3ra4tv]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.49789, -122.64822), 'Span': [(45.49762, -122.64822), (45.49816, -122.64821)]},
+            'Track 2': {'Location': (45.49789, -122.64812), 'Span': [(45.49762, -122.64813), (45.49816, -122.64812)]},
+        },
+    },
+    "SE Bybee Blvd [3rcnab]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.47487, -122.64008), 'Span': [(45.47460, -122.64002), (45.47514, -122.64014)]},
+            'Track 2': {'Location': (45.47488, -122.63997), 'Span': [(45.47461, -122.63990), (45.47515, -122.64003)]},
+        },
+    },
+    "SE Division St [vkkzg7]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50337, -122.56669), 'Span': [(45.50310, -122.56671), (45.50365, -122.56667)]},
+            'Track 2': {'Location': (45.50337, -122.56660), 'Span': [(45.50310, -122.56662), (45.50365, -122.56658)]},
+        },
+    },
+    "SE Flavel St [4ajnpx]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.46785, -122.56670), 'Span': [(45.46759, -122.56680), (45.46811, -122.56658)]},
+            'Track 2': {'Location': (45.46783, -122.56660), 'Span': [(45.46757, -122.56671), (45.46809, -122.56650)]},
+        },
+    },
+    "SE Fuller Rd [xrjrxs]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.45338, -122.57368), 'Span': [(45.45311, -122.57361), (45.45366, -122.57373)]},
+            'Track 2': {'Location': (45.45339, -122.57358), 'Span': [(45.45312, -122.57352), (45.45367, -122.57363)]},
+        },
+    },
+    "SE Holgate Blvd [crmgfm]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.49112, -122.56633), 'Span': [(45.49085, -122.56636), (45.49140, -122.56629)]},
+            'Track 2': {'Location': (45.49112, -122.56621), 'Span': [(45.49085, -122.56624), (45.49139, -122.56618)]},
+        },
+    },
+    "SE Main St [zyfahx]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.51427, -122.56449), 'Span': [(45.51399, -122.56450), (45.51454, -122.56449)]},
+            'Track 2': {'Location': (45.51427, -122.56438), 'Span': [(45.51399, -122.56439), (45.51454, -122.56438)]},
+        },
+    },
+    "SE Park Ave [dswn4k]": {
+        'Region': ['Oak Grove', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.43072, -122.63522), 'Span': [(45.43045, -122.63518), (45.43099, -122.63527)]},
+            'Track 2': {'Location': (45.43073, -122.63513), 'Span': [(45.43046, -122.63509), (45.43100, -122.63517)]},
+            'Track 3': {'Location': (45.43074, -122.63504), 'Span': [(45.43047, -122.63499), (45.43101, -122.63508)]},
+        },
+    },
+    "SE Powell Blvd [8x2wez]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.49575, -122.56624), 'Span': [(45.49548, -122.56620), (45.49602, -122.56628)]},
+            'Track 2': {'Location': (45.49576, -122.56613), 'Span': [(45.49549, -122.56609), (45.49603, -122.56617)]},
+        },
+    },
+    "SE Tacoma/Johnson Creek [ys9kd5]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.46278, -122.63768), 'Span': [(45.46259, -122.63741), (45.46297, -122.63795)]},
+            'Track 2': {'Location': (45.46284, -122.63760), 'Span': [(45.46264, -122.63733), (45.46303, -122.63787)]},
+        },
+    },
     "SEC District [vc59fx]": {
         'Region': ['Atlanta', 'Georgia', 'USA'],
         'Platforms': {
@@ -6551,6 +7113,16 @@ Stations = {
             'Track 2': {'Location': (47.58126, -122.32738), 'Span': [(47.58071, -122.32738), (47.58182, -122.32738)]},
         },
     },
+    "SW 5th & Montgomery [ybkwh7]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'MAX': {'Location': (45.51182, -122.68142), 'Span': [(45.51158, -122.68155), (45.51206, -122.68128)]},
+            'Streetcar': {'Location': (45.51182, -122.68132), 'Span': [(45.51177, -122.68134), (45.51187, -122.68129)]},
+        },
+    },
+    "SW 5th & Oak [bvdrj7]": {'Location': (45.52182, -122.67598), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52205, -122.67585), (45.52159, -122.67611)]},
+    "SW 6th & Madison [u3nhpu]": {'Location': (45.51540, -122.68053), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51565, -122.68041), (45.51516, -122.68067)]},
+    "SW 6th & Pine [8bkmud]": {'Location': (45.52206, -122.67697), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52228, -122.67684), (45.52183, -122.67709)]},
     "Sahara [kmve3g]": {
         'Region': ['Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -6572,6 +7144,7 @@ Stations = {
             'Track 2': {'Location': (36.14506, -115.13703), 'Span': [(36.14470, -115.13703), (36.14542, -115.13703)]},
         },
     },
+    "Salem [b9gkgv]": {'Location': (44.93221, -123.02797), 'Region': ['Salem', 'Oregon', 'USA'], 'Span': [(44.93368, -123.02805), (44.93073, -123.02789)]},
     "San Dimas [h5w26a]": {
         'Region': ['San Dimas', 'California', 'USA'],
         'Platforms': {
@@ -6722,6 +7295,7 @@ Stations = {
             'Track 2': {'Location': (41.48398, -81.59190), 'Span': [(41.48394, -81.59124), (41.48400, -81.59256)]},
         },
     },
+    "Shawnee [cn4bbb]": {'Location': (39.04672, -94.86435), 'Region': ['Shawnee', 'Kansas', 'USA'], 'Span': [(39.04721, -94.86376), (39.04623, -94.86495)]},
     "Sheridan [kknb88]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -6900,6 +7474,13 @@ Stations = {
     },
     "South Station [wfpdj3]": {'Location': (42.20404, -83.36099), 'Region': ['Romulus', 'Michigan', 'USA'], 'Span': [(42.20412, -83.36093), (42.20395, -83.36105)]},
     "South Tacoma [8xyw8t]": {'Location': (47.20409, -122.48562), 'Region': ['Tacoma', 'Washington', 'USA'], 'Span': [(47.20491, -122.48569), (47.20327, -122.48554)]},
+    "South Waterfront/South Moody [u7c4dq]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50284, -122.67122), 'Span': [(45.50274, -122.67157), (45.50294, -122.67088)]},
+            'Track 2': {'Location': (45.50259, -122.67143), 'Span': [(45.50249, -122.67176), (45.50269, -122.67110)]},
+        },
+    },
     "South Woodland [74bxjh]": {
         'Region': ['Cleveland', 'Ohio', 'USA'],
         'Platforms': {
@@ -7130,6 +7711,13 @@ Stations = {
             'Track 2': {'Location': (38.60758, -90.33026), 'Span': [(38.60730, -90.33026), (38.60785, -90.33026)]},
         },
     },
+    "Sunset Transit Center [nq877f]": {
+        'Region': ['Beaverton', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.51024, -122.78104), 'Span': [(45.51010, -122.78065), (45.51038, -122.78142)]},
+            'Track 2': {'Location': (45.51027, -122.78101), 'Span': [(45.51013, -122.78063), (45.51041, -122.78139)]},
+        },
+    },
     "Superior [3k6kyx]": {
         'Region': ['East Cleveland', 'Ohio', 'USA'],
         'Platforms': {
@@ -7350,6 +7938,7 @@ Stations = {
     },
     "Toledo [s5sv6n]": {'Location': (41.63799, -83.54130), 'Region': ['Toledo', 'Ohio', 'USA'], 'Span': [(41.63775, -83.53906), (41.63804, -83.54359)]},
     "Tomah [akt7q9]": {'Location': (43.98614, -90.50538), 'Region': ['Tomah', 'Wisconsin', 'USA'], 'Span': [(43.98629, -90.50597), (43.98599, -90.50480)]},
+    "Topeka [emzxzv]": {'Location': (39.05146, -95.66459), 'Region': ['Topeka', 'Kansas', 'USA'], 'Span': [(39.05236, -95.66420), (39.05055, -95.66498)]},
     "Tower City [rud5pw]": {
         'Major': True, 'Region': ['Cleveland', 'Ohio', 'USA'],
         'Platforms': {
@@ -7537,6 +8126,8 @@ Stations = {
             'Track 2': {'Location': (39.97004, -83.00213), 'Span': [(39.96930, -83.00200), (39.97079, -83.00228)]},
         },
     },
+    "Union Station/NW 5th & Glisan [k4ex7b]": {'Location': (45.52697, -122.67557), 'Major': True, 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52722, -122.67558), (45.52672, -122.67556)]},
+    "Union Station/NW 6th & Hoyt [rcnm9g]": {'Location': (45.52701, -122.67655), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52725, -122.67656), (45.52676, -122.67655)]},
     "Universal City/Studio City [4zbpxq]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -7646,6 +8237,25 @@ Stations = {
             'Track 2': {'Location': (34.15092, -118.44860), 'Span': [(34.15054, -118.44859), (34.15130, -118.44862)]},
         },
     },
+    "Vancouver Pacific Central Station [bgtzng]": {
+        'Major': True, 'Region': ['Vancouver', 'British Columbia', 'CAN'],
+        'Platforms': {
+            'Track 1': {'Location': (49.27331, -123.09594), 'Span': [(49.27305, -123.09441), (49.27356, -123.09747)]},
+            'Track 2': {'Location': (49.27334, -123.09573), 'Span': [(49.27305, -123.09398), (49.27363, -123.09748)]},
+            'Track 3': {'Location': (49.27339, -123.09572), 'Span': [(49.27309, -123.09396), (49.27368, -123.09747)]},
+            'Track 4': {'Location': (49.27347, -123.09570), 'Span': [(49.27317, -123.09393), (49.27376, -123.09748)]},
+            'Track 5': {'Location': (49.27352, -123.09569), 'Span': [(49.27322, -123.09391), (49.27382, -123.09747)]},
+            'Track 6': {'Location': (49.27363, -123.09590), 'Span': [(49.27336, -123.09433), (49.27389, -123.09747)]},
+        },
+    },
+    "Vancouver [dpyzqr]": {
+        'Region': ['Vancouver', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.62964, -122.68654), 'Span': [(45.62842, -122.68728), (45.63096, -122.68641)]},
+            'Track 2': {'Location': (45.62962, -122.68648), 'Span': [(45.62840, -122.68724), (45.63096, -122.68635)]},
+            'Track 3': {'Location': (45.62883, -122.68536), 'Span': [(45.62878, -122.68587), (45.62883, -122.68485)]},
+        },
+    },
     "Vegas Valley [bpmmja]": {
         'Region': ['Winchester', 'Nevada', 'USA'],
         'Platforms': {
@@ -7723,6 +8333,13 @@ Stations = {
             'Track 2': {'Location': (33.75648, -84.40432), 'Span': [(33.75645, -84.40518), (33.75651, -84.40346)]},
         },
     },
+    "W 6th St [ngbbf9]": {
+        'Region': ['Vancouver', 'Washington', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.62534, -122.67282), 'Span': [(45.62507, -122.67283), (45.62560, -122.67281)]},
+            'Track 2': {'Location': (45.62533, -122.67276), 'Span': [(45.62507, -122.67277), (45.62560, -122.67276)]},
+        },
+    },
     "WIlshire/Crenshaw [7ut9qa]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -7789,6 +8406,15 @@ Stations = {
             'Track 2': {'Location': (36.25357, -115.13475), 'Span': [(36.25321, -115.13475), (36.25393, -115.13475)]},
         },
     },
+    "Washington & 15th St [epjzaa]": {'Location': (45.63296, -122.67265), 'Region': ['Vancouver', 'Washington', 'USA'], 'Span': [(45.63270, -122.67265), (45.63323, -122.67265)]},
+    "Washington & Evergreen [7w758x]": {'Location': (45.62841, -122.67271), 'Region': ['Vancouver', 'Washington', 'USA'], 'Span': [(45.62814, -122.67272), (45.62867, -122.67271)]},
+    "Washington Park [6v3xun]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.51072, -122.71680), 'Span': [(45.51071, -122.71726), (45.51074, -122.71635)]},
+            'Track 2': {'Location': (45.51061, -122.71679), 'Span': [(45.51059, -122.71725), (45.51062, -122.71634)]},
+        },
+    },
     "Washington Park [jehegg]": {'Location': (39.10855, -84.51649), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.10864, -84.51651), (39.10846, -84.51647)]},
     "Washington Park [ybquwj]": {
         'Region': ['Washington Park', 'Illinois', 'USA'],
@@ -7831,6 +8457,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.88325, -87.62949), 'Span': [(41.88231, -87.62946), (41.88419, -87.62951)]},
             'Track 2': {'Location': (41.88325, -87.62941), 'Span': [(41.88231, -87.62938), (41.88420, -87.62943)]},
+        },
+    },
+    "Washington/SE 12th Ave [pa4qkb]": {
+        'Region': ['Hillsboro', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.52116, -122.96951), 'Span': [(45.52113, -122.96913), (45.52119, -122.96990)]},
+            'Track 2': {'Location': (45.52120, -122.96950), 'Span': [(45.52117, -122.96912), (45.52123, -122.96989)]},
         },
     },
     "Washington/Wabash [hfy9c8]": {
@@ -8205,6 +8838,13 @@ Stations = {
             'Track 2': {'Location': (41.64633, -81.40787), 'Span': [(41.64612, -81.40873), (41.64650, -81.40701)]},
         },
     },
+    "Willow Creek/SW 85th Ave Transit Center [vvh55d]": {
+        'Region': ['Hillsboro', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.51722, -122.87025), 'Span': [(45.51711, -122.86990), (45.51733, -122.87060)]},
+            'Track 2': {'Location': (45.51729, -122.87020), 'Span': [(45.51718, -122.86985), (45.51740, -122.87055)]},
+        },
+    },
     "Willow Springs [s835wv]": {
         'Region': ['Willow Springs', 'Illinois', 'USA'],
         'Platforms': {
@@ -8414,6 +9054,7 @@ Stations = {
             'Track 2': {'Location': (39.66865, -104.92703), 'Span': [(39.66816, -104.92677), (39.66915, -104.92730)]},
         },
     },
+    "Yamhill District [aettp8]": {'Location': (45.51718, -122.67449), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51725, -122.67480), (45.51713, -122.67417)]},
     "Yesler & Broadway [6dep5y]": {
         'Region': ['Seattle', 'Washington', 'USA'],
         'Platforms': {
@@ -8453,6 +9094,9 @@ Segments = {
     },
     "Amtrak / Carnation / Cincinnati - Cleveland": {
         "F": ['Cincinnati Union Terminal [7pwynm] {Track 1}', 'Hamilton [frubc8] {Track 2}', 'Dayton Union Station [67m7yg]', 'Springfield [ndhk4j]', 'Columbus Union Station [ppr3tr] {Track 2}', 'Delaware [djamyu]', 'Crestline [sk323r] {Track 2}', 'Cleveland Airport [wdpvch] {Track 2}', 'Cleveland [nh47en] {Track 2}', 'Cleveland Airport [wdpvch] {Track 1}', 'Crestline [sk323r] {Track 1}', 'Delaware [djamyu]', 'Columbus Union Station [ppr3tr] {Track 1}', 'Springfield [ndhk4j]', 'Dayton Union Station [67m7yg]', 'Hamilton [frubc8] {Track 1}'],
+    },
+    "Amtrak / Cascades / Vancouver - Eugene": {
+        "F": ['Vancouver Pacific Central Station [bgtzng] {Track 6}'],
     },
     "Amtrak / Columbine / Fort Collins - Pueblo": {
         "F": ['Fort Collins [a9khz3] {Track 2}', 'Loveland [37x6d8] {Track 2}', 'Longmont [mm3q7p]', 'Boulder [7hbka2] {Track 2}', 'Louisville [6urb6a] {Track 2}', 'Broomfield-116th [gwp3pb] {Track 2}', 'Downtown Westminster [6b4tdj] {Track 2}', 'Denver Union Station [2qtrdp] {Track 10}', 'Lincoln Park [dakcqj] {Track 1}', 'I-25 & Broadway [yydegq] {Track 1 Heavy}', 'Littleton-Downtown [qdpj57] {Track 1}', 'Sterling Ranch [56a6yc] {Track 1}', 'Castle Rock [7znh82] {Track 1}', 'North Colorado Springs [r6sfnm] {Track 2}', 'Colorado Springs [kaxvm3]', 'Fountain [xj796e]', 'Pueblo [xcgwpg]', 'Fountain [xj796e]', 'Colorado Springs [kaxvm3]', 'North Colorado Springs [r6sfnm] {Track 1}', 'Castle Rock [7znh82] {Track 2}', 'Sterling Ranch [56a6yc] {Track 2}', 'Littleton-Downtown [qdpj57] {Track 2}', 'I-25 & Broadway [yydegq] {Track 2 Heavy}', 'Lincoln Park [dakcqj] {Track 2}', 'Denver Union Station [2qtrdp] {Track 9}', 'Downtown Westminster [6b4tdj] {Track 1}', 'Broomfield-116th [gwp3pb] {Track 1}', 'Louisville [6urb6a] {Track 1}', 'Boulder [7hbka2] {Track 1}', 'Longmont [mm3q7p]', 'Loveland [37x6d8] {Track 1}'],
@@ -8561,6 +9205,12 @@ Segments = {
     },
     "KCAB / People Mover / CVG Airport": {
         "F": ['Main Terminal [zs6n4p] {Track 1}'],
+    },
+    "KCATA / KC Streetcar / Riverfront - UMKC": {
+        "F": ['Riverfront [9x357s]'],
+    },
+    "KCATA / Topeka Line / Kansas City - Topeka": {
+        "F": ['Kansas City Union Station [4b7n48] {Track 1}', 'Argentine [9cfdvj] {Track 2}', 'Shawnee [cn4bbb]', 'De Soto [r6t4ec] {Track 1}', 'Eudora [t8eptu] {Track 1}', 'Lawrence [whtkaw]', 'Topeka [emzxzv]', 'Lawrence [whtkaw]', 'Eudora [t8eptu] {Track 2}', 'De Soto [r6t4ec] {Track 2}', 'Shawnee [cn4bbb]', 'Argentine [9cfdvj] {Track 1}'],
     },
     "King County Metro / First Hill Streetcar / Occidental Mall - Capitol Hill": {
         "F": ['Occidental Mall [4pzu4f]'],
@@ -8772,9 +9422,6 @@ Segments = {
     "RTD / W Line / Union Station - Jefferson County": {
         "F": ['Denver Union Station [2qtrdp] {Track 10}', 'Ball Arena/Elitch Gardens [6yxb2a] {Track 1}', 'Empower Field at Mile High [c93gsd] {Track 1}', 'Auraria West [9gd6nq] {Track 1}', 'Decatur-Federal [cs558z] {Track 1}', 'Knox [yd77ny] {Track 1}', 'Perry [qcpahw] {Track 1}', 'Sheridan [p56hfe] {Track 1}', 'Lamar [chquwj] {Track 2}', 'Lakewood-Wadsworth [mndkwp] {Track 1}', 'Garrison [capryt] {Track 1}', 'Oak [e8aeke] {Track 1}', 'Federal Center [fsey8y] {Track 2}', 'Red Rocks College [3rpev4] {Track 1}', 'Jefferson County Government Center [h8asgc] {Track 3}', 'Red Rocks College [3rpev4] {Track 2}', 'Federal Center [fsey8y] {Track 3}', 'Oak [e8aeke] {Track 2}', 'Garrison [capryt] {Track 2}', 'Lakewood-Wadsworth [mndkwp] {Track 2}', 'Lamar [chquwj] {Track 1}', 'Sheridan [p56hfe] {Track 2}', 'Perry [qcpahw] {Track 2}', 'Knox [yd77ny] {Track 2}', 'Decatur-Federal [cs558z] {Track 2}', 'Auraria West [9gd6nq] {Track 2}', 'Empower Field at Mile High [c93gsd] {Track 2}', 'Ball Arena/Elitch Gardens [6yxb2a] {Track 2}'],
     },
-    "RideKC / KC Streetcar / Riverfront - UMKC": {
-        "F": ['Riverfront [9x357s]'],
-    },
     "Rio Metro / Rail Runner Express / Santa Fe - Belen": {
         "F": ['Santa Fe Depot [s5pcet]'],
     },
@@ -8921,6 +9568,12 @@ Segments = {
     },
     "~ Amtrak / Borealis / Chicago - Minneapolis / Fantasy +2": {
         "F": ['Minneapolis Target Field [4rs4vp]', 'St. Paul Union Depot [5j8mhy] {Track 2}'],
+    },
+    "~ Amtrak / Cascades / Vancouver - Eugene / Fantasy": {
+        "F": ['Vancouver Pacific Central Station [bgtzng] {Track 6}', 'Bellingham Fairhaven [n97h55] {Track 1}', 'Mt. Vernon [tu84qv]', 'Everett [jejduq] {Track 2}', 'Seattle King St Station [e9nwtv] {Track 3}', 'Tacoma Dome [qfmbjf] {Track 1}', 'Olympia-Lacey [dyub4z] {Track 1}', 'Centralia [vyknsk] {Track 1}', 'Kelso-Longview [yaqp2m] {Track 1}', 'Vancouver [dpyzqr] {Track 1}', 'Portland Union Station [n2kk4b] {Track 1}', 'Oregon City [qsg8y2]', 'Salem [b9gkgv]', 'Albany [xqg94e]', 'Eugene [k3kuf8]', 'Albany [xqg94e]', 'Salem [b9gkgv]', 'Oregon City [qsg8y2]', 'Portland Union Station [n2kk4b] {Track 2}', 'Vancouver [dpyzqr] {Track 2}', 'Kelso-Longview [yaqp2m] {Track 2}', 'Centralia [vyknsk] {Track 2}', 'Olympia-Lacey [dyub4z] {Track 2}', 'Tacoma Dome [qfmbjf] {Track 2}', 'Seattle King St Station [e9nwtv] {Track 3}', 'Everett [jejduq] {Track 1}', 'Mt. Vernon [tu84qv]', 'Bellingham Fairhaven [n97h55] {Track 2}'],
+    },
+    "~ Amtrak / Cascades / Vancouver - Eugene / Present": {
+        "F": ['Vancouver Pacific Central Station [bgtzng] {Track 6}', 'Bellingham Fairhaven [n97h55] {Track 1}', 'Mt. Vernon [tu84qv]', 'Everett [jejduq] {Track 2}', 'Seattle King St Station [e9nwtv] {Track 3}', 'Tacoma Dome [qfmbjf] {Track 1}', 'Olympia-Lacey [dyub4z] {Track 1}', 'Centralia [vyknsk] {Track 1}', 'Kelso-Longview [yaqp2m] {Track 1}', 'Vancouver [dpyzqr] {Track 1}', 'Portland Union Station [n2kk4b] {Track 1}', 'Oregon City [qsg8y2]', 'Salem [b9gkgv]', 'Albany [xqg94e]', 'Eugene [k3kuf8]', 'Albany [xqg94e]', 'Salem [b9gkgv]', 'Oregon City [qsg8y2]', 'Portland Union Station [n2kk4b] {Track 2}', 'Vancouver [dpyzqr] {Track 2}', 'Kelso-Longview [yaqp2m] {Track 2}', 'Centralia [vyknsk] {Track 2}', 'Olympia-Lacey [dyub4z] {Track 2}', 'Tacoma Dome [qfmbjf] {Track 2}', 'Seattle King St Station [e9nwtv] {Track 3}', 'Everett [jejduq] {Track 1}', 'Mt. Vernon [tu84qv]', 'Bellingham Fairhaven [n97h55] {Track 2}'],
     },
     "~ Amtrak / Illini/Saluki / Chicago - Carbondale / Fantasy": {
         "F": ['Chicago Union Station [dfvd8t] {Track 18}', 'Homewood [p6grvx] {Track 1}', 'Kankakee [h54cbm]', 'Gilman [r74qt9] {Track 1}', 'Rantoul [2msn9f] {Track 1}', 'Champaign-Urbana [2yrut8]', 'Mattoon [rx5q8m] {Track 1}', 'Effingham [e8yuky]', 'Centralia [xfvf9k] {Track 1}', 'Du Quoin [mgxxjp] {Track 1}', 'Carbondale [g9hrmd]', 'Du Quoin [mgxxjp] {Track 2}', 'Centralia [xfvf9k] {Track 2}', 'Effingham [e8yuky]', 'Mattoon [rx5q8m] {Track 2}', 'Champaign-Urbana [2yrut8]', 'Rantoul [2msn9f] {Track 2}', 'Gilman [r74qt9] {Track 2}', 'Kankakee [h54cbm]', 'Homewood [p6grvx] {Track 2}'],
@@ -10813,6 +11466,200 @@ Segments = {
     },
     "~ KCAB / People Mover / CVG Airport / Present +2": {
         "F": ['Concourse A [sczspg] {Track 1}', 'Concourse B [s5wbq6] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy": {
+        "F": ['KCATA / KC Streetcar / Riverfront - UMKC'],
+        "Swap": [('Riverfront [9x357s]', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +1'), ('River Market [n3ptuq] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +2'), ('Delaware [kry7qr]', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +3'), ('North Loop [hxc5b2] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +4'), ('Library [z7g3js] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +5'), ('Metro Center [9pz8s3] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +6'), ('Power and Light [5a4q4r] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +7'), ('Kauffman Center [kfzyj6] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +8'), ('Union Station [ksu7g5] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +9'), ('WWI Museum & Memorial [zfnu92] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +10'), ('Union Hill [nfhjg6] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +11'), ('Armour [ueffgm] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +12'), ('Westport [u8v2rv] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +13'), ('Southmoreland [2aeh8a] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +14'), ('Art Museums [us3d8j] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +15'), ('Plaza [mxb2xu] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +16'), ('UMKC [v83k4v] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +17'), ('Plaza [mxb2xu] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +18'), ('Art Museums [us3d8j] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +19'), ('Southmoreland [2aeh8a] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +20'), ('Westport [u8v2rv] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +21'), ('Armour [ueffgm] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +22'), ('Union Hill [nfhjg6] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +23'), ('WWI Museum & Memorial [zfnu92] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +24'), ('Union Station [ksu7g5] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +25'), ('Kauffman Center [kfzyj6] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +26'), ('Power and Light [5a4q4r] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +27'), ('Metro Center [9pz8s3] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +28'), ('Library [z7g3js] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +29'), ('North Loop [hxc5b2] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +30'), ('City Market [38m4zv]', '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +31')],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +1": {
+        "F": ['Riverfront [9x357s]', 'River Market [n3ptuq] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +10": {
+        "F": ['WWI Museum & Memorial [zfnu92] {Track 1}', 'Union Hill [nfhjg6] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +11": {
+        "F": ['Union Hill [nfhjg6] {Track 1}', 'Armour [ueffgm] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +12": {
+        "F": ['Armour [ueffgm] {Track 1}', 'Westport [u8v2rv] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +13": {
+        "F": ['Westport [u8v2rv] {Track 1}', 'Southmoreland [2aeh8a] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +14": {
+        "F": ['Southmoreland [2aeh8a] {Track 1}', 'Art Museums [us3d8j] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +15": {
+        "F": ['Art Museums [us3d8j] {Track 1}', 'Plaza [mxb2xu] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +16": {
+        "F": ['Plaza [mxb2xu] {Track 1}', 'UMKC [v83k4v] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +17": {
+        "F": ['UMKC [v83k4v] {Track 1}', 'Plaza [mxb2xu] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +18": {
+        "F": ['Plaza [mxb2xu] {Track 2}', 'Art Museums [us3d8j] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +19": {
+        "F": ['Art Museums [us3d8j] {Track 2}', 'Southmoreland [2aeh8a] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +2": {
+        "F": ['River Market [n3ptuq] {Track 1}', 'Delaware [kry7qr]'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +20": {
+        "F": ['Southmoreland [2aeh8a] {Track 2}', 'Westport [u8v2rv] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +21": {
+        "F": ['Westport [u8v2rv] {Track 2}', 'Armour [ueffgm] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +22": {
+        "F": ['Armour [ueffgm] {Track 2}', 'Union Hill [nfhjg6] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +23": {
+        "F": ['Union Hill [nfhjg6] {Track 2}', 'WWI Museum & Memorial [zfnu92] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +24": {
+        "F": ['WWI Museum & Memorial [zfnu92] {Track 2}', 'Union Station [ksu7g5] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +25": {
+        "F": ['Union Station [ksu7g5] {Track 2}', 'Kauffman Center [kfzyj6] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +26": {
+        "F": ['Kauffman Center [kfzyj6] {Track 2}', 'Power and Light [5a4q4r] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +27": {
+        "F": ['Power and Light [5a4q4r] {Track 2}', 'Metro Center [9pz8s3] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +28": {
+        "F": ['Metro Center [9pz8s3] {Track 2}', 'Library [z7g3js] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +29": {
+        "F": ['Library [z7g3js] {Track 2}', 'North Loop [hxc5b2] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +3": {
+        "F": ['Delaware [kry7qr]', 'North Loop [hxc5b2] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +30": {
+        "F": ['North Loop [hxc5b2] {Track 2}', 'City Market [38m4zv]'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +31": {
+        "F": ['City Market [38m4zv]', 'River Market [n3ptuq] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +4": {
+        "F": ['North Loop [hxc5b2] {Track 1}', 'Library [z7g3js] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +5": {
+        "F": ['Library [z7g3js] {Track 1}', 'Metro Center [9pz8s3] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +6": {
+        "F": ['Metro Center [9pz8s3] {Track 1}', 'Power and Light [5a4q4r] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +7": {
+        "F": ['Power and Light [5a4q4r] {Track 1}', 'Kauffman Center [kfzyj6] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +8": {
+        "F": ['Kauffman Center [kfzyj6] {Track 1}', 'Union Station [ksu7g5] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy +9": {
+        "F": ['Union Station [ksu7g5] {Track 1}', 'WWI Museum & Memorial [zfnu92] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present": {
+        "F": ['KCATA / KC Streetcar / Riverfront - UMKC'],
+        "Swap": [('Riverfront [9x357s]', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +1'), ('River Market [n3ptuq] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +2'), ('Delaware [kry7qr]', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +3'), ('North Loop [hxc5b2] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +4'), ('Library [z7g3js] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +5'), ('Metro Center [9pz8s3] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +6'), ('Power and Light [5a4q4r] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +7'), ('Kauffman Center [kfzyj6] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +8'), ('Union Station [ksu7g5] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +9'), ('WWI Museum & Memorial [zfnu92] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +10'), ('Union Hill [nfhjg6] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +11'), ('Armour [ueffgm] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +12'), ('Westport [u8v2rv] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +13'), ('Southmoreland [2aeh8a] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +14'), ('Art Museums [us3d8j] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +15'), ('Plaza [mxb2xu] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +16'), ('UMKC [v83k4v] {Track 1}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +17'), ('Plaza [mxb2xu] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +18'), ('Art Museums [us3d8j] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +19'), ('Southmoreland [2aeh8a] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +20'), ('Westport [u8v2rv] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +21'), ('Armour [ueffgm] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +22'), ('Union Hill [nfhjg6] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +23'), ('WWI Museum & Memorial [zfnu92] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +24'), ('Union Station [ksu7g5] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +25'), ('Kauffman Center [kfzyj6] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +26'), ('Power and Light [5a4q4r] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +27'), ('Metro Center [9pz8s3] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +28'), ('Library [z7g3js] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +29'), ('North Loop [hxc5b2] {Track 2}', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +30'), ('City Market [38m4zv]', '~ KCATA / KC Streetcar / Riverfront - UMKC / Present +31')],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +1": {
+        "F": ['Riverfront [9x357s]', 'River Market [n3ptuq] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +10": {
+        "F": ['WWI Museum & Memorial [zfnu92] {Track 1}', 'Union Hill [nfhjg6] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +11": {
+        "F": ['Union Hill [nfhjg6] {Track 1}', 'Armour [ueffgm] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +12": {
+        "F": ['Armour [ueffgm] {Track 1}', 'Westport [u8v2rv] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +13": {
+        "F": ['Westport [u8v2rv] {Track 1}', 'Southmoreland [2aeh8a] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +14": {
+        "F": ['Southmoreland [2aeh8a] {Track 1}', 'Art Museums [us3d8j] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +15": {
+        "F": ['Art Museums [us3d8j] {Track 1}', 'Plaza [mxb2xu] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +16": {
+        "F": ['Plaza [mxb2xu] {Track 1}', 'UMKC [v83k4v] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +17": {
+        "F": ['UMKC [v83k4v] {Track 1}', 'Plaza [mxb2xu] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +18": {
+        "F": ['Plaza [mxb2xu] {Track 2}', 'Art Museums [us3d8j] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +19": {
+        "F": ['Art Museums [us3d8j] {Track 2}', 'Southmoreland [2aeh8a] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +2": {
+        "F": ['River Market [n3ptuq] {Track 1}', 'Delaware [kry7qr]'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +20": {
+        "F": ['Southmoreland [2aeh8a] {Track 2}', 'Westport [u8v2rv] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +21": {
+        "F": ['Westport [u8v2rv] {Track 2}', 'Armour [ueffgm] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +22": {
+        "F": ['Armour [ueffgm] {Track 2}', 'Union Hill [nfhjg6] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +23": {
+        "F": ['Union Hill [nfhjg6] {Track 2}', 'WWI Museum & Memorial [zfnu92] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +24": {
+        "F": ['WWI Museum & Memorial [zfnu92] {Track 2}', 'Union Station [ksu7g5] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +25": {
+        "F": ['Union Station [ksu7g5] {Track 2}', 'Kauffman Center [kfzyj6] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +26": {
+        "F": ['Kauffman Center [kfzyj6] {Track 2}', 'Power and Light [5a4q4r] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +27": {
+        "F": ['Power and Light [5a4q4r] {Track 2}', 'Metro Center [9pz8s3] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +28": {
+        "F": ['Metro Center [9pz8s3] {Track 2}', 'Library [z7g3js] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +29": {
+        "F": ['Library [z7g3js] {Track 2}', 'North Loop [hxc5b2] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +3": {
+        "F": ['Delaware [kry7qr]', 'North Loop [hxc5b2] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +30": {
+        "F": ['North Loop [hxc5b2] {Track 2}', 'City Market [38m4zv]'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +31": {
+        "F": ['City Market [38m4zv]', 'River Market [n3ptuq] {Track 2}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +4": {
+        "F": ['North Loop [hxc5b2] {Track 1}', 'Library [z7g3js] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +5": {
+        "F": ['Library [z7g3js] {Track 1}', 'Metro Center [9pz8s3] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +6": {
+        "F": ['Metro Center [9pz8s3] {Track 1}', 'Power and Light [5a4q4r] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +7": {
+        "F": ['Power and Light [5a4q4r] {Track 1}', 'Kauffman Center [kfzyj6] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +8": {
+        "F": ['Kauffman Center [kfzyj6] {Track 1}', 'Union Station [ksu7g5] {Track 1}'],
+    },
+    "~ KCATA / KC Streetcar / Riverfront - UMKC / Present +9": {
+        "F": ['Union Station [ksu7g5] {Track 1}', 'WWI Museum & Memorial [zfnu92] {Track 1}'],
     },
     "~ King County Metro / First Hill Streetcar / Occidental Mall - Capitol Hill / Fantasy": {
         "F": ['Occidental Mall [4pzu4f]', '5th & Jackson [snn4jk] {Track 1}', '7th & Jackson [k22xn5] {Track 2}', '12th & Jackson [54ewzy] {Track 2}', '14th & Washington [3y4kmq] {Track 2}', 'Yesler & Broadway [6dep5y] {Track 2}', 'Broadway & Terrace St [by5w7w] {Track 2}', 'Broadway & Marion [patvng] {Track 2}', 'Broadway & Pike-Pine [q5hztb] {Track 2}'],
@@ -15897,200 +16744,6 @@ Segments = {
     "~ RTD / R Line / RidgeGate - Peoria / Present +9": {
         "F": ['Belleview [ht7ykd] {Track 2}', 'Dayton [5z6gbx] {Track 1}'],
     },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy": {
-        "F": ['RideKC / KC Streetcar / Riverfront - UMKC'],
-        "Swap": [('Riverfront [9x357s]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +1'), ('River Market [n3ptuq] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +2'), ('Delaware [kry7qr]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +3'), ('North Loop [hxc5b2] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +4'), ('Library [z7g3js] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +5'), ('Metro Center [9pz8s3] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +6'), ('Power and Light [5a4q4r] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +7'), ('Kauffman Center [kfzyj6] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +8'), ('Union Station [ksu7g5] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +9'), ('WWI Museum & Memorial [zfnu92] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +10'), ('Union Hill [nfhjg6] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +11'), ('Armour [ueffgm] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +12'), ('Westport [u8v2rv] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +13'), ('Southmoreland [2aeh8a] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +14'), ('Art Museums [us3d8j] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +15'), ('Plaza [mxb2xu] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +16'), ('UMKC [v83k4v] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +17'), ('Plaza [mxb2xu] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +18'), ('Art Museums [us3d8j] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +19'), ('Southmoreland [2aeh8a] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +20'), ('Westport [u8v2rv] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +21'), ('Armour [ueffgm] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +22'), ('Union Hill [nfhjg6] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +23'), ('WWI Museum & Memorial [zfnu92] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +24'), ('Union Station [ksu7g5] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +25'), ('Kauffman Center [kfzyj6] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +26'), ('Power and Light [5a4q4r] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +27'), ('Metro Center [9pz8s3] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +28'), ('Library [z7g3js] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +29'), ('North Loop [hxc5b2] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +30'), ('City Market [38m4zv]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +31')],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +1": {
-        "F": ['Riverfront [9x357s]', 'River Market [n3ptuq] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +10": {
-        "F": ['WWI Museum & Memorial [zfnu92] {Track 1}', 'Union Hill [nfhjg6] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +11": {
-        "F": ['Union Hill [nfhjg6] {Track 1}', 'Armour [ueffgm] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +12": {
-        "F": ['Armour [ueffgm] {Track 1}', 'Westport [u8v2rv] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +13": {
-        "F": ['Westport [u8v2rv] {Track 1}', 'Southmoreland [2aeh8a] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +14": {
-        "F": ['Southmoreland [2aeh8a] {Track 1}', 'Art Museums [us3d8j] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +15": {
-        "F": ['Art Museums [us3d8j] {Track 1}', 'Plaza [mxb2xu] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +16": {
-        "F": ['Plaza [mxb2xu] {Track 1}', 'UMKC [v83k4v] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +17": {
-        "F": ['UMKC [v83k4v] {Track 1}', 'Plaza [mxb2xu] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +18": {
-        "F": ['Plaza [mxb2xu] {Track 2}', 'Art Museums [us3d8j] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +19": {
-        "F": ['Art Museums [us3d8j] {Track 2}', 'Southmoreland [2aeh8a] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +2": {
-        "F": ['River Market [n3ptuq] {Track 1}', 'Delaware [kry7qr]'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +20": {
-        "F": ['Southmoreland [2aeh8a] {Track 2}', 'Westport [u8v2rv] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +21": {
-        "F": ['Westport [u8v2rv] {Track 2}', 'Armour [ueffgm] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +22": {
-        "F": ['Armour [ueffgm] {Track 2}', 'Union Hill [nfhjg6] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +23": {
-        "F": ['Union Hill [nfhjg6] {Track 2}', 'WWI Museum & Memorial [zfnu92] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +24": {
-        "F": ['WWI Museum & Memorial [zfnu92] {Track 2}', 'Union Station [ksu7g5] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +25": {
-        "F": ['Union Station [ksu7g5] {Track 2}', 'Kauffman Center [kfzyj6] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +26": {
-        "F": ['Kauffman Center [kfzyj6] {Track 2}', 'Power and Light [5a4q4r] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +27": {
-        "F": ['Power and Light [5a4q4r] {Track 2}', 'Metro Center [9pz8s3] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +28": {
-        "F": ['Metro Center [9pz8s3] {Track 2}', 'Library [z7g3js] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +29": {
-        "F": ['Library [z7g3js] {Track 2}', 'North Loop [hxc5b2] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +3": {
-        "F": ['Delaware [kry7qr]', 'North Loop [hxc5b2] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +30": {
-        "F": ['North Loop [hxc5b2] {Track 2}', 'City Market [38m4zv]'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +31": {
-        "F": ['City Market [38m4zv]', 'River Market [n3ptuq] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +4": {
-        "F": ['North Loop [hxc5b2] {Track 1}', 'Library [z7g3js] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +5": {
-        "F": ['Library [z7g3js] {Track 1}', 'Metro Center [9pz8s3] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +6": {
-        "F": ['Metro Center [9pz8s3] {Track 1}', 'Power and Light [5a4q4r] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +7": {
-        "F": ['Power and Light [5a4q4r] {Track 1}', 'Kauffman Center [kfzyj6] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +8": {
-        "F": ['Kauffman Center [kfzyj6] {Track 1}', 'Union Station [ksu7g5] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy +9": {
-        "F": ['Union Station [ksu7g5] {Track 1}', 'WWI Museum & Memorial [zfnu92] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present": {
-        "F": ['RideKC / KC Streetcar / Riverfront - UMKC'],
-        "Swap": [('Riverfront [9x357s]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +1'), ('River Market [n3ptuq] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +2'), ('Delaware [kry7qr]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +3'), ('North Loop [hxc5b2] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +4'), ('Library [z7g3js] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +5'), ('Metro Center [9pz8s3] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +6'), ('Power and Light [5a4q4r] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +7'), ('Kauffman Center [kfzyj6] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +8'), ('Union Station [ksu7g5] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +9'), ('WWI Museum & Memorial [zfnu92] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +10'), ('Union Hill [nfhjg6] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +11'), ('Armour [ueffgm] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +12'), ('Westport [u8v2rv] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +13'), ('Southmoreland [2aeh8a] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +14'), ('Art Museums [us3d8j] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +15'), ('Plaza [mxb2xu] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +16'), ('UMKC [v83k4v] {Track 1}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +17'), ('Plaza [mxb2xu] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +18'), ('Art Museums [us3d8j] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +19'), ('Southmoreland [2aeh8a] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +20'), ('Westport [u8v2rv] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +21'), ('Armour [ueffgm] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +22'), ('Union Hill [nfhjg6] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +23'), ('WWI Museum & Memorial [zfnu92] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +24'), ('Union Station [ksu7g5] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +25'), ('Kauffman Center [kfzyj6] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +26'), ('Power and Light [5a4q4r] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +27'), ('Metro Center [9pz8s3] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +28'), ('Library [z7g3js] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +29'), ('North Loop [hxc5b2] {Track 2}', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +30'), ('City Market [38m4zv]', '~ RideKC / KC Streetcar / Riverfront - UMKC / Present +31')],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +1": {
-        "F": ['Riverfront [9x357s]', 'River Market [n3ptuq] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +10": {
-        "F": ['WWI Museum & Memorial [zfnu92] {Track 1}', 'Union Hill [nfhjg6] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +11": {
-        "F": ['Union Hill [nfhjg6] {Track 1}', 'Armour [ueffgm] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +12": {
-        "F": ['Armour [ueffgm] {Track 1}', 'Westport [u8v2rv] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +13": {
-        "F": ['Westport [u8v2rv] {Track 1}', 'Southmoreland [2aeh8a] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +14": {
-        "F": ['Southmoreland [2aeh8a] {Track 1}', 'Art Museums [us3d8j] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +15": {
-        "F": ['Art Museums [us3d8j] {Track 1}', 'Plaza [mxb2xu] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +16": {
-        "F": ['Plaza [mxb2xu] {Track 1}', 'UMKC [v83k4v] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +17": {
-        "F": ['UMKC [v83k4v] {Track 1}', 'Plaza [mxb2xu] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +18": {
-        "F": ['Plaza [mxb2xu] {Track 2}', 'Art Museums [us3d8j] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +19": {
-        "F": ['Art Museums [us3d8j] {Track 2}', 'Southmoreland [2aeh8a] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +2": {
-        "F": ['River Market [n3ptuq] {Track 1}', 'Delaware [kry7qr]'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +20": {
-        "F": ['Southmoreland [2aeh8a] {Track 2}', 'Westport [u8v2rv] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +21": {
-        "F": ['Westport [u8v2rv] {Track 2}', 'Armour [ueffgm] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +22": {
-        "F": ['Armour [ueffgm] {Track 2}', 'Union Hill [nfhjg6] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +23": {
-        "F": ['Union Hill [nfhjg6] {Track 2}', 'WWI Museum & Memorial [zfnu92] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +24": {
-        "F": ['WWI Museum & Memorial [zfnu92] {Track 2}', 'Union Station [ksu7g5] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +25": {
-        "F": ['Union Station [ksu7g5] {Track 2}', 'Kauffman Center [kfzyj6] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +26": {
-        "F": ['Kauffman Center [kfzyj6] {Track 2}', 'Power and Light [5a4q4r] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +27": {
-        "F": ['Power and Light [5a4q4r] {Track 2}', 'Metro Center [9pz8s3] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +28": {
-        "F": ['Metro Center [9pz8s3] {Track 2}', 'Library [z7g3js] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +29": {
-        "F": ['Library [z7g3js] {Track 2}', 'North Loop [hxc5b2] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +3": {
-        "F": ['Delaware [kry7qr]', 'North Loop [hxc5b2] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +30": {
-        "F": ['North Loop [hxc5b2] {Track 2}', 'City Market [38m4zv]'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +31": {
-        "F": ['City Market [38m4zv]', 'River Market [n3ptuq] {Track 2}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +4": {
-        "F": ['North Loop [hxc5b2] {Track 1}', 'Library [z7g3js] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +5": {
-        "F": ['Library [z7g3js] {Track 1}', 'Metro Center [9pz8s3] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +6": {
-        "F": ['Metro Center [9pz8s3] {Track 1}', 'Power and Light [5a4q4r] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +7": {
-        "F": ['Power and Light [5a4q4r] {Track 1}', 'Kauffman Center [kfzyj6] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +8": {
-        "F": ['Kauffman Center [kfzyj6] {Track 1}', 'Union Station [ksu7g5] {Track 1}'],
-    },
-    "~ RideKC / KC Streetcar / Riverfront - UMKC / Present +9": {
-        "F": ['Union Station [ksu7g5] {Track 1}', 'WWI Museum & Memorial [zfnu92] {Track 1}'],
-    },
     "~ Rio Metro / Rail Runner Express / Santa Fe - Belen / Fantasy": {
         "F": ['Santa Fe Depot [s5pcet]', 'South Capitol [u8de4y]', 'Zia Rd [9brss4]', 'Santa Fe County/NM 599 [q7jgt8]', 'Kewa Pueblo [ehbcat]', 'Sandoval County/US 550 [ung8nh]', 'Downtown Bernalillo [rkm7s5]', 'Sandia Pueblo [995a9x]', 'Los Ranchos/Journal Center [m5dx9w]', 'Montaño [zpt89x] {Track 1}', 'Alburuqerue Alvarado TC [ytwa5e] {Track 1}', 'Bernalillo County/International Sunport [z98w7d]', 'Isleta Pueblo [b98sbu]', 'Los Lunas [wx85vz]', 'Belen [e24rw5]', 'Los Lunas [wx85vz]', 'Isleta Pueblo [b98sbu]', 'Bernalillo County/International Sunport [z98w7d]', 'Alburuqerue Alvarado TC [ytwa5e] {Track 2}', 'Montaño [zpt89x] {Track 2}', 'Los Ranchos/Journal Center [m5dx9w]', 'Sandia Pueblo [995a9x]', 'Downtown Bernalillo [rkm7s5]', 'Sandoval County/US 550 [ung8nh]', 'Kewa Pueblo [ehbcat]', 'Santa Fe County/NM 599 [q7jgt8]', 'Zia Rd [9brss4]', 'South Capitol [u8de4y]'],
     },
@@ -16851,6 +17504,14 @@ Lines = {
                 "Cincinnati - Cleveland": {'Mode': 'Intercity Rail', 'Stations': 'Amtrak / Carnation / Cincinnati - Cleveland'},
             },
         },
+        "Cascades": {
+            "Fantasy": {
+                "Vancouver - Eugene": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Cascades / Vancouver - Eugene / Fantasy'},
+            },
+            "Present": {
+                "Vancouver - Eugene": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Cascades / Vancouver - Eugene / Present'},
+            },
+        },
         "Columbine": {
             "Fantasy": {
                 "Fort Collins - Pueblo": {'Mode': 'Intercity Rail', 'Stations': 'Amtrak / Columbine / Fort Collins - Pueblo', 'Color': '#00205B'},
@@ -17107,6 +17768,21 @@ Lines = {
             },
             "Present": {
                 "CVG Airport": {'Mode': 'Peoplemover', 'Stations': '~ KCAB / People Mover / CVG Airport / Present', 'Color': '#1852A4', 'Shuttle': True, 'Alt': [['Main Terminal [zs6n4p] {Track 1}', 'Main Terminal [zs6n4p] {Track 2}'], ['Concourse A [sczspg] {Track 1}', 'Concourse A [sczspg] {Track 2}'], ['Concourse B [s5wbq6] {Track 1}', 'Concourse B [s5wbq6] {Track 2}']]},
+            },
+        },
+    },
+    "KCATA": {
+        "KC Streetcar": {
+            "Fantasy": {
+                "Riverfront - UMKC": {'Mode': 'Streetcar', 'Stations': '~ KCATA / KC Streetcar / Riverfront - UMKC / Fantasy', 'Color': '#0082D6', 'Alt': [['UMKC [v83k4v] {Track 1}', 'UMKC [v83k4v] {Track 2}']]},
+            },
+            "Present": {
+                "Riverfront - UMKC": {'Mode': 'Streetcar', 'Stations': '~ KCATA / KC Streetcar / Riverfront - UMKC / Present', 'Color': '#0082D6', 'Alt': [['UMKC [v83k4v] {Track 1}', 'UMKC [v83k4v] {Track 2}']]},
+            },
+        },
+        "Topeka Line": {
+            "Fantasy": {
+                "Kansas City - Topeka": {'Mode': 'Heavy Rail', 'Stations': 'KCATA / Topeka Line / Kansas City - Topeka', 'Alt': [['Kansas City Union Station [4b7n48] {Track 1}', 'Kansas City Union Station [4b7n48] {Track 2}']]},
             },
         },
     },
@@ -17588,16 +18264,6 @@ Lines = {
             },
         },
     },
-    "RideKC": {
-        "KC Streetcar": {
-            "Fantasy": {
-                "Riverfront - UMKC": {'Mode': 'Streetcar', 'Stations': '~ RideKC / KC Streetcar / Riverfront - UMKC / Fantasy', 'Color': '#0082D6', 'Alt': [['UMKC [v83k4v] {Track 1}', 'UMKC [v83k4v] {Track 2}']]},
-            },
-            "Present": {
-                "Riverfront - UMKC": {'Mode': 'Streetcar', 'Stations': '~ RideKC / KC Streetcar / Riverfront - UMKC / Present', 'Color': '#0082D6', 'Alt': [['UMKC [v83k4v] {Track 1}', 'UMKC [v83k4v] {Track 2}']]},
-            },
-        },
-    },
     "Rio Metro": {
         "Rail Runner Express": {
             "Fantasy": {
@@ -17695,7 +18361,9 @@ Destinations = {
         '(ABQ) Albuquerque International Sunport': {"Location": (35.04748, -106.61671), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.abqsunport.com/wp-content/uploads/2020/08/Sunport-Observation-Deck2.jpg'},
         '(ALB) Albany International Airport': {"Location": (42.74561, -73.80948), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBg7bqHLtqFs2NpydX45mieaZHjThC5Lxzyb3k-oKpd9WAMp6cZdzMQccs&s=10'},
         '(ATL) Hartsfield-Jackson Atlanta International Airport': {"Location": (33.64082, -84.43261), "Stations": ['Airport [uxprss]'], "FutureStations": ['Airport [uxprss]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.remitly.com/blog/wp-content/uploads/2025/09/shutterstock_1749923102-1.jpg'},
+        '(AUA) Queen Beatrix International Airport': {"Location": (12.50393, -70.00773), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.caribjournal.com/wp-content/uploads/2025/04/aruba-airport-check-in.jpg'},
         '(AUS) Austin-Bergstrom International Airport': {"Location": (30.20216, -97.66694), "Exists": ['Present', 'Fantasy'], "Image": 'https://guidetoaustinarchitecture.com/wp-content/uploads/2021/12/ABIA-01-Tim-Griffith.jpg'},
+        '(BGI) Grantley Adams International Airport': {"Location": (13.07982, -59.48773), "Exists": ['Present', 'Fantasy'], "Image": 'https://gaia.bb/wp-content/uploads/2022/08/IMG_1184-2-scaled.jpg'},
         '(BIL) Billings-Logan International Airport': {"Location": (45.80386, -108.53710), "Exists": ['Present', 'Fantasy'], "Image": 'https://deeparrival.com/wp-content/uploads/2026/10/da-news-b-jfk-correction-50d9396f176ab5ba6ae87701fae6862a67517e81cf091c6cffb760115a97ebf9.jpg'},
         '(BLV) St. Louis MidAmerica Airport': {"Location": (38.54748, -89.81574), "Stations": ['MidAmerica Airport [tv2rhs]'], "FutureStations": ['MidAmerica Airport [tv2rhs]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://flymidamerica.com/wp-content/uploads/2021/01/BLV-Terminal.jpg'},
         '(BNA) Nashville International Airport': {"Location": (36.13143, -86.66943), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdECNr231lbTMTKyE0E0t5Kyb9uS3CHg-D3ZMGKFHtjgtE-K220TgWlMGm&s=10'},
@@ -17705,16 +18373,20 @@ Destinations = {
         '(BUR) Hollywood Burbank Airport': {"Location": (34.19831, -118.35740), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.burbankca.gov/documents/173607/0/Rendering.png/3264f33c-c7a8-143d-c5f4-bb350e2143c5?t=1697663786552&download=true'},
         '(BWI) Baltimore/Washington International Thurgood Marshall Airport': {"Location": (39.18113, -76.66785), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPLEoQPHtMyT1x9R04BFlPgY8lsjEUsZhhx7yRWeqC3moNTrK-gbRxSRM&s=10'},
         '(BZN) Bozeman Yellowstone International Airport': {"Location": (45.77840, -111.16122), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.rsandh.com/wp-content/uploads/2023/09/BZN_Fire_Place-01-scaled-aspect-ratio-1600-640.jpg'},
+        '(CJS) Aeropuerto Internacional de Ciudad Juárez': {"Location": (31.63586, -106.43531), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.istockphoto.com/id/2262405634/photo/benito-juarez-international-airport-ticketing-area.jpg?s=612x612&w=0&k=20&c=-eh0dpOz2uZpAh3ignvAEbyh01eHAAhtFiC8tYA9T18='},
         '(CLE) Cleveland Hopkins International Airport': {"Location": (41.41114, -81.83830), "Stations": ['Airport [c7gn2n]'], "FutureStations": ['Airport [c7gn2n]', 'Cleveland Airport [wdpvch]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.archpaper.com/wp-content/uploads/2026/10/CLEvolution_PostSecurityRecomposureArea_Rendering_10132026.jpg-scaled.jpg'},
         '(CLT) Charlotte Douglas International Airport': {"Location": (35.22064, -80.94396), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.greshamsmith.com/wp-content/uploads/2025/10/42095_00_N55_medium-1.jpg'},
         '(CMH) Columbus John Glenn International Airport': {"Location": (39.99804, -82.88391), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.axios.com/kd-SAEF7pAtIvO5a3TYnD87ziog=/0x23:2500x1429/1920x1080/2024/02/12/1707766512296.jpg'},
         '(CUN) Aeropuerto Internacional de Cancún': {"Location": (21.03975, -86.87430), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.cancuniairport.com/wp-content/uploads/2026/06/cancun-airport-departures.jpg'},
+        '(CUR) Curaçao International Airport': {"Location": (12.18484, -68.95688), "Exists": ['Present', 'Fantasy'], "Image": 'https://airport-world.com/wp-content/uploads/2023/09/AW4-2023-010923.jpg'},
         '(CVG) Cincinnati/Northern Kentucky International Airport': {"Location": (39.05333, -84.65616), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.ctfassets.net/38z8fjm5i4nh/3oc0AL3eczEiT58YasjbEg/02e8a5a1c881615981851213b6d6495a/2024-11-12_CVG_Content_Refresh_B-7.jpg'},
         '(DAB) Daytona Beach International Airport': {"Location": (29.18016, -81.05977), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/visitflorida/58963_zy2dwk4zk49th5az729fryxdob7st0hu_c9494a47-9cac-760a-1a8de7e1f0ed6fd9.jpg'},
         '(DAL) Dallas Love Field Airport': {"Location": (32.84443, -96.84978), "Exists": ['Fantasy'], "Image": 'https://southlandind.com/sites/default/files/styles/carousel_project/public/media/images/192_0.png?itok=bFjkk6Z0'},
+        '(DAY) Dayton International Airport': {"Location": (39.89905, -84.22116), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.bizj.us/view/img/13060946/2407697daydaytonbusinessjournal2025campaignarticleimages1600x9003*900xx1600-899-0-0.jpg'},
         '(DCA) Ronald Reagan Washington National Airport': {"Location": (38.85374, -77.04313), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsUWfSngRywMeLfiQ7UKUbFbF8Z_7I0NCc7d-2tmzY-B2tPdpO2NRetynv&s=10'},
         '(DEN) Denver International Airport': {"Location": (39.85877, -104.67371), "Stations": ['Denver Airport [suqyp8]'], "FutureStations": ['Denver Airport [suqyp8]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://denverite.com/cdn-cgi/image/width=3840,quality=75,format=auto/https://wp-denverite.s3.amazonaws.com/wp-content/uploads/sites/4/2025/11/251125-DENVER-INTERNATIONAL-AIRPORT-TRAVEL-TRANSPORTATION-AIRPORT-DIA-SECRET-INTERIOR-GARDEN-PUBLIC-ARTS-KEVINJBEATY-21.jpg'},
         '(DFW) Dallas Fort Worth International Airport': {"Location": (32.89754, -97.03578), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThCrnAyrtsU5mamh6u9xTgwKbJR9fYWaASvgyrg8Nl_ctuk16YbAlerl0&s=10'},
+        '(DRO) Aeropuerto Internacional de Durango': {"Location": (24.12612, -104.53391), "Exists": ['Present', 'Fantasy'], "Image": 'https://imengine.public.prod.dur.navigacloud.com/?uuid=f3b5e651-28aa-580d-9968-7fe5f345fae9&function=cover&type=preview&source=false&width=2000'},
         '(DSM) Des Moines International Airport': {"Location": (41.53268, -93.64844), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.bnim.com/wp-content/uploads/2023/07/des_moines_international_airport_terminal_planning_study-768x447.jpg'},
         '(DTW) Detroit Metropolitan Wayne County Airport': {"Location": (42.20829, -83.35698), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/4/41/DTW_McNamara_terminal_interior_%2829559579673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(ELP) El Paso International Airport': {"Location": (31.79918, -106.39576), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIbvRFBotGH22T7FAeVTVpcGm2cDsIgmVwet3d8f3iDiZAGg89NAHlBiqw&s=10'},
@@ -17722,7 +18394,9 @@ Destinations = {
         '(FAT) Fresno Yosemite International Airport': {"Location": (36.77150, -119.71853), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ0St_COpZbTbM-0FL8y_2Z4Vu46VTQLAjYxeTvU9UdNRM5wXM24utSRo&s=10'},
         '(FCA) Glacier Park International Airport': {"Location": (48.30756, -114.25273), "Exists": ['Present', 'Fantasy'], "Image": 'https://hagadone.media.clients.ellingtoncms.com/img/photos/2025/12/12/1231_LOC_DIL_end_of_year_tourism_airport-10_t1170.jpg?5cc718665ab672dba93d511ab4c682bb370e5f86'},
         '(FLL) Fort Lauderdale-Hollywood International Airport': {"Location": (26.07317, -80.15123), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.greshamsmith.com/wp-content/uploads/2024/04/40447-fort-lauderdale-airport-terminal-concourse-1800-1.jpg'},
+        '(FTW) Fort Wayne International Airport': {"Location": (40.98645, -85.18783), "Exists": ['Present', 'Fantasy'], "Image": 'https://meadhunt.com/wp-content/uploads/5-fort-wayne.jpg'},
         '(GDL) Aeropuerto Internacional de Guadalajara': {"Location": (20.52546, -103.30142), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvYM_KBxA_R8FHspl2dL3UxPz0dOKCM3NQ5bbGnzAOQMDxEuefe4yNVnae&s=10'},
+        '(GUA) Aeropuerto Internacional La Aurora': {"Location": (14.58819, -90.53015), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/d/d6/2025_Aeropuerto_Internacional_La_Aurora_-_Interior_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(GYY) Gary/Chicago International Airport': {"Location": (41.61774, -87.40842), "Exists": ['Present', 'Fantasy'], "Image": 'https://gary.capitalbnews.org/wp-content/uploads/2025/01/GaryChicagoInternationalAirport-scaled.jpg'},
         '(HAV) Habana José Martí International Airport': {"Location": (22.99779, -82.40767), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.havana-airport.org/wp-content/uploads/2019/09/3.jpg'},
         '(HOU) Houston William P. Hobby Airport': {"Location": (29.65413, -95.27659), "Exists": ['Present', 'Fantasy'], "Image": 'https://storage.googleapis.com/stateless-the-airchive/2023/05/IMG_5095-1.jpeg'},
@@ -17734,19 +18408,24 @@ Destinations = {
         '(JFK) New York John F. Kennedy International Airport': {"Location": (40.64257, -73.78766), "Exists": ['Present', 'Fantasy'], "Image": 'https://i.insider.com/6202c50abd50410019193c99?width=886&format=jpeg'},
         '(LAS) Las Vegas Harry Reid International Airport': {"Location": (36.08514, -115.15056), "FutureStations": ['Terminal 1 [5ugrgu]', 'Terminal 3 [sjsjk2]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/6/69/Baggage_claim_carousels_at_Harry_Reid_International_Airport_in_Las_Vegas%2C_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(LAX) Los Angeles International Airport': {"Location": (33.94472, -118.40391), "FutureStations": ['LAX/Metro Transit Center [ujspyk]'], "Exists": ['Fantasy'], "Image": 'https://www.flylax.com/sites/lax/files/styles/page_banner_full/public/2024-09/8.jpg?itok=Swt_tt1w'},
+        '(LEX) Lexington Blue Grass Airport': {"Location": (38.03740, -84.59848), "Exists": ['Present', 'Fantasy'], "Image": 'https://cloudfront-us-east-1.images.arcpublishing.com/gray/V7YWKDMWDBC3BNXAWKFXR6OCVI.jpg'},
         '(LGA) New York LaGuardia Airport': {"Location": (40.77325, -73.87226), "Exists": ['Fantasy'], "Image": 'https://thumbs.6sqft.com/wp-content/uploads/2020/06/10135655/Terminal-B-arrivals-and-departures-3.jpg?w=1560&format=webp'},
         '(LIT) Little Rock Bill and Hillary Clinton National Airport': {"Location": (34.72858, -92.22057), "Exists": ['Present', 'Fantasy'], "Image": 'https://aviatorinsider.com/wp-content/uploads/2022/11/bill-and-hillary-clinton-national-airport-3.jpg'},
+        '(MBJ) Sangster International Airport': {"Location": (18.49859, -77.91627), "Exists": ['Present', 'Fantasy'], "Image": 'https://thedesignsolution.co.uk/wp-content/uploads/2019/05/tds_architecture_montego-bay_01.jpg'},
         '(MCI) Kansas City International Airport': {"Location": (39.29834, -94.71921), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.visitkc.com/uploads/2025/02/d5f25c51-fe1a-4ec4-8a04-a1fe75435bcc.jpg'},
         '(MCO) Orlando International Airport': {"Location": (28.43122, -81.30784), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSq6L-rl5jGEjWnE4lVlKovUH223OVc8k8ONhBkigd41U222j_smPtVuf-&s=10'},
         '(MDW) Chicago Midway International Airport': {"Location": (41.78844, -87.74051), "Stations": ['Midway [9ggmf8]'], "FutureStations": ['Midway [9ggmf8]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9sDH78yHLHN9F09_UocJdL1C5p43R8yyAl_KWEUkOWiBGduC7FQicdh_H&s=10'},
         '(MEM) Memphis Frederick W. Smith International Airport': {"Location": (35.04435, -89.98162), "Exists": ['Present', 'Fantasy'], "Image": 'https://i0.wp.com/flymemphis.com/wp-content/uploads/2022/02/cropped-Concourse-Day-1-220-modernization-page-header.jpg?w=3840&ssl=1'},
         '(MEX) Aeropuerto Internacional de la Ciudad de México': {"Location": (19.43511, -99.08314), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.adsttc.com/media/images/5407/ae65/c07a/8070/e400/0053/newsletter/2223_FP516448_medium.jpg?1409789533'},
+        '(MGA) Aeropuerto Internacional Augusto C. Sandino': {"Location": (12.14453, -86.17132), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/3/31/Sandino_International_Airport_-_Sculptures.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(MIA) Miami International Airport': {"Location": (25.79504, -80.27908), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.miami-airport.com/images/pic_pages_noname002_NTD.jpg'},
         '(MKE) Milwaukee Mitchell International Airport': {"Location": (42.94792, -87.90204), "Exists": ['Fantasy'], "Image": 'https://milwaukeerecord.com/wp-content/uploads/2025/07/mkeairportterminal252.jpg'},
         '(MSO) Missoula Montana Airport': {"Location": (46.91923, -114.08435), "Exists": ['Present', 'Fantasy'], "Image": 'https://ae.design/wp-content/uploads/2023/10/interior-design-airport-terminal-missoula-montana-airport-ae-design.webp?ver=1741100765'},
         '(MSP) Minneapolis-St. Paul International Airport': {"Location": (44.88289, -93.21018), "Stations": ['Terminal 1 [8thb65]', 'Terminal 2 [pnxh3z]'], "FutureStations": ['Terminal 1 [8thb65]', 'Terminal 2 [pnxh3z]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://metroairports.org/sites/default/files/styles/exo_style_57ade2f58666cdbc6f5d67/public/2023-08/MSP%20560x475.jpg?h=29ecc4d4&itok=LkK-yPle'},
         '(MSY) New Orleans Louis Armstrong International Airport': {"Location": (29.99627, -90.25516), "Exists": ['Present', 'Fantasy'], "Image": 'https://res.cloudinary.com/simpleview/image/upload/v1690909498/clients/neworleans/J_Stephen_Young_Photographer_20191111_130158_6355f7f0-dc28-40a1-bc42-c93960065365.jpg'},
         '(MTY) Aeropuerto Internacional de Monterrey': {"Location": (25.77724, -100.11499), "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mexico_monterrey_airport_9.jpg/250px-Mexico_monterrey_airport_9.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail'},
+        '(MXL) Aeropuerto Internacional de Mexicali': {"Location": (32.62866, -115.24786), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.aeropuertosgap.com.mx/en/image-galery/12-mexicali/detail/167-mexicali.html?tmpl=component&phocadownload=2'},
+        '(NAS) Lynden Pindling International Airport': {"Location": (25.05003, -77.46616), "Exists": ['Present', 'Fantasy'], "Image": 'https://nassaulpia.com/wp-content/uploads/2025/06/Interior-Airport-Sculpture-Artwork-min-scaled.jpg'},
         '(NLU) Mexico City Felipe Ángeles International Airport': {"Location": (19.73415, -99.02450), "Exists": ['Present', 'Fantasy'], "Image": 'https://api.airportir.com/assets/article/investor-spotlight/feature-images/mod-mexico-felipe-angeles-lead-pic__FocusFillWyIwLjAwIiwiMC4wMCIsMTI4MCw3MjBd.jpg'},
         '(OAK) Oakland San Francisco Bay Airport': {"Location": (37.71279, -122.21395), "Exists": ['Present', 'Fantasy'], "Image": 'https://oaklandside.org/wp-content/uploads/2024/05/08_26_20oakland_airport-27.jpeg'},
         '(OKC) Oklahoma City Will Rogers International Airport': {"Location": (35.39528, -97.59610), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2022/05/14_03021_00_N15_print.jpg'},
@@ -17756,11 +18435,12 @@ Destinations = {
         '(ORF) Norfolk International Airport': {"Location": (36.89828, -76.20449), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkECqT-Hdt9c7T34jM1yphJo82tIdFaOSwn-8lZ4KuJQ&s'},
         '(PAE) Seattle Paine Field International Airport': {"Location": (47.90814, -122.28139), "Exists": ['Present', 'Fantasy'], "Image": 'https://populous.com/uploads/2025/07/PAE_Passenger-waiting-Mike-Siegel-The-Seattle-Times.jpg'},
         '(PBI) West Palm Beach International Airport': {"Location": (26.68574, -80.09281), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.thepalmbeaches.com/wp-content/uploads/2022/11/PBIA_1_0.jpg'},
-        '(PDX) Portland International Airport': {"Location": (45.58921, -122.59365), "Exists": ['Present', 'Fantasy'], "Image": 'https://imgproxy.divecdn.com/flexFEVbGDwX-x5J4eytAhuQE4jkthMtoFmGhEnI3X8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9QRFhfQWlycG9ydF9NYWluX1Rlcm1pbmFsLmpwZw==.webp'},
+        '(PDX) Portland International Airport': {"Location": (45.58921, -122.59365), "Stations": ['Portland International Airport [xmdkpq]'], "FutureStations": ['Portland International Airport [xmdkpq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://imgproxy.divecdn.com/flexFEVbGDwX-x5J4eytAhuQE4jkthMtoFmGhEnI3X8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9QRFhfQWlycG9ydF9NYWluX1Rlcm1pbmFsLmpwZw==.webp'},
         '(PHL) Philadelphia International Airport': {"Location": (39.87618, -75.24294), "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/PHL_AIRPORT_%287507146218%29.jpg/330px-PHL_AIRPORT_%287507146218%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail'},
         '(PHX) Phoenix Sky Harbor International Airport': {"Location": (33.43542, -111.99801), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.way.com/parking/guide/wp-content/uploads/2026/05/Phoenix-Airport.jpg'},
         '(PIT) Pittsburgh International Airport': {"Location": (40.49576, -80.24726), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.pittsburghmagazine.com/content/uploads/2025/09/q/y/tmp-arrivals-constellation-lightingwebp.jpeg'},
         '(PTY) Panama Tocumen International Airport': {"Location": (9.06684, -79.38704), "Exists": ['Present', 'Fantasy'], "Image": 'https://courtneymuro.com/wp-content/smush-webp/2025/12/Airport-Lounge-Copa-Cabana-Panama-CityIMG_1744.jpg.webp'},
+        '(PUJ) Aeropuerto Internacional de Punta Cana': {"Location": (18.56227, -68.36847), "Exists": ['Present', 'Fantasy'], "Image": 'https://live.staticflickr.com/1219/1438848419_4c6dd400e7_b.jpg'},
         '(PVD) Rhode Island T.F. Green International Airport': {"Location": (41.72351, -71.42698), "Exists": ['Present', 'Fantasy'], "Image": 'https://avgeek.travel/images/t-f-green-providence-airport-pvd-interior.jpg'},
         '(RDU) Raleigh-Durham International Airport': {"Location": (35.87976, -78.78555), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnzMoRjC-Z-PnmQRaD7HcdoCsh9V-W00yk1oYtfEB78ApUgJYvm0VMgR4&s=10'},
         '(RIC) Richmond International Airport': {"Location": (37.50826, -77.33279), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.grpva.com/wp-content/uploads/2024/08/Website-headers-1-1.jpg'},
@@ -17770,20 +18450,26 @@ Destinations = {
         '(SAT) San Antonio International Airport': {"Location": (29.52698, -98.47213), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmACXUrH74-ZyHGk9TGi3hlmELCysjl6maIic3ydEig8VPP7P8TJ438as&s=10'},
         '(SBN) South Bend International Airport': {"Location": (41.70084, -86.31252), "Stations": ['South Bend Airport [jkqbb4]'], "FutureStations": ['South Bend Airport [jkqbb4]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://flysbn.com/wp-content/uploads/2023/07/10.jpg'},
         '(SDF) Louisville Muhammad Ali International Airport': {"Location": (38.18563, -85.74156), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.bizj.us/view/img/11603082/louisville-international-airportsmart-led-signs*1200xx1440-1080-40-0.jpg'},
+        '(SDQ) Aeropuerto Internacional Las Américas': {"Location": (18.43055, -69.67632), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.bus-ex.com/sites/default/files/2019-09/ports-of-entry-feat.jpg'},
         '(SEA) Seattle-Tacoma International Airport': {"Location": (47.44487, -122.30144), "Stations": ['SeaTac/Airport [caaxtu]'], "FutureStations": ['SeaTac/Airport [caaxtu]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.portseattle.org/sites/default/files/styles/detailpageimagesize/public/2023-09/SEATAC_Interior_View01_ERA-co_Adjusted.jpg?itok=Xhx1mhGs'},
         '(SFO) San Francisco International Airport': {"Location": (37.61709, -122.38333), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,q_75,w_1200/v1/crm/sanmateoca/IT-main-hall-ab49e4815056a36_ab49e69d-5056-a36a-0bf200caa91424fa.jpg'},
         '(SJC) San Jose Mineta International Airport': {"Location": (37.36951, -121.92953), "Exists": ['Fantasy'], "Image": 'https://static1.gensler.com/uploads/hero_element/61/thumb_desktop/thumbs/project-mineta-san-jose-international-airport-02-2000x1125_1651684704_1024x576.jpg'},
+        '(SJD) Aeropuerto Internacional de Los Cabos': {"Location": (23.16267, -109.71783), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.prod.website-files.com/5f3a0b3ec3b70c2e8bc485d0/5f3b29adb0c189e5fb870b00_06%20-%20sanzpont%20%5Barquitectura%5D%20-%20A%CC%81rea%20Comercial%20Aeropuerto%20San%20Jose%CC%81%20del%20Cabo.jpg'},
         '(SJO) San Jose Juan Santamaría International Airport': {"Location": (9.99800, -84.20375), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.twoweeksincostarica.com/wp-content/uploads/2021/06/Juan-Santamaria-International-Airport.jpg'},
         '(SJU) San Juan Luis Munoz Marin International Airport': {"Location": (18.43902, -66.00419), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFJhEiRJHF7_knrQ8cbl4gPnPwl5xA69_Ju61evlqleQSBtIrMYqs2NFMB&s=10'},
         '(SLC) Salt Lake City International Airport': {"Location": (40.78568, -111.98509), "Exists": ['Present', 'Fantasy'], "Image": 'https://slcairport.com/assets/Uploads/Elements/PhotoGallery/Plaza-2-Sept-15-2020.jpg'},
         '(SMF) Sacramento International Airport': {"Location": (38.69440, -121.58881), "Exists": ['Present', 'Fantasy'], "Image": 'https://s28477.pcdn.co/wp-content/uploads/2020/06/Sacramento_2-984x554.jpg'},
         '(SNA) John Wayne Airport': {"Location": (33.67468, -117.86924), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.newportbeachindy.com/wp-content/uploads/2019/10/artscapes-JWA-call-for-artists-Terminal-B-Baggage-Claim-web.jpg'},
         '(SNS) Southern Nevada Supplemental Airport': {"Location": (35.68893, -115.35979), "Exists": ['Fantasy'], "Image": 'https://nevadacurrent.com/wp-content/uploads/2025/08/airport2-1.png'},
+        '(STI) Aeropuerto Internacional del Cibao': {"Location": (19.40224, -70.60186), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9rR2RlHJV7mzVVJhmEy83HrzjifC9BhV-wonex5baGI95CmrMnj5o90Y&s=10'},
         '(STL) St. Louis Lambert International Airport': {"Location": (38.74277, -90.36599), "Stations": ['Lambert Airport Terminal 1 [h7bvkr]', 'Lambert Airport Terminal 2 [pu4kxr]'], "FutureStations": ['Lambert Airport Terminal 1 [h7bvkr]', 'Lambert Airport Terminal 2 [pu4kxr]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://rbld.studio/wp-content/uploads/2016/11/lambert_terminal-hero.jpg'},
+        '(SXF) Sioux Falls Regional Airport': {"Location": (43.58028, -96.73145), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.sfairport.com/hubfs/Airport%20Photos/resize_206.jpg'},
         '(SYR) Syracuse Hancock International Airport': {"Location": (43.11392, -76.11151), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/fingerlakesvc/Syracuse-airport_23B9CBBE-5056-B3A8-49FDC30BA903DC74-23b9cb0c5056b3a_23b9cc2d-5056-b3a8-49019db0a05f10c7.jpg'},
+        '(TGU) Aeropuerto Toncontín': {"Location": (14.06077, -87.21932), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.roafly.com/blog-covers/honduras-airport-customs-rules.webp'},
         '(TIJ) Aeropuerto Internacional de Tijuana': {"Location": (32.54609, -116.97558), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPiphDN2zIC79SqIy_SdHe9mcIjXlxZU5VOCS1IWuMxkiFqFjMCq0YWRz5&s=10'},
         '(TPA) Tampa International Airport': {"Location": (27.98002, -82.53462), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2019/05/Tampa-International-Airport-Expansion-Interior-2-1900-1600x1069.jpg'},
         '(TUL) Tulsa International Airport': {"Location": (36.19057, -95.88945), "Exists": ['Present', 'Fantasy'], "Image": 'https://flytulsa.com/wp-content/uploads/2023/02/Schwab-Hall-1.jpg'},
+        '(TUS) Tucson International Airport': {"Location": (32.12047, -110.93766), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.sundt.com/wp-content/uploads/2019/07/Tucson-International-Airport-Terminal-Optimization-1024x577.png'},
         '(YEG) Edmonton International Airport': {"Location": (53.30733, -113.58471), "Exists": ['Present', 'Fantasy'], "Image": 'https://edifyedmonton.com/wp-content/uploads/EIA_InteriorTerminal.jpg'},
         '(YOB) Québec City Jean Lesage International Airport': {"Location": (46.79252, -71.38350), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.livingnomads.com/2021/11/23/Quebec-City-Jean-Lesage-International-Airport.jpg'},
         '(YOW) Ottawa Macdonald–Cartier International Airport': {"Location": (45.32254, -75.66765), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.flightradar24.com/blog/wp-content/uploads/2024/09/Ottawa.jpg'},
@@ -17843,6 +18529,7 @@ Destinations = {
         'Citrus College': {"Location": (34.13332, -117.88511), "Stations": ['APU/Citrus College [ucmh6n]'], "FutureStations": ['APU/Citrus College [ucmh6n]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIjELT1yNAY5LrC8a-BSa5f34jplRPZcKsM1aSFoX6cQ82ix09yy08rMe&s=10'},
         'City University of New York': {"Location": (40.75828, -73.99533), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.dasny.org/sites/default/files/project-story-images/Shepard%20Hall%2004.12.10%20020%20%28Large%29.jpg'},
         'Clark Atlanta University': {"Location": (33.74973, -84.41173), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.cau.edu/sites/default/files/styles/social_share_1600x900/public/2025-11/home-hero-desktop.jpg?h=315ec6ad&itok=LGsHYYGD'},
+        'Clark College': {"Location": (45.63497, -122.65171), "FutureStations": ['Clark College [xp9ygb]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://c1.staticflickr.com/2/1433/5136861872_f88a556912_z.jpg'},
         'Clemson University': {"Location": (34.67499, -82.84061), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6EjfWa6L9LWtwdrMEkmpBYJAnKpQ1b8JFneRNRKfFTZ8rdmmXQToUhPw&s=10'},
         'Colorado Mesa University': {"Location": (39.08049, -108.55340), "Stations": ['Grand Junction [2nebky]'], "FutureStations": ['Grand Junction [2nebky]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.appily.com/sites/default/files/styles/max_1200/public/images/hero/college/127556_hero.jpg?itok=lMCX2_Yt'},
         'Colorado School of Mines': {"Location": (39.75104, -105.22257), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgT5y58npMqJt7AvhwlNUuVgb4-7d6lMzMWGm459Ua-s99YIt-Ofzqq48&s=10'},
@@ -17934,13 +18621,15 @@ Destinations = {
         'Northwestern University': {"Location": (42.05645, -87.67526), "Stations": ['Foster [dphb53]', 'Noyes [gx9qcy]'], "FutureStations": ['Foster [dphb53]', 'Noyes [gx9qcy]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQOPRycpwHRS3cf0160QYPZDzDetDfeKmaEC12sRyAV6JLsuniB7lBirI_&s=10'},
         'Ohio Dominican University': {"Location": (39.99403, -82.93988), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGySyqlzXDDETUlH5rQjrdnoUyIhg5YeTgCZqQZ4jDyjmxfLoejIO-3Wo&s=10'},
         'Ohio University': {"Location": (39.32435, -82.10138), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.ohio.edu/sites/default/files/styles/max_1300x1300/public/2024-07/Living-Learning-Athens_Hero.jpg?itok=V6UD0jaA'},
+        'Oregon Health & Science University': {"Location": (45.49809, -122.68562), "Exists": ['Present', 'Fantasy'], "Image": 'https://iprsoftwaremedia.com/296/files/20180/Aerial%20Photogrpahy.jpg'},
         'Oregon State University': {"Location": (44.56180, -123.28226), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjhzsb45z98wqHSWg-uzWJNkhfv2br2i6we8UcgonOKWClzQzCLq7QB0Uy&s=10'},
         'Pasadena City College': {"Location": (34.14394, -118.11876), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.visitpasadena.com/imager/assets_simpleviewinc_com/simpleview/image/upload/crm/pasadenaca/Pasadena-City-College_38AFB336-D4C0-55FE-2C98539A73BE635F-38afab440cd1365_38afc888-f60b-df1e-6b97b4acc877face_e45adf5f6bc0c5c2a30a39868f44eab6.jpg'},
-        'Portland State University': {"Location": (45.51111, -122.68333), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIozElNrk_QKzP5ZWT3_3uDKK6KmlyBt1r1Cw4I-Kocb1zVnFqisYOiI&s=10'},
+        'Portland State University': {"Location": (45.51111, -122.68333), "Stations": ['PSU Urban Center/SW 6th & Montgomery [tdq7qe]', 'SW 5th & Montgomery [ybkwh7]'], "FutureStations": ['PSU Urban Center/SW 6th & Montgomery [tdq7qe]', 'SW 5th & Montgomery [ybkwh7]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIozElNrk_QKzP5ZWT3_3uDKK6KmlyBt1r1Cw4I-Kocb1zVnFqisYOiI&s=10'},
         'Princeton University': {"Location": (40.34309, -74.65507), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/24/5e/fa/caption.jpg?w=674&h=446&s=1'},
         'Purdue University': {"Location": (40.42370, -86.92119), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9_VYidI9MAAf2XdJXVJ1xWD72H4Yx237-ha3b7m6pq54Ean8GrdujMB4&s=10'},
         "Queen's University": {"Location": (44.22527, -76.49514), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCWYMGNs2n5mLg2ofckMiKNftix_8OapxJxrxKx1V4uoWQRW-hXKLL70nQ&s=10'},
         'Red Deer Polytechnic': {"Location": (52.24639, -113.82728), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOAv-0XmDL3io8L8MhYGkPRPVQTKevb8OZdECfciBm_Lqm0dJUddmPuUk&s=10'},
+        'Reed College': {"Location": (45.48084, -122.63262), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.reed.edu/newsroom/assets/images/press-releases/2024/old-dorm-block-dusk.jpg'},
         'Rice University': {"Location": (29.71683, -95.40355), "Exists": ['Present', 'Fantasy'], "Image": 'https://collegeguide.texasmonthly.com/wp-content/uploads/sites/4/2022/02/Rice-University-1-scaled.jpg'},
         'Rochester Institute of Technology': {"Location": (43.08473, -77.67152), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.rit.edu/_assets/images/og-image.jpg'},
         'Rutgers University': {"Location": (40.74169, -74.17418), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.newark.rutgers.edu/sites/default/files/2022-08/lg_NR17NewarkFall0185N_0-1.jpg'},
@@ -18111,6 +18800,7 @@ Destinations = {
         'Western University': {"Location": (43.00959, -81.27373), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.uwo.ca/img/about/bnr/about_western_mobile.jpg'},
         'Wilfrid Laurier University Brantford Campus': {"Location": (43.14084, -80.26223), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCHpLodgaV9XGYvkTE-SbPpv0fXNs0CaTA13WFtUgG3ST66Epzr9nDh_Fz&s=10'},
         'Wilfrid Laurier University Waterloo Campus': {"Location": (43.47389, -80.52950), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.wlu.ca/_common/photo-galleries/future-students/gallery-images/laurier-alumni-field-aerial-shot-in-fall.jpg'},
+        'Willamette University': {"Location": (44.93523, -123.03071), "Stations": ['Salem [b9gkgv]'], "FutureStations": ['Salem [b9gkgv]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.commonapp.org/static/15d11487ba71b78c750761ebd495215d/willamette-university_298.png'},
         'Winona State University': {"Location": (44.04739, -91.64328), "Stations": ['Winona [qcb8s9]'], "FutureStations": ['Winona [qcb8s9]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://news.winona.edu/wp-content/uploads/2025/10/WSU-Campus-Drone-Kryzsko-Commons.png'},
         'Woodbury University': {"Location": (34.20808, -118.34116), "Exists": ['Present', 'Fantasy'], "Image": 'https://woodbury.edu/wp-content/uploads/2018/09/Discover-Woodbury-e1541099418755.jpg'},
         'Wright State University': {"Location": (39.78462, -84.05873), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.appily.com/sites/default/files/styles/max_1200/public/images/hero/college/206604_hero.jpg?itok=THQ7D7b-'},
@@ -18389,6 +19079,7 @@ Destinations = {
         'Jon M. Huntsman Center': {"Location": (40.76205, -111.83874), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Futahutes.com%2Fimages%2F2021%2F1%2F29%2F2020_Campus_Scenics_Huntsman_Full_Frame.JPG&height=300&type=webp'},
         'Jordan-Hare Stadium': {"Location": (32.60220, -85.48912), "Exists": ['Present', 'Fantasy'], "Image": 'https://auburntigers.com/imgproxy/viXEfrLguntMDIiju99QBdePnkxkzI4lJRsrK1KXpVI/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2F1YnVybi1wcm9kLzIwMjUvMTAvMTcvTjBYSEhYN0J4bFNVYXlHM0VYNmM3ZDZJTUdTWlBmOTdIZk1SQjF6RS5qcGc.jpg'},
         'Joseph A. Floreano Rochester Riverside Convention Center': {"Location": (43.15587, -77.60905), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBxEe0yThiLU585wemprJ1dMZBJro-5UuYTRXUp4n9B5wjLg5bAN5AGUg&s=10'},
+        'Joyce Center': {"Location": (41.69841, -86.23134), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.greenroofs.com/wp-content/uploads/2022/08/University-of-Notre-Dame-Joyce-1024x683.jpg'},
         'KFC Yum! Center': {"Location": (38.25782, -85.75386), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.kfcyumcenter.com/assets/img/IMG_1663-2-8b5290f11b.jpg'},
         'Kansas City Convention Center': {"Location": (39.09796, -94.58638), "Stations": ['Power and Light [5a4q4r]'], "FutureStations": ['Power and Light [5a4q4r]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj3QwrHFPXNnMoG-KJYDEnQUxH5xCRd8VW3DLMhMoOWgSAEXP68nQb0hA&s=10'},
         'Kansas Speedway': {"Location": (39.11698, -94.83438), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.visitkc.com/uploads/2025/02/c9a02c92-3396-4872-85c5-1488b5fe872d-1200x800.jpg'},
@@ -18463,7 +19154,7 @@ Destinations = {
         'Mid-South Coliseum': {"Location": (35.11832, -89.98041), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMCKWjyp9vNBWI21kBAYMMl2GLa7OXIAH08p6UuBS2bTX3uuz-PJ9n74k&s=10'},
         'Minneapolis Convention Center': {"Location": (44.96980, -93.27367), "Stations": ['Government Plaza [hh387h]', 'Nicollet Mall [xjqc7y]'], "FutureStations": ['Government Plaza [hh387h]', 'Nicollet Mall [xjqc7y]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.themeetingmagazines.com/wp-content/uploads/2021/05/Minneapolis-Convention-Center-Front-Entrance-700px.jpg'},
         'Mobile Convention Center': {"Location": (30.69159, -88.03855), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeDFE2fRekAadibgco9tp5H3mtxzt5jDkQhZCuW588tDLcI5BwMxj-0SI&s=10'},
-        'Moda Center': {"Location": (45.53156, -122.66684), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.prod.website-files.com/62aa5d3f408f16380f0ddb52/62be0b2aafe7b2f9f3c7d711_moda.jpg'},
+        'Moda Center': {"Location": (45.53156, -122.66684), "Stations": ['Interstate/Rose Quarter [aw36mq]'], "FutureStations": ['Interstate/Rose Quarter [aw36mq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.prod.website-files.com/62aa5d3f408f16380f0ddb52/62be0b2aafe7b2f9f3c7d711_moda.jpg'},
         'Mohegan Arena at Casey Plaza': {"Location": (41.24049, -75.84857), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_5DMhkXyhq07ARBS0PqzzlE9EemxATWVPCsaY9o1UUZzqpgfHT2Za10GP&s=10'},
         'Montgomery Riverwalk Stadium': {"Location": (32.38191, -86.31066), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSak7qZ6jGWrE_8hI0lleLd5W2FR38Ei5TiCrXswghT1-WdWgN81UcT_tv6&s=10'},
         'Moody Center': {"Location": (30.28096, -97.73066), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.architectmagazine.com/wp-content/uploads/sites/5/2023/alpolic-1200x800-hero-moody-center.jpg'},
@@ -18493,7 +19184,7 @@ Destinations = {
         'Oneok Field': {"Location": (36.16054, -95.98825), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/tulsa/ONEOK-Field-015e7f5a5056a36_015e85c6-5056-a36a-0a397ba430192f16.jpg'},
         'Oracle Park': {"Location": (37.77836, -122.38991), "Exists": ['Present', 'Fantasy'], "Image": 'https://populous.com/uploads/2018/01/GettyImages-1387843786-Do-not-use-after-31MAR2025.jpg'},
         'Orange County Convention Center': {"Location": (28.42471, -81.46993), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRal5um7U5bMuhVYR_GfMUvKDnYbml5-_JSSVevQ8kfoCXTNVhaY8uh9vw&s=10'},
-        'Oregon Convention Center': {"Location": (45.52853, -122.66300), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.oregonmetro.gov/sites/default/files/2025-09/oregon-convention-center-occ-exterior-towers-at-sunset.png'},
+        'Oregon Convention Center': {"Location": (45.52853, -122.66300), "Stations": ['Convention Center [rz3jup]', 'Rose Quarter Transit Center [wdf9jj]'], "FutureStations": ['Convention Center [rz3jup]', 'Rose Quarter Transit Center [wdf9jj]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.oregonmetro.gov/sites/default/files/2025-09/oregon-convention-center-occ-exterior-towers-at-sunset.png'},
         'Oriole Park at Camden Yards': {"Location": (39.28351, -76.62190), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmUG6mMZ_mww9GH1mpnXQcSBnCHJZEzSzysXiH8KxOE3n24Y-TSiPBPCOv&s=10'},
         'PNC Park': {"Location": (40.44746, -80.00716), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCVZhKWBudpTGOz4tBImt0NdRovQGJvSmGaFmydPaAag&s=10'},
         'PPG Paints Arena': {"Location": (40.43930, -79.98955), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRanoPYjp50rmPZkHvPwmBfDEBGoW1D02avjzNmRVcQp6ARIDgCj6esaTVc&s=10'},
@@ -18517,7 +19208,7 @@ Destinations = {
         'Pitbull Stadium': {"Location": (25.75250, -80.37789), "Exists": ['Present', 'Fantasy'], "Image": 'https://localist-images.azureedge.net/photos/781190/card/f3f05bacf3842298ea311e8777838789c9ed4c12.jpg'},
         'Place Bell': {"Location": (45.55613, -73.72122), "Exists": ['Present', 'Fantasy'], "Image": 'https://enclav.ca/wp-content/uploads/place-bell-arena-laval-lemay-architecture-design-banner-2048x1018.webp'},
         'Polar Park': {"Location": (42.25713, -71.80022), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnpT8zLEe5sVyiX3Xe0Z0nLhvXoVK1MJZbztA-jPR8ew&s=10'},
-        'Portland Expo Center': {"Location": (45.60676, -122.68952), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.expocenter.org/sites/default/files/2026-10/expo-entrance-for-homepage-hero-component.png'},
+        'Portland Expo Center': {"Location": (45.60676, -122.68952), "Stations": ['Expo Center [5xg7v8]'], "FutureStations": ['Expo Center [5xg7v8]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.expocenter.org/sites/default/files/2026-10/expo-entrance-for-homepage-hero-component.png'},
         'Prairie Home Alliance Theater': {"Location": (40.69337, -89.59400), "Exists": ['Present', 'Fantasy'], "Image": 'https://s3.amazonaws.com/eventticketscenter/images/venues/5471-prairie-home-alliance-theater-at-peoria-civic-center-peoriail.webp'},
         'Princess Auto Stadium': {"Location": (49.80787, -97.14297), "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Winnipeg_CFL_football_stadium.jpg/1280px-Winnipeg_CFL_football_stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail'},
         'Principal Park': {"Location": (41.57988, -93.61624), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.desmoinesregister.com/gcdn/-mm-/430e87d42f4a5338a98b0bc908a1a5dff77ab2ce/c=6-0-2744-1547/local/-/media/2018/05/29/IAGroup/DesMoines/636631900879222738-0524-dsmdrone-03.jpg?width=700&height=396&fit=crop&format=pjpg&auto=webp'},
@@ -18525,7 +19216,7 @@ Destinations = {
         'Progressive Field': {"Location": (41.49589, -81.68529), "Stations": ['Tower City [rud5pw]'], "FutureStations": ['Tower City [rud5pw]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://images.axios.com/2H-IWSBHxMIi7GVbFzTw_ml5Pig=/325x0:1558x1233/1366x1366/2024/04/05/1712336624717.jpg'},
         'Prospera Place': {"Location": (49.89276, -119.49530), "Exists": ['Present', 'Fantasy'], "Image": 'https://prosperaplace.com/wp-content/uploads/2020/12/prosperaplace-1080.jpg'},
         'Protective Stadium': {"Location": (33.52754, -86.81024), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkhKAu9Drulq8QHS4Z1UBGqRJYoFLCuMNygoB46_s1HQ&s=10'},
-        'Providence Park': {"Location": (45.52153, -122.69179), "Exists": ['Present', 'Fantasy'], "Image": 'https://fohonline.com/site/wp-content/uploads/Prov-Park-2.png'},
+        'Providence Park': {"Location": (45.52153, -122.69179), "Stations": ['Providence Park [au6hb2]'], "FutureStations": ['Providence Park [au6hb2]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://fohonline.com/site/wp-content/uploads/Prov-Park-2.png'},
         'Prudential Center': {"Location": (40.73353, -74.17106), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO8QeFyb2eNXAKjdFQvSo1ntkJq9y1ch0NI5HpJHDf2FDPwOoCnkhd5o8&s=10'},
         'Q2 Stadium': {"Location": (30.38772, -97.71946), "Exists": ['Present', 'Fantasy'], "Image": 'https://s.hdnux.com/photos/01/52/20/05/27853166/6/ratio3x2_1920.jpg'},
         'RBC Convention Centre Winnipeg': {"Location": (49.88813, -97.14424), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRd0AGKA76XGJqomJwh65lBFT9xRlQ5Fyj6an4B5wRvkwEbUCJWyKkhnro&s=10'},
@@ -18644,7 +19335,7 @@ Destinations = {
         "Valley Children's Stadium": {"Location": (36.81538, -119.75807), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgobulldogs.com%2Fimages%2F2022%2F8%2F19%2F2022_05_01_FresnoState__SM00003_1_.jpg&height=300&type=webp'},
         'Van Andel Arena': {"Location": (42.96237, -85.67158), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQByYvEcX99pD6hs-TpzfaRWANGUZh0vzY3ihGZv7Xc4Cmd9CI884XhWsQ&s=10'},
         'Vancouver Convention Centre': {"Location": (49.28941, -123.11676), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF85SAZZ2gxcoRdo4pF4uy8HdkWOD0Mcoqrz2mPnukkO_oylIQhtVQur4&s=10'},
-        'Veterans Memorial Coliseum': {"Location": (45.53214, -122.66932), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Qt3gr4yxDiXdgkAObmbZTNHmctFEB2FUd_jcJpSXAAnAWqPKupXUUD34&s=10'},
+        'Veterans Memorial Coliseum': {"Location": (45.53214, -122.66932), "Stations": ['Interstate/Rose Quarter [aw36mq]'], "FutureStations": ['Interstate/Rose Quarter [aw36mq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Qt3gr4yxDiXdgkAObmbZTNHmctFEB2FUd_jcJpSXAAnAWqPKupXUUD34&s=10'},
         'Victory Field': {"Location": (39.76474, -86.16867), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.axios.com/GUn0I3FFbEOj2Gd1iQYU2rV79IA=/0x0:1358x1358/1920x1920/2026/04/24/1777037168068.jpeg'},
         'Viejas Arena': {"Location": (32.77402, -117.07464), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQotMnLZ-8qoVDIVZDFT8wGOAC2bkhMzGNZUrAOqqD8ngxKjR1EFVCXzm6O&s=10'},
         'VisitLethbridge.com Arena': {"Location": (49.66688, -112.80546), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPnzzYro4KhReL8uNMZCs6luSAKsLl41aYHk22GIRFtg&s=10'},
