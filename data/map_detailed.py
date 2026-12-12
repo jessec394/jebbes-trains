@@ -810,8 +810,9 @@ Stations = {
             'Track 2': {'Location': (42.36624, -83.07064), 'Span': [(42.36616, -83.07058), (42.36633, -83.07070)]},
         },
     },
-    "Anaheim Regional TIC [ua9gmu]": {
-        'Major': True,
+    "Anaheim Canyon [yyusgb]": {'Location': (33.85422, -117.84062), 'Region': ['Anaheim', 'California', 'USA'], 'Span': [(33.85355, -117.84084), (33.85489, -117.84039)]},
+    "Anaheim Intermodal Center [ua9gmu]": {
+        'Major': True, 'Region': ['Anaheim', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (33.80317, -117.88050), 'Span': [(33.80230, -117.87740), (33.80407, -117.88360)]},
             'Track 2': {'Location': (33.80323, -117.88048), 'Span': [(33.80236, -117.87738), (33.80412, -117.88357)]},
@@ -1120,6 +1121,7 @@ Stations = {
             'Track 2': {'Location': (39.85869, -104.67366), 'Span': [(39.85842, -104.67366), (39.85896, -104.67366)]},
         },
     },
+    "Baldwin Park [xj2s3u]": {'Location': (34.08636, -117.95763), 'Region': ['Baldwin Park', 'California', 'USA'], 'Span': [(34.08577, -117.95826), (34.08696, -117.95699)]},
     "Ball Arena/Elitch Gardens [6yxb2a]": {
         'Region': ['Denver', 'Colorado', 'USA'],
         'Platforms': {
@@ -1140,6 +1142,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (33.77225, -84.42899), 'Span': [(33.77158, -84.42892), (33.77293, -84.42906)]},
             'Track 2': {'Location': (33.77226, -84.42888), 'Span': [(33.77159, -84.42881), (33.77293, -84.42896)]},
+        },
+    },
+    "Banning [4u5zm6]": {
+        'Region': ['Banning', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.92350, -116.87798), 'Span': [(33.92350, -116.87879), (33.92350, -116.87717)]},
+            'Track 2': {'Location': (33.92345, -116.87798), 'Span': [(33.92345, -116.87879), (33.92345, -116.87717)]},
         },
     },
     "Barrington [dv9j7a]": {
@@ -1182,6 +1191,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (47.57952, -122.31165), 'Span': [(47.57932, -122.31232), (47.57973, -122.31098)]},
             'Track 2': {'Location': (47.57916, -122.31140), 'Span': [(47.57895, -122.31207), (47.57937, -122.31073)]},
+        },
+    },
+    "Beaumont [xg8w8e]": {
+        'Region': ['Beaumont', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.92711, -116.98226), 'Span': [(33.92675, -116.98157), (33.92746, -116.98295)]},
+            'Track 2': {'Location': (33.92715, -116.98222), 'Span': [(33.92680, -116.98153), (33.92751, -116.98291)]},
         },
     },
     "Beaverton Central [ya8m5t]": {
@@ -1394,6 +1410,13 @@ Stations = {
             'Track 2': {'Location': (44.85642, -93.22642), 'Span': [(44.85642, -93.22590), (44.85642, -93.22695)]},
         },
     },
+    "Bloomington [7wfybp]": {
+        'Region': ['Bloomington', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.06758, -117.39896), 'Span': [(34.06757, -117.39983), (34.06758, -117.39809)]},
+            'Track 2': {'Location': (34.06754, -117.39896), 'Span': [(34.06753, -117.39983), (34.06755, -117.39809)]},
+        },
+    },
     "Bloomington-Normal [8bha9r]": {
         'Region': ['Normal', 'Illinois', 'USA'],
         'Platforms': {
@@ -1597,6 +1620,13 @@ Stations = {
             'Track 2': {'Location': (33.84913, -84.36841), 'Span': [(33.84848, -84.36804), (33.84978, -84.36879)]},
         },
     },
+    "Buena Park [28h9f7]": {
+        'Region': ['Buena Park', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.87587, -117.98803), 'Span': [(33.87567, -117.98694), (33.87607, -117.98912)]},
+            'Track 2': {'Location': (33.87596, -117.98800), 'Span': [(33.87576, -117.98691), (33.87616, -117.98909)]},
+        },
+    },
     "Buffalo Grove [rfy5k5]": {
         'Region': ['Buffalo Grove', 'Illinois', 'USA'],
         'Platforms': {
@@ -1638,6 +1668,15 @@ Stations = {
         },
     },
     "Cadillac Center [a6g7pz]": {'Location': (42.33376, -83.04619), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.33370, -83.04633), (42.33382, -83.04606)]},
+    "Cal Poly Pomona [4zsvj3]": {'Location': (34.04571, -117.80713), 'Region': ['Pomona', 'California', 'USA'], 'Span': [(34.04641, -117.80645), (34.04501, -117.80781)]},
+    "Cal State LA [7aygdz]": {
+        'Region': ['East Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.06559, -118.17898), 'Span': [(34.06499, -118.17947), (34.06618, -118.17849)]},
+            'Track 2': {'Location': (34.06557, -118.17894), 'Span': [(34.06497, -118.17943), (34.06616, -118.17845)]},
+        },
+    },
+    "Cal State LA [vbam33]": {'Location': (34.06267, -118.16851), 'Region': ['East Los Angeles', 'California', 'USA'], 'Span': [(34.06268, -118.16887), (34.06266, -118.16814)]},
     "California [7u7wsc]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -2075,6 +2114,13 @@ Stations = {
             'Track 2': {'Location': (45.43574, -122.56772), 'Span': [(45.43547, -122.56767), (45.43601, -122.56779)]},
         },
     },
+    "Claremont [bam5xv]": {
+        'Region': ['Claremont', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.09391, -117.71635), 'Span': [(34.09391, -117.71514), (34.09391, -117.71756)]},
+            'Track 2': {'Location': (34.09396, -117.71599), 'Span': [(34.09396, -117.71504), (34.09396, -117.71694)]},
+        },
+    },
     "Clarendon Hills [3knxka]": {
         'Region': ['Clarendon Hills', 'Illinois', 'USA'],
         'Platforms': {
@@ -2174,6 +2220,13 @@ Stations = {
             'Track 4': {'Location': (41.91726, -87.66811), 'Span': [(41.91674, -87.66782), (41.91778, -87.66836)]},
         },
     },
+    "Coachella [74vk4d]": {
+        'Region': ['Coachella', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.68159, -116.17474), 'Span': [(33.68086, -116.17411), (33.68232, -116.17538)]},
+            'Track 2': {'Location': (33.68161, -116.17470), 'Span': [(33.68089, -116.17407), (33.68234, -116.17534)]},
+        },
+    },
     "Colfax [r59yvt]": {
         'Region': ['Aurora', 'Colorado', 'USA'],
         'Platforms': {
@@ -2217,6 +2270,15 @@ Stations = {
             'Track 2': {'Location': (39.67965, -104.93778), 'Span': [(39.67957, -104.93717), (39.67973, -104.93839)]},
         },
     },
+    "Colton [dzvmhp]": {
+        'Region': ['Colton', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.06536, -117.32654), 'Span': [(34.06524, -117.32568), (34.06548, -117.32739)]},
+            'Track 2': {'Location': (34.06540, -117.32653), 'Span': [(34.06528, -117.32567), (34.06553, -117.32738)]},
+            'Track 3': {'Location': (34.06519, -117.32826), 'Span': [(34.06448, -117.32842), (34.06590, -117.32811)]},
+            'Track 4': {'Location': (34.06518, -117.32821), 'Span': [(34.06448, -117.32837), (34.06589, -117.32806)]},
+        },
+    },
     "Columbia City [bhu7n9]": {
         'Region': ['Seattle', 'Washington', 'USA'],
         'Platforms': {
@@ -2245,6 +2307,7 @@ Stations = {
             'Track 2': {'Location': (39.82630, -104.94309), 'Span': [(39.82675, -104.94323), (39.82585, -104.94294)]},
         },
     },
+    "Commerce [jsuje5]": {'Location': (33.99084, -118.14390), 'Region': ['Commerce', 'California', 'USA'], 'Span': [(33.99122, -118.14502), (33.99046, -118.14278)]},
     "Commerce [x6325v]": {
         'Region': ['Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -2322,6 +2385,20 @@ Stations = {
             'Track 2': {'Location': (45.19101, -93.35153), 'Span': [(45.19139, -93.35215), (45.19063, -93.35091)]},
         },
     },
+    "Corona-North Main [27h4aq]": {
+        'Region': ['Corona', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.88207, -117.56353), 'Span': [(33.88182, -117.56242), (33.88232, -117.56464)]},
+            'Track 2': {'Location': (33.88212, -117.56351), 'Span': [(33.88187, -117.56240), (33.88237, -117.56463)]},
+        },
+    },
+    "Corona-West [x2ta2z]": {
+        'Region': ['Corona', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.88590, -117.61366), 'Span': [(33.88570, -117.61481), (33.88609, -117.61252)]},
+            'Track 2': {'Location': (33.88579, -117.61393), 'Span': [(33.88564, -117.61480), (33.88594, -117.61305)]},
+        },
+    },
     "Cortex [2s8h57]": {
         'Region': ['St. Louis', 'Missouri', 'USA'],
         'Platforms': {
@@ -2357,6 +2434,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.48329, -81.58469), 'Span': [(41.48324, -81.58426), (41.48334, -81.58513)]},
             'Track 2': {'Location': (41.48333, -81.58468), 'Span': [(41.48328, -81.58425), (41.48339, -81.58512)]},
+        },
+    },
+    "Covina [r48g2t]": {
+        'Region': ['Covina', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.09211, -117.88882), 'Span': [(34.09212, -117.88965), (34.09212, -117.88798)]},
+            'Track 2': {'Location': (34.09207, -117.88884), 'Span': [(34.09206, -117.88800), (34.09207, -117.88968)]},
         },
     },
     "Craig [6t5y7k]": {'Location': (40.51052, -107.56041), 'Region': ['Craig', 'Colorado', 'USA'], 'Span': [(40.51051, -107.56159), (40.51053, -107.55922)]},
@@ -2732,6 +2816,7 @@ Stations = {
             'Track 2': {'Location': (33.76801, -118.19296), 'Span': [(33.76801, -118.19333), (33.76801, -118.19259)]},
         },
     },
+    "Downtown Perris [h8jsnf]": {'Location': (33.78421, -117.22939), 'Region': ['Perris', 'California', 'USA'], 'Span': [(33.78543, -117.22928), (33.78298, -117.22950)]},
     "Downtown Redmond [szmm4e]": {
         'Region': ['Redmond', 'Washington', 'USA'],
         'Platforms': {
@@ -2982,6 +3067,13 @@ Stations = {
             'Track 2': {'Location': (47.60801, -122.19113), 'Span': [(47.60749, -122.19111), (47.60854, -122.19116)]},
         },
     },
+    "East Ontario [c8z2da]": {
+        'Region': ['Ontario', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.03982, -117.57963), 'Span': [(34.03955, -117.57882), (34.04009, -117.58044)]},
+            'Track 2': {'Location': (34.03970, -117.57907), 'Span': [(34.03934, -117.57799), (34.04007, -117.58016)]},
+        },
+    },
     "East Point [9gbzf6]": {
         'Region': ['East Point', 'Georgia', 'USA'],
         'Platforms': {
@@ -3044,6 +3136,15 @@ Stations = {
     },
     "Edmonds [5djr7f]": {'Location': (47.81173, -122.38372), 'Region': ['Edmonds', 'Washington', 'USA'], 'Span': [(47.81244, -122.38278), (47.81101, -122.38467)]},
     "Effingham [e8yuky]": {'Location': (39.11755, -88.54719), 'Region': ['Effingham', 'Illinois', 'USA'], 'Span': [(39.11655, -88.54765), (39.11855, -88.54673)]},
+    "El Monte [c63eac]": {
+        'Region': ['El Monte', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.07676, -118.03553), 'Span': [(34.07626, -118.03476), (34.07725, -118.03629)]},
+            'Track 2': {'Location': (34.07681, -118.03547), 'Span': [(34.07632, -118.03471), (34.07729, -118.03625)]},
+            'Track 3': {'Location': (34.07684, -118.03544), 'Span': [(34.07635, -118.03467), (34.07732, -118.03621)]},
+            'Track 4': {'Location': (34.07688, -118.03539), 'Span': [(34.07639, -118.03463), (34.07736, -118.03617)]},
+        },
+    },
     "El Segundo [urxtg5]": {
         'Region': ['El Segundo', 'California', 'USA'],
         'Platforms': {
@@ -3478,6 +3579,7 @@ Stations = {
         },
     },
     "Fond du Lac [scnb5e]": {'Location': (43.78731, -88.45617), 'Region': ['Fond du Lac', 'Wisconsin', 'USA'], 'Span': [(43.78664, -88.45618), (43.78799, -88.45616)]},
+    "Fontana [fck4pb]": {'Location': (34.09511, -117.43771), 'Region': ['Fontana', 'California', 'USA'], 'Span': [(34.09508, -117.43886), (34.09514, -117.43656)]},
     "Forest Glen [5nhmc2]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -3603,6 +3705,13 @@ Stations = {
             'Track 2': {'Location': (41.92510, -87.65283), 'Span': [(41.92450, -87.65281), (41.92570, -87.65285)]},
             'Track 3': {'Location': (41.92510, -87.65279), 'Span': [(41.92450, -87.65277), (41.92570, -87.65281)]},
             'Track 4': {'Location': (41.92510, -87.65268), 'Span': [(41.92450, -87.65266), (41.92570, -87.65270)]},
+        },
+    },
+    "Fullerton [wmnjfw]": {
+        'Region': ['Fullerton', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.86864, -117.92263), 'Span': [(33.86862, -117.92403), (33.86866, -117.92123)]},
+            'Track 2': {'Location': (33.86854, -117.92270), 'Span': [(33.86852, -117.92403), (33.86856, -117.92138)]},
         },
     },
     "GICC/Gateway Center [8axn6b]": {
@@ -4167,6 +4276,13 @@ Stations = {
             'Track 2': {'Location': (41.64648, -87.54391), 'Span': [(41.64578, -87.54300), (41.64719, -87.54483)]},
         },
     },
+    "Helmet [2h2rh2]": {
+        'Region': ['Helmet', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.74804, -116.97228), 'Span': [(33.74778, -116.97257), (33.74831, -116.97198)]},
+            'Track 2': {'Location': (33.74802, -116.97224), 'Span': [(33.74776, -116.97254), (33.74828, -116.97194)]},
+        },
+    },
     "Henderson Rd [5kh52g]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
         'Platforms': {
@@ -4457,6 +4573,27 @@ Stations = {
             'Track 2': {'Location': (39.76235, -86.16014), 'Span': [(39.76232, -86.15853), (39.76239, -86.16176)]},
         },
     },
+    "Indio [6knbpc]": {
+        'Region': ['Indio', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.72196, -116.21770), 'Span': [(33.72150, -116.21677), (33.72243, -116.21863)]},
+            'Track 2': {'Location': (33.72200, -116.21767), 'Span': [(33.72154, -116.21675), (33.72246, -116.21860)]},
+        },
+    },
+    "Industry [5qqahg]": {
+        'Region': ['City of Industry', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.01026, -117.85740), 'Span': [(34.00993, -117.85798), (34.01060, -117.85683)]},
+            'Track 2': {'Location': (34.01021, -117.85736), 'Span': [(34.00988, -117.85795), (34.01055, -117.85679)]},
+        },
+    },
+    "Industry [atvssh]": {
+        'Region': ['City of Industry', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.00796, -117.84547), 'Span': [(34.00769, -117.84609), (34.00825, -117.84485)]},
+            'Track 2': {'Location': (34.00793, -117.84544), 'Span': [(34.00765, -117.84606), (34.00821, -117.84482)]},
+        },
+    },
     "Ingleside [p6ddbc]": {'Location': (42.38378, -88.15352), 'Region': ['Fox Lake', 'Illinois', 'USA'], 'Span': [(42.38399, -88.15452), (42.38351, -88.15255)]},
     "Inkster [y2rkk3]": {
         'Region': ['Inkster', 'Michigan', 'USA'],
@@ -4492,6 +4629,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (45.53017, -122.66785), 'Span': [(45.53003, -122.66753), (45.53031, -122.66817)]},
             'Track 2': {'Location': (45.53020, -122.66782), 'Span': [(45.53006, -122.66750), (45.53034, -122.66814)]},
+        },
+    },
+    "Irvine [w8j4t6]": {
+        'Region': ['Irvine', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.65702, -117.73285), 'Span': [(33.65654, -117.73216), (33.65751, -117.73355)]},
+            'Track 2': {'Location': (33.65721, -117.73302), 'Span': [(33.65658, -117.73211), (33.65784, -117.73392)]},
         },
     },
     "Irving Park [2pmkjg]": {
@@ -4637,6 +4781,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (47.59035, -122.30432), 'Span': [(47.59034, -122.30509), (47.59036, -122.30355)]},
             'Track 2': {'Location': (47.59025, -122.30432), 'Span': [(47.59024, -122.30509), (47.59025, -122.30355)]},
+        },
+    },
+    "Jurupa Valley/Pedley [9w7rud]": {
+        'Region': ['Jurupa Valley', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.97831, -117.47646), 'Span': [(33.97763, -117.47624), (33.97898, -117.47669)]},
+            'Track 2': {'Location': (33.97811, -117.47632), 'Span': [(33.97703, -117.47596), (33.97918, -117.47668)]},
         },
     },
     "Kalamazoo [x4tsad]": {
@@ -4873,6 +5024,13 @@ Stations = {
             'Track 2': {'Location': (41.61307, -86.72361), 'Span': [(41.61268, -86.72435), (41.61345, -86.72287)]},
         },
     },
+    "La Puente [nbmh28]": {
+        'Region': ['City of Industry', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.02313, -117.95858), 'Span': [(34.02264, -117.95796), (34.02363, -117.95922)]},
+            'Track 2': {'Location': (34.02316, -117.95855), 'Span': [(34.02267, -117.95792), (34.02365, -117.95918)]},
+        },
+    },
     "La Verne/Fairplex [88jp44]": {
         'Region': ['La Verne', 'California', 'USA'],
         'Platforms': {
@@ -4929,6 +5087,13 @@ Stations = {
         },
     },
     "Lafayette [36ay57]": {'Location': (40.41971, -86.89627), 'Region': ['Lafayette', 'Indiana', 'USA'], 'Span': [(40.42045, -86.89587), (40.41896, -86.89662)]},
+    "Lagina Niguel/Mission Viejo [3mejx3]": {
+        'Region': ['Laguna Niguel', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.55330, -117.67426), 'Span': [(33.55248, -117.67423), (33.55412, -117.67430)]},
+            'Track 2': {'Location': (33.55330, -117.67419), 'Span': [(33.55248, -117.67417), (33.55412, -117.67424)]},
+        },
+    },
     "Lake Bluff [enrhjv]": {
         'Region': ['Lake Bluff', 'Illinois', 'USA'],
         'Platforms': {
@@ -5264,6 +5429,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.93016, -87.70924), 'Span': [(41.92941, -87.70798), (41.93092, -87.71049)]},
             'Track 2': {'Location': (41.93021, -87.70919), 'Span': [(41.92945, -87.70794), (41.93096, -87.71043)]},
+        },
+    },
+    "Loma Linda [tyzmu9]": {
+        'Region': ['Loma Linda', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.05615, -117.26365), 'Span': [(34.05603, -117.26280), (34.05627, -117.26451)]},
+            'Track 2': {'Location': (34.05619, -117.26364), 'Span': [(34.05606, -117.26279), (34.05631, -117.26450)]},
         },
     },
     "Lombard [cg4mbs]": {
@@ -5812,6 +5984,20 @@ Stations = {
             'Track 2': {'Location': (42.33918, -83.05220), 'Span': [(42.33907, -83.05212), (42.33930, -83.05228)]},
         },
     },
+    "Montclair [tuqchz]": {
+        'Region': ['Montclair', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.09391, -117.69580), 'Span': [(34.09390, -117.69467), (34.09391, -117.69692)]},
+            'Track 2': {'Location': (34.09397, -117.69579), 'Span': [(34.09396, -117.69465), (34.09397, -117.69692)]},
+        },
+    },
+    "Montebello/Commerce [mrpjbr]": {
+        'Region': ['Montebello', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.00704, -118.12561), 'Span': [(34.00695, -118.12463), (34.00712, -118.12659)]},
+            'Track 2': {'Location': (34.00710, -118.12560), 'Span': [(34.00702, -118.12462), (34.00718, -118.12658)]},
+        },
+    },
     "Montrose [rbhp5z]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -5831,6 +6017,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.28490, -118.87741), 'Span': [(34.28490, -118.87823), (34.28490, -118.87660)]},
             'Track 2': {'Location': (34.28483, -118.87844), 'Span': [(34.28483, -118.87936), (34.28483, -118.87753)]},
+        },
+    },
+    "Moreno Valley/March Field [2cd85n]": {
+        'Region': ['March Air Reserve Base', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.91272, -117.28740), 'Span': [(33.91217, -117.28690), (33.91327, -117.28790)]},
+            'Track 2': {'Location': (33.91275, -117.28736), 'Span': [(33.91220, -117.28685), (33.91331, -117.28786)]},
         },
     },
     "Morgan [rqy3s9]": {
@@ -6290,6 +6483,16 @@ Stations = {
         },
     },
     "Occidental Mall [4pzu4f]": {'Location': (47.59922, -122.33327), 'Region': ['Seattle', 'Washington', 'USA'], 'Span': [(47.59922, -122.33350), (47.59922, -122.33304)]},
+    "Oceanside [mnj8d7]": {
+        'Region': ['Oceanside', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.19260, -117.38008), 'Span': [(33.19112, -117.37884), (33.19408, -117.38132)]},
+            'Track 2': {'Location': (33.19292, -117.38027), 'Span': [(33.19174, -117.37928), (33.19411, -117.38126)]},
+            'Track 3': {'Location': (33.18971, -117.37751), 'Span': [(33.18859, -117.37657), (33.19083, -117.37846)]},
+            'Track 4': {'Location': (33.19124, -117.37869), 'Span': [(33.19093, -117.37843), (33.19154, -117.37895)]},
+            'Track 5': {'Location': (33.19128, -117.37862), 'Span': [(33.19097, -117.37836), (33.19158, -117.37888)]},
+        },
+    },
     "Oconomowoc [wyu2kg]": {'Location': (43.10928, -88.49861), 'Region': ['Oconomowoc', 'Wisconsin', 'USA'], 'Span': [(43.10939, -88.49917), (43.10916, -88.49805)]},
     "Ogden at Astor [bttnsd]": {
         'Region': ['Milwaukee', 'Wisconsin', 'USA'],
@@ -6380,11 +6583,32 @@ Stations = {
             'Track 2': {'Location': (41.47166, -81.57620), 'Span': [(41.47141, -81.57592), (41.47191, -81.57649)]},
         },
     },
+    "Ontario Airport [hs3ebk]": {
+        'Airport': 'True', 'Region': ['Ontario', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.06277, -117.59829), 'Span': [(34.06274, -117.59937), (34.06280, -117.59720)]},
+            'Track 2': {'Location': (34.06271, -117.59829), 'Span': [(34.06269, -117.59937), (34.06274, -117.59720)]},
+        },
+    },
+    "Ontario [qmmsj9]": {
+        'Region': ['Ontario', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.06149, -117.64957), 'Span': [(34.06147, -117.65060), (34.06151, -117.64853)]},
+            'Track 2': {'Location': (34.06145, -117.64956), 'Span': [(34.06143, -117.65060), (34.06148, -117.64853)]},
+        },
+    },
     "Opus [u9mq73]": {
         'Region': ['Minnetonka', 'Minnesota', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (44.89777, -93.41401), 'Span': [(44.89814, -93.41401), (44.89740, -93.41401)]},
             'Track 2': {'Location': (44.89777, -93.41389), 'Span': [(44.89740, -93.41390), (44.89814, -93.41389)]},
+        },
+    },
+    "Orange [445fhg]": {
+        'Region': ['Orange', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.78900, -117.85752), 'Span': [(33.78820, -117.85752), (33.78981, -117.85751)]},
+            'Track 2': {'Location': (33.78901, -117.85746), 'Span': [(33.78821, -117.85746), (33.78981, -117.85745)]},
         },
     },
     "Orchard [hpsfda]": {
@@ -6475,6 +6699,14 @@ Stations = {
             'Track 2': {'Location': (42.11323, -88.04898), 'Span': [(42.11261, -88.04757), (42.11386, -88.05038)]},
         },
     },
+    "Palm Desert [632vvn]": {
+        'Region': ['Thousand Palms', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.77820, -116.34256), 'Span': [(33.77778, -116.34185), (33.77861, -116.34326)]},
+            'Track 2': {'Location': (33.77824, -116.34252), 'Span': [(33.77782, -116.34181), (33.77866, -116.34322)]},
+        },
+    },
+    "Palm Springs [4ecx58]": {'Location': (33.89769, -116.54790), 'Region': ['Palm Springs', 'California', 'USA'], 'Span': [(33.89843, -116.54900), (33.89695, -116.54681)]},
     "Palmdale [66xn6r]": {'Location': (34.59076, -118.11927), 'Region': ['Palmdale', 'California', 'USA'], 'Span': [(34.59146, -118.11938), (34.59007, -118.11916)]},
     "Palms [ssredg]": {
         'Region': ['Los Angeles', 'California', 'USA'],
@@ -6641,6 +6873,13 @@ Stations = {
             'Track 3': {'Location': (40.44618, -79.98933), 'Span': [(40.44490, -79.99139), (40.44747, -79.98727)]},
         },
     },
+    "Placentia [4kyk5q]": {
+        'Region': ['Anaheim', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.86841, -117.85922), 'Span': [(33.86838, -117.85841), (33.86844, -117.86003)]},
+            'Track 2': {'Location': (33.86845, -117.85922), 'Span': [(33.86843, -117.85841), (33.86848, -117.86003)]},
+        },
+    },
     "Plano [nhjy2y]": {
         'Region': ['Plano', 'Illinois', 'USA'],
         'Platforms': {
@@ -6668,6 +6907,14 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.87159, -87.66960), 'Span': [(41.87099, -87.66958), (41.87218, -87.66962)]},
             'Track 2': {'Location': (41.87159, -87.66956), 'Span': [(41.87099, -87.66954), (41.87218, -87.66957)]},
+        },
+    },
+    "Pomona [jyc46d]": {
+        'Region': ['Pomona', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.05895, -117.75132), 'Span': [(34.05893, -117.75224), (34.05897, -117.75041)]},
+            'Track 2': {'Location': (34.05894, -117.75020), 'Span': [(34.05892, -117.75103), (34.05897, -117.74936)]},
+            'Track 3': {'Location': (34.05880, -117.75042), 'Span': [(34.05884, -117.74904), (34.05877, -117.75181)]},
         },
     },
     "Pomona-North [g9kbp6]": {
@@ -6873,6 +7120,13 @@ Stations = {
             'Track 2': {'Location': (45.23181, -93.46153), 'Span': [(45.23204, -93.46228), (45.23158, -93.46078)]},
         },
     },
+    "Rancho Cucamonga [3h33xw]": {
+        'Region': ['Rancho Cucamonga', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.09197, -117.55906), 'Span': [(34.09195, -117.55994), (34.09200, -117.55818)]},
+            'Track 2': {'Location': (34.09190, -117.55992), 'Span': [(34.09186, -117.56104), (34.09193, -117.55880)]},
+        },
+    },
     "Rantoul [2msn9f]": {
         'Region': ['Rantoul', 'Illinois', 'USA'],
         'Platforms': {
@@ -6922,6 +7176,15 @@ Stations = {
             'Track 2': {'Location': (44.56658, -92.53698), 'Span': [(44.56631, -92.53750), (44.56687, -92.53648)]},
         },
     },
+    "Redlands-Downtown [ta7d6v]": {'Location': (34.05904, -117.18329), 'Region': ['Redlands', 'California', 'USA'], 'Span': [(34.05903, -117.18301), (34.05904, -117.18357)]},
+    "Redlands-Esri [9ag3dh]": {'Location': (34.06002, -117.19639), 'Region': ['Redlands', 'California', 'USA'], 'Span': [(34.06009, -117.19666), (34.05994, -117.19613)]},
+    "Redlands-University [xawvb8]": {
+        'Region': ['Redlands', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.05881, -117.16576), 'Span': [(34.05881, -117.16524), (34.05882, -117.16629)]},
+            'Track 2': {'Location': (34.05887, -117.16576), 'Span': [(34.05886, -117.16523), (34.05887, -117.16629)]},
+        },
+    },
     "Redmond Technology [7t6pbn]": {
         'Region': ['Redmond', 'Washington', 'USA'],
         'Platforms': {
@@ -6959,6 +7222,7 @@ Stations = {
             'Track 2': {'Location': (33.63981, -84.46438), 'Span': [(33.63981, -84.46510), (33.63981, -84.46366)]},
         },
     },
+    "Rialto [zjtnzj]": {'Location': (34.09674, -117.37208), 'Region': ['Rialto', 'California', 'USA'], 'Span': [(34.09677, -117.37091), (34.09672, -117.37325)]},
     "Richmond [eegh3m]": {
         'Region': ['Richmond Heights', 'Missouri', 'USA'],
         'Platforms': {
@@ -7010,11 +7274,28 @@ Stations = {
         },
     },
     "Riverfront [9x357s]": {'Location': (39.11715, -94.57211), 'Region': ['Kansas City', 'Missouri', 'USA'], 'Span': [(39.11723, -94.57193), (39.11707, -94.57229)]},
+    "Riverside [e57sxk]": {
+        'Region': ['Riverside', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.97534, -117.37013), 'Span': [(33.97402, -117.37100), (33.97664, -117.36925)]},
+            'Track 2': {'Location': (33.97529, -117.37003), 'Span': [(33.97398, -117.37091), (33.97660, -117.36915)]},
+            'Track 3': {'Location': (33.97586, -117.36944), 'Span': [(33.97466, -117.37025), (33.97706, -117.36864)]},
+            'Track 4': {'Location': (33.97581, -117.36934), 'Span': [(33.97462, -117.37015), (33.97701, -117.36854)]},
+        },
+    },
     "Riverside [yeqfrq]": {
         'Region': ['Riverside', 'Illinois', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (41.82714, -87.82113), 'Span': [(41.82681, -87.82261), (41.82747, -87.81965)]},
             'Track 2': {'Location': (41.82753, -87.81906), 'Span': [(41.82719, -87.82058), (41.82787, -87.81753)]},
+        },
+    },
+    "Riverside-Hunter Park/UCR [9d3s5h]": {'Location': (33.99914, -117.33439), 'Region': ['Riverside', 'California', 'USA'], 'Span': [(33.99984, -117.33437), (33.99844, -117.33442)]},
+    "Riverside-La Sierra [5g4g4g]": {
+        'Region': ['Riverside', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.90004, -117.47023), 'Span': [(33.89967, -117.47131), (33.90042, -117.46916)]},
+            'Track 2': {'Location': (33.89999, -117.47021), 'Span': [(33.89962, -117.47128), (33.90037, -117.46913)]},
         },
     },
     "Robbins [wce5g4]": {
@@ -7352,6 +7633,27 @@ Stations = {
         },
     },
     "Salem [b9gkgv]": {'Location': (44.93221, -123.02797), 'Region': ['Salem', 'Oregon', 'USA'], 'Span': [(44.93368, -123.02805), (44.93073, -123.02789)]},
+    "San Bernardino Depot [w9vsjb]": {
+        'Major': True, 'Region': ['San Bernardino', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.10447, -117.31049), 'Span': [(34.10447, -117.30913), (34.10447, -117.31184)]},
+            'Track 2': {'Location': (34.10442, -117.31040), 'Span': [(34.10442, -117.31184), (34.10442, -117.30897)]},
+            'Track 3': {'Location': (34.10433, -117.31182), 'Span': [(34.10433, -117.31276), (34.10433, -117.31087)]},
+            'Track 4': {'Location': (34.10429, -117.31181), 'Span': [(34.10429, -117.31276), (34.10429, -117.31087)]},
+        },
+    },
+    "San Bernardino-Downtown [3xzhpt]": {
+        'Region': ['San Bernardino', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.09960, -117.29589), 'Span': [(34.09960, -117.29701), (34.09960, -117.29478)]},
+            'Track 2': {'Location': (34.09965, -117.29589), 'Span': [(34.09965, -117.29478), (34.09965, -117.29701)]},
+            'Track 3': {'Location': (34.09976, -117.29590), 'Span': [(34.09976, -117.29478), (34.09976, -117.29701)]},
+            'Track 4': {'Location': (34.09981, -117.29589), 'Span': [(34.09981, -117.29478), (34.09981, -117.29701)]},
+        },
+    },
+    "San Bernardino-Tippecanoe [ur6ftu]": {'Location': (34.07359, -117.26053), 'Region': ['San Bernardino', 'California', 'USA'], 'Span': [(34.07359, -117.26081), (34.07359, -117.26025)]},
+    "San Clemente Pier [mzvrne]": {'Location': (33.41909, -117.61938), 'Region': ['San Clemente', 'California', 'USA'], 'Span': [(33.41967, -117.61984), (33.41850, -117.61892)]},
+    "San Clemente [28bx4k]": {'Location': (33.43200, -117.63287), 'Region': ['San Clemente', 'California', 'USA'], 'Span': [(33.43240, -117.63338), (33.43159, -117.63237)]},
     "San Dimas [h5w26a]": {
         'Region': ['San Dimas', 'California', 'USA'],
         'Platforms': {
@@ -7359,6 +7661,14 @@ Stations = {
             'Track 2': {'Location': (34.10520, -117.80584), 'Span': [(34.10507, -117.80532), (34.10533, -117.80636)]},
         },
     },
+    "San Jacinto [cp4w9t]": {
+        'Region': ['San Jacinto', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.77922, -116.96979), 'Span': [(33.77854, -116.96979), (33.77989, -116.96979)]},
+            'Track 2': {'Location': (33.77922, -116.96974), 'Span': [(33.77854, -116.96974), (33.77989, -116.96975)]},
+        },
+    },
+    "San Juan Capistrano [s3g4h5]": {'Location': (33.50135, -117.66405), 'Region': ['San Juan Capistrano', 'California', 'USA'], 'Span': [(33.50237, -117.66418), (33.50034, -117.66393)]},
     "San Pedro St [pr5x3b]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -7387,6 +7697,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (33.93215, -84.35198), 'Span': [(33.93173, -84.35118), (33.93257, -84.35279)]},
             'Track 2': {'Location': (33.93219, -84.35195), 'Span': [(33.93176, -84.35115), (33.93261, -84.35276)]},
+        },
+    },
+    "Santa Ana Transit Center [s55xkn]": {
+        'Region': ['Santa Ana', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.75156, -117.85599), 'Span': [(33.75020, -117.85598), (33.75292, -117.85603)]},
+            'Track 2': {'Location': (33.75175, -117.85594), 'Span': [(33.75081, -117.85593), (33.75269, -117.85596)]},
         },
     },
     "Santa Barbara [6uqges]": {
@@ -7679,6 +7996,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.11535, -118.15774), 'Span': [(34.11507, -118.15807), (34.11563, -118.15740)]},
             'Track 2': {'Location': (34.11510, -118.15797), 'Span': [(34.11482, -118.15829), (34.11538, -118.15765)]},
+        },
+    },
+    "South Perris [q3gay8]": {
+        'Region': ['Perris', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.76280, -117.20374), 'Span': [(33.76321, -117.20442), (33.76238, -117.20306)]},
+            'Track 2': {'Location': (33.76276, -117.20377), 'Span': [(33.76318, -117.20445), (33.76235, -117.20308)]},
         },
     },
     "South Point [ehvjmd]": {
@@ -8256,6 +8580,13 @@ Stations = {
             'Track 2': {'Location': (47.46001, -122.24035), 'Span': [(47.45919, -122.24036), (47.46083, -122.24032)]},
         },
     },
+    "Tustin [zypp36]": {
+        'Region': ['Tustin', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.70802, -117.80598), 'Span': [(33.70750, -117.80524), (33.70854, -117.80672)]},
+            'Track 2': {'Location': (33.70805, -117.80594), 'Span': [(33.70752, -117.80518), (33.70857, -117.80669)]},
+        },
+    },
     "Twain [6sehb7]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
@@ -8414,6 +8745,7 @@ Stations = {
             'Track 2': {'Location': (47.64985, -122.30369), 'Span': [(47.64933, -122.30367), (47.65036, -122.30370)]},
         },
     },
+    "Upland [z2ekfw]": {'Location': (34.09441, -117.64711), 'Region': ['Upland', 'California', 'USA'], 'Span': [(34.09442, -117.64826), (34.09442, -117.64596)]},
     "Upper Tram Station [4dz5rx]": {'Location': (34.07835, -118.47498), 'Region': ['Los Angeles', 'California', 'USA'], 'Span': [(34.07823, -118.47488), (34.07846, -118.47507)]},
     "VA Medical Center [jp65eq]": {
         'Region': ['Minneapolis', 'Minnesota', 'USA'],
@@ -9216,6 +9548,13 @@ Stations = {
         },
     },
     "Wilsonville [bzsx3j]": {'Location': (45.31136, -122.77525), 'Region': ['Wilsonville', 'Oregon', 'USA'], 'Span': [(45.31156, -122.77525), (45.31116, -122.77525)]},
+    "Winchester [ufkzhp]": {
+        'Region': ['Winchester', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.71089, -117.08633), 'Span': [(33.71089, -117.08714), (33.71089, -117.08552)]},
+            'Track 2': {'Location': (33.71085, -117.08633), 'Span': [(33.71085, -117.08714), (33.71085, -117.08552)]},
+        },
+    },
     "Windsor Park [2twpu2]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -9591,11 +9930,38 @@ Segments = {
     "Metro Transit / Northstar / Minneapolis - St. Cloud": {
         "F": ['Minneapolis Target Field [4rs4vp]', 'Northeast Minneapolis [znehmg] {Track 1}', 'Fridley [6v7vxh] {Track 2}', 'Foley Blvd [mtuv5y] {Track 1}', 'Coon Rapids-Riverdale [kxrbtw] {Track 1}', 'Anoka [4r6bx3] {Track 1}', 'Ramsey [4vgupj] {Track 1}', 'Elk River [5nympn] {Track 1}', 'Big Lake [rpzpua] {Track 1}', 'Becker [nxtuwm] {Track 1}', 'St. Cloud [8qnerh] {Track 1}', 'Becker [nxtuwm] {Track 2}', 'Big Lake [rpzpua] {Track 2}', 'Elk River [5nympn] {Track 2}', 'Ramsey [4vgupj] {Track 2}', 'Anoka [4r6bx3] {Track 2}', 'Coon Rapids-Riverdale [kxrbtw] {Track 2}', 'Foley Blvd [mtuv5y] {Track 2}', 'Fridley [6v7vxh] {Track 1}', 'Northeast Minneapolis [znehmg] {Track 2}'],
     },
-    "MetroLink / Blue Line / Fairview Heights - Lansdowne Ave": {
+    "MetroLink St. Louis / Antelope Valley Line / Los Angeles - Lancaster": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 8}'],
+    },
+    "MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave": {
         "F": ['Fairview Heights [q7mpwc] {Track 2}'],
     },
-    "MetroLink / Red Line / Lambert Airport - MidAmerica Airport": {
+    "MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport": {
         "F": ['Lambert Airport Terminal 1 [h7bvkr] {Track 1}'],
+    },
+    "Metrolink / Antelope Valley Line / Los Angeles - Lancaster": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 10}'],
+    },
+    "Metrolink / Coachella Valley Line / Los Angeles - Beaumont": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 6}', 'Cal State LA [7aygdz] {Track 2}', 'El Monte [c63eac] {Track 3}', 'La Puente [nbmh28] {Track 1}', 'Industry [5qqahg] {Track 2}', 'Cal Poly Pomona [4zsvj3]', 'Pomona [jyc46d] {Track 3}', 'Ontario [qmmsj9] {Track 2}', 'Ontario Airport [hs3ebk] {Track 2}', 'Bloomington [7wfybp] {Track 2}', 'Colton [dzvmhp] {Track 1}', 'Loma Linda [tyzmu9] {Track 1}', 'Beaumont [xg8w8e] {Track 1}', 'Banning [4u5zm6] {Track 2}', 'Palm Springs [4ecx58]', 'Palm Desert [632vvn] {Track 1}', 'Indio [6knbpc] {Track 1}', 'Coachella [74vk4d] {Track 1}', 'Indio [6knbpc] {Track 2}', 'Palm Desert [632vvn] {Track 2}', 'Palm Springs [4ecx58]', 'Banning [4u5zm6] {Track 1}', 'Beaumont [xg8w8e] {Track 2}', 'Loma Linda [tyzmu9] {Track 2}', 'Colton [dzvmhp] {Track 2}', 'Bloomington [7wfybp] {Track 1}', 'Ontario Airport [hs3ebk] {Track 1}', 'Ontario [qmmsj9] {Track 1}', 'Pomona [jyc46d] {Track 1}', 'Cal Poly Pomona [4zsvj3]', 'Industry [5qqahg] {Track 1}', 'La Puente [nbmh28] {Track 2}', 'El Monte [c63eac] {Track 4}', 'Cal State LA [7aygdz] {Track 1}'],
+    },
+    "Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside": {
+        "F": ['San Bernardino-Downtown [3xzhpt] {Track 1}'],
+    },
+    "Metrolink / Orange County Line / Los Angeles - Oceanside": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 13}'],
+    },
+    "Metrolink / Perris Valley Line / Los Angeles - Perris": {
+        "F": [],
+    },
+    "Metrolink / Riverside Line / Los Angeles - San Bernardino": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 6}', 'Cal State LA [7aygdz] {Track 2}', 'El Monte [c63eac] {Track 3}', 'La Puente [nbmh28] {Track 1}', 'Industry [5qqahg] {Track 2}', 'Cal Poly Pomona [4zsvj3]', 'Pomona [jyc46d] {Track 3}', 'Ontario [qmmsj9] {Track 2}', 'Ontario Airport [hs3ebk] {Track 2}', 'Jurupa Valley/Pedley [9w7rud] {Track 1}', 'Riverside [e57sxk] {Track 4}', 'Colton [dzvmhp] {Track 4}', 'San Bernardino Depot [w9vsjb] {Track 2}', 'San Bernardino-Downtown [3xzhpt] {Track 1}', 'San Bernardino Depot [w9vsjb] {Track 1}', 'Colton [dzvmhp] {Track 3}', 'Riverside [e57sxk] {Track 3}', 'Jurupa Valley/Pedley [9w7rud] {Track 2}', 'Ontario Airport [hs3ebk] {Track 1}', 'Ontario [qmmsj9] {Track 1}', 'Pomona [jyc46d] {Track 1}', 'Cal Poly Pomona [4zsvj3]', 'Industry [5qqahg] {Track 1}', 'La Puente [nbmh28] {Track 2}', 'El Monte [c63eac] {Track 4}', 'Cal State LA [7aygdz] {Track 1}'],
+    },
+    "Metrolink / San Bernardino Line / Los Angeles - San Bernardino": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 7}', 'Cal State LA [7aygdz] {Track 2}', 'El Monte [c63eac] {Track 3}', 'Baldwin Park [xj2s3u]', 'Covina [r48g2t] {Track 2}', 'Pomona-North [g9kbp6] {Track 2}', 'Claremont [bam5xv] {Track 1}', 'Montclair [tuqchz] {Track 1}', 'Upland [z2ekfw]', 'Rancho Cucamonga [3h33xw] {Track 2}', 'Fontana [fck4pb]', 'Rialto [zjtnzj]', 'San Bernardino Depot [w9vsjb] {Track 2}', 'San Bernardino-Downtown [3xzhpt] {Track 2}', 'San Bernardino Depot [w9vsjb] {Track 1}', 'Rialto [zjtnzj]', 'Fontana [fck4pb]', 'Rancho Cucamonga [3h33xw] {Track 1}', 'Upland [z2ekfw]', 'Montclair [tuqchz] {Track 2}', 'Claremont [bam5xv] {Track 2}', 'Pomona-North [g9kbp6] {Track 1}', 'Covina [r48g2t] {Track 1}', 'Baldwin Park [xj2s3u]', 'El Monte [c63eac] {Track 4}', 'Cal State LA [7aygdz] {Track 1}'],
+    },
+    "Metrolink / Ventura County Line / Los Angeles - Lancaster": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 7}'],
     },
     "NICTD / South Shore Line / Millennium - South Bend Airport": {
         "F": ['Millennium Station [vbckv3] {Track 7}'],
@@ -9692,6 +10058,9 @@ Segments = {
     },
     "Rio Metro / Rail Runner Express / Santa Fe - Belen": {
         "F": ['Santa Fe Depot [s5pcet]'],
+    },
+    "SBCTA / Arrow / San Bernardino - Redlands": {
+        "F": ['San Bernardino-Downtown [3xzhpt] {Track 3}'],
     },
     "SEA Underground / Blue Line / South Loop": {
         "F": ['A Gates [4e3d4f] {Track 2}'],
@@ -15709,645 +16078,826 @@ Segments = {
     "~ Metro Transit / Green Line / Target Field - Union Depot / Fantasy +9": {
         "F": ['West Bank [e79xhy] {Track 1}', 'US Bank Stadium [jvbydd] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy": {
-        "F": ['MetroLink / Blue Line / Fairview Heights - Lansdowne Ave'],
-        "Swap": [('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +1'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +2'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +3'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +4'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +5'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +6'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +7'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +8'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +9'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +10'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +11'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +12'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +13'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +14'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +15'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +16'), ('Skinker [t3v42x] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +17'), ('University City-Big Bend [88xfq4] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +18'), ('Forsyth [t7n38v] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +19'), ('Clayton [fd752c] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +20'), ('Richmond [eegh3m] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +21'), ('Brentwood I-64 [farn6y] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +22'), ('Maplewood-Manchester [9xtv7w] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +23'), ('Sunnen [vqe4zg] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +24'), ('Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +25'), ('Sunnen [vqe4zg] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +26'), ('Maplewood-Manchester [9xtv7w] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +27'), ('Brentwood I-64 [farn6y] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +28'), ('Richmond [eegh3m] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +29'), ('Clayton [fd752c] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +30'), ('Forsyth [t7n38v] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +31'), ('University City-Big Bend [88xfq4] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +32'), ('Skinker [t3v42x] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +33'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +34'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +35'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +36'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +37'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +38'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +39'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +40'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +41'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +42'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +43'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +44'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +45'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +46'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +47'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +48')],
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy": {
+        "F": ['MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave'],
+        "Swap": [('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +1'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +2'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +3'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +4'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +5'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +6'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +7'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +8'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +9'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +10'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +11'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +12'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +13'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +14'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +15'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +16'), ('Skinker [t3v42x] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +17'), ('University City-Big Bend [88xfq4] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +18'), ('Forsyth [t7n38v] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +19'), ('Clayton [fd752c] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +20'), ('Richmond [eegh3m] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +21'), ('Brentwood I-64 [farn6y] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +22'), ('Maplewood-Manchester [9xtv7w] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +23'), ('Sunnen [vqe4zg] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +24'), ('Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +25'), ('Sunnen [vqe4zg] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +26'), ('Maplewood-Manchester [9xtv7w] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +27'), ('Brentwood I-64 [farn6y] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +28'), ('Richmond [eegh3m] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +29'), ('Clayton [fd752c] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +30'), ('Forsyth [t7n38v] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +31'), ('University City-Big Bend [88xfq4] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +32'), ('Skinker [t3v42x] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +33'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +34'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +35'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +36'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +37'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +38'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +39'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +40'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +41'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +42'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +43'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +44'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +45'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +46'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +47'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +48')],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +1": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +1": {
         "F": ['Fairview Heights [q7mpwc] {Track 2}', 'Washington Park [ybquwj] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +10": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +10": {
         "F": ['Stadium [f7d9fu] {Track 1}', 'Civic Center [a42vqr] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +11": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +11": {
         "F": ['Civic Center [a42vqr] {Track 2}', 'Union Station [tb95wa] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +12": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +12": {
         "F": ['Union Station [tb95wa] {Track 2}', 'Grand [4pnyzj] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +13": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +13": {
         "F": ['Grand [4pnyzj] {Track 2}', 'Cortex [2s8h57] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +14": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +14": {
         "F": ['Cortex [2s8h57] {Track 2}', 'Central West End [f9qqxs] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +15": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +15": {
         "F": ['Central West End [f9qqxs] {Track 2}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +16": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +16": {
         "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 2}', 'Skinker [t3v42x] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +17": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +17": {
         "F": ['Skinker [t3v42x] {Track 2}', 'University City-Big Bend [88xfq4] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +18": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +18": {
         "F": ['University City-Big Bend [88xfq4] {Track 2}', 'Forsyth [t7n38v] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +19": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +19": {
         "F": ['Forsyth [t7n38v] {Track 1}', 'Clayton [fd752c] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +2": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +2": {
         "F": ['Washington Park [ybquwj] {Track 2}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +20": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +20": {
         "F": ['Clayton [fd752c] {Track 1}', 'Richmond [eegh3m] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +21": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +21": {
         "F": ['Richmond [eegh3m] {Track 1}', 'Brentwood I-64 [farn6y] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +22": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +22": {
         "F": ['Brentwood I-64 [farn6y] {Track 1}', 'Maplewood-Manchester [9xtv7w] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +23": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +23": {
         "F": ['Maplewood-Manchester [9xtv7w] {Track 1}', 'Sunnen [vqe4zg] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +24": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +24": {
         "F": ['Sunnen [vqe4zg] {Track 1}', 'Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +25": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +25": {
         "F": ['Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', 'Sunnen [vqe4zg] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +26": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +26": {
         "F": ['Sunnen [vqe4zg] {Track 2}', 'Maplewood-Manchester [9xtv7w] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +27": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +27": {
         "F": ['Maplewood-Manchester [9xtv7w] {Track 2}', 'Brentwood I-64 [farn6y] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +28": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +28": {
         "F": ['Brentwood I-64 [farn6y] {Track 2}', 'Richmond [eegh3m] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +29": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +29": {
         "F": ['Richmond [eegh3m] {Track 2}', 'Clayton [fd752c] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +3": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +3": {
         "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', 'Emerson Park [zaqcse] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +30": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +30": {
         "F": ['Clayton [fd752c] {Track 2}', 'Forsyth [t7n38v] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +31": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +31": {
         "F": ['Forsyth [t7n38v] {Track 2}', 'University City-Big Bend [88xfq4] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +32": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +32": {
         "F": ['University City-Big Bend [88xfq4] {Track 1}', 'Skinker [t3v42x] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +33": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +33": {
         "F": ['Skinker [t3v42x] {Track 1}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +34": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +34": {
         "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 1}', 'Central West End [f9qqxs] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +35": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +35": {
         "F": ['Central West End [f9qqxs] {Track 1}', 'Cortex [2s8h57] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +36": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +36": {
         "F": ['Cortex [2s8h57] {Track 1}', 'Grand [4pnyzj] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +37": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +37": {
         "F": ['Grand [4pnyzj] {Track 1}', 'Union Station [tb95wa] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +38": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +38": {
         "F": ['Union Station [tb95wa] {Track 1}', 'Civic Center [a42vqr] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +39": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +39": {
         "F": ['Civic Center [a42vqr] {Track 1}', 'Stadium [f7d9fu] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +4": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +4": {
         "F": ['Emerson Park [zaqcse] {Track 2}', '5th & Missouri [3csfzz] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +40": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +40": {
         "F": ['Stadium [f7d9fu] {Track 2}', '8th & Pine [sym9bp] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +41": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +41": {
         "F": ['8th & Pine [sym9bp] {Track 2}', 'Convention Center [v3nc5g] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +42": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +42": {
         "F": ['Convention Center [v3nc5g] {Track 1}', "Laclede's Landing [by5tzc] {Track 1}"],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +43": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +43": {
         "F": ["Laclede's Landing [by5tzc] {Track 1}", 'East Riverfront [9atd9r] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +44": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +44": {
         "F": ['East Riverfront [9atd9r] {Track 1}', '5th & Missouri [3csfzz] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +45": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +45": {
         "F": ['5th & Missouri [3csfzz] {Track 2}', 'Emerson Park [zaqcse] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +46": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +46": {
         "F": ['Emerson Park [zaqcse] {Track 1}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +47": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +47": {
         "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', 'Washington Park [ybquwj] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +48": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +48": {
         "F": ['Washington Park [ybquwj] {Track 1}', 'Fairview Heights [q7mpwc] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +5": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +5": {
         "F": ['5th & Missouri [3csfzz] {Track 1}', 'East Riverfront [9atd9r] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +6": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +6": {
         "F": ['East Riverfront [9atd9r] {Track 2}', "Laclede's Landing [by5tzc] {Track 2}"],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +7": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +7": {
         "F": ["Laclede's Landing [by5tzc] {Track 2}", 'Convention Center [v3nc5g] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +8": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +8": {
         "F": ['Convention Center [v3nc5g] {Track 2}', '8th & Pine [sym9bp] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +9": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy +9": {
         "F": ['8th & Pine [sym9bp] {Track 1}', 'Stadium [f7d9fu] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present": {
-        "F": ['MetroLink / Blue Line / Fairview Heights - Lansdowne Ave'],
-        "Swap": [('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +1'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +2'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +3'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +4'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +5'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +6'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +7'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +8'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +9'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +10'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +11'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +12'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +13'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +14'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +15'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +16'), ('Skinker [t3v42x] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +17'), ('University City-Big Bend [88xfq4] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +18'), ('Forsyth [t7n38v] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +19'), ('Clayton [fd752c] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +20'), ('Richmond [eegh3m] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +21'), ('Brentwood I-64 [farn6y] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +22'), ('Maplewood-Manchester [9xtv7w] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +23'), ('Sunnen [vqe4zg] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +24'), ('Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +25'), ('Sunnen [vqe4zg] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +26'), ('Maplewood-Manchester [9xtv7w] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +27'), ('Brentwood I-64 [farn6y] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +28'), ('Richmond [eegh3m] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +29'), ('Clayton [fd752c] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +30'), ('Forsyth [t7n38v] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +31'), ('University City-Big Bend [88xfq4] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +32'), ('Skinker [t3v42x] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +33'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +34'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +35'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +36'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +37'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +38'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +39'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +40'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +41'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +42'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +43'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +44'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +45'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +46'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +47'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +48')],
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present": {
+        "F": ['MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave'],
+        "Swap": [('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +1'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +2'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +3'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +4'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +5'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +6'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +7'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +8'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +9'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +10'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +11'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +12'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +13'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +14'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +15'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +16'), ('Skinker [t3v42x] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +17'), ('University City-Big Bend [88xfq4] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +18'), ('Forsyth [t7n38v] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +19'), ('Clayton [fd752c] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +20'), ('Richmond [eegh3m] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +21'), ('Brentwood I-64 [farn6y] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +22'), ('Maplewood-Manchester [9xtv7w] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +23'), ('Sunnen [vqe4zg] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +24'), ('Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +25'), ('Sunnen [vqe4zg] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +26'), ('Maplewood-Manchester [9xtv7w] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +27'), ('Brentwood I-64 [farn6y] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +28'), ('Richmond [eegh3m] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +29'), ('Clayton [fd752c] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +30'), ('Forsyth [t7n38v] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +31'), ('University City-Big Bend [88xfq4] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +32'), ('Skinker [t3v42x] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +33'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +34'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +35'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +36'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +37'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +38'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +39'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +40'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +41'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +42'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +43'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +44'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +45'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +46'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +47'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +48')],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +1": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +1": {
         "F": ['Fairview Heights [q7mpwc] {Track 2}', 'Washington Park [ybquwj] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +10": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +10": {
         "F": ['Stadium [f7d9fu] {Track 1}', 'Civic Center [a42vqr] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +11": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +11": {
         "F": ['Civic Center [a42vqr] {Track 2}', 'Union Station [tb95wa] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +12": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +12": {
         "F": ['Union Station [tb95wa] {Track 2}', 'Grand [4pnyzj] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +13": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +13": {
         "F": ['Grand [4pnyzj] {Track 2}', 'Cortex [2s8h57] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +14": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +14": {
         "F": ['Cortex [2s8h57] {Track 2}', 'Central West End [f9qqxs] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +15": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +15": {
         "F": ['Central West End [f9qqxs] {Track 2}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +16": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +16": {
         "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 2}', 'Skinker [t3v42x] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +17": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +17": {
         "F": ['Skinker [t3v42x] {Track 2}', 'University City-Big Bend [88xfq4] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +18": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +18": {
         "F": ['University City-Big Bend [88xfq4] {Track 2}', 'Forsyth [t7n38v] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +19": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +19": {
         "F": ['Forsyth [t7n38v] {Track 1}', 'Clayton [fd752c] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +2": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +2": {
         "F": ['Washington Park [ybquwj] {Track 2}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +20": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +20": {
         "F": ['Clayton [fd752c] {Track 1}', 'Richmond [eegh3m] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +21": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +21": {
         "F": ['Richmond [eegh3m] {Track 1}', 'Brentwood I-64 [farn6y] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +22": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +22": {
         "F": ['Brentwood I-64 [farn6y] {Track 1}', 'Maplewood-Manchester [9xtv7w] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +23": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +23": {
         "F": ['Maplewood-Manchester [9xtv7w] {Track 1}', 'Sunnen [vqe4zg] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +24": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +24": {
         "F": ['Sunnen [vqe4zg] {Track 1}', 'Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +25": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +25": {
         "F": ['Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', 'Sunnen [vqe4zg] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +26": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +26": {
         "F": ['Sunnen [vqe4zg] {Track 2}', 'Maplewood-Manchester [9xtv7w] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +27": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +27": {
         "F": ['Maplewood-Manchester [9xtv7w] {Track 2}', 'Brentwood I-64 [farn6y] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +28": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +28": {
         "F": ['Brentwood I-64 [farn6y] {Track 2}', 'Richmond [eegh3m] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +29": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +29": {
         "F": ['Richmond [eegh3m] {Track 2}', 'Clayton [fd752c] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +3": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +3": {
         "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', 'Emerson Park [zaqcse] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +30": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +30": {
         "F": ['Clayton [fd752c] {Track 2}', 'Forsyth [t7n38v] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +31": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +31": {
         "F": ['Forsyth [t7n38v] {Track 2}', 'University City-Big Bend [88xfq4] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +32": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +32": {
         "F": ['University City-Big Bend [88xfq4] {Track 1}', 'Skinker [t3v42x] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +33": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +33": {
         "F": ['Skinker [t3v42x] {Track 1}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +34": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +34": {
         "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 1}', 'Central West End [f9qqxs] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +35": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +35": {
         "F": ['Central West End [f9qqxs] {Track 1}', 'Cortex [2s8h57] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +36": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +36": {
         "F": ['Cortex [2s8h57] {Track 1}', 'Grand [4pnyzj] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +37": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +37": {
         "F": ['Grand [4pnyzj] {Track 1}', 'Union Station [tb95wa] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +38": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +38": {
         "F": ['Union Station [tb95wa] {Track 1}', 'Civic Center [a42vqr] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +39": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +39": {
         "F": ['Civic Center [a42vqr] {Track 1}', 'Stadium [f7d9fu] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +4": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +4": {
         "F": ['Emerson Park [zaqcse] {Track 2}', '5th & Missouri [3csfzz] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +40": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +40": {
         "F": ['Stadium [f7d9fu] {Track 2}', '8th & Pine [sym9bp] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +41": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +41": {
         "F": ['8th & Pine [sym9bp] {Track 2}', 'Convention Center [v3nc5g] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +42": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +42": {
         "F": ['Convention Center [v3nc5g] {Track 1}', "Laclede's Landing [by5tzc] {Track 1}"],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +43": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +43": {
         "F": ["Laclede's Landing [by5tzc] {Track 1}", 'East Riverfront [9atd9r] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +44": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +44": {
         "F": ['East Riverfront [9atd9r] {Track 1}', '5th & Missouri [3csfzz] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +45": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +45": {
         "F": ['5th & Missouri [3csfzz] {Track 2}', 'Emerson Park [zaqcse] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +46": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +46": {
         "F": ['Emerson Park [zaqcse] {Track 1}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +47": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +47": {
         "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', 'Washington Park [ybquwj] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +48": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +48": {
         "F": ['Washington Park [ybquwj] {Track 1}', 'Fairview Heights [q7mpwc] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +5": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +5": {
         "F": ['5th & Missouri [3csfzz] {Track 1}', 'East Riverfront [9atd9r] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +6": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +6": {
         "F": ['East Riverfront [9atd9r] {Track 2}', "Laclede's Landing [by5tzc] {Track 2}"],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +7": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +7": {
         "F": ["Laclede's Landing [by5tzc] {Track 2}", 'Convention Center [v3nc5g] {Track 2}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +8": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +8": {
         "F": ['Convention Center [v3nc5g] {Track 2}', '8th & Pine [sym9bp] {Track 1}'],
     },
-    "~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present +9": {
+    "~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present +9": {
         "F": ['8th & Pine [sym9bp] {Track 1}', 'Stadium [f7d9fu] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy": {
         "F": ['Lambert Airport Terminal 1 [h7bvkr] {Track 1}', 'Lambert Airport Terminal 2 [pu4kxr] {Track 1}'],
-        "Swap": [('Lambert Airport Terminal 2 [pu4kxr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +1'), ('North Hanley [r96rju] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +2'), ('USML North [6rve5x] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +3'), ('UMSL South [6w7u2p] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +4'), ('Rock Rd [hqfe9v] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +5'), ('Wellston [6aajwu] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +6'), ('Delmar Loop [tc6y7w] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +7'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +8'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +9'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +10'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +11'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +12'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +13'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +14'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +15'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +16'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +17'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +18'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +19'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +20'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +21'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +22'), ('Fairview Heights [q7mpwc] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +23'), ('Memorial Hospital [h2pppr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +24'), ('Swansea [rk4q52] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +25'), ('Belleville [b98yhw] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +26'), ('College [dexkum] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +27'), ('Shiloh-Scott [bp7rh8] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +28'), ('MidAmerica Airport [tv2rhs] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +29'), ('Shiloh-Scott [bp7rh8] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +30'), ('College [dexkum] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +31'), ('Belleville [b98yhw] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +32'), ('Swansea [rk4q52] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +33'), ('Memorial Hospital [h2pppr] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +34'), ('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +35'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +36'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +37'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +38'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +39'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +40'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +41'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +42'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +43'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +44'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +45'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +46'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +47'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +48'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +49'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +50'), ('Delmar Loop [tc6y7w] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +51'), ('Wellston [6aajwu] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +52'), ('Rock Rd [hqfe9v] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +53'), ('UMSL South [6w7u2p] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +54'), ('USML North [6rve5x] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +55'), ('North Hanley [r96rju] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +56')],
+        "Swap": [('Lambert Airport Terminal 2 [pu4kxr] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +1'), ('North Hanley [r96rju] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +2'), ('USML North [6rve5x] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +3'), ('UMSL South [6w7u2p] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +4'), ('Rock Rd [hqfe9v] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +5'), ('Wellston [6aajwu] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +6'), ('Delmar Loop [tc6y7w] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +7'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +8'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +9'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +10'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +11'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +12'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +13'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +14'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +15'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +16'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +17'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +18'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +19'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +20'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +21'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +22'), ('Fairview Heights [q7mpwc] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +23'), ('Memorial Hospital [h2pppr] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +24'), ('Swansea [rk4q52] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +25'), ('Belleville [b98yhw] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +26'), ('College [dexkum] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +27'), ('Shiloh-Scott [bp7rh8] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +28'), ('MidAmerica Airport [tv2rhs] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +29'), ('Shiloh-Scott [bp7rh8] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +30'), ('College [dexkum] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +31'), ('Belleville [b98yhw] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +32'), ('Swansea [rk4q52] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +33'), ('Memorial Hospital [h2pppr] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +34'), ('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +35'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +36'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +37'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +38'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +39'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +40'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +41'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +42'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +43'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +44'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +45'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +46'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +47'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +48'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +49'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +50'), ('Delmar Loop [tc6y7w] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +51'), ('Wellston [6aajwu] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +52'), ('Rock Rd [hqfe9v] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +53'), ('UMSL South [6w7u2p] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +54'), ('USML North [6rve5x] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +55'), ('North Hanley [r96rju] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +56')],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +1": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +1": {
         "F": ['Lambert Airport Terminal 2 [pu4kxr] {Track 1}', 'North Hanley [r96rju] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +10": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +10": {
         "F": ['Cortex [2s8h57] {Track 1}', 'Grand [4pnyzj] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +11": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +11": {
         "F": ['Grand [4pnyzj] {Track 1}', 'Union Station [tb95wa] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +12": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +12": {
         "F": ['Union Station [tb95wa] {Track 1}', 'Civic Center [a42vqr] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +13": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +13": {
         "F": ['Civic Center [a42vqr] {Track 1}', 'Stadium [f7d9fu] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +14": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +14": {
         "F": ['Stadium [f7d9fu] {Track 2}', '8th & Pine [sym9bp] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +15": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +15": {
         "F": ['8th & Pine [sym9bp] {Track 2}', 'Convention Center [v3nc5g] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +16": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +16": {
         "F": ['Convention Center [v3nc5g] {Track 1}', "Laclede's Landing [by5tzc] {Track 1}"],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +17": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +17": {
         "F": ["Laclede's Landing [by5tzc] {Track 1}", 'East Riverfront [9atd9r] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +18": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +18": {
         "F": ['East Riverfront [9atd9r] {Track 1}', '5th & Missouri [3csfzz] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +19": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +19": {
         "F": ['5th & Missouri [3csfzz] {Track 2}', 'Emerson Park [zaqcse] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +2": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +2": {
         "F": ['North Hanley [r96rju] {Track 1}', 'USML North [6rve5x] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +20": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +20": {
         "F": ['Emerson Park [zaqcse] {Track 1}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +21": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +21": {
         "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', 'Washington Park [ybquwj] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +22": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +22": {
         "F": ['Washington Park [ybquwj] {Track 1}', 'Fairview Heights [q7mpwc] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +23": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +23": {
         "F": ['Fairview Heights [q7mpwc] {Track 1}', 'Memorial Hospital [h2pppr] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +24": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +24": {
         "F": ['Memorial Hospital [h2pppr] {Track 1}', 'Swansea [rk4q52] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +25": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +25": {
         "F": ['Swansea [rk4q52] {Track 1}', 'Belleville [b98yhw] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +26": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +26": {
         "F": ['Belleville [b98yhw] {Track 1}', 'College [dexkum] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +27": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +27": {
         "F": ['College [dexkum] {Track 2}', 'Shiloh-Scott [bp7rh8] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +28": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +28": {
         "F": ['Shiloh-Scott [bp7rh8] {Track 2}', 'MidAmerica Airport [tv2rhs] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +29": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +29": {
         "F": ['MidAmerica Airport [tv2rhs] {Track 1}', 'Shiloh-Scott [bp7rh8] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +3": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +3": {
         "F": ['USML North [6rve5x] {Track 1}', 'UMSL South [6w7u2p] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +30": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +30": {
         "F": ['Shiloh-Scott [bp7rh8] {Track 1}', 'College [dexkum] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +31": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +31": {
         "F": ['College [dexkum] {Track 1}', 'Belleville [b98yhw] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +32": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +32": {
         "F": ['Belleville [b98yhw] {Track 2}', 'Swansea [rk4q52] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +33": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +33": {
         "F": ['Swansea [rk4q52] {Track 2}', 'Memorial Hospital [h2pppr] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +34": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +34": {
         "F": ['Memorial Hospital [h2pppr] {Track 2}', 'Fairview Heights [q7mpwc] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +35": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +35": {
         "F": ['Fairview Heights [q7mpwc] {Track 2}', 'Washington Park [ybquwj] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +36": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +36": {
         "F": ['Washington Park [ybquwj] {Track 2}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +37": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +37": {
         "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', 'Emerson Park [zaqcse] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +38": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +38": {
         "F": ['Emerson Park [zaqcse] {Track 2}', '5th & Missouri [3csfzz] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +39": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +39": {
         "F": ['5th & Missouri [3csfzz] {Track 1}', 'East Riverfront [9atd9r] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +4": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +4": {
         "F": ['UMSL South [6w7u2p] {Track 1}', 'Rock Rd [hqfe9v] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +40": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +40": {
         "F": ['East Riverfront [9atd9r] {Track 2}', "Laclede's Landing [by5tzc] {Track 2}"],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +41": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +41": {
         "F": ["Laclede's Landing [by5tzc] {Track 2}", 'Convention Center [v3nc5g] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +42": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +42": {
         "F": ['Convention Center [v3nc5g] {Track 2}', '8th & Pine [sym9bp] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +43": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +43": {
         "F": ['8th & Pine [sym9bp] {Track 1}', 'Stadium [f7d9fu] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +44": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +44": {
         "F": ['Stadium [f7d9fu] {Track 1}', 'Civic Center [a42vqr] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +45": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +45": {
         "F": ['Civic Center [a42vqr] {Track 2}', 'Union Station [tb95wa] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +46": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +46": {
         "F": ['Union Station [tb95wa] {Track 2}', 'Grand [4pnyzj] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +47": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +47": {
         "F": ['Grand [4pnyzj] {Track 2}', 'Cortex [2s8h57] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +48": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +48": {
         "F": ['Cortex [2s8h57] {Track 2}', 'Central West End [f9qqxs] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +49": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +49": {
         "F": ['Central West End [f9qqxs] {Track 2}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +5": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +5": {
         "F": ['Rock Rd [hqfe9v] {Track 1}', 'Wellston [6aajwu] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +50": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +50": {
         "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 2}', 'Delmar Loop [tc6y7w] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +51": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +51": {
         "F": ['Delmar Loop [tc6y7w] {Track 2}', 'Wellston [6aajwu] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +52": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +52": {
         "F": ['Wellston [6aajwu] {Track 2}', 'Rock Rd [hqfe9v] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +53": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +53": {
         "F": ['Rock Rd [hqfe9v] {Track 2}', 'UMSL South [6w7u2p] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +54": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +54": {
         "F": ['UMSL South [6w7u2p] {Track 2}', 'USML North [6rve5x] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +55": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +55": {
         "F": ['USML North [6rve5x] {Track 2}', 'North Hanley [r96rju] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +56": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +56": {
         "F": ['North Hanley [r96rju] {Track 2}', 'Lambert Airport Terminal 2 [pu4kxr] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +6": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +6": {
         "F": ['Wellston [6aajwu] {Track 1}', 'Delmar Loop [tc6y7w] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +7": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +7": {
         "F": ['Delmar Loop [tc6y7w] {Track 1}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +8": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +8": {
         "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 1}', 'Central West End [f9qqxs] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +9": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy +9": {
         "F": ['Central West End [f9qqxs] {Track 1}', 'Cortex [2s8h57] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present": {
         "F": ['Lambert Airport Terminal 1 [h7bvkr] {Track 1}', 'Lambert Airport Terminal 2 [pu4kxr] {Track 1}'],
-        "Swap": [('Lambert Airport Terminal 2 [pu4kxr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +1'), ('North Hanley [r96rju] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +2'), ('USML North [6rve5x] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +3'), ('UMSL South [6w7u2p] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +4'), ('Rock Rd [hqfe9v] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +5'), ('Wellston [6aajwu] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +6'), ('Delmar Loop [tc6y7w] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +7'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +8'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +9'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +10'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +11'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +12'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +13'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +14'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +15'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +16'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +17'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +18'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +19'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +20'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +21'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +22'), ('Fairview Heights [q7mpwc] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +23'), ('Memorial Hospital [h2pppr] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +24'), ('Swansea [rk4q52] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +25'), ('Belleville [b98yhw] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +26'), ('College [dexkum] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +27'), ('Shiloh-Scott [bp7rh8] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +28'), ('MidAmerica Airport [tv2rhs] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +29'), ('Shiloh-Scott [bp7rh8] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +30'), ('College [dexkum] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +31'), ('Belleville [b98yhw] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +32'), ('Swansea [rk4q52] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +33'), ('Memorial Hospital [h2pppr] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +34'), ('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +35'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +36'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +37'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +38'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +39'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +40'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +41'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +42'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +43'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +44'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +45'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +46'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +47'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +48'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +49'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +50'), ('Delmar Loop [tc6y7w] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +51'), ('Wellston [6aajwu] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +52'), ('Rock Rd [hqfe9v] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +53'), ('UMSL South [6w7u2p] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +54'), ('USML North [6rve5x] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +55'), ('North Hanley [r96rju] {Track 2}', '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +56')],
+        "Swap": [('Lambert Airport Terminal 2 [pu4kxr] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +1'), ('North Hanley [r96rju] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +2'), ('USML North [6rve5x] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +3'), ('UMSL South [6w7u2p] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +4'), ('Rock Rd [hqfe9v] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +5'), ('Wellston [6aajwu] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +6'), ('Delmar Loop [tc6y7w] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +7'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +8'), ('Central West End [f9qqxs] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +9'), ('Cortex [2s8h57] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +10'), ('Grand [4pnyzj] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +11'), ('Union Station [tb95wa] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +12'), ('Civic Center [a42vqr] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +13'), ('Stadium [f7d9fu] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +14'), ('8th & Pine [sym9bp] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +15'), ('Convention Center [v3nc5g] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +16'), ("Laclede's Landing [by5tzc] {Track 1}", '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +17'), ('East Riverfront [9atd9r] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +18'), ('5th & Missouri [3csfzz] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +19'), ('Emerson Park [zaqcse] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +20'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +21'), ('Washington Park [ybquwj] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +22'), ('Fairview Heights [q7mpwc] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +23'), ('Memorial Hospital [h2pppr] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +24'), ('Swansea [rk4q52] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +25'), ('Belleville [b98yhw] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +26'), ('College [dexkum] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +27'), ('Shiloh-Scott [bp7rh8] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +28'), ('MidAmerica Airport [tv2rhs] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +29'), ('Shiloh-Scott [bp7rh8] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +30'), ('College [dexkum] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +31'), ('Belleville [b98yhw] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +32'), ('Swansea [rk4q52] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +33'), ('Memorial Hospital [h2pppr] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +34'), ('Fairview Heights [q7mpwc] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +35'), ('Washington Park [ybquwj] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +36'), ('Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +37'), ('Emerson Park [zaqcse] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +38'), ('5th & Missouri [3csfzz] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +39'), ('East Riverfront [9atd9r] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +40'), ("Laclede's Landing [by5tzc] {Track 2}", '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +41'), ('Convention Center [v3nc5g] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +42'), ('8th & Pine [sym9bp] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +43'), ('Stadium [f7d9fu] {Track 1}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +44'), ('Civic Center [a42vqr] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +45'), ('Union Station [tb95wa] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +46'), ('Grand [4pnyzj] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +47'), ('Cortex [2s8h57] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +48'), ('Central West End [f9qqxs] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +49'), ('Forest Parl-DeBaliviere [2g2m6u] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +50'), ('Delmar Loop [tc6y7w] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +51'), ('Wellston [6aajwu] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +52'), ('Rock Rd [hqfe9v] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +53'), ('UMSL South [6w7u2p] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +54'), ('USML North [6rve5x] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +55'), ('North Hanley [r96rju] {Track 2}', '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +56')],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +1": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +1": {
         "F": ['Lambert Airport Terminal 2 [pu4kxr] {Track 1}', 'North Hanley [r96rju] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +10": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +10": {
         "F": ['Cortex [2s8h57] {Track 1}', 'Grand [4pnyzj] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +11": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +11": {
         "F": ['Grand [4pnyzj] {Track 1}', 'Union Station [tb95wa] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +12": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +12": {
         "F": ['Union Station [tb95wa] {Track 1}', 'Civic Center [a42vqr] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +13": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +13": {
         "F": ['Civic Center [a42vqr] {Track 1}', 'Stadium [f7d9fu] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +14": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +14": {
         "F": ['Stadium [f7d9fu] {Track 2}', '8th & Pine [sym9bp] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +15": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +15": {
         "F": ['8th & Pine [sym9bp] {Track 2}', 'Convention Center [v3nc5g] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +16": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +16": {
         "F": ['Convention Center [v3nc5g] {Track 1}', "Laclede's Landing [by5tzc] {Track 1}"],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +17": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +17": {
         "F": ["Laclede's Landing [by5tzc] {Track 1}", 'East Riverfront [9atd9r] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +18": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +18": {
         "F": ['East Riverfront [9atd9r] {Track 1}', '5th & Missouri [3csfzz] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +19": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +19": {
         "F": ['5th & Missouri [3csfzz] {Track 2}', 'Emerson Park [zaqcse] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +2": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +2": {
         "F": ['North Hanley [r96rju] {Track 1}', 'USML North [6rve5x] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +20": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +20": {
         "F": ['Emerson Park [zaqcse] {Track 1}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +21": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +21": {
         "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 1}', 'Washington Park [ybquwj] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +22": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +22": {
         "F": ['Washington Park [ybquwj] {Track 1}', 'Fairview Heights [q7mpwc] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +23": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +23": {
         "F": ['Fairview Heights [q7mpwc] {Track 1}', 'Memorial Hospital [h2pppr] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +24": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +24": {
         "F": ['Memorial Hospital [h2pppr] {Track 1}', 'Swansea [rk4q52] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +25": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +25": {
         "F": ['Swansea [rk4q52] {Track 1}', 'Belleville [b98yhw] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +26": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +26": {
         "F": ['Belleville [b98yhw] {Track 1}', 'College [dexkum] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +27": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +27": {
         "F": ['College [dexkum] {Track 2}', 'Shiloh-Scott [bp7rh8] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +28": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +28": {
         "F": ['Shiloh-Scott [bp7rh8] {Track 2}', 'MidAmerica Airport [tv2rhs] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +29": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +29": {
         "F": ['MidAmerica Airport [tv2rhs] {Track 1}', 'Shiloh-Scott [bp7rh8] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +3": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +3": {
         "F": ['USML North [6rve5x] {Track 1}', 'UMSL South [6w7u2p] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +30": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +30": {
         "F": ['Shiloh-Scott [bp7rh8] {Track 1}', 'College [dexkum] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +31": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +31": {
         "F": ['College [dexkum] {Track 1}', 'Belleville [b98yhw] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +32": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +32": {
         "F": ['Belleville [b98yhw] {Track 2}', 'Swansea [rk4q52] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +33": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +33": {
         "F": ['Swansea [rk4q52] {Track 2}', 'Memorial Hospital [h2pppr] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +34": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +34": {
         "F": ['Memorial Hospital [h2pppr] {Track 2}', 'Fairview Heights [q7mpwc] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +35": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +35": {
         "F": ['Fairview Heights [q7mpwc] {Track 2}', 'Washington Park [ybquwj] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +36": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +36": {
         "F": ['Washington Park [ybquwj] {Track 2}', 'Jackie Joyner-Kersee Center [ybvtm8] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +37": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +37": {
         "F": ['Jackie Joyner-Kersee Center [ybvtm8] {Track 2}', 'Emerson Park [zaqcse] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +38": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +38": {
         "F": ['Emerson Park [zaqcse] {Track 2}', '5th & Missouri [3csfzz] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +39": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +39": {
         "F": ['5th & Missouri [3csfzz] {Track 1}', 'East Riverfront [9atd9r] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +4": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +4": {
         "F": ['UMSL South [6w7u2p] {Track 1}', 'Rock Rd [hqfe9v] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +40": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +40": {
         "F": ['East Riverfront [9atd9r] {Track 2}', "Laclede's Landing [by5tzc] {Track 2}"],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +41": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +41": {
         "F": ["Laclede's Landing [by5tzc] {Track 2}", 'Convention Center [v3nc5g] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +42": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +42": {
         "F": ['Convention Center [v3nc5g] {Track 2}', '8th & Pine [sym9bp] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +43": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +43": {
         "F": ['8th & Pine [sym9bp] {Track 1}', 'Stadium [f7d9fu] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +44": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +44": {
         "F": ['Stadium [f7d9fu] {Track 1}', 'Civic Center [a42vqr] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +45": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +45": {
         "F": ['Civic Center [a42vqr] {Track 2}', 'Union Station [tb95wa] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +46": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +46": {
         "F": ['Union Station [tb95wa] {Track 2}', 'Grand [4pnyzj] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +47": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +47": {
         "F": ['Grand [4pnyzj] {Track 2}', 'Cortex [2s8h57] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +48": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +48": {
         "F": ['Cortex [2s8h57] {Track 2}', 'Central West End [f9qqxs] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +49": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +49": {
         "F": ['Central West End [f9qqxs] {Track 2}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +5": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +5": {
         "F": ['Rock Rd [hqfe9v] {Track 1}', 'Wellston [6aajwu] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +50": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +50": {
         "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 2}', 'Delmar Loop [tc6y7w] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +51": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +51": {
         "F": ['Delmar Loop [tc6y7w] {Track 2}', 'Wellston [6aajwu] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +52": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +52": {
         "F": ['Wellston [6aajwu] {Track 2}', 'Rock Rd [hqfe9v] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +53": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +53": {
         "F": ['Rock Rd [hqfe9v] {Track 2}', 'UMSL South [6w7u2p] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +54": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +54": {
         "F": ['UMSL South [6w7u2p] {Track 2}', 'USML North [6rve5x] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +55": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +55": {
         "F": ['USML North [6rve5x] {Track 2}', 'North Hanley [r96rju] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +56": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +56": {
         "F": ['North Hanley [r96rju] {Track 2}', 'Lambert Airport Terminal 2 [pu4kxr] {Track 2}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +6": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +6": {
         "F": ['Wellston [6aajwu] {Track 1}', 'Delmar Loop [tc6y7w] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +7": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +7": {
         "F": ['Delmar Loop [tc6y7w] {Track 1}', 'Forest Parl-DeBaliviere [2g2m6u] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +8": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +8": {
         "F": ['Forest Parl-DeBaliviere [2g2m6u] {Track 1}', 'Central West End [f9qqxs] {Track 1}'],
     },
-    "~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present +9": {
+    "~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present +9": {
         "F": ['Central West End [f9qqxs] {Track 1}', 'Cortex [2s8h57] {Track 1}'],
+    },
+    "~ Metrolink / Antelope Valley Line / Los Angeles - Lancaster / Fantasy": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 8}', 'Glendale [uk8g9s] {Track 2}', 'Downtown Burbank [43ee58] {Track 2}', 'Burbank Airport-North [6sfqm9]', 'Sun Valley [u9rvve]', 'Sylmar/San Fernando [4rhrz7]', 'Newhall [x4fzqj] {Track 2}', 'Santa Clarita [856zsb]', 'Via Princessa [7gh9zr]', 'Vista Canyon [9vqhzq] {Track 2}', 'Vincent Grade/Acton [zjfs2y] {Track 2}', 'Palmdale [66xn6r]', 'Lancaster [ry8ng8]', 'Vincent Grade/Acton [zjfs2y] {Track 1}', 'Vista Canyon [9vqhzq] {Track 1}', 'Via Princessa [7gh9zr]', 'Santa Clarita [856zsb]', 'Newhall [x4fzqj] {Track 1}', 'Sylmar/San Fernando [4rhrz7]', 'Sun Valley [u9rvve]', 'Burbank Airport-North [6sfqm9]', 'Downtown Burbank [43ee58] {Track 1}'],
+        "Swap": [('Downtown Burbank [43ee58] {Track 1}', '~ Metrolink / Antelope Valley Line / Los Angeles - Lancaster / Fantasy +1')],
+    },
+    "~ Metrolink / Antelope Valley Line / Los Angeles - Lancaster / Fantasy +1": {
+        "F": ['Downtown Burbank [43ee58] {Track 1}', 'Glendale [uk8g9s] {Track 1}'],
+    },
+    "~ Metrolink / Antelope Valley Line / Los Angeles - Lancaster / Present": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 8}', 'Glendale [uk8g9s] {Track 2}', 'Downtown Burbank [43ee58] {Track 2}', 'Burbank Airport-North [6sfqm9]', 'Sun Valley [u9rvve]', 'Sylmar/San Fernando [4rhrz7]', 'Newhall [x4fzqj] {Track 2}', 'Santa Clarita [856zsb]', 'Via Princessa [7gh9zr]', 'Vista Canyon [9vqhzq] {Track 2}', 'Vincent Grade/Acton [zjfs2y] {Track 2}', 'Palmdale [66xn6r]', 'Lancaster [ry8ng8]', 'Vincent Grade/Acton [zjfs2y] {Track 1}', 'Vista Canyon [9vqhzq] {Track 1}', 'Via Princessa [7gh9zr]', 'Santa Clarita [856zsb]', 'Newhall [x4fzqj] {Track 1}', 'Sylmar/San Fernando [4rhrz7]', 'Sun Valley [u9rvve]', 'Burbank Airport-North [6sfqm9]', 'Downtown Burbank [43ee58] {Track 1}'],
+        "Swap": [('Downtown Burbank [43ee58] {Track 1}', '~ Metrolink / Antelope Valley Line / Los Angeles - Lancaster / Present +1')],
+    },
+    "~ Metrolink / Antelope Valley Line / Los Angeles - Lancaster / Present +1": {
+        "F": ['Downtown Burbank [43ee58] {Track 1}', 'Glendale [uk8g9s] {Track 1}'],
+    },
+    "~ Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside / Fantasy": {
+        "F": ['San Bernardino-Downtown [3xzhpt] {Track 1}', 'San Bernardino Depot [w9vsjb] {Track 1}', 'Colton [dzvmhp] {Track 3}', 'Riverside [e57sxk] {Track 3}', 'Riverside-La Sierra [5g4g4g] {Track 1}', 'Corona-North Main [27h4aq] {Track 2}', 'Corona-West [x2ta2z] {Track 1}', 'Orange [445fhg] {Track 1}', 'Santa Ana Transit Center [s55xkn] {Track 1}', 'Tustin [zypp36] {Track 1}', 'Irvine [w8j4t6] {Track 1}', 'Lagina Niguel/Mission Viejo [3mejx3] {Track 1}', 'San Juan Capistrano [s3g4h5]', 'San Clemente [28bx4k]', 'San Clemente Pier [mzvrne]', 'Oceanside [mnj8d7] {Track 1}', 'San Clemente Pier [mzvrne]', 'San Clemente [28bx4k]', 'San Juan Capistrano [s3g4h5]', 'Lagina Niguel/Mission Viejo [3mejx3] {Track 2}', 'Irvine [w8j4t6] {Track 2}', 'Tustin [zypp36] {Track 2}', 'Santa Ana Transit Center [s55xkn] {Track 2}', 'Orange [445fhg] {Track 2}', 'Corona-West [x2ta2z] {Track 2}', 'Corona-North Main [27h4aq] {Track 1}', 'Riverside-La Sierra [5g4g4g] {Track 2}', 'Riverside [e57sxk] {Track 4}', 'Colton [dzvmhp] {Track 4}', 'San Bernardino Depot [w9vsjb] {Track 2}'],
+        "Swap": [('Orange [445fhg] {Track 2}', '~ Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside / Fantasy +1'), ('Corona-West [x2ta2z] {Track 1}', '~ Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside / Fantasy +2')],
+    },
+    "~ Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside / Fantasy +1": {
+        "F": ['Orange [445fhg] {Track 2}', 'Anaheim Canyon [yyusgb]'],
+    },
+    "~ Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside / Fantasy +2": {
+        "F": ['Corona-West [x2ta2z] {Track 1}', 'Anaheim Canyon [yyusgb]'],
+    },
+    "~ Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside / Present": {
+        "F": ['San Bernardino-Downtown [3xzhpt] {Track 1}', 'San Bernardino Depot [w9vsjb] {Track 1}', 'Riverside [e57sxk] {Track 3}', 'Riverside-La Sierra [5g4g4g] {Track 1}', 'Corona-North Main [27h4aq] {Track 2}', 'Corona-West [x2ta2z] {Track 1}', 'Orange [445fhg] {Track 1}', 'Santa Ana Transit Center [s55xkn] {Track 1}', 'Tustin [zypp36] {Track 1}', 'Irvine [w8j4t6] {Track 1}', 'Lagina Niguel/Mission Viejo [3mejx3] {Track 1}', 'San Juan Capistrano [s3g4h5]', 'San Clemente [28bx4k]', 'San Clemente Pier [mzvrne]', 'Oceanside [mnj8d7] {Track 1}', 'San Clemente Pier [mzvrne]', 'San Clemente [28bx4k]', 'San Juan Capistrano [s3g4h5]', 'Lagina Niguel/Mission Viejo [3mejx3] {Track 2}', 'Irvine [w8j4t6] {Track 2}', 'Tustin [zypp36] {Track 2}', 'Santa Ana Transit Center [s55xkn] {Track 2}', 'Orange [445fhg] {Track 2}', 'Anaheim Canyon [yyusgb]', 'Corona-West [x2ta2z] {Track 2}', 'Corona-North Main [27h4aq] {Track 1}', 'Riverside-La Sierra [5g4g4g] {Track 2}', 'Riverside [e57sxk] {Track 4}', 'San Bernardino Depot [w9vsjb] {Track 2}'],
+        "Swap": [('Corona-West [x2ta2z] {Track 1}', '~ Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside / Present +1')],
+    },
+    "~ Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside / Present +1": {
+        "F": ['Corona-West [x2ta2z] {Track 1}', 'Anaheim Canyon [yyusgb]'],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Fantasy": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 9}', 'Commerce [jsuje5]', 'Buena Park [28h9f7] {Track 1}', 'Fullerton [wmnjfw] {Track 2}', 'Anaheim Intermodal Center [ua9gmu] {Track 1}', 'Orange [445fhg] {Track 1}', 'Santa Ana Transit Center [s55xkn] {Track 1}', 'Tustin [zypp36] {Track 1}', 'Irvine [w8j4t6] {Track 1}', 'Lagina Niguel/Mission Viejo [3mejx3] {Track 1}', 'San Juan Capistrano [s3g4h5]', 'San Clemente [28bx4k]', 'San Clemente Pier [mzvrne]', 'Oceanside [mnj8d7] {Track 1}', 'San Clemente Pier [mzvrne]', 'San Clemente [28bx4k]', 'San Juan Capistrano [s3g4h5]', 'Lagina Niguel/Mission Viejo [3mejx3] {Track 2}', 'Irvine [w8j4t6] {Track 2}', 'Tustin [zypp36] {Track 2}', 'Santa Ana Transit Center [s55xkn] {Track 2}', 'Orange [445fhg] {Track 2}', 'Anaheim Intermodal Center [ua9gmu] {Track 2}', 'Fullerton [wmnjfw] {Track 1}', 'Buena Park [28h9f7] {Track 2}', 'Commerce [jsuje5]'],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 13}', 'Commerce [jsuje5]', 'Norwalk/Santa Fe Springs [q457qq] {Track 1}', 'Buena Park [28h9f7] {Track 1}', 'Fullerton [wmnjfw] {Track 2}', 'Anaheim Intermodal Center [ua9gmu] {Track 1}', 'Orange [445fhg] {Track 1}', 'Santa Ana Transit Center [s55xkn] {Track 1}', 'Tustin [zypp36] {Track 1}', 'Irvine [w8j4t6] {Track 1}', 'Lagina Niguel/Mission Viejo [3mejx3] {Track 1}', 'San Juan Capistrano [s3g4h5]', 'San Clemente [28bx4k]', 'San Clemente Pier [mzvrne]', 'Oceanside [mnj8d7] {Track 1}', 'San Clemente Pier [mzvrne]', 'San Clemente [28bx4k]', 'San Juan Capistrano [s3g4h5]', 'Lagina Niguel/Mission Viejo [3mejx3] {Track 2}'],
+        "Swap": [('Lagina Niguel/Mission Viejo [3mejx3] {Track 2}', '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +1'), ('Irvine [w8j4t6] {Track 2}', '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +2'), ('Tustin [zypp36] {Track 2}', '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +3'), ('Santa Ana Transit Center [s55xkn] {Track 2}', '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +4'), ('Orange [445fhg] {Track 2}', '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +5'), ('Anaheim Intermodal Center [ua9gmu] {Track 2}', '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +6'), ('Fullerton [wmnjfw] {Track 1}', '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +7'), ('Buena Park [28h9f7] {Track 2}', '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +8'), ('Norwalk/Santa Fe Springs [q457qq] {Track 2}', '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +9')],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +1": {
+        "F": ['Lagina Niguel/Mission Viejo [3mejx3] {Track 2}', 'Irvine [w8j4t6] {Track 2}'],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +2": {
+        "F": ['Irvine [w8j4t6] {Track 2}', 'Tustin [zypp36] {Track 2}'],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +3": {
+        "F": ['Tustin [zypp36] {Track 2}', 'Santa Ana Transit Center [s55xkn] {Track 2}'],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +4": {
+        "F": ['Santa Ana Transit Center [s55xkn] {Track 2}', 'Orange [445fhg] {Track 2}'],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +5": {
+        "F": ['Orange [445fhg] {Track 2}', 'Anaheim Intermodal Center [ua9gmu] {Track 2}'],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +6": {
+        "F": ['Anaheim Intermodal Center [ua9gmu] {Track 2}', 'Fullerton [wmnjfw] {Track 1}'],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +7": {
+        "F": ['Fullerton [wmnjfw] {Track 1}', 'Buena Park [28h9f7] {Track 2}'],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +8": {
+        "F": ['Buena Park [28h9f7] {Track 2}', 'Norwalk/Santa Fe Springs [q457qq] {Track 2}'],
+    },
+    "~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present +9": {
+        "F": ['Norwalk/Santa Fe Springs [q457qq] {Track 2}', 'Commerce [jsuje5]'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 9}', 'Commerce [jsuje5]', 'Buena Park [28h9f7] {Track 1}', 'Fullerton [wmnjfw] {Track 2}', 'Placentia [4kyk5q] {Track 1}', 'Corona-West [x2ta2z] {Track 2}', 'Corona-North Main [27h4aq] {Track 1}', 'Riverside-La Sierra [5g4g4g] {Track 2}', 'Riverside [e57sxk] {Track 4}', 'Riverside-Hunter Park/UCR [9d3s5h]', 'Moreno Valley/March Field [2cd85n] {Track 1}', 'Downtown Perris [h8jsnf]', 'Moreno Valley/March Field [2cd85n] {Track 2}', 'Riverside-Hunter Park/UCR [9d3s5h]', 'Riverside [e57sxk] {Track 3}', 'Riverside-La Sierra [5g4g4g] {Track 1}', 'Corona-North Main [27h4aq] {Track 2}', 'Corona-West [x2ta2z] {Track 1}', 'Placentia [4kyk5q] {Track 2}', 'Fullerton [wmnjfw] {Track 1}', 'Buena Park [28h9f7] {Track 2}', 'Commerce [jsuje5]'],
+        "Swap": [('Downtown Perris [h8jsnf]', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +1'), ('South Perris [q3gay8] {Track 2}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +2'), ('Winchester [ufkzhp] {Track 2}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +3'), ('Helmet [2h2rh2] {Track 2}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +4'), ('San Jacinto [cp4w9t] {Track 2}', 'San Jacinto [cp4w9t] {Track 1}'), ('San Jacinto [cp4w9t] {Track 2}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +5'), ('Helmet [2h2rh2] {Track 1}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +6'), ('Winchester [ufkzhp] {Track 1}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +7'), ('South Perris [q3gay8] {Track 1}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +8')],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +1": {
+        "F": ['Downtown Perris [h8jsnf]', 'South Perris [q3gay8] {Track 2}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +2": {
+        "F": ['South Perris [q3gay8] {Track 2}', 'Winchester [ufkzhp] {Track 2}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +3": {
+        "F": ['Winchester [ufkzhp] {Track 2}', 'Helmet [2h2rh2] {Track 2}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +4": {
+        "F": ['Helmet [2h2rh2] {Track 2}', 'San Jacinto [cp4w9t] {Track 2}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +5": {
+        "F": ['San Jacinto [cp4w9t] {Track 2}', 'Helmet [2h2rh2] {Track 1}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +6": {
+        "F": ['Helmet [2h2rh2] {Track 1}', 'Winchester [ufkzhp] {Track 1}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +7": {
+        "F": ['Winchester [ufkzhp] {Track 1}', 'South Perris [q3gay8] {Track 1}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy +8": {
+        "F": ['South Perris [q3gay8] {Track 1}', 'Downtown Perris [h8jsnf]'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 14}', 'Commerce [jsuje5]', 'Norwalk/Santa Fe Springs [q457qq] {Track 1}', 'Buena Park [28h9f7] {Track 1}', 'Fullerton [wmnjfw] {Track 2}', 'Corona-West [x2ta2z] {Track 2}', 'Corona-North Main [27h4aq] {Track 1}', 'Riverside-La Sierra [5g4g4g] {Track 2}', 'Riverside [e57sxk] {Track 4}', 'Riverside-Hunter Park/UCR [9d3s5h]', 'Moreno Valley/March Field [2cd85n] {Track 1}', 'Downtown Perris [h8jsnf]', 'South Perris [q3gay8] {Track 1}', 'Downtown Perris [h8jsnf]', 'Moreno Valley/March Field [2cd85n] {Track 2}', 'Riverside-Hunter Park/UCR [9d3s5h]', 'Riverside [e57sxk] {Track 3}'],
+        "Swap": [('Riverside [e57sxk] {Track 3}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +1'), ('Riverside-La Sierra [5g4g4g] {Track 1}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +2'), ('Corona-North Main [27h4aq] {Track 2}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +3'), ('Corona-West [x2ta2z] {Track 1}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +4'), ('Fullerton [wmnjfw] {Track 1}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +5'), ('Buena Park [28h9f7] {Track 2}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +6'), ('Norwalk/Santa Fe Springs [q457qq] {Track 2}', '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +7')],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +1": {
+        "F": ['Riverside [e57sxk] {Track 3}', 'Riverside-La Sierra [5g4g4g] {Track 1}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +2": {
+        "F": ['Riverside-La Sierra [5g4g4g] {Track 1}', 'Corona-North Main [27h4aq] {Track 2}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +3": {
+        "F": ['Corona-North Main [27h4aq] {Track 2}', 'Corona-West [x2ta2z] {Track 1}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +4": {
+        "F": ['Corona-West [x2ta2z] {Track 1}', 'Fullerton [wmnjfw] {Track 1}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +5": {
+        "F": ['Fullerton [wmnjfw] {Track 1}', 'Buena Park [28h9f7] {Track 2}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +6": {
+        "F": ['Buena Park [28h9f7] {Track 2}', 'Norwalk/Santa Fe Springs [q457qq] {Track 2}'],
+    },
+    "~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present +7": {
+        "F": ['Norwalk/Santa Fe Springs [q457qq] {Track 2}', 'Commerce [jsuje5]'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 6}', 'Montebello/Commerce [mrpjbr] {Track 1}', 'Industry [atvssh] {Track 2}', 'Pomona [jyc46d] {Track 3}', 'East Ontario [c8z2da] {Track 1}'],
+        "Swap": [('East Ontario [c8z2da] {Track 1}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +1'), ('Jurupa Valley/Pedley [9w7rud] {Track 1}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +2'), ('Riverside [e57sxk] {Track 4}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +3'), ('San Bernardino Depot [w9vsjb] {Track 2}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +4'), ('San Bernardino-Downtown [3xzhpt] {Track 1}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +5'), ('San Bernardino Depot [w9vsjb] {Track 1}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +6'), ('Riverside [e57sxk] {Track 3}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +7'), ('Jurupa Valley/Pedley [9w7rud] {Track 2}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +8'), ('East Ontario [c8z2da] {Track 2}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +9'), ('Pomona [jyc46d] {Track 1}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +10'), ('Industry [atvssh] {Track 1}', '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +11')],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +1": {
+        "F": ['East Ontario [c8z2da] {Track 1}', 'Jurupa Valley/Pedley [9w7rud] {Track 1}'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +10": {
+        "F": ['Pomona [jyc46d] {Track 1}', 'Industry [atvssh] {Track 1}'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +11": {
+        "F": ['Industry [atvssh] {Track 1}', 'Montebello/Commerce [mrpjbr] {Track 2}'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +2": {
+        "F": ['Jurupa Valley/Pedley [9w7rud] {Track 1}', 'Riverside [e57sxk] {Track 4}'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +3": {
+        "F": ['Riverside [e57sxk] {Track 4}', 'San Bernardino Depot [w9vsjb] {Track 2}'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +4": {
+        "F": ['San Bernardino Depot [w9vsjb] {Track 2}', 'San Bernardino-Downtown [3xzhpt] {Track 1}'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +5": {
+        "F": ['San Bernardino-Downtown [3xzhpt] {Track 1}', 'San Bernardino Depot [w9vsjb] {Track 1}'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +6": {
+        "F": ['San Bernardino Depot [w9vsjb] {Track 1}', 'Riverside [e57sxk] {Track 3}'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +7": {
+        "F": ['Riverside [e57sxk] {Track 3}', 'Jurupa Valley/Pedley [9w7rud] {Track 2}'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +8": {
+        "F": ['Jurupa Valley/Pedley [9w7rud] {Track 2}', 'East Ontario [c8z2da] {Track 2}'],
+    },
+    "~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present +9": {
+        "F": ['East Ontario [c8z2da] {Track 2}', 'Pomona [jyc46d] {Track 1}'],
+    },
+    "~ Metrolink / San Bernardino Line / Los Angeles - San Bernardino / Present": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 7}', 'Cal State LA [vbam33]', 'El Monte [c63eac] {Track 1}', 'Baldwin Park [xj2s3u]', 'Covina [r48g2t] {Track 2}', 'Pomona-North [g9kbp6] {Track 2}', 'Claremont [bam5xv] {Track 1}', 'Montclair [tuqchz] {Track 1}', 'Upland [z2ekfw]', 'Rancho Cucamonga [3h33xw] {Track 2}', 'Fontana [fck4pb]', 'Rialto [zjtnzj]', 'San Bernardino Depot [w9vsjb] {Track 2}', 'San Bernardino-Downtown [3xzhpt] {Track 2}', 'San Bernardino Depot [w9vsjb] {Track 1}', 'Rialto [zjtnzj]', 'Fontana [fck4pb]', 'Rancho Cucamonga [3h33xw] {Track 1}', 'Upland [z2ekfw]', 'Montclair [tuqchz] {Track 2}', 'Claremont [bam5xv] {Track 2}', 'Pomona-North [g9kbp6] {Track 1}', 'Covina [r48g2t] {Track 1}', 'Baldwin Park [xj2s3u]', 'El Monte [c63eac] {Track 2}'],
+        "Swap": [('El Monte [c63eac] {Track 2}', '~ Metrolink / San Bernardino Line / Los Angeles - San Bernardino / Present +1')],
+    },
+    "~ Metrolink / San Bernardino Line / Los Angeles - San Bernardino / Present +1": {
+        "F": ['El Monte [c63eac] {Track 2}', 'Cal State LA [vbam33]'],
+    },
+    "~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Fantasy": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 8}', 'Glendale [uk8g9s] {Track 2}', 'Downtown Burbank [43ee58] {Track 2}', 'Burbank Airport-South [vx266j] {Track 2}', 'Van Nuys [vrw8hj] {Track 2}', 'Northridge [v7w45a]', 'Chatsworth [mx49yu] {Track 2}', 'Simi Valley [pyt899]', 'Moorpark [r67kr6] {Track 1}', 'Camarillo [93u4fj] {Track 1}', 'Oxnard [szn799]', 'Ventura [gtm5wd]', 'Carpinteria [rpfek2]', 'Santa Barbara [6uqges] {Track 1}', 'Goleta [3tvhw2]', 'Santa Barbara [6uqges] {Track 2}', 'Carpinteria [rpfek2]', 'Ventura [gtm5wd]', 'Oxnard [szn799]', 'Camarillo [93u4fj] {Track 2}', 'Moorpark [r67kr6] {Track 2}', 'Simi Valley [pyt899]', 'Chatsworth [mx49yu] {Track 1}', 'Northridge [v7w45a]', 'Van Nuys [vrw8hj] {Track 1}', 'Burbank Airport-South [vx266j] {Track 1}', 'Downtown Burbank [43ee58] {Track 1}', 'Glendale [uk8g9s] {Track 1}'],
+    },
+    "~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Present": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 8}', 'Glendale [uk8g9s] {Track 2}', 'Downtown Burbank [43ee58] {Track 2}', 'Burbank Airport-South [vx266j] {Track 2}', 'Van Nuys [vrw8hj] {Track 2}', 'Northridge [v7w45a]', 'Chatsworth [mx49yu] {Track 2}', 'Simi Valley [pyt899]', 'Moorpark [r67kr6] {Track 1}', 'Camarillo [93u4fj] {Track 1}', 'Oxnard [szn799]', 'East Ventura [yckf3p]', 'Camarillo [93u4fj] {Track 2}', 'Moorpark [r67kr6] {Track 2}', 'Simi Valley [pyt899]', 'Chatsworth [mx49yu] {Track 1}', 'Northridge [v7w45a]', 'Van Nuys [vrw8hj] {Track 1}'],
+        "Swap": [('Van Nuys [vrw8hj] {Track 1}', '~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Present +1'), ('Burbank Airport-South [vx266j] {Track 1}', '~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Present +2'), ('Downtown Burbank [43ee58] {Track 1}', '~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Present +3')],
+    },
+    "~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Present +1": {
+        "F": ['Van Nuys [vrw8hj] {Track 1}', 'Burbank Airport-South [vx266j] {Track 1}'],
+    },
+    "~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Present +2": {
+        "F": ['Burbank Airport-South [vx266j] {Track 1}', 'Downtown Burbank [43ee58] {Track 1}'],
+    },
+    "~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Present +3": {
+        "F": ['Downtown Burbank [43ee58] {Track 1}', 'Glendale [uk8g9s] {Track 1}'],
+    },
+    "~ Metrolink / Ventura County Line / Los Angeles - Piru / Fantasy": {
+        "F": ['Los Angeles Union Station [ktwfay] {Track 8}', 'Glendale [uk8g9s] {Track 2}', 'Downtown Burbank [43ee58] {Track 2}', 'Burbank Airport-South [vx266j] {Track 2}', 'Van Nuys [vrw8hj] {Track 2}', 'Northridge [v7w45a]', 'Chatsworth [mx49yu] {Track 2}', 'Simi Valley [pyt899]', 'Moorpark [r67kr6] {Track 1}', 'Camarillo [93u4fj] {Track 1}', 'Oxnard [szn799]', 'East Ventura [p6epxe]', 'Santa Paula [cahb9t] {Track 2}', 'Fillmore [va4zcm] {Track 2}', 'Piru [ppf35g]', 'Fillmore [va4zcm] {Track 1}', 'Santa Paula [cahb9t] {Track 1}', 'East Ventura [p6epxe]', 'Oxnard [szn799]', 'Camarillo [93u4fj] {Track 2}', 'Moorpark [r67kr6] {Track 2}', 'Simi Valley [pyt899]', 'Chatsworth [mx49yu] {Track 1}', 'Northridge [v7w45a]', 'Van Nuys [vrw8hj] {Track 1}', 'Burbank Airport-South [vx266j] {Track 1}', 'Downtown Burbank [43ee58] {Track 1}', 'Glendale [uk8g9s] {Track 1}'],
     },
     "~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy": {
         "F": ['Millennium Station [vbckv3] {Track 7}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 1}', '63rd St [yyf52j] {Track 1}', 'Hegewisch [cdpu4p] {Track 1}', 'Hammond Gateway [ahtdke] {Track 2}', 'East Chicago [ps5uzw] {Track 1}', 'Gary/Chicago Airport [6m3z9k] {Track 2}', 'Gary Metro Center [kw95hb] {Track 1}', 'Miller [qczcsp] {Track 2}', 'Portage/Ogden Dunes [xxyyma] {Track 2}', 'Dune Park [jx5rd5] {Track 2}', 'Beverly Shores [vm8d7w] {Track 2}', 'Michigan City-11th St [t96rxx] {Track 2}', 'Carroll Ave [wpurrp]', 'Hudson Lake [wtb7d4]', 'South Bend Airport [jkqbb4] {Track 2}', 'Hudson Lake [wtb7d4]', 'Carroll Ave [wpurrp]', 'Michigan City-11th St [t96rxx] {Track 1}', 'Beverly Shores [vm8d7w] {Track 1}', 'Dune Park [jx5rd5] {Track 1}', 'Portage/Ogden Dunes [xxyyma] {Track 1}', 'Miller [qczcsp] {Track 1}', 'Gary Metro Center [kw95hb] {Track 2}', 'Gary/Chicago Airport [6m3z9k] {Track 1}', 'Hammond Gateway [ahtdke] {Track 1}', 'Hegewisch [cdpu4p] {Track 2}', '63rd St [yyf52j] {Track 4}', '55th-56th-57th St [fjv8dk] {Track 4}', 'Museum Campus/11th St [uadyrj] {Track 4}'],
@@ -17204,6 +17754,12 @@ Segments = {
     },
     "~ Rio Metro / Rail Runner Express / Santa Fe - Belen / Present": {
         "F": ['Santa Fe Depot [s5pcet]', 'South Capitol [u8de4y]', 'Zia Rd [9brss4]', 'Santa Fe County/NM 599 [q7jgt8]', 'Kewa Pueblo [ehbcat]', 'Sandoval County/US 550 [ung8nh]', 'Downtown Bernalillo [rkm7s5]', 'Sandia Pueblo [995a9x]', 'Los Ranchos/Journal Center [m5dx9w]', 'Montaño [zpt89x] {Track 1}', 'Alburuqerue Alvarado TC [ytwa5e] {Track 1}', 'Bernalillo County/International Sunport [z98w7d]', 'Isleta Pueblo [b98sbu]', 'Los Lunas [wx85vz]', 'Belen [e24rw5]', 'Los Lunas [wx85vz]', 'Isleta Pueblo [b98sbu]', 'Bernalillo County/International Sunport [z98w7d]', 'Alburuqerue Alvarado TC [ytwa5e] {Track 2}', 'Montaño [zpt89x] {Track 2}', 'Los Ranchos/Journal Center [m5dx9w]', 'Sandia Pueblo [995a9x]', 'Downtown Bernalillo [rkm7s5]', 'Sandoval County/US 550 [ung8nh]', 'Kewa Pueblo [ehbcat]', 'Santa Fe County/NM 599 [q7jgt8]', 'Zia Rd [9brss4]', 'South Capitol [u8de4y]'],
+    },
+    "~ SBCTA / Arrow / San Bernardino - Redlands / Fantasy": {
+        "F": ['San Bernardino-Downtown [3xzhpt] {Track 3}', 'San Bernardino-Tippecanoe [ur6ftu]', 'Redlands-Esri [9ag3dh]', 'Redlands-Downtown [ta7d6v]', 'Redlands-University [xawvb8] {Track 1}', 'Redlands-Downtown [ta7d6v]', 'Redlands-Esri [9ag3dh]', 'San Bernardino-Tippecanoe [ur6ftu]'],
+    },
+    "~ SBCTA / Arrow / San Bernardino - Redlands / Present": {
+        "F": ['San Bernardino-Downtown [3xzhpt] {Track 3}', 'San Bernardino-Tippecanoe [ur6ftu]', 'Redlands-Esri [9ag3dh]', 'Redlands-Downtown [ta7d6v]', 'Redlands-University [xawvb8] {Track 1}', 'Redlands-Downtown [ta7d6v]', 'Redlands-Esri [9ag3dh]', 'San Bernardino-Tippecanoe [ur6ftu]'],
     },
     "~ SEA Underground / Blue Line / South Loop / Fantasy": {
         "F": ['A Gates [4e3d4f] {Track 2}'],
@@ -19665,21 +20221,85 @@ Lines = {
             },
         },
     },
-    "MetroLink": {
+    "MetroLink St. Louis": {
         "Blue Line": {
             "Fantasy": {
-                "Fairview Heights - Lansdowne Ave": {'Mode': 'Light Rail', 'Stations': '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy', 'Alt': [['Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', 'Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 2}']], 'Color': '#0D1E57'},
+                "Fairview Heights - Lansdowne Ave": {'Mode': 'Light Rail', 'Stations': '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Fantasy', 'Alt': [['Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', 'Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 2}']], 'Color': '#0D1E57'},
             },
             "Present": {
-                "Fairview Heights - Lansdowne Ave": {'Mode': 'Light Rail', 'Stations': '~ MetroLink / Blue Line / Fairview Heights - Lansdowne Ave / Present', 'Alt': [['Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', 'Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 2}']], 'Color': '#0D1E57'},
+                "Fairview Heights - Lansdowne Ave": {'Mode': 'Light Rail', 'Stations': '~ MetroLink St. Louis / Blue Line / Fairview Heights - Lansdowne Ave / Present', 'Alt': [['Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 1}', 'Shrewsbury-Lansdowne I-44 [ekwqp8] {Track 2}']], 'Color': '#0D1E57'},
             },
         },
         "Red Line": {
             "Fantasy": {
-                "Lambert Airport - MidAmerica Airport": {'Mode': 'Light Rail', 'Stations': '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Fantasy', 'Color': '#D13F37', 'Alt': [['Lambert Airport Terminal 1 [h7bvkr] {Track 1}', 'Lambert Airport Terminal 1 [h7bvkr] {Track 2}'], ['MidAmerica Airport [tv2rhs] {Track 1}', 'MidAmerica Airport [tv2rhs] {Track 2}']]},
+                "Lambert Airport - MidAmerica Airport": {'Mode': 'Light Rail', 'Stations': '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Fantasy', 'Color': '#D13F37', 'Alt': [['Lambert Airport Terminal 1 [h7bvkr] {Track 1}', 'Lambert Airport Terminal 1 [h7bvkr] {Track 2}'], ['MidAmerica Airport [tv2rhs] {Track 1}', 'MidAmerica Airport [tv2rhs] {Track 2}']]},
             },
             "Present": {
-                "Lambert Airport - MidAmerica Airport": {'Mode': 'Light Rail', 'Stations': '~ MetroLink / Red Line / Lambert Airport - MidAmerica Airport / Present', 'Color': '#D13F37', 'Alt': [['Lambert Airport Terminal 1 [h7bvkr] {Track 1}', 'Lambert Airport Terminal 1 [h7bvkr] {Track 2}'], ['MidAmerica Airport [tv2rhs] {Track 1}', 'MidAmerica Airport [tv2rhs] {Track 2}']]},
+                "Lambert Airport - MidAmerica Airport": {'Mode': 'Light Rail', 'Stations': '~ MetroLink St. Louis / Red Line / Lambert Airport - MidAmerica Airport / Present', 'Color': '#D13F37', 'Alt': [['Lambert Airport Terminal 1 [h7bvkr] {Track 1}', 'Lambert Airport Terminal 1 [h7bvkr] {Track 2}'], ['MidAmerica Airport [tv2rhs] {Track 1}', 'MidAmerica Airport [tv2rhs] {Track 2}']]},
+            },
+        },
+    },
+    "Metrolink": {
+        "Antelope Valley Line": {
+            "Fantasy": {
+                "Los Angeles - Lancaster": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Antelope Valley Line / Los Angeles - Lancaster / Fantasy', 'Color': '#2EA463'},
+            },
+            "Present": {
+                "Los Angeles - Lancaster": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Antelope Valley Line / Los Angeles - Lancaster / Present', 'Color': '#2EA463'},
+            },
+        },
+        "Coachella Valley Line": {
+            "Fantasy": {
+                "Los Angeles - Beaumont": {'Mode': 'Heavy Rail', 'Stations': 'Metrolink / Coachella Valley Line / Los Angeles - Beaumont', 'Color': '#2AEACA', 'Alt': [['Beaumont [xg8w8e] {Track 1}', 'Beaumont [xg8w8e] {Track 2}'], ['Coachella [74vk4d] {Track 1}', 'Coachella [74vk4d] {Track 2}']]},
+            },
+        },
+        "Inland Empire-Orange County Line": {
+            "Fantasy": {
+                "San Bernardino - Oceanside": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside / Fantasy', 'Color': '#B93166', 'Alt': [['Oceanside [mnj8d7] {Track 1}', 'Oceanside [mnj8d7] {Track 2}']]},
+            },
+            "Present": {
+                "San Bernardino - Oceanside": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Inland Empire-Orange County Line / San Bernardino - Oceanside / Present', 'Color': '#B93166', 'Alt': [['Oceanside [mnj8d7] {Track 1}', 'Oceanside [mnj8d7] {Track 2}']]},
+            },
+        },
+        "Orange County Line": {
+            "Fantasy": {
+                "Los Angeles - Oceanside": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Fantasy', 'Color': '#F0882C', 'Alt': [['Oceanside [mnj8d7] {Track 1}', 'Oceanside [mnj8d7] {Track 2}']]},
+            },
+            "Present": {
+                "Los Angeles - Oceanside": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Orange County Line / Los Angeles - Oceanside / Present', 'Color': '#F0882C', 'Alt': [['Oceanside [mnj8d7] {Track 1}', 'Oceanside [mnj8d7] {Track 2}']]},
+            },
+        },
+        "Perris Valley Line": {
+            "Fantasy": {
+                "Los Angeles - Perris": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Fantasy', 'Color': '#1A6B9B', 'Name': 'Los Angeles - San Jacinto', 'Alt': [['San Jacinto [cp4w9t] {Track 1}', 'San Jacinto [cp4w9t] {Track 2}']]},
+            },
+            "Present": {
+                "Los Angeles - Perris": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Perris Valley Line / Los Angeles - Perris / Present', 'Color': '#1A6B9B'},
+            },
+        },
+        "Riverside Line": {
+            "Fantasy": {
+                "Los Angeles - San Bernardino": {'Mode': 'Heavy Rail', 'Stations': 'Metrolink / Riverside Line / Los Angeles - San Bernardino', 'Color': '#643580'},
+            },
+            "Present": {
+                "Los Angeles - San Bernardino": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Riverside Line / Los Angeles - San Bernardino / Present', 'Color': '#643580'},
+            },
+        },
+        "San Bernardino Line": {
+            "Fantasy": {
+                "Los Angeles - San Bernardino": {'Mode': 'Heavy Rail', 'Stations': 'Metrolink / San Bernardino Line / Los Angeles - San Bernardino', 'Color': '#981F38'},
+            },
+            "Present": {
+                "Los Angeles - San Bernardino": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / San Bernardino Line / Los Angeles - San Bernardino / Present', 'Color': '#981F38'},
+            },
+        },
+        "Ventura County Line": {
+            "Fantasy": {
+                "Los Angeles - Lancaster": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Fantasy', 'Color': '#F3B548'},
+                "Los Angeles - Piru": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Ventura County Line / Los Angeles - Piru / Fantasy', 'Color': '#F3B548'},
+            },
+            "Present": {
+                "Los Angeles - Lancaster": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Present', 'Color': '#F3B548', 'Name': 'Los Angeles - East Ventura'},
             },
         },
     },
@@ -19869,6 +20489,16 @@ Lines = {
             },
         },
     },
+    "SBCTA": {
+        "Arrow": {
+            "Fantasy": {
+                "San Bernardino - Redlands": {'Mode': 'Heavy Rail', 'Stations': '~ SBCTA / Arrow / San Bernardino - Redlands / Fantasy', 'Color': '#6EB04E', 'Alt': [['San Bernardino-Downtown [3xzhpt] {Track 3}', 'San Bernardino-Downtown [3xzhpt] {Track 4}'], ['Redlands-University [xawvb8] {Track 1}', 'Redlands-University [xawvb8] {Track 2}']]},
+            },
+            "Present": {
+                "San Bernardino - Redlands": {'Mode': 'Heavy Rail', 'Stations': '~ SBCTA / Arrow / San Bernardino - Redlands / Present', 'Color': '#6EB04E', 'Alt': [['San Bernardino-Downtown [3xzhpt] {Track 3}', 'San Bernardino-Downtown [3xzhpt] {Track 4}'], ['Redlands-University [xawvb8] {Track 1}', 'Redlands-University [xawvb8] {Track 2}']]},
+            },
+        },
+    },
     "SEA Underground": {
         "Blue Line": {
             "Fantasy": {
@@ -20029,10 +20659,14 @@ Destinations = {
     'Airports': {
         '(ABQ) Albuquerque International Sunport': {"Location": (35.04748, -106.61671), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.abqsunport.com/wp-content/uploads/2020/08/Sunport-Observation-Deck2.jpg'},
         '(ALB) Albany International Airport': {"Location": (42.74561, -73.80948), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBg7bqHLtqFs2NpydX45mieaZHjThC5Lxzyb3k-oKpd9WAMp6cZdzMQccs&s=10'},
+        '(AMA) Rick Husband Amarillo International Airport': {"Location": (35.21855, -101.70549), "Exists": ['Present', 'Fantasy'], "Image": 'https://res.cloudinary.com/dzorevsqu/image/upload/v1764686882/large_Signature_Aviation_Amarillo_AMA_028_e01a1abd10.jpg'},
         '(ATL) Hartsfield-Jackson Atlanta International Airport': {"Location": (33.64082, -84.43261), "Stations": ['Airport [uxprss]'], "FutureStations": ['Airport [uxprss]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.remitly.com/blog/wp-content/uploads/2025/09/shutterstock_1749923102-1.jpg'},
         '(AUA) Queen Beatrix International Airport': {"Location": (12.50393, -70.00773), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.caribjournal.com/wp-content/uploads/2025/04/aruba-airport-check-in.jpg'},
         '(AUS) Austin-Bergstrom International Airport': {"Location": (30.20216, -97.66694), "Exists": ['Present', 'Fantasy'], "Image": 'https://guidetoaustinarchitecture.com/wp-content/uploads/2021/12/ABIA-01-Tim-Griffith.jpg'},
+        '(AVP) Wilkes-Barre Scranton International Airport': {"Location": (41.33738, -75.72929), "Exists": ['Present', 'Fantasy'], "Image": 'https://sordoni.com/wp-content/uploads/2019/01/WB-Scranton-Airport-Terminal_04.jpg'},
+        '(AZA) Mesa Gateway Airport': {"Location": (33.30713, -111.66885), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWK-BMVD27tzXNzyI3-TDuSvTN8RHM3ttQcNsidexDkPUjHTKF--gdDrw&s=10'},
         '(BGI) Grantley Adams International Airport': {"Location": (13.07982, -59.48773), "Exists": ['Present', 'Fantasy'], "Image": 'https://gaia.bb/wp-content/uploads/2022/08/IMG_1184-2-scaled.jpg'},
+        '(BHM) Birmingham-Shuttlesworth International Airport': {"Location": (33.56218, -86.75232), "Exists": ['Present', 'Fantasy'], "Image": 'https://abc3340.com/resources/media2/16x9/1920/1320/center/90/a9f69cf0-a071-4976-9c63-97d2d9708b3b-ff33d63dceb24352bb2a8137726c2e76.png'},
         '(BIL) Billings-Logan International Airport': {"Location": (45.80386, -108.53710), "Exists": ['Present', 'Fantasy'], "Image": 'https://deeparrival.com/wp-content/uploads/2026/10/da-news-b-jfk-correction-50d9396f176ab5ba6ae87701fae6862a67517e81cf091c6cffb760115a97ebf9.jpg'},
         '(BLV) St. Louis MidAmerica Airport': {"Location": (38.54748, -89.81574), "Stations": ['MidAmerica Airport [tv2rhs]'], "FutureStations": ['MidAmerica Airport [tv2rhs]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://flymidamerica.com/wp-content/uploads/2021/01/BLV-Terminal.jpg'},
         '(BNA) Nashville International Airport': {"Location": (36.13143, -86.66943), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdECNr231lbTMTKyE0E0t5Kyb9uS3CHg-D3ZMGKFHtjgtE-K220TgWlMGm&s=10'},
@@ -20042,6 +20676,7 @@ Destinations = {
         '(BUR) Hollywood Burbank Airport': {"Location": (34.19831, -118.35740), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.burbankca.gov/documents/173607/0/Rendering.png/3264f33c-c7a8-143d-c5f4-bb350e2143c5?t=1697663786552&download=true'},
         '(BWI) Baltimore/Washington International Thurgood Marshall Airport': {"Location": (39.18113, -76.66785), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPLEoQPHtMyT1x9R04BFlPgY8lsjEUsZhhx7yRWeqC3moNTrK-gbRxSRM&s=10'},
         '(BZN) Bozeman Yellowstone International Airport': {"Location": (45.77840, -111.16122), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.rsandh.com/wp-content/uploads/2023/09/BZN_Fire_Place-01-scaled-aspect-ratio-1600-640.jpg'},
+        '(CHS) Charleston International Airport': {"Location": (32.88467, -80.03691), "Exists": ['Present', 'Fantasy'], "Image": 'https://iflychs.com/wp-content/uploads/2025/06/Caroline-Website-Resize-49.webp'},
         '(CJS) Aeropuerto Internacional de Ciudad Juárez': {"Location": (31.63586, -106.43531), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.istockphoto.com/id/2262405634/photo/benito-juarez-international-airport-ticketing-area.jpg?s=612x612&w=0&k=20&c=-eh0dpOz2uZpAh3ignvAEbyh01eHAAhtFiC8tYA9T18='},
         '(CLE) Cleveland Hopkins International Airport': {"Location": (41.41114, -81.83830), "Stations": ['Airport [c7gn2n]'], "FutureStations": ['Airport [c7gn2n]', 'Cleveland Airport [wdpvch]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.archpaper.com/wp-content/uploads/2026/10/CLEvolution_PostSecurityRecomposureArea_Rendering_10132026.jpg-scaled.jpg'},
         '(CLT) Charlotte Douglas International Airport': {"Location": (35.22064, -80.94396), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.greshamsmith.com/wp-content/uploads/2025/10/42095_00_N55_medium-1.jpg'},
@@ -20050,7 +20685,7 @@ Destinations = {
         '(CUR) Curaçao International Airport': {"Location": (12.18484, -68.95688), "Exists": ['Present', 'Fantasy'], "Image": 'https://airport-world.com/wp-content/uploads/2023/09/AW4-2023-010923.jpg'},
         '(CVG) Cincinnati/Northern Kentucky International Airport': {"Location": (39.05333, -84.65616), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.ctfassets.net/38z8fjm5i4nh/3oc0AL3eczEiT58YasjbEg/02e8a5a1c881615981851213b6d6495a/2024-11-12_CVG_Content_Refresh_B-7.jpg'},
         '(DAB) Daytona Beach International Airport': {"Location": (29.18016, -81.05977), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/visitflorida/58963_zy2dwk4zk49th5az729fryxdob7st0hu_c9494a47-9cac-760a-1a8de7e1f0ed6fd9.jpg'},
-        '(DAL) Dallas Love Field Airport': {"Location": (32.84443, -96.84978), "Exists": ['Fantasy'], "Image": 'https://southlandind.com/sites/default/files/styles/carousel_project/public/media/images/192_0.png?itok=bFjkk6Z0'},
+        '(DAL) Dallas Love Field': {"Location": (32.84443, -96.84978), "Exists": ['Fantasy'], "Image": 'https://southlandind.com/sites/default/files/styles/carousel_project/public/media/images/192_0.png?itok=bFjkk6Z0'},
         '(DAY) Dayton International Airport': {"Location": (39.89905, -84.22116), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.bizj.us/view/img/13060946/2407697daydaytonbusinessjournal2025campaignarticleimages1600x9003*900xx1600-899-0-0.jpg'},
         '(DCA) Ronald Reagan Washington National Airport': {"Location": (38.85374, -77.04313), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsUWfSngRywMeLfiQ7UKUbFbF8Z_7I0NCc7d-2tmzY-B2tPdpO2NRetynv&s=10'},
         '(DEN) Denver International Airport': {"Location": (39.85877, -104.67371), "Stations": ['Denver Airport [suqyp8]'], "FutureStations": ['Denver Airport [suqyp8]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://denverite.com/cdn-cgi/image/width=3840,quality=75,format=auto/https://wp-denverite.s3.amazonaws.com/wp-content/uploads/sites/4/2025/11/251125-DENVER-INTERNATIONAL-AIRPORT-TRAVEL-TRANSPORTATION-AIRPORT-DIA-SECRET-INTERIOR-GARDEN-PUBLIC-ARTS-KEVINJBEATY-21.jpg'},
@@ -20065,34 +20700,42 @@ Destinations = {
         '(FLL) Fort Lauderdale-Hollywood International Airport': {"Location": (26.07317, -80.15123), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.greshamsmith.com/wp-content/uploads/2024/04/40447-fort-lauderdale-airport-terminal-concourse-1800-1.jpg'},
         '(FTW) Fort Wayne International Airport': {"Location": (40.98645, -85.18783), "Exists": ['Present', 'Fantasy'], "Image": 'https://meadhunt.com/wp-content/uploads/5-fort-wayne.jpg'},
         '(GDL) Aeropuerto Internacional de Guadalajara': {"Location": (20.52546, -103.30142), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvYM_KBxA_R8FHspl2dL3UxPz0dOKCM3NQ5bbGnzAOQMDxEuefe4yNVnae&s=10'},
+        '(GEG) Spokane International Airport': {"Location": (47.62509, -117.53709), "Exists": ['Present', 'Fantasy'], "Image": 'https://alliiance.com/wp-content/uploads/2025/05/11.20.2024-TREX-Concourse-Concourse-One-Point-Medium-scaled-1.jpg'},
+        '(GSP) Greenville-Spartanburg International Airport': {"Location": (34.89111, -82.21697), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.tripsavvy.com/thmb/wZ2iPq5Czjeasue5opVrnVMXDNg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/gspgrandhall-528a9ae3b50d41449ae7e7d952dee88e.jpeg'},
         '(GUA) Aeropuerto Internacional La Aurora': {"Location": (14.58819, -90.53015), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/d/d6/2025_Aeropuerto_Internacional_La_Aurora_-_Interior_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(GYY) Gary/Chicago International Airport': {"Location": (41.61774, -87.40842), "Exists": ['Present', 'Fantasy'], "Image": 'https://gary.capitalbnews.org/wp-content/uploads/2025/01/GaryChicagoInternationalAirport-scaled.jpg'},
         '(HAV) Habana José Martí International Airport': {"Location": (22.99779, -82.40767), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.havana-airport.org/wp-content/uploads/2019/09/3.jpg'},
         '(HOU) Houston William P. Hobby Airport': {"Location": (29.65413, -95.27659), "Exists": ['Present', 'Fantasy'], "Image": 'https://storage.googleapis.com/stateless-the-airchive/2023/05/IMG_5095-1.jpeg'},
+        '(HRL) Valley International Airport': {"Location": (26.22397, -97.66190), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.rkci.com/wp-content/uploads/2020/02/valley_international_airport_final_cropped__large.jpg'},
         '(HSV) Huntsville International Airport': {"Location": (34.63769, -86.77682), "Exists": ['Present', 'Fantasy'], "Image": 'https://tsaandtacos.com/wp-content/uploads/2022/06/HSV-airport.jpeg'},
-        '(IAD) Washington Dulles International Airport': {"Location": (38.95271, -77.44846), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.axios.com/6VnwCcTisBIgMUAsvEESiBrEIlw=/2026/07/29/1785356871148.jpeg'},
+        '(IAD) Dulles International Airport': {"Location": (38.95271, -77.44846), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.axios.com/6VnwCcTisBIgMUAsvEESiBrEIlw=/2026/07/29/1785356871148.jpeg'},
         '(IAH) Houston George Bush Intercontinental Airport': {"Location": (29.98670, -95.33852), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2021/05/08-Houston-FIS-Arrivals-Oculus-to-Departures-Level-1900-x1270.jpg'},
         '(ICT) Wichita Dwight D. Eisenhower National Airport': {"Location": (37.65362, -97.43105), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/wichita/Airport0-b5dbbacf5056a36_b5dbbc45-5056-a36a-07a540237a46fbe7.jpg'},
+        '(ILM) Wilmington International Airport': {"Location": (34.26682, -77.91032), "Exists": ['Present', 'Fantasy'], "Image": 'https://twgarchitects.com/wp-content/uploads/2023/12/ILM01.jpg'},
         '(IND) Indianapolis International Airport': {"Location": (39.71501, -86.29776), "Exists": ['Present', 'Fantasy'], "Image": 'https://people.com/thmb/FxPxHgIw8MoPBIVCPjx1sPjsIZQ=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/indianapolis-airport-042726-dc5758e9b06540db9ee59a897d6904d1.jpg'},
+        '(JAN) Jackson-Medgar Wiley Evers International Airport': {"Location": (32.31010, -90.07518), "Exists": ['Present', 'Fantasy'], "Image": 'https://gray-wlbt-prod.gtv-cdn.com/resizer/v2/PSR3SJXTYVGCFPHJKGKJJWKB2U.jpg?auth=59a67b2dbca3f1ab6f6d894efc137ed70ac0a40a009a59ae464646ea2bf8ce41&width=1200&height=600&smart=true'},
         '(JAX) Jacksonville International Airport': {"Location": (30.49161, -81.68499), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTFvbgbxTuFCsk-8ozVB2NuMJ-bM9GpgXnPVOibKlExg&s'},
-        '(JFK) New York John F. Kennedy International Airport': {"Location": (40.64257, -73.78766), "Exists": ['Present', 'Fantasy'], "Image": 'https://i.insider.com/6202c50abd50410019193c99?width=886&format=jpeg'},
-        '(LAS) Las Vegas Harry Reid International Airport': {"Location": (36.08514, -115.15056), "FutureStations": ['Terminal 1 [5ugrgu]', 'Terminal 3 [sjsjk2]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/6/69/Baggage_claim_carousels_at_Harry_Reid_International_Airport_in_Las_Vegas%2C_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
+        '(JFK) John F. Kennedy International Airport': {"Location": (40.64257, -73.78766), "Exists": ['Present', 'Fantasy'], "Image": 'https://i.insider.com/6202c50abd50410019193c99?width=886&format=jpeg'},
+        '(LAS) Harry Reid International Airport': {"Location": (36.08514, -115.15056), "FutureStations": ['Terminal 1 [5ugrgu]', 'Terminal 3 [sjsjk2]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/6/69/Baggage_claim_carousels_at_Harry_Reid_International_Airport_in_Las_Vegas%2C_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(LAX) Los Angeles International Airport': {"Location": (33.94472, -118.40391), "FutureStations": ['LAX/Metro Transit Center [ujspyk]'], "Exists": ['Fantasy'], "Image": 'https://www.flylax.com/sites/lax/files/styles/page_banner_full/public/2024-09/8.jpg?itok=Swt_tt1w'},
         '(LEX) Lexington Blue Grass Airport': {"Location": (38.03740, -84.59848), "Exists": ['Present', 'Fantasy'], "Image": 'https://cloudfront-us-east-1.images.arcpublishing.com/gray/V7YWKDMWDBC3BNXAWKFXR6OCVI.jpg'},
-        '(LGA) New York LaGuardia Airport': {"Location": (40.77325, -73.87226), "Exists": ['Fantasy'], "Image": 'https://thumbs.6sqft.com/wp-content/uploads/2020/06/10135655/Terminal-B-arrivals-and-departures-3.jpg?w=1560&format=webp'},
-        '(LIT) Little Rock Bill and Hillary Clinton National Airport': {"Location": (34.72858, -92.22057), "Exists": ['Present', 'Fantasy'], "Image": 'https://aviatorinsider.com/wp-content/uploads/2022/11/bill-and-hillary-clinton-national-airport-3.jpg'},
+        '(LGA) LaGuardia Airport': {"Location": (40.77325, -73.87226), "Exists": ['Fantasy'], "Image": 'https://thumbs.6sqft.com/wp-content/uploads/2020/06/10135655/Terminal-B-arrivals-and-departures-3.jpg?w=1560&format=webp'},
+        '(LIT) Bill and Hillary Clinton National Airport': {"Location": (34.72858, -92.22057), "Exists": ['Present', 'Fantasy'], "Image": 'https://aviatorinsider.com/wp-content/uploads/2022/11/bill-and-hillary-clinton-national-airport-3.jpg'},
+        '(MAF) Midland International Air & Space Port': {"Location": (31.93714, -102.20776), "Exists": ['Present', 'Fantasy'], "Image": 'https://secure-cdn.scdn6.secure.raxcdn.com/media/userfiles/subsite_15/images/Spaceport%20Business%20Park/20121108-DSC_0012_Source%20Aaron%20Easton%20or%20Airport%20(1).JPG'},
         '(MBJ) Sangster International Airport': {"Location": (18.49859, -77.91627), "Exists": ['Present', 'Fantasy'], "Image": 'https://thedesignsolution.co.uk/wp-content/uploads/2019/05/tds_architecture_montego-bay_01.jpg'},
         '(MCI) Kansas City International Airport': {"Location": (39.29834, -94.71921), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.visitkc.com/uploads/2025/02/d5f25c51-fe1a-4ec4-8a04-a1fe75435bcc.jpg'},
         '(MCO) Orlando International Airport': {"Location": (28.43122, -81.30784), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSq6L-rl5jGEjWnE4lVlKovUH223OVc8k8ONhBkigd41U222j_smPtVuf-&s=10'},
+        '(MDT) Harrisburg International Airport': {"Location": (40.19590, -76.75560), "Exists": ['Present', 'Fantasy'], "Image": 'https://freylutz.com/wp-content/uploads/2015/12/hia-gallery-008.jpg'},
         '(MDW) Chicago Midway International Airport': {"Location": (41.78844, -87.74051), "Stations": ['Midway [9ggmf8]'], "FutureStations": ['Midway [9ggmf8]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9sDH78yHLHN9F09_UocJdL1C5p43R8yyAl_KWEUkOWiBGduC7FQicdh_H&s=10'},
         '(MEM) Memphis Frederick W. Smith International Airport': {"Location": (35.04435, -89.98162), "Exists": ['Present', 'Fantasy'], "Image": 'https://i0.wp.com/flymemphis.com/wp-content/uploads/2022/02/cropped-Concourse-Day-1-220-modernization-page-header.jpg?w=3840&ssl=1'},
         '(MEX) Aeropuerto Internacional de la Ciudad de México': {"Location": (19.43511, -99.08314), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.adsttc.com/media/images/5407/ae65/c07a/8070/e400/0053/newsletter/2223_FP516448_medium.jpg?1409789533'},
+        '(MFE) McAllen International Airport': {"Location": (26.18090, -98.23960), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.mcallenairport.com/images/advertise1%20(2).jpg'},
         '(MGA) Aeropuerto Internacional Augusto C. Sandino': {"Location": (12.14453, -86.17132), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/3/31/Sandino_International_Airport_-_Sculptures.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(MIA) Miami International Airport': {"Location": (25.79504, -80.27908), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.miami-airport.com/images/pic_pages_noname002_NTD.jpg'},
         '(MKE) Milwaukee Mitchell International Airport': {"Location": (42.94792, -87.90204), "Exists": ['Fantasy'], "Image": 'https://milwaukeerecord.com/wp-content/uploads/2025/07/mkeairportterminal252.jpg'},
         '(MSO) Missoula Montana Airport': {"Location": (46.91923, -114.08435), "Exists": ['Present', 'Fantasy'], "Image": 'https://ae.design/wp-content/uploads/2023/10/interior-design-airport-terminal-missoula-montana-airport-ae-design.webp?ver=1741100765'},
         '(MSP) Minneapolis-St. Paul International Airport': {"Location": (44.88289, -93.21018), "Stations": ['Terminal 1 [8thb65]', 'Terminal 2 [pnxh3z]'], "FutureStations": ['Terminal 1 [8thb65]', 'Terminal 2 [pnxh3z]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://metroairports.org/sites/default/files/styles/exo_style_57ade2f58666cdbc6f5d67/public/2023-08/MSP%20560x475.jpg?h=29ecc4d4&itok=LkK-yPle'},
-        '(MSY) New Orleans Louis Armstrong International Airport': {"Location": (29.99627, -90.25516), "Exists": ['Present', 'Fantasy'], "Image": 'https://res.cloudinary.com/simpleview/image/upload/v1690909498/clients/neworleans/J_Stephen_Young_Photographer_20191111_130158_6355f7f0-dc28-40a1-bc42-c93960065365.jpg'},
+        '(MSY) Louis Armstrong New Orleans International Airport': {"Location": (29.99627, -90.25516), "Exists": ['Present', 'Fantasy'], "Image": 'https://res.cloudinary.com/simpleview/image/upload/v1690909498/clients/neworleans/J_Stephen_Young_Photographer_20191111_130158_6355f7f0-dc28-40a1-bc42-c93960065365.jpg'},
         '(MTY) Aeropuerto Internacional de Monterrey': {"Location": (25.77724, -100.11499), "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mexico_monterrey_airport_9.jpg/250px-Mexico_monterrey_airport_9.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail'},
         '(MXL) Aeropuerto Internacional de Mexicali': {"Location": (32.62866, -115.24786), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.aeropuertosgap.com.mx/en/image-galery/12-mexicali/detail/167-mexicali.html?tmpl=component&phocadownload=2'},
         '(NAS) Lynden Pindling International Airport': {"Location": (25.05003, -77.46616), "Exists": ['Present', 'Fantasy'], "Image": 'https://nassaulpia.com/wp-content/uploads/2025/06/Interior-Airport-Sculpture-Artwork-min-scaled.jpg'},
@@ -20100,7 +20743,7 @@ Destinations = {
         '(OAK) Oakland San Francisco Bay Airport': {"Location": (37.71279, -122.21395), "Exists": ['Present', 'Fantasy'], "Image": 'https://oaklandside.org/wp-content/uploads/2024/05/08_26_20oakland_airport-27.jpeg'},
         '(OKC) Oklahoma City Will Rogers International Airport': {"Location": (35.39528, -97.59610), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2022/05/14_03021_00_N15_print.jpg'},
         '(OMA) Omaha Eppley Airfield': {"Location": (41.29952, -95.89900), "Exists": ['Present', 'Fantasy'], "Image": 'https://i0.wp.com/omahaexploration.com/wp-content/uploads/2025/01/eppley-central-security-2_rendering.webp?resize=1600%2C900&ssl=1'},
-        '(ONT) Ontario International Airport': {"Location": (34.05599, -117.59809), "Exists": ['Fantasy'], "Image": 'https://metrolinktrains.com/globalassets/explore/san-bernardino/flyont-.jpeg'},
+        '(ONT) Ontario International Airport': {"Location": (34.05599, -117.59809), "FutureStations": ['Ontario Airport [hs3ebk]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://metrolinktrains.com/globalassets/explore/san-bernardino/flyont-.jpeg'},
         "(ORD) Chicago O'Hare International Airport": {"Location": (41.97655, -87.90509), "Stations": ["O'Hare Transfer [hccmbu]", "O'Hare [vsmghv]"], "FutureStations": ["O'Hare Transfer [hccmbu]", "O'Hare [vsmghv]"], "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/aurorail/chicago-terminals-engin-yapici-unsplash_80C0BC46-FD99-EF94-4BE7658DE66E3A51-80c0bb3bd91ffcc_80c0c7ac-a122-221c-8f9cfbfd6e0fa2ee.jpg'},
         '(ORF) Norfolk International Airport': {"Location": (36.89828, -76.20449), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkECqT-Hdt9c7T34jM1yphJo82tIdFaOSwn-8lZ4KuJQ&s'},
         '(PAE) Seattle Paine Field International Airport': {"Location": (47.90814, -122.28139), "Exists": ['Present', 'Fantasy'], "Image": 'https://populous.com/uploads/2025/07/PAE_Passenger-waiting-Mike-Siegel-The-Seattle-Times.jpg'},
@@ -20109,15 +20752,20 @@ Destinations = {
         '(PHL) Philadelphia International Airport': {"Location": (39.87618, -75.24294), "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/PHL_AIRPORT_%287507146218%29.jpg/330px-PHL_AIRPORT_%287507146218%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail'},
         '(PHX) Phoenix Sky Harbor International Airport': {"Location": (33.43542, -111.99801), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.way.com/parking/guide/wp-content/uploads/2026/05/Phoenix-Airport.jpg'},
         '(PIT) Pittsburgh International Airport': {"Location": (40.49576, -80.24726), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.pittsburghmagazine.com/content/uploads/2025/09/q/y/tmp-arrivals-constellation-lightingwebp.jpeg'},
+        '(PNS) Pensacola International Airport': {"Location": (30.47559, -87.19401), "Exists": ['Present', 'Fantasy'], "Image": 'https://archello.s3.eu-central-1.amazonaws.com/images/2020/04/02/5a50808c-5636-48b3-b262-2a0ddad9d81f.1585819953.76.jpg'},
+        '(PSP) Palm Springs International Airport': {"Location": (33.82315, -116.50801), "Exists": ['Present', 'Fantasy'], "Image": 'https://s.hdnux.com/photos/01/36/25/24/24728873/3/rawImage.jpg'},
         '(PTY) Panama Tocumen International Airport': {"Location": (9.06684, -79.38704), "Exists": ['Present', 'Fantasy'], "Image": 'https://courtneymuro.com/wp-content/smush-webp/2025/12/Airport-Lounge-Copa-Cabana-Panama-CityIMG_1744.jpg.webp'},
         '(PUJ) Aeropuerto Internacional de Punta Cana': {"Location": (18.56227, -68.36847), "Exists": ['Present', 'Fantasy'], "Image": 'https://live.staticflickr.com/1219/1438848419_4c6dd400e7_b.jpg'},
         '(PVD) Rhode Island T.F. Green International Airport': {"Location": (41.72351, -71.42698), "Exists": ['Present', 'Fantasy'], "Image": 'https://avgeek.travel/images/t-f-green-providence-airport-pvd-interior.jpg'},
+        '(PWM) Portland International Jetport': {"Location": (43.64731, -70.31096), "Exists": ['Present', 'Fantasy'], "Image": 'https://thinkwood-wordpress.s3.amazonaws.com/wp-content/uploads/2020/08/22165231/04-portland-jetport-interior-scaled.jpg'},
         '(RDU) Raleigh-Durham International Airport': {"Location": (35.87976, -78.78555), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnzMoRjC-Z-PnmQRaD7HcdoCsh9V-W00yk1oYtfEB78ApUgJYvm0VMgR4&s=10'},
         '(RIC) Richmond International Airport': {"Location": (37.50826, -77.33279), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.grpva.com/wp-content/uploads/2024/08/Website-headers-1-1.jpg'},
         '(RNO) Reno-Tahoe International Airport': {"Location": (39.50582, -119.77520), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.renoairport.com/wp-content/uploads/2022/07/dow_61485possible-choice-retouched-cropped-Large-1600x757.jpg'},
         '(ROC) Frederick Douglass Greater Rochester International Airport': {"Location": (43.12759, -77.66520), "Exists": ['Present', 'Fantasy'], "Image": 'https://integraseating.com/wp-content/uploads/2026/03/Integra_Project-Spotlight_Rochester_Airport_01-scaled.jpg'},
+        '(RSW) Southwest Florida International Airport': {"Location": (26.52802, -81.75522), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdLxy6V6c_H_8M41mNu_r4FyPztFR7ILpLq4OhcvurkKZRydaop5DAYFk&s=10'},
         '(SAN) San Diego International Airport': {"Location": (32.73165, -117.19442), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.san.org/wp-content/uploads/2025/08/media-object-3-business-cert.webp'},
         '(SAT) San Antonio International Airport': {"Location": (29.52698, -98.47213), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmACXUrH74-ZyHGk9TGi3hlmELCysjl6maIic3ydEig8VPP7P8TJ438as&s=10'},
+        '(SAV) Savannah/Hilton Head International Airport': {"Location": (32.13564, -81.20966), "Exists": ['Present', 'Fantasy'], "Image": 'https://img1.10bestmedia.com/Images/Photos/425822/SavannahHilton-Head-International-Airport-SAV_54_990x660.jpg?auto=webp&width=3840&quality=75'},
         '(SBN) South Bend International Airport': {"Location": (41.70084, -86.31252), "Stations": ['South Bend Airport [jkqbb4]'], "FutureStations": ['South Bend Airport [jkqbb4]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://flysbn.com/wp-content/uploads/2023/07/10.jpg'},
         '(SDF) Louisville Muhammad Ali International Airport': {"Location": (38.18563, -85.74156), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.bizj.us/view/img/11603082/louisville-international-airportsmart-led-signs*1200xx1440-1080-40-0.jpg'},
         '(SDQ) Aeropuerto Internacional Las Américas': {"Location": (18.43055, -69.67632), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.bus-ex.com/sites/default/files/2019-09/ports-of-entry-feat.jpg'},
@@ -20126,10 +20774,10 @@ Destinations = {
         '(SJC) San Jose Mineta International Airport': {"Location": (37.36951, -121.92953), "Exists": ['Fantasy'], "Image": 'https://static1.gensler.com/uploads/hero_element/61/thumb_desktop/thumbs/project-mineta-san-jose-international-airport-02-2000x1125_1651684704_1024x576.jpg'},
         '(SJD) Aeropuerto Internacional de Los Cabos': {"Location": (23.16267, -109.71783), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.prod.website-files.com/5f3a0b3ec3b70c2e8bc485d0/5f3b29adb0c189e5fb870b00_06%20-%20sanzpont%20%5Barquitectura%5D%20-%20A%CC%81rea%20Comercial%20Aeropuerto%20San%20Jose%CC%81%20del%20Cabo.jpg'},
         '(SJO) San Jose Juan Santamaría International Airport': {"Location": (9.99800, -84.20375), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.twoweeksincostarica.com/wp-content/uploads/2021/06/Juan-Santamaria-International-Airport.jpg'},
-        '(SJU) San Juan Luis Munoz Marin International Airport': {"Location": (18.43902, -66.00419), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFJhEiRJHF7_knrQ8cbl4gPnPwl5xA69_Ju61evlqleQSBtIrMYqs2NFMB&s=10'},
+        '(SJU) Luis Muñoz Marín International Airport': {"Location": (18.43902, -66.00419), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFJhEiRJHF7_knrQ8cbl4gPnPwl5xA69_Ju61evlqleQSBtIrMYqs2NFMB&s=10'},
         '(SLC) Salt Lake City International Airport': {"Location": (40.78568, -111.98509), "Exists": ['Present', 'Fantasy'], "Image": 'https://slcairport.com/assets/Uploads/Elements/PhotoGallery/Plaza-2-Sept-15-2020.jpg'},
         '(SMF) Sacramento International Airport': {"Location": (38.69440, -121.58881), "Exists": ['Present', 'Fantasy'], "Image": 'https://s28477.pcdn.co/wp-content/uploads/2020/06/Sacramento_2-984x554.jpg'},
-        '(SNA) John Wayne Airport': {"Location": (33.67468, -117.86924), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.newportbeachindy.com/wp-content/uploads/2019/10/artscapes-JWA-call-for-artists-Terminal-B-Baggage-Claim-web.jpg'},
+        '(SNA) Orange County Airport': {"Location": (33.67468, -117.86924), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.newportbeachindy.com/wp-content/uploads/2019/10/artscapes-JWA-call-for-artists-Terminal-B-Baggage-Claim-web.jpg'},
         '(SNS) Southern Nevada Supplemental Airport': {"Location": (35.68893, -115.35979), "Exists": ['Fantasy'], "Image": 'https://nevadacurrent.com/wp-content/uploads/2025/08/airport2-1.png'},
         '(STI) Aeropuerto Internacional del Cibao': {"Location": (19.40224, -70.60186), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9rR2RlHJV7mzVVJhmEy83HrzjifC9BhV-wonex5baGI95CmrMnj5o90Y&s=10'},
         '(STL) St. Louis Lambert International Airport': {"Location": (38.74277, -90.36599), "Stations": ['Lambert Airport Terminal 1 [h7bvkr]', 'Lambert Airport Terminal 2 [pu4kxr]'], "FutureStations": ['Lambert Airport Terminal 1 [h7bvkr]', 'Lambert Airport Terminal 2 [pu4kxr]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://rbld.studio/wp-content/uploads/2016/11/lambert_terminal-hero.jpg'},
@@ -20137,14 +20785,19 @@ Destinations = {
         '(SYR) Syracuse Hancock International Airport': {"Location": (43.11392, -76.11151), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/fingerlakesvc/Syracuse-airport_23B9CBBE-5056-B3A8-49FDC30BA903DC74-23b9cb0c5056b3a_23b9cc2d-5056-b3a8-49019db0a05f10c7.jpg'},
         '(TGU) Aeropuerto Toncontín': {"Location": (14.06077, -87.21932), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.roafly.com/blog-covers/honduras-airport-customs-rules.webp'},
         '(TIJ) Aeropuerto Internacional de Tijuana': {"Location": (32.54609, -116.97558), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPiphDN2zIC79SqIy_SdHe9mcIjXlxZU5VOCS1IWuMxkiFqFjMCq0YWRz5&s=10'},
+        '(TLH) Tallahassee International Airport': {"Location": (30.39551, -84.34503), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.tallahassee.com/gcdn/-mm-/85f56a842e9490b10673e483dca9778264e61dc1/c=0-0-5100-2869/local/-/media/2015/05/18/Tallahassee/B9317390507Z.1_20150518211539_000_GMFAQSTGS.1-0.jpg?width=3200&height=1801&fit=crop&format=pjpg&auto=webp'},
         '(TPA) Tampa International Airport': {"Location": (27.98002, -82.53462), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2019/05/Tampa-International-Airport-Expansion-Interior-2-1900-1600x1069.jpg'},
         '(TUL) Tulsa International Airport': {"Location": (36.19057, -95.88945), "Exists": ['Present', 'Fantasy'], "Image": 'https://flytulsa.com/wp-content/uploads/2023/02/Schwab-Hall-1.jpg'},
         '(TUS) Tucson International Airport': {"Location": (32.12047, -110.93766), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.sundt.com/wp-content/uploads/2019/07/Tucson-International-Airport-Terminal-Optimization-1024x577.png'},
+        '(TYS) McGhee Tyson Airport': {"Location": (35.80647, -83.99091), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.squarespace-cdn.com/content/v1/586535b020099e2bc4260b59/1500055790798-RHNQN8IIQTZNICQ3BKR4/mcgh5.jpg'},
         '(YEG) Edmonton International Airport': {"Location": (53.30733, -113.58471), "Exists": ['Present', 'Fantasy'], "Image": 'https://edifyedmonton.com/wp-content/uploads/EIA_InteriorTerminal.jpg'},
         '(YOB) Québec City Jean Lesage International Airport': {"Location": (46.79252, -71.38350), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.livingnomads.com/2021/11/23/Quebec-City-Jean-Lesage-International-Airport.jpg'},
         '(YOW) Ottawa Macdonald–Cartier International Airport': {"Location": (45.32254, -75.66765), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.flightradar24.com/blog/wp-content/uploads/2024/09/Ottawa.jpg'},
+        '(YQR) Regina International Airport': {"Location": (50.43357, -104.65607), "Exists": ['Present', 'Fantasy'], "Image": 'https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2024/02/YQR-jpeg.webp'},
+        '(YTZ) Billy Bishop Toronto City Airport': {"Location": (43.63147, -79.39556), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.prod.website-files.com/60537b479499380d6b881ee7/60753530ff7c3e3e15db63ae_Billy-Bishop-Airport-Lounge-2-e1570548328182.jpg'},
         '(YUL) Montréal-Pierre Elliott Trudeau International Airport': {"Location": (45.45826, -73.75123), "Exists": ['Fantasy'], "Image": 'https://www.artemide.net/app/uploads/2017/10/artemide-kao-montreal-airport-10.jpg'},
         '(YVR) Vancouver International Airport': {"Location": (49.19510, -123.17948), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/2/29/YVR_International_arrivals_Hall_2018.jpg?utm_source=en.wikivoyage.org&utm_campaign=index&utm_content=original'},
+        '(YXE) Saskatoon International Airport': {"Location": (52.16999, -106.69063), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.prairiedesignawards.com/images/2016-rw-saskatoon_airport_terminal_building_expansion-1.jpg'},
         '(YYC) Calgary International Airport': {"Location": (51.13054, -114.01015), "Exists": ['Present', 'Fantasy'], "Image": 'https://dialogdesign.ca/wp-content/uploads/projects/calgary-international-airport-international-facili/YYC-International-Stacked-Interior.jpg-2600x1734.jpg'},
         '(YYZ) Toronto Pearson International Airport': {"Location": (43.68075, -79.61157), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdQ0-jbFZt29ZzxiiGWYlaPGraFl1PNgrxY1LIp9NV1MDqdjvzlrNcHeg&s=10'},
         'SAFE Credit Union Convention Center': {"Location": (38.57777, -121.48808), "Exists": ['Present', 'Fantasy'], "Image": 'https://safecreditunionconventioncenter.com/content/dam/city-scu/new-images/facilities/convention-center/explore/Convention%20Center%20Exterior%20Marquee_01.jpg'},
@@ -20156,6 +20809,7 @@ Destinations = {
         'American University': {"Location": (38.93801, -77.08892), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRllPb1-CKSK5NmxVKAW5YNIoQRfghRFnkauiw8LgTPABLtSB177ZES6PAE&s=10'},
         'Anne Arundel Community College': {"Location": (39.05013, -76.51396), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.aacc.edu/media/college/images/facilities/exterior/arnold-campus-aerial_D302416_c2_1200x600.jpg'},
         'Arizona State University': {"Location": (33.42299, -111.92783), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.studyabroadfoundation.org/sites/default/files/styles/hero_section_desktop/public/2022-07/Arizona_State_University_Content_019_0.jpg?h=fab29234&itok=5nvfbYks'},
+        'Arizona State University Polytechnic Campus': {"Location": (33.30600, -111.67852), "Exists": ['Present', 'Fantasy'], "Image": 'https://campus.asu.edu/sites/g/files/litvpz616/files/2025-05/asu-polytech-landscape.png'},
         'Arkansas State University': {"Location": (35.84284, -90.67701), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.astate.edu/images/astate-reng-student-union-hero.webp'},
         'Atlanta Metropolitan State College': {"Location": (32.13841, -83.27637), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQici7tgN6TRtpyMehecTQ-2nux1KWZfeAa0VCuJi069Y7vpUyv1rXa5GUM&s=10'},
         'Auburn University': {"Location": (32.60478, -85.48524), "Exists": ['Present', 'Fantasy'], "Image": 'https://auburn.edu/admissions/_assets/images/samford-hall.jpg'},
@@ -20175,6 +20829,7 @@ Destinations = {
         'Brigham Young University': {"Location": (40.25184, -111.64930), "Exists": ['Present', 'Fantasy'], "Image": 'https://i.ytimg.com/vi/qohZGTqhXmg/maxresdefault.jpg'},
         'Brown University': {"Location": (41.82677, -71.40254), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.brown.edu/sites/default/files/styles/wide_xlrg/public/2019-04/01_About.jpg?h=920929c4&itok=lgYUTHil'},
         'CUAAD Campus Huentitán': {"Location": (20.74059, -103.31216), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3JIDXPekuB32gfYnNvVAsW_K3QJzQ1PjCXnfdGlZiLp3B5uWukOxAH30j&s=10'},
+        'Cal Poly Pomona (Campus South)': {"Location": (34.04095, -117.80986), "FutureStations": ['Cal Poly Pomona [4zsvj3]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://static.studyusa.com/school/CA059-7-ipad.jpg?format=webp'},
         'California Institute of Technology': {"Location": (34.13765, -118.12526), "Exists": ['Present', 'Fantasy'], "Image": 'https://caltech-prod.resources.caltech.edu/main/images/2021-Campus-Aerials-02120-WE.2cd0207b.fill-1600x810-c100.jpg'},
         'California Polytechnic State University': {"Location": (35.30500, -120.66249), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.calpoly.edu/sites/default/files/2020-01/about-calpoly-aerial.jpg'},
         'California State Polytechnic University, Pomona': {"Location": (34.05856, -117.82003), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.cpp.edu/housing/img/hero/reshall3-hero-lg.jpg'},
@@ -20182,7 +20837,7 @@ Destinations = {
         'California State University, Fresno': {"Location": (36.81367, -119.74617), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.studyusa.com/school/cdn_W3EJ_CJo3lbHliL8lLOXWhV8t5yrWOB1.jpg?format=webp'},
         'California State University, Fullerton': {"Location": (33.88207, -117.88521), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.shiksha.com/mediadata/images/1515411561phpxfJOOM.png'},
         'California State University, Long Beach': {"Location": (33.78382, -118.11409), "Exists": ['Present', 'Fantasy'], "Image": 'https://i.ytimg.com/vi/jy8eTv92wCg/maxresdefault.jpg'},
-        'California State University, Los Angeles': {"Location": (34.06637, -118.16847), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.appily.com/sites/default/files/styles/max_1200/public/images/hero/college/110592_hero.jpg?itok=LyTmzZ9b'},
+        'California State University, Los Angeles': {"Location": (34.06637, -118.16847), "Stations": ['Cal State LA [vbam33]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.appily.com/sites/default/files/styles/max_1200/public/images/hero/college/110592_hero.jpg?itok=LyTmzZ9b'},
         'California State University, Northridge': {"Location": (34.24254, -118.52908), "Exists": ['Present', 'Fantasy'], "Image": 'https://onlinegraduateprograms.net/wp-content/uploads/2022/03/bigstock-Los-Angeles-California-USA-268230046-1-scaled.jpg'},
         'California State University, Sacramento': {"Location": (38.56082, -121.42399), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbJLfP3OHAlsejx_1ukb2Vv6iQdB-NeaFd4kWqSGZH9sdHl7i4S-WN4So&s=10'},
         'California State University, San Marcos': {"Location": (33.12957, -117.15863), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrdd1-NpfJHXDXz7Xj3fxT1Yfmt_tqdNRT3wnnoV3X3PbEAp2H8iCQEjs&s=10'},
@@ -20251,7 +20906,7 @@ Destinations = {
         'Laramie County Community College': {"Location": (41.10547, -104.77688), "Exists": ['Present', 'Fantasy'], "Image": 'https://npr-brightspot.s3.amazonaws.com/01/27/519f71554538839c814ec85942f3/lccc-laramie-campus.JPG'},
         'Liberty University': {"Location": (37.35206, -79.17538), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaC68B8PzdAKoS91rZqa-6Huid7Nhfb_YoxAY7khF7aiDoLHk0tCqyBk5Z&s=10'},
         'Linfield University': {"Location": (45.19765, -123.19990), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.linfield.edu/assets/images/std-masts/campus-buildings/Campus_Architecture.jpg'},
-        'Loma Linda University': {"Location": (34.05042, -117.26413), "Exists": ['Present', 'Fantasy'], "Image": 'https://alliedhealth.llu.edu/sites/alliedhealth.llu.edu/files/2024-06/health-sciences-campus.jpg'},
+        'Loma Linda University': {"Location": (34.05042, -117.26413), "FutureStations": ['Loma Linda [tyzmu9]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://alliedhealth.llu.edu/sites/alliedhealth.llu.edu/files/2024-06/health-sciences-campus.jpg'},
         'Los Angeles City College': {"Location": (34.08726, -118.29247), "Stations": ['Vermont/Santa Monica [e9ktmf]'], "FutureStations": ['Vermont/Santa Monica [e9ktmf]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbUkYZ55B4B4yMrRWm2ZqP-WFwTPXlngaKj2iTN13ya6Dbv_OSbqejdlCx&s=10'},
         'Los Angeles Harbor College': {"Location": (33.78413, -118.28402), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0Ha0tF0eSK3f55d-WhimFgfaYG7eRcE1D6Vrjl74DtlU6p4pjbhJrI2w&s=10'},
         'Los Angeles Valley College': {"Location": (34.17533, -118.41898), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.studyusa.com/school/cdn_FLAlQjUf10by0D-X4ibE3KNK6E9KRgUn.jpg?format=webp'},
@@ -20274,6 +20929,7 @@ Destinations = {
         'Michigan State University': {"Location": (42.72507, -84.47908), "Stations": ['East Lansing [579kgc]'], "FutureStations": ['East Lansing [579kgc]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://msu-p-001.sitecorecontenthub.cloud/api/public/content/story-open-graph-83c75697e5dd480ab11f024d1ae73791?v=2bd87e42'},
         'Midland University': {"Location": (41.43737, -96.49002), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.midlandu.edu/wp-content/uploads/Campus-on-a-bright-sunny-day.jpg'},
         'Minnesota State University, Mankato': {"Location": (44.14555, -93.99916), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.mnsu.edu/globalassets/maverick/visit-campus/on-campus-open-house/msu_fountain.jpg'},
+        'Missouri State University': {"Location": (37.20055, -93.28068), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG_D1Y9HsMIqdD2qjHriif0zJK72Y3mrEfYbvt1IICknFGYrDZyu7n42wj&s=10'},
         'Montana State University': {"Location": (45.66735, -111.05462), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.montana.edu/marketing/about-msu/history/images/campus-in-2020_1060x480.jpg'},
         'Montclair State University': {"Location": (40.86660, -74.19764), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBbKRnsvRbxvu4iV58VwUW9T-2BccqkJmgfpMamDx5An8BvHMXkm91H10&s=10'},
         'Moorpark College': {"Location": (34.30156, -118.83640), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.moorparkcollege.edu/sites/default/files/styles/location/public/map-locations/MC%20Acad%20Ctr%20ext%201000x562.jpg?h=73545cb6&itok=n6FyjbXG'},
@@ -20370,6 +21026,7 @@ Destinations = {
         'University of California, Davis': {"Location": (38.53823, -121.76171), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.smc.edu/student-support/academic-support/transfer-center/resources/uc/images/uc-davis.jpg'},
         'University of California, Irvine': {"Location": (33.64297, -117.84116), "Exists": ['Present', 'Fantasy'], "Image": 'https://slamcoll.com/wp-content/uploads/2024/03/1683049447-CaseStudy_HERO-LG_01_HED_UCI_DJI_0112.jpg'},
         'University of California, Los Angeles': {"Location": (34.06991, -118.44384), "FutureStations": ['UCLA [u7m9wc]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.appily.com/sites/default/files/styles/max_1200/public/images/hero/college/110662_hero.jpg?itok=OTX9Yze0'},
+        'University of California, Riverside': {"Location": (33.97370, -117.32806), "Exists": ['Present', 'Fantasy'], "Image": 'https://localist-images.azureedge.net/photos/605490/card/c75f4f35b34cea6ffd6ef3aecd6efcf580886d29.jpg'},
         'University of California, San Diego': {"Location": (32.88116, -117.23436), "Exists": ['Present', 'Fantasy'], "Image": 'https://dbia.org/wp-content/uploads/2026/08/2026-Awards-Educational-UC-San-Diego-Ridge-Walk-Gallery1.jpg'},
         'University of California, Santa Barbara': {"Location": (34.41396, -119.84894), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.licdn.com/dms/image/v2/D4E12AQGnzGpUKPb5EA/article-cover_image-shrink_720_1280/B4EZjDSpzXGcAM-/0/1755623104589?e=2147483647&v=beta&t=X0Cru3LeW3NRyqohARkSXFadb5jYO91Fs7k_czQT9aU'},
         'University of California, Santa Cruz': {"Location": (36.99053, -122.05843), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hpsarch.com/sites/default/files/styles/lg_16_9/public/2019-10/UCSC2_0.jpg?itok=Qes1XJRX'},
@@ -20426,7 +21083,7 @@ Destinations = {
         'University of Pennsylvania': {"Location": (39.95150, -75.19101), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.cntraveler.com/photos/5c1137222a1ed14acdea31a2/16:9/w_2560,c_limit/GettyImages-594949892.jpg'},
         'University of Portland': {"Location": (45.57320, -122.72757), "Exists": ['Present', 'Fantasy'], "Image": 'https://college.up.edu/images/20170503_aerialphotography_universtiyofportland-170503_acs8333.jpg'},
         'University of Puget Sound': {"Location": (47.26174, -122.48144), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.pugetsound.edu/sites/default/files/styles/image_w_caption/public/2021-04/pugetsound_75700016_Medium_0.jpg.webp?h=7917b832&itok=Tzd3ig_C'},
-        'University of Redlands': {"Location": (34.06270, -117.16326), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.redlands.edu/cdn-cgi/image/quality=70,fit=cover,format=auto/globalassets/homepage/redlands-main-campus-masthead.png'},
+        'University of Redlands': {"Location": (34.06270, -117.16326), "Stations": ['Redlands-University [xawvb8]'], "FutureStations": ['Redlands-University [xawvb8]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.redlands.edu/cdn-cgi/image/quality=70,fit=cover,format=auto/globalassets/homepage/redlands-main-campus-masthead.png'},
         'University of Rochester': {"Location": (43.13055, -77.62600), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnf-k93dfZWyIctGwQ6c57iGGBMF7qOH7nF-ZG7lIEdH8DCR5YZBlhe20&s=10'},
         'University of South Florida': {"Location": (28.06223, -82.41350), "Exists": ['Present', 'Fantasy'], "Image": 'https://collegevine.imgix.net/b0fb76c8-9187-4581-baf7-185acabf88fb.jpg?fit=crop&crop=edges&auto=format'},
         'University of South Florida St. Petersburg': {"Location": (27.76244, -82.63548), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWgqVvP77CJhgLPziZem47CDG3-vKtNAsSp2YPI-8etBLclm1u5B7BqVU&s=10'},
@@ -20487,7 +21144,7 @@ Destinations = {
         '7 17 Credit Union Park': {"Location": (41.07812, -81.52222), "Exists": ['Present', 'Fantasy'], "Image": 'https://s3.amazonaws.com/eventticketscenter/images/venues/6784-7-17-credit-union-park-akronoh.webp'},
         'AT&T Stadium': {"Location": (32.74802, -97.09281), "Exists": ['Present', 'Fantasy'], "Image": 'https://attstadium.com/wp-content/uploads/2025/07/header-stadium-exterior-glow.jpg'},
         'Abraham Chavez Theatre': {"Location": (31.75756, -106.49079), "Exists": ['Present', 'Fantasy'], "Image": 'https://visit-el-paso-2-production.s3.amazonaws.com/places/images/000/002/523/optimized/Abraham_Chavez_Exterior.jpg?1674834273'},
-        'Acrisure Arena': {"Location": (33.77972, -116.33992), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/21/45/8b/acrisure-arena-in-greater.jpg?w=1200&h=-1&s=1'},
+        'Acrisure Arena': {"Location": (33.77972, -116.33992), "FutureStations": ['Palm Desert [632vvn]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/21/45/8b/acrisure-arena-in-greater.jpg?w=1200&h=-1&s=1'},
         'Acrisure Stadium': {"Location": (40.44676, -80.01576), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCUafIIPbAkBEjpovGxXnjFPre_wSQvp_eyDcoGzPGEPoGobUK_pRDF-E&s=10'},
         'Adirondack Bank Center': {"Location": (43.10495, -75.23340), "Exists": ['Present', 'Fantasy'], "Image": 'https://bloximages.chicago2.vip.townnews.com/romesentinel.com/content/tncms/assets/v3/editorial/8/3d/83d52374-1f4e-44b0-85ec-7f5e7f553884/69a1d5ac8755a.image.jpg?resize=1396%2C930'},
         'Agganis Arena': {"Location": (42.35219, -71.11770), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy-1mbxwJEtqAhAXj22d-DGcJSxCRGDoQiOorT-K1t4MyBdzlFgoXc6WRG&s=10'},
@@ -20510,7 +21167,7 @@ Destinations = {
         'American Legion Memorial Stadium': {"Location": (35.21823, -80.82820), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.newsobserver.com/public/latest-news/d4h63z/picture252310778/alternates/FREE_1200/Stadium_1970.JPG'},
         'Amica Mutual Pavilion': {"Location": (41.82362, -71.41795), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.amicamutualpavilion.com/assets/img/AMP_thumb-7d86a98c8f.jpg'},
         'Anaheim Convention Center': {"Location": (33.80087, -117.92092), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.exhibitoronline.com/exhibitormagazine/images/feb18/conventionalWisdom/1-AnaheimConvCtr.jpg'},
-        'Angel Stadium': {"Location": (33.80030, -117.88273), "Stations": ['Anaheim Regional TIC [ua9gmu]'], "FutureStations": ['Anaheim Regional TIC [ua9gmu]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://res.cloudinary.com/simpleview/image/upload/v1612193234/clients/anaheimca/2018stadium_fullcrowd_09259285-82ac-4e00-819e-6e4c7a915307.jpg'},
+        'Angel Stadium': {"Location": (33.80030, -117.88273), "Stations": ['Anaheim Intermodal Center [ua9gmu]'], "FutureStations": ['Anaheim Intermodal Center [ua9gmu]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://res.cloudinary.com/simpleview/image/upload/v1612193234/clients/anaheimca/2018stadium_fullcrowd_09259285-82ac-4e00-819e-6e4c7a915307.jpg'},
         'Angel of the Winds Arena': {"Location": (47.97857, -122.20317), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.angelofthewindsarena.com/assets/img/angel-exterior-63558cbfd4.jpg'},
         'Arena México': {"Location": (19.42470, -99.15168), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/3/34/ArenaMexicoDF.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'},
         'Arizona Stadium': {"Location": (32.22880, -110.94850), "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn.uanews.arizona.edu/s3fs-public/styles/az_large/public/2026-09/Casino-Del-Sol-Stadium-Rendering.jpg.webp?VersionId=o4VGzizOhe2DmWgsnC3VvKkMCcekPV9i&itok=AoX553fi'},
@@ -20733,7 +21390,7 @@ Destinations = {
         'Hodgetown Stadium': {"Location": (35.20501, -101.83173), "Exists": ['Present', 'Fantasy'], "Image": 'https://populous.com/uploads/2019/04/Hodgetown.jpg'},
         'Hollywood Bowl': {"Location": (34.11222, -118.33912), "FutureStations": ['Hollywood Bowl [3umqbe]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQred1cAQBjjpQeg1FEynDkHap0XYbiMOQ8_gn9Mm3D2M-FT7JwBw3lKlE&s=10'},
         'Homewood Field': {"Location": (39.33350, -76.62086), "Exists": ['Present', 'Fantasy'], "Image": 'https://hopkinssports.com/images/2018/6/27/11927878.jpeg'},
-        'Honda Center': {"Location": (33.80784, -117.87646), "Stations": ['Anaheim Regional TIC [ua9gmu]'], "FutureStations": ['Anaheim Regional TIC [ua9gmu]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbwuUR1jCs65tK2TDI9wxP-E1I69Gqtfaet-Q_kexeILW1u4Lba0aFozg&s=10'},
+        'Honda Center': {"Location": (33.80784, -117.87646), "Stations": ['Anaheim Intermodal Center [ua9gmu]'], "FutureStations": ['Anaheim Intermodal Center [ua9gmu]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbwuUR1jCs65tK2TDI9wxP-E1I69Gqtfaet-Q_kexeILW1u4Lba0aFozg&s=10'},
         'Huntington Bank Field': {"Location": (41.50605, -81.69954), "Exists": ['Present'], "Image": 'https://haslamsports.com/wp-content/uploads/2023/11/24_WEB_HSG_CBS2.jpg'},
         'Huntington Bank Stadium': {"Location": (44.97652, -93.22454), "Stations": ['Stadium Village [cg8swq]'], "FutureStations": ['Stadium Village [cg8swq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgophersports.com%2Fimages%2F2022%2F10%2F18%2F1stHBS_L21EA.jpg&width=540&type=webp'},
         'Huntington Center': {"Location": (41.65108, -83.53669), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/8/85/Huntington_Center_%28Toledo%2C_Ohio%29%2C_April_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'},
