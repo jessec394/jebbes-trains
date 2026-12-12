@@ -919,6 +919,7 @@ Stations = {
             'Track 2': {'Location': (39.06409, -94.58561), 'Span': [(39.06398, -94.58562), (39.06419, -94.58561)]},
         },
     },
+    "Art Museum [trnmzy]": {'Location': (45.51646, -122.68398), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51653, -122.68395), (45.51639, -122.68402)]},
     "Art Museums [us3d8j]": {
         'Region': ['Kansas City', 'Missouri', 'USA'],
         'Platforms': {
@@ -1203,6 +1204,7 @@ Stations = {
             'Track 1': {'Location': (45.49153, -122.80150), 'Span': [(45.49132, -122.80173), (45.49174, -122.80127)]},
             'Track 2': {'Location': (45.49151, -122.80146), 'Span': [(45.49130, -122.80169), (45.49172, -122.80123)]},
             'Track 3': {'Location': (45.49146, -122.80137), 'Span': [(45.49125, -122.80160), (45.49167, -122.80114)]},
+            'WES': {'Location': (45.49062, -122.80114), 'Span': [(45.49045, -122.80129), (45.49079, -122.80099)]},
         },
     },
     "Becker [nxtuwm]": {
@@ -1609,6 +1611,15 @@ Stations = {
             'Track 2': {'Location': (36.15913, -115.26137), 'Span': [(36.15913, -115.26093), (36.15913, -115.26182)]},
         },
     },
+    "Burbank Airport-North [6sfqm9]": {'Location': (34.20650, -118.35014), 'Airport': 'True', 'Region': ['Burbank', 'California', 'USA'], 'Span': [(34.20727, -118.35127), (34.20573, -118.34901)]},
+    "Burbank Airport-South [vx266j]": {
+        'Airport': 'True', 'Region': ['Burbank', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.19270, -118.35266), 'Span': [(34.19244, -118.35134), (34.19296, -118.35399)]},
+            'Track 2': {'Location': (34.19274, -118.35265), 'Span': [(34.19248, -118.35133), (34.19300, -118.35398)]},
+        },
+    },
+    "Burns Commons [4sty8u]": {'Location': (43.04788, -87.89630), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.04796, -87.89646), (43.04780, -87.89615)]},
     "Burr Oak [pn7ky9]": {'Location': (41.66235, -87.66878), 'Region': ['Blue Island', 'Illinois', 'USA'], 'Span': [(41.66271, -87.66836), (41.66199, -87.66919)]},
     "C Gates [6732jw]": {'Location': (47.44606, -122.30377), 'Region': ['SeaTac', 'Washington', 'USA'], 'Span': [(47.44614, -122.30377), (47.44598, -122.30377)]},
     "C Gates [abcy58]": {
@@ -1653,6 +1664,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.57267, -87.66285), 'Span': [(41.57199, -87.66322), (41.57335, -87.66249)]},
             'Track 2': {'Location': (41.57264, -87.66276), 'Span': [(41.57196, -87.66312), (41.57332, -87.66239)]},
+        },
+    },
+    "Camarillo [93u4fj]": {
+        'Region': ['Camarillo', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.21598, -119.03398), 'Span': [(34.21504, -119.03471), (34.21692, -119.03325)]},
+            'Track 2': {'Location': (34.21594, -119.03393), 'Span': [(34.21500, -119.03467), (34.21688, -119.03319)]},
         },
     },
     "Cambridge [nknpfc]": {'Location': (45.57117, -93.22116), 'Region': ['Cambridge', 'Minnesota', 'USA'], 'Span': [(45.57052, -93.22142), (45.57181, -93.22089)]},
@@ -1707,6 +1725,7 @@ Stations = {
         },
     },
     "Carnegie at Spring [65qfed]": {'Location': (33.75951, -84.38967), 'Region': ['Atlanta', 'Georgia', 'USA'], 'Span': [(33.75944, -84.38959), (33.75959, -84.38975)]},
+    "Carpinteria [rpfek2]": {'Location': (34.39661, -119.52309), 'Region': ['Carpinteria', 'California', 'USA'], 'Span': [(34.39744, -119.52378), (34.39579, -119.52239)]},
     "Carroll Ave [wpurrp]": {'Location': (41.71331, -86.86755), 'Region': ['Michigan City', 'Indiana', 'USA'], 'Span': [(41.71331, -86.86807), (41.71328, -86.86704)]},
     "Cary [cfsjr2]": {
         'Region': ['Cary', 'Illinois', 'USA'],
@@ -1727,6 +1746,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.37314, -104.85776), 'Span': [(39.37255, -104.85771), (39.37372, -104.85782)]},
             'Track 2': {'Location': (39.37314, -104.85771), 'Span': [(39.37255, -104.85766), (39.37373, -104.85776)]},
+        },
+    },
+    "Cathedral Square [et7v6c]": {
+        'Region': ['Milwaukee', 'Wisconsin', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (43.04262, -87.90512), 'Span': [(43.04261, -87.90525), (43.04263, -87.90499)]},
+            'Track 2': {'Location': (43.04256, -87.90511), 'Span': [(43.04256, -87.90524), (43.04257, -87.90498)]},
         },
     },
     "Cedar Grove [nnauza]": {
@@ -1758,6 +1784,7 @@ Stations = {
             'Track 2': {'Location': (36.27696, -115.13492), 'Span': [(36.27661, -115.13491), (36.27732, -115.13494)]},
         },
     },
+    "Central Library [m4n9nb]": {'Location': (45.51916, -122.68252), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51921, -122.68249), (45.51911, -122.68255)]},
     "Central Park [8pfnrg]": {
         'Region': ['Denver', 'Colorado', 'USA'],
         'Platforms': {
@@ -1867,6 +1894,13 @@ Stations = {
             'Track 2': {'Location': (36.15832, -115.13692), 'Span': [(36.15796, -115.13692), (36.15868, -115.13692)]},
             'Track 3': {'Location': (36.15891, -115.13618), 'Span': [(36.15891, -115.13662), (36.15891, -115.13573)]},
             'Track 4': {'Location': (36.15887, -115.13618), 'Span': [(36.15887, -115.13662), (36.15887, -115.13573)]},
+        },
+    },
+    "Chatsworth [mx49yu]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.25307, -118.59956), 'Span': [(34.25235, -118.59956), (34.25379, -118.59956)]},
+            'Track 2': {'Location': (34.25297, -118.59950), 'Span': [(34.25235, -118.59950), (34.25359, -118.59950)]},
         },
     },
     "Cheyenne [bjbypf]": {
@@ -1988,6 +2022,8 @@ Stations = {
             'Track 2': {'Location': (39.11002, -84.53850), 'Span': [(39.11128, -84.53851), (39.10876, -84.53849)]},
         },
     },
+    "City Hall [thcb3y]": {'Location': (43.04150, -87.90815), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.04140, -87.90813), (43.04160, -87.90816)]},
+    "City Hall [yw4tmd]": {'Location': (43.04156, -87.90685), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.04147, -87.90683), (43.04166, -87.90686)]},
     "City Hall/SW 5th & Jefferson [pasug5]": {'Location': (45.51514, -122.67959), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51539, -122.67946), (45.51490, -122.67972)]},
     "City Market [38m4zv]": {'Location': (39.10849, -94.58201), 'Region': ['Kansas City', 'Missouri', 'USA'], 'Span': [(39.10846, -94.58214), (39.10851, -94.58188)]},
     "City West [7yw5fj]": {
@@ -2128,6 +2164,7 @@ Stations = {
             'Track 2': {'Location': (41.87555, -87.64127), 'Span': [(41.87554, -87.64226), (41.87557, -87.64028)]},
         },
     },
+    "Clybourn & Jefferson [z7g2vw]": {'Location': (43.03643, -87.90462), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.03642, -87.90474), (43.03644, -87.90451)]},
     "Clybourn [gdze3v]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -2666,6 +2703,13 @@ Stations = {
         },
     },
     "Downtown Bernalillo [rkm7s5]": {'Location': (35.30362, -106.54698), 'Region': ['Bernalillo', 'New Mexico', 'USA'], 'Span': [(35.30393, -106.54677), (35.30331, -106.54719)]},
+    "Downtown Burbank [43ee58]": {
+        'Region': ['Burbank', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.17886, -118.31272), 'Span': [(34.17823, -118.31188), (34.17951, -118.31354)]},
+            'Track 2': {'Location': (34.17892, -118.31263), 'Span': [(34.17830, -118.31181), (34.17955, -118.31344)]},
+        },
+    },
     "Downtown Golden [5j8ffd]": {'Location': (39.75948, -105.22447), 'Region': ['Golden', 'Colorado', 'USA'], 'Span': [(39.75933, -105.22476), (39.75964, -105.22418)]},
     "Downtown Hopkins [gzd7g5]": {
         'Region': ['Hopkins', 'Minnesota', 'USA'],
@@ -2959,6 +3003,8 @@ Stations = {
             'Track 2': {'Location': (44.97397, -93.02399), 'Span': [(44.97361, -93.02480), (44.97432, -93.02318)]},
         },
     },
+    "East Ventura [p6epxe]": {'Location': (34.25148, -119.19792), 'Region': ['Ventura', 'California', 'USA'], 'Span': [(34.25135, -119.19880), (34.25161, -119.19704)]},
+    "East Ventura [yckf3p]": {'Location': (34.25069, -119.20307), 'Region': ['Ventura', 'California', 'USA'], 'Span': [(34.25055, -119.20394), (34.25082, -119.20219)]},
     "Eastlake & 124th [d4j54s]": {
         'Region': ['Thornton', 'Colorado', 'USA'],
         'Platforms': {
@@ -3319,6 +3365,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.13354, -118.14817), 'Span': [(34.13316, -118.14816), (34.13391, -118.14817)]},
             'Track 2': {'Location': (34.13354, -118.14808), 'Span': [(34.13316, -118.14808), (34.13391, -118.14808)]},
+        },
+    },
+    "Fillmore [va4zcm]": {
+        'Region': ['Fillmore', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.39890, -118.91195), 'Span': [(34.39883, -118.91249), (34.39898, -118.91141)]},
+            'Track 2': {'Location': (34.39885, -118.91194), 'Span': [(34.39878, -118.91247), (34.39893, -118.91140)]},
         },
     },
     "Financial District [wy8gv9]": {'Location': (42.32869, -83.04668), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.32862, -83.04687), (42.32877, -83.04650)]},
@@ -3687,6 +3740,13 @@ Stations = {
             'Track 2': {'Location': (42.13577, -87.75837), 'Span': [(42.13513, -87.75784), (42.13641, -87.75891)]},
         },
     },
+    "Glendale [uk8g9s]": {
+        'Region': ['Glendale', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.12402, -118.25962), 'Span': [(34.12291, -118.25861), (34.12518, -118.26055)]},
+            'Track 2': {'Location': (34.12409, -118.25957), 'Span': [(34.12294, -118.25856), (34.12528, -118.26053)]},
+        },
+    },
     "Glendora [qxjb4r]": {
         'Region': ['Glendora', 'California', 'USA'],
         'Platforms': {
@@ -3708,6 +3768,7 @@ Stations = {
             'Track 2': {'Location': (44.87729, -93.41003), 'Span': [(44.87693, -93.40993), (44.87764, -93.41014)]},
         },
     },
+    "Goleta [3tvhw2]": {'Location': (34.43770, -119.84419), 'Region': ['Goleta', 'California', 'USA'], 'Span': [(34.43783, -119.84287), (34.43756, -119.84551)]},
     "Golf [7g8frb]": {
         'Region': ['Golf', 'Illinois', 'USA'],
         'Platforms': {
@@ -3910,6 +3971,7 @@ Stations = {
             'Track 2': {'Location': (36.09402, -115.19567), 'Span': [(36.09336, -115.19583), (36.09468, -115.19550)]},
         },
     },
+    "Hall/Nimbus [qd5fef]": {'Location': (45.45759, -122.78706), 'Region': ['Beaverton', 'Oregon', 'USA'], 'Span': [(45.45739, -122.78707), (45.45779, -122.78705)]},
     "Halsted St [5k9fsr]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -4211,6 +4273,8 @@ Stations = {
             'Track 2': {'Location': (34.05226, -118.24637), 'Span': [(34.05203, -118.24601), (34.05249, -118.24673)]},
         },
     },
+    "Historic Third Ward [av97gg]": {'Location': (43.03508, -87.90690), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.03508, -87.90696), (43.03509, -87.90685)]},
+    "Historic Third Ward [uyx4n5]": {'Location': (43.03503, -87.90836), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.03503, -87.90848), (43.03504, -87.90823)]},
     "Holland [rm5n3d]": {'Location': (42.79082, -86.09646), 'Region': ['Holland', 'Michigan', 'USA'], 'Span': [(42.79059, -86.09671), (42.79106, -86.09622)]},
     "Hollenback Dr [bbr675]": {
         'Region': ['Columbus', 'Ohio', 'USA'],
@@ -4415,6 +4479,7 @@ Stations = {
             'Track 2': {'Location': (47.65915, -122.38962), 'Span': [(47.65863, -122.38900), (47.65968, -122.39024)]},
         },
     },
+    "Intermodal Station [dngq9n]": {'Location': (43.03510, -87.91615), 'Major': True, 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.03521, -87.91615), (43.03499, -87.91616)]},
     "International District/Chinatown [wvs768]": {
         'Major': True, 'Region': ['Seattle', 'Washington', 'USA'],
         'Platforms': {
@@ -4491,6 +4556,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (42.24766, -84.39932), 'Span': [(42.24739, -84.39834), (42.24793, -84.40030)]},
             'Track 2': {'Location': (42.24774, -84.39948), 'Span': [(42.24748, -84.39853), (42.24801, -84.40043)]},
+        },
+    },
+    "Jackson at Juneau [ay3kcd]": {
+        'Region': ['Milwaukee', 'Wisconsin', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (43.04545, -87.90480), 'Span': [(43.04534, -87.90479), (43.04556, -87.90482)]},
+            'Track 2': {'Location': (43.04610, -87.90474), 'Span': [(43.04601, -87.90474), (43.04620, -87.90474)]},
         },
     },
     "Jarvis [8f2jt2]": {
@@ -4984,6 +5056,7 @@ Stations = {
             'Track 2': {'Location': (38.73651, -90.35657), 'Span': [(38.73635, -90.35628), (38.73666, -90.35686)]},
         },
     },
+    "Lancaster [ry8ng8]": {'Location': (34.69654, -118.13607), 'Region': ['Lancaster', 'California', 'USA'], 'Span': [(34.69747, -118.13621), (34.69562, -118.13592)]},
     "Lapeer [b2rhve]": {
         'Region': ['Lapeer', 'Michigan', 'USA'],
         'Platforms': {
@@ -5567,6 +5640,7 @@ Stations = {
             'Track 2': {'Location': (39.10017, -94.58315), 'Span': [(39.10007, -94.58315), (39.10027, -94.58315)]},
         },
     },
+    "Michigan & Jackson [mbw9ag]": {'Location': (43.03766, -87.90444), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.03765, -87.90455), (43.03767, -87.90433)]},
     "Michigan Central Station [vryf7q]": {
         'Major': True, 'Region': ['Detroit', 'Michigan', 'USA'],
         'Platforms': {
@@ -5752,6 +5826,13 @@ Stations = {
             'Track 2': {'Location': (41.96153, -87.74363), 'Span': [(41.96106, -87.74306), (41.96198, -87.74425)]},
         },
     },
+    "Moorpark [r67kr6]": {
+        'Region': ['Moorpark', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.28490, -118.87741), 'Span': [(34.28490, -118.87823), (34.28490, -118.87660)]},
+            'Track 2': {'Location': (34.28483, -118.87844), 'Span': [(34.28483, -118.87936), (34.28483, -118.87753)]},
+        },
+    },
     "Morgan [rqy3s9]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -5835,6 +5916,13 @@ Stations = {
             'Track 4': {'Location': (41.86857, -87.62130), 'Span': [(41.86785, -87.62100), (41.86930, -87.62159)]},
         },
     },
+    "N Broadway & Ross [89dvr2]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.53452, -122.66944), 'Span': [(45.53446, -122.66955), (45.53458, -122.66933)]},
+            'Track 2': {'Location': (45.53440, -122.66934), 'Span': [(45.53438, -122.66947), (45.53441, -122.66921)]},
+        },
+    },
     "N Gates [e52kvg]": {'Location': (47.44838, -122.30283), 'Region': ['SeaTac', 'Washington', 'USA'], 'Span': [(47.44843, -122.30292), (47.44832, -122.30275)]},
     "NE 60th Ave [r3vvja]": {
         'Region': ['Portland', 'Oregon', 'USA'],
@@ -5843,6 +5931,8 @@ Stations = {
             'Track 2': {'Location': (45.52859, -122.60301), 'Span': [(45.52843, -122.60336), (45.52876, -122.60268)]},
         },
     },
+    "NE 7th & Halsey [7uktgb]": {'Location': (45.53342, -122.65864), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53333, -122.65864), (45.53351, -122.65864)]},
+    "NE 7th & Holladay [yqeye5]": {'Location': (45.53081, -122.65866), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53069, -122.65866), (45.53092, -122.65866)]},
     "NE 7th Ave [vmpa7n]": {
         'Region': ['Portland', 'Oregon', 'USA'],
         'Platforms': {
@@ -5857,8 +5947,37 @@ Stations = {
             'Track 2': {'Location': (45.53339, -122.57810), 'Span': [(45.53326, -122.57773), (45.53351, -122.57846)]},
         },
     },
+    "NE Broadway & 2nd [sbae3k]": {'Location': (45.53506, -122.66339), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53506, -122.66354), (45.53506, -122.66324)]},
+    "NE Grand & Broadway [rvs65m]": {'Location': (45.53473, -122.66058), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53479, -122.66058), (45.53466, -122.66058)]},
+    "NE Grand & Holladay [249nq2]": {'Location': (45.52967, -122.66062), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52960, -122.66062), (45.52973, -122.66062)]},
+    "NE Grand & Hoyt [ybp9y5]": {'Location': (45.52750, -122.66063), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52756, -122.66063), (45.52743, -122.66063)]},
+    "NE Grand & Multnomah [7mbuvj]": {'Location': (45.53178, -122.66060), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53170, -122.66060), (45.53186, -122.66060)]},
+    "NE MLK & Burnside [azvk6c]": {'Location': (45.52345, -122.66182), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52353, -122.66181), (45.52337, -122.66182)]},
+    "NE MLK & Hoyt [u9xdqd]": {'Location': (45.52748, -122.66178), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52735, -122.66178), (45.52760, -122.66178)]},
+    "NE Oregon & Grand [c6ubvd]": {'Location': (45.52865, -122.66045), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52865, -122.66053), (45.52865, -122.66036)]},
+    "NE Weidler & 2nd [m5yqtx]": {'Location': (45.53441, -122.66396), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53441, -122.66410), (45.53441, -122.66382)]},
+    "NE Weidler & Grand [x9dvwy]": {'Location': (45.53439, -122.66036), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53439, -122.66022), (45.53439, -122.66049)]},
+    "NW 10th & Couch [9jpz6w]": {'Location': (45.52354, -122.68112), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52361, -122.68112), (45.52347, -122.68111)]},
+    "NW 10th & Glisan [8c8vj2]": {'Location': (45.52639, -122.68122), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52645, -122.68122), (45.52633, -122.68122)]},
+    "NW 10th & Johnson [fre9tb]": {'Location': (45.52854, -122.68130), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52860, -122.68130), (45.52847, -122.68130)]},
+    "NW 10th & Northrup [efuhd7]": {'Location': (45.53122, -122.68139), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53128, -122.68140), (45.53116, -122.68139)]},
+    "NW 11th & Couch [stvk88]": {'Location': (45.52384, -122.68218), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52391, -122.68218), (45.52378, -122.68217)]},
+    "NW 11th & Glisan [b7mezq]": {'Location': (45.52668, -122.68228), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52674, -122.68228), (45.52662, -122.68228)]},
+    "NW 11th & Johnson [a595aw]": {'Location': (45.52883, -122.68236), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52890, -122.68237), (45.52875, -122.68236)]},
+    "NW 11th & Marshall [catkyg]": {'Location': (45.53097, -122.68244), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53102, -122.68244), (45.53091, -122.68244)]},
+    "NW 23rd & Marshall [n27ugu]": {'Location': (45.53065, -122.69867), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53070, -122.69867), (45.53059, -122.69867)]},
     "NW 5th & Couch [6fm33d]": {'Location': (45.52416, -122.67547), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52442, -122.67547), (45.52390, -122.67546)]},
     "NW 6th & Davis [hz8p24]": {'Location': (45.52414, -122.67645), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52440, -122.67646), (45.52387, -122.67644)]},
+    "NW Lovejoy & 13th [9h4xbc]": {'Location': (45.53002, -122.68475), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53002, -122.68485), (45.53002, -122.68464)]},
+    "NW Lovejoy & 18th [wes5ap]": {'Location': (45.52994, -122.68969), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52994, -122.68978), (45.52994, -122.68961)]},
+    "NW Lovejoy & 21st [tg3kh2]": {'Location': (45.52985, -122.69478), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52985, -122.69487), (45.52985, -122.69470)]},
+    "NW Lovejoy & 22nd [mm6jfn]": {'Location': (45.52981, -122.69684), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52981, -122.69694), (45.52981, -122.69674)]},
+    "NW Lovejoy & 9th [bfkcs5]": {'Location': (45.53008, -122.68060), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53008, -122.68069), (45.53008, -122.68051)]},
+    "NW Northrup & 12th [pb744v]": {'Location': (45.53151, -122.68322), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53151, -122.68331), (45.53152, -122.68312)]},
+    "NW Northrup & 14th [c99c5c]": {'Location': (45.53148, -122.68528), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53147, -122.68536), (45.53148, -122.68519)]},
+    "NW Northrup & 18th [5qyrse]": {'Location': (45.53140, -122.68933), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53140, -122.68943), (45.53140, -122.68924)]},
+    "NW Northrup & 21st [kneyhg]": {'Location': (45.53131, -122.69441), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53131, -122.69450), (45.53131, -122.69432)]},
+    "NW Northrup & 22nd [c5mtad]": {'Location': (45.53127, -122.69643), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.53127, -122.69652), (45.53127, -122.69634)]},
     "Naperville [mpe4h3]": {
         'Region': ['Naperville', 'Illinois', 'USA'],
         'Platforms': {
@@ -5893,6 +6012,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (40.05278, -82.40987), 'Span': [(40.05266, -82.41044), (40.05291, -82.40931)]},
             'Track 2': {'Location': (40.05274, -82.40986), 'Span': [(40.05262, -82.41042), (40.05287, -82.40929)]},
+        },
+    },
+    "Newhall [x4fzqj]": {
+        'Region': ['Santa Clarita', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.38009, -118.52738), 'Span': [(34.37950, -118.52693), (34.38068, -118.52784)]},
+            'Track 2': {'Location': (34.38012, -118.52733), 'Span': [(34.37954, -118.52689), (34.38071, -118.52778)]},
         },
     },
     "Nicollet Mall [xjqc7y]": {
@@ -6031,6 +6157,7 @@ Stations = {
         },
     },
     "Northglenn & 112th [4wdrz7]": {'Location': (39.90276, -104.96016), 'Region': ['Northglenn', 'Colorado', 'USA'], 'Span': [(39.90230, -104.96024), (39.90323, -104.96008)]},
+    "Northridge [v7w45a]": {'Location': (34.23067, -118.54507), 'Region': ['Los Angeles', 'California', 'USA'], 'Span': [(34.23051, -118.54426), (34.23083, -118.54589)]},
     "Norwalk [qr9n5s]": {
         'Region': ['Norwalk', 'California', 'USA'],
         'Platforms': {
@@ -6076,6 +6203,7 @@ Stations = {
             'Track 3': {'Location': (41.97849, -87.90230), 'Span': [(41.97781, -87.90309), (41.97917, -87.90151)]},
         },
     },
+    "OHSU Commons [22kcgp]": {'Location': (45.49883, -122.67075), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.49895, -122.67072), (45.49871, -122.67078)]},
     "OMSI/SE Water [338bjn]": {
         'Region': ['Portland', 'Oregon', 'USA'],
         'Platforms': {
@@ -6163,6 +6291,15 @@ Stations = {
     },
     "Occidental Mall [4pzu4f]": {'Location': (47.59922, -122.33327), 'Region': ['Seattle', 'Washington', 'USA'], 'Span': [(47.59922, -122.33350), (47.59922, -122.33304)]},
     "Oconomowoc [wyu2kg]": {'Location': (43.10928, -88.49861), 'Region': ['Oconomowoc', 'Wisconsin', 'USA'], 'Span': [(43.10939, -88.49917), (43.10916, -88.49805)]},
+    "Ogden at Astor [bttnsd]": {
+        'Region': ['Milwaukee', 'Wisconsin', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (43.04812, -87.90005), 'Span': [(43.04812, -87.89985), (43.04812, -87.90024)]},
+            'Track 2': {'Location': (43.04815, -87.90005), 'Span': [(43.04815, -87.89985), (43.04815, -87.90024)]},
+        },
+    },
+    "Ogden/Jackson [28r29d]": {'Location': (43.04815, -87.90386), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.04815, -87.90400), (43.04815, -87.90373)]},
+    "Ogden/Jackson [8e6ghm]": {'Location': (43.04776, -87.90479), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.04766, -87.90479), (43.04785, -87.90479)]},
     "Ogilvie Transportation Center [zxnfm7]": {
         'Major': True, 'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -6317,8 +6454,10 @@ Stations = {
             'Track 2': {'Location': (39.64294, -105.00478), 'Span': [(39.64248, -105.00496), (39.64341, -105.00460)]},
         },
     },
+    "Oxnard [szn799]": {'Location': (34.20096, -119.17671), 'Region': ['Oxnard', 'California', 'USA'], 'Span': [(34.19973, -119.17601), (34.20229, -119.17702)]},
     "PSU South/SW 5th & Jackson [g3m6kf]": {'Location': (45.50916, -122.68289), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.50940, -122.68275), (45.50891, -122.68303)]},
     "PSU South/SW 6th & College [bg5vcr]": {'Location': (45.50938, -122.68374), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.50963, -122.68363), (45.50912, -122.68383)]},
+    "PSU Urban Center [y834d9]": {'Location': (45.51219, -122.68210), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51224, -122.68212), (45.51214, -122.68206)]},
     "PSU Urban Center/SW 6th & Montgomery [tdq7qe]": {'Location': (45.51140, -122.68270), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51115, -122.68284), (45.51166, -122.68257)]},
     "Pacific Ave [wu9sej]": {'Location': (33.77226, -118.19372), 'Region': ['Long Beach', 'California', 'USA'], 'Span': [(33.77263, -118.19371), (33.77188, -118.19372)]},
     "Pacific Coast Hwy [985k5u]": {
@@ -6336,6 +6475,7 @@ Stations = {
             'Track 2': {'Location': (42.11323, -88.04898), 'Span': [(42.11261, -88.04757), (42.11386, -88.05038)]},
         },
     },
+    "Palmdale [66xn6r]": {'Location': (34.59076, -118.11927), 'Region': ['Palmdale', 'California', 'USA'], 'Span': [(34.59146, -118.11938), (34.59007, -118.11916)]},
     "Palms [ssredg]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -6492,6 +6632,7 @@ Stations = {
             'Track 2': {'Location': (47.60270, -122.33129), 'Span': [(47.60225, -122.33088), (47.60315, -122.33170)]},
         },
     },
+    "Piru [ppf35g]": {'Location': (34.41500, -118.79324), 'Region': ['Piru', 'California', 'USA'], 'Span': [(34.41527, -118.79322), (34.41473, -118.79326)]},
     "Pittsburgh Union Station [85xmpr]": {
         'Major': True, 'Region': ['Pittsburgh', 'Pennsylvania', 'USA'],
         'Platforms': {
@@ -7020,7 +7161,25 @@ Stations = {
             'Track 2': {'Location': (36.08649, -115.17286), 'Span': [(36.08573, -115.17283), (36.08723, -115.17286)]},
         },
     },
+    "S Bond & Lane [d5dkhb]": {'Location': (45.49554, -122.67091), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.49562, -122.67091), (45.49546, -122.67092)]},
     "S Gates [7quujv]": {'Location': (47.43894, -122.30268), 'Region': ['SeaTac', 'Washington', 'USA'], 'Span': [(47.43892, -122.30279), (47.43896, -122.30257)]},
+    "S Lowell & Bond [944psc]": {'Location': (45.49392, -122.67150), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.49392, -122.67161), (45.49392, -122.67138)]},
+    "S Moody & Gaines [zhtxt7]": {'Location': (45.49627, -122.67191), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.49636, -122.67191), (45.49619, -122.67192)]},
+    "S Moody & Gibbs [9ytcex]": {'Location': (45.49938, -122.67180), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.49945, -122.67179), (45.49931, -122.67180)]},
+    "S Moody & Meade [xr3bpq]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50316, -122.67279), 'Span': [(45.50309, -122.67275), (45.50323, -122.67283)]},
+            'Track 2': {'Location': (45.50321, -122.67272), 'Span': [(45.50315, -122.67268), (45.50328, -122.67276)]},
+        },
+    },
+    "S River Pkwy & Moody [6eaf9j]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50708, -122.67405), 'Span': [(45.50705, -122.67393), (45.50711, -122.67418)]},
+            'Track 2': {'Location': (45.50713, -122.67402), 'Span': [(45.50710, -122.67390), (45.50717, -122.67415)]},
+        },
+    },
     "SE 17th Ave & Holgate Blvd [d23ngh]": {
         'Region': ['Portland', 'Oregon', 'USA'],
         'Platforms': {
@@ -7063,6 +7222,12 @@ Stations = {
             'Track 2': {'Location': (45.45339, -122.57358), 'Span': [(45.45312, -122.57352), (45.45367, -122.57363)]},
         },
     },
+    "SE Grand & Belmont [gqettc]": {'Location': (45.51680, -122.66067), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51674, -122.66067), (45.51686, -122.66067)]},
+    "SE Grand & Burnside [ydus4a]": {'Location': (45.52273, -122.66066), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52280, -122.66066), (45.52266, -122.66066)]},
+    "SE Grand & Hawthorne [dk5ayt]": {'Location': (45.51277, -122.66073), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51271, -122.66073), (45.51283, -122.66073)]},
+    "SE Grand & Mill [sbbjym]": {'Location': (45.50993, -122.66074), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.50987, -122.66074), (45.50999, -122.66074)]},
+    "SE Grand & Stark [8fvmps]": {'Location': (45.51957, -122.66069), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51964, -122.66069), (45.51951, -122.66069)]},
+    "SE Grand & Taylor [myffy3]": {'Location': (45.51494, -122.66071), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51487, -122.66072), (45.51500, -122.66071)]},
     "SE Holgate Blvd [crmgfm]": {
         'Region': ['Portland', 'Oregon', 'USA'],
         'Platforms': {
@@ -7070,6 +7235,11 @@ Stations = {
             'Track 2': {'Location': (45.49112, -122.56621), 'Span': [(45.49085, -122.56624), (45.49139, -122.56618)]},
         },
     },
+    "SE MLK & Hawthorne [2jxv8a]": {'Location': (45.51258, -122.66194), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51251, -122.66194), (45.51265, -122.66193)]},
+    "SE MLK & Mill [n4675w]": {'Location': (45.50971, -122.66195), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.50962, -122.66195), (45.50979, -122.66195)]},
+    "SE MLK & Morrison [whx88z]": {'Location': (45.51702, -122.66190), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51696, -122.66190), (45.51709, -122.66190)]},
+    "SE MLK & Stark [qqscea]": {'Location': (45.51917, -122.66185), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51923, -122.66185), (45.51910, -122.66185)]},
+    "SE MLK & Taylor [qma4n7]": {'Location': (45.51473, -122.66188), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51467, -122.66189), (45.51480, -122.66188)]},
     "SE Main St [zyfahx]": {
         'Region': ['Portland', 'Oregon', 'USA'],
         'Platforms': {
@@ -7099,6 +7269,13 @@ Stations = {
             'Track 2': {'Location': (45.46284, -122.63760), 'Span': [(45.46264, -122.63733), (45.46303, -122.63787)]},
         },
     },
+    "SE Water/OMSI [tqcwzh]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50699, -122.66341), 'Span': [(45.50692, -122.66341), (45.50707, -122.66341)]},
+            'Track 2': {'Location': (45.50699, -122.66333), 'Span': [(45.50692, -122.66333), (45.50707, -122.66333)]},
+        },
+    },
     "SEC District [vc59fx]": {
         'Region': ['Atlanta', 'Georgia', 'USA'],
         'Platforms': {
@@ -7113,6 +7290,12 @@ Stations = {
             'Track 2': {'Location': (47.58126, -122.32738), 'Span': [(47.58071, -122.32738), (47.58182, -122.32738)]},
         },
     },
+    "SW 10th & Alder [k9sp7h]": {'Location': (45.52053, -122.68178), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52058, -122.68175), (45.52048, -122.68181)]},
+    "SW 10th & Clay [ru9kvg]": {'Location': (45.51452, -122.68503), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51458, -122.68500), (45.51446, -122.68507)]},
+    "SW 11th & Alder [2m4zkk]": {'Location': (45.52110, -122.68274), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52116, -122.68271), (45.52105, -122.68277)]},
+    "SW 11th & Clay [9ccpcp]": {'Location': (45.51512, -122.68597), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51518, -122.68594), (45.51507, -122.68600)]},
+    "SW 11th & Jefferson [ntmbd4]": {'Location': (45.51647, -122.68524), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51654, -122.68520), (45.51641, -122.68527)]},
+    "SW 11th & Taylor [f8ubp9]": {'Location': (45.51911, -122.68381), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51917, -122.68378), (45.51905, -122.68384)]},
     "SW 5th & Montgomery [ybkwh7]": {
         'Region': ['Portland', 'Oregon', 'USA'],
         'Platforms': {
@@ -7123,6 +7306,23 @@ Stations = {
     "SW 5th & Oak [bvdrj7]": {'Location': (45.52182, -122.67598), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52205, -122.67585), (45.52159, -122.67611)]},
     "SW 6th & Madison [u3nhpu]": {'Location': (45.51540, -122.68053), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51565, -122.68041), (45.51516, -122.68067)]},
     "SW 6th & Pine [8bkmud]": {'Location': (45.52206, -122.67697), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.52228, -122.67684), (45.52183, -122.67709)]},
+    "SW Harrison & 3rd [3du3xy]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.51022, -122.67976), 'Span': [(45.51019, -122.67963), (45.51026, -122.67989)]},
+            'Track 2': {'Location': (45.51028, -122.67973), 'Span': [(45.51024, -122.67960), (45.51031, -122.67986)]},
+        },
+    },
+    "SW Harrison St [ed2e85]": {
+        'Region': ['Portland', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.50886, -122.67660), 'Span': [(45.50874, -122.67661), (45.50897, -122.67660)]},
+            'Track 2': {'Location': (45.50885, -122.67651), 'Span': [(45.50874, -122.67652), (45.50897, -122.67650)]},
+        },
+    },
+    "SW Market & 5th [5k85ky]": {'Location': (45.51294, -122.68119), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51296, -122.68129), (45.51291, -122.68110)]},
+    "SW Market & Park [636bdc]": {'Location': (45.51368, -122.68398), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51370, -122.68406), (45.51366, -122.68391)]},
+    "SW Mill & Park [fs4x7h]": {'Location': (45.51301, -122.68452), 'Region': ['Portland', 'Oregon', 'USA'], 'Span': [(45.51304, -122.68461), (45.51299, -122.68442)]},
     "Sahara [kmve3g]": {
         'Region': ['Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -7142,6 +7342,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (36.14506, -115.13708), 'Span': [(36.14470, -115.13708), (36.14542, -115.13708)]},
             'Track 2': {'Location': (36.14506, -115.13703), 'Span': [(36.14470, -115.13703), (36.14542, -115.13703)]},
+        },
+    },
+    "Saint Paul at Plankinton [fdnqaq]": {
+        'Region': ['Milwaukee', 'Wisconsin', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (43.03477, -87.91162), 'Span': [(43.03476, -87.91180), (43.03478, -87.91145)]},
+            'Track 2': {'Location': (43.03464, -87.91173), 'Span': [(43.03464, -87.91186), (43.03464, -87.91160)]},
         },
     },
     "Salem [b9gkgv]": {'Location': (44.93221, -123.02797), 'Region': ['Salem', 'Oregon', 'USA'], 'Span': [(44.93368, -123.02805), (44.93073, -123.02789)]},
@@ -7182,8 +7389,23 @@ Stations = {
             'Track 2': {'Location': (33.93219, -84.35195), 'Span': [(33.93176, -84.35115), (33.93261, -84.35276)]},
         },
     },
+    "Santa Barbara [6uqges]": {
+        'Region': ['Santa Barbara', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.41329, -119.69333), 'Span': [(34.41280, -119.69505), (34.41378, -119.69161)]},
+            'Track 2': {'Location': (34.41324, -119.69331), 'Span': [(34.41273, -119.69508), (34.41374, -119.69154)]},
+        },
+    },
+    "Santa Clarita [856zsb]": {'Location': (34.41338, -118.52487), 'Region': ['Santa Clarita', 'California', 'USA'], 'Span': [(34.41312, -118.52410), (34.41364, -118.52564)]},
     "Santa Fe County/NM 599 [q7jgt8]": {'Location': (35.59158, -106.06073), 'Region': ['Santa Fe', 'New Mexico', 'USA'], 'Span': [(35.59123, -106.06125), (35.59193, -106.06021)]},
     "Santa Fe Depot [s5pcet]": {'Location': (35.68450, -105.94672), 'Major': True, 'Region': ['Santa Fe', 'New Mexico', 'USA'], 'Span': [(35.68402, -105.94718), (35.68501, -105.94632)]},
+    "Santa Paula [cahb9t]": {
+        'Region': ['Santa Paula', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.35564, -119.06188), 'Span': [(34.35538, -119.06270), (34.35590, -119.06105)]},
+            'Track 2': {'Location': (34.35559, -119.06185), 'Span': [(34.35533, -119.06268), (34.35586, -119.06103)]},
+        },
+    },
     "Schaefer Rd [c8mj3t]": {
         'Region': ['Dearborn', 'Michigan', 'USA'],
         'Platforms': {
@@ -7354,6 +7576,7 @@ Stations = {
             'Track 2': {'Location': (34.14772, -118.08123), 'Span': [(34.14771, -118.08167), (34.14774, -118.08079)]},
         },
     },
+    "Simi Valley [pyt899]": {'Location': (34.27036, -118.69562), 'Region': ['Simi Valley', 'California', 'USA'], 'Span': [(34.26975, -118.69457), (34.27098, -118.69667)]},
     "Skinker [t3v42x]": {
         'Region': ['St. Louis', 'Missouri', 'USA'],
         'Platforms': {
@@ -7479,6 +7702,8 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (45.50284, -122.67122), 'Span': [(45.50274, -122.67157), (45.50294, -122.67088)]},
             'Track 2': {'Location': (45.50259, -122.67143), 'Span': [(45.50249, -122.67176), (45.50269, -122.67110)]},
+            'Track 3': {'Location': (45.50278, -122.67117), 'Span': [(45.50268, -122.67150), (45.50288, -122.67084)]},
+            'Track 4': {'Location': (45.50265, -122.67148), 'Span': [(45.50255, -122.67179), (45.50274, -122.67118)]},
         },
     },
     "South Woodland [74bxjh]": {
@@ -7704,6 +7929,7 @@ Stations = {
             'Track 2': {'Location': (47.20119, -122.24489), 'Span': [(47.20055, -122.24562), (47.20182, -122.24416)]},
         },
     },
+    "Sun Valley [u9rvve]": {'Location': (34.22238, -118.37344), 'Region': ['Los Angeles', 'California', 'USA'], 'Span': [(34.22292, -118.37423), (34.22183, -118.37265)]},
     "Sunnen [vqe4zg]": {
         'Region': ['Maplewood', 'Missouri', 'USA'],
         'Platforms': {
@@ -7734,6 +7960,7 @@ Stations = {
         },
     },
     "Sweet Auburn Market [b58xcx]": {'Location': (33.75438, -84.38003), 'Region': ['Atlanta', 'Georgia', 'USA'], 'Span': [(33.75438, -84.38019), (33.75438, -84.37987)]},
+    "Sylmar/San Fernando [4rhrz7]": {'Location': (34.29252, -118.45017), 'Region': ['Los Angeles', 'California', 'USA'], 'Span': [(34.29291, -118.45068), (34.29212, -118.44966)]},
     "Symphony [s9ncu4]": {
         'Region': ['Seattle', 'Washington', 'USA'],
         'Platforms': {
@@ -7878,6 +8105,7 @@ Stations = {
     "Terry & Mercer [svyry8]": {'Location': (47.62431, -122.33719), 'Region': ['Seattle', 'Washington', 'USA'], 'Span': [(47.62435, -122.33719), (47.62427, -122.33719)]},
     "Terry & Thomas [apav5q]": {'Location': (47.62138, -122.33721), 'Region': ['Seattle', 'Washington', 'USA'], 'Span': [(47.62131, -122.33721), (47.62144, -122.33721)]},
     "The Banks [ddqfm6]": {'Location': (39.09823, -84.50985), 'Region': ['Cincinnati', 'Ohio', 'USA'], 'Span': [(39.09821, -84.50997), (39.09825, -84.50974)]},
+    "The Couture [fezcar]": {'Location': (43.03727, -87.89990), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.03736, -87.89988), (43.03718, -87.89993)]},
     "The Crystals [4nme59]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
@@ -7918,6 +8146,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.88218, -104.94235), 'Span': [(39.88185, -104.94192), (39.88251, -104.94277)]},
             'Track 2': {'Location': (39.88209, -104.94245), 'Span': [(39.88243, -104.94288), (39.88176, -104.94203)]},
+        },
+    },
+    "Tigard Transit Center [wcxksy]": {
+        'Region': ['Tigard', 'Oregon', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (45.43006, -122.76972), 'Span': [(45.42991, -122.76954), (45.43021, -122.76992)]},
+            'Track 2': {'Location': (45.43011, -122.76964), 'Span': [(45.42996, -122.76945), (45.43026, -122.76984)]},
         },
     },
     "Tillicum [xumvtn]": {'Location': (47.11953, -122.55635), 'Region': ['Lakewood', 'Washington', 'USA'], 'Span': [(47.11915, -122.55700), (47.11991, -122.55570)]},
@@ -8006,6 +8241,7 @@ Stations = {
             'Track 2': {'Location': (42.54277, -83.19147), 'Span': [(42.54253, -83.19125), (42.54302, -83.19169)]},
         },
     },
+    "Tualatin [cur4cf]": {'Location': (45.38364, -122.76445), 'Region': ['Tualatin', 'Oregon', 'USA'], 'Span': [(45.38383, -122.76445), (45.38345, -122.76445)]},
     "Tukwila International Blvd [4h88pp]": {
         'Region': ['Tukwila', 'Washington', 'USA'],
         'Platforms': {
@@ -8216,6 +8452,13 @@ Stations = {
             'Track 2': {'Location': (34.21119, -118.44608), 'Span': [(34.21093, -118.44471), (34.21146, -118.44745)]},
         },
     },
+    "Van Nuys [vrw8hj]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.21108, -118.44611), 'Span': [(34.21081, -118.44474), (34.21138, -118.44747)]},
+            'Track 2': {'Location': (34.21119, -118.44608), 'Span': [(34.21093, -118.44471), (34.21146, -118.44745)]},
+        },
+    },
     "Van Nuys/G Line [ud69pn]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -8263,6 +8506,7 @@ Stations = {
             'Track 2': {'Location': (36.13765, -115.13687), 'Span': [(36.13729, -115.13688), (36.13801, -115.13687)]},
         },
     },
+    "Ventura [gtm5wd]": {'Location': (34.27698, -119.29988), 'Region': ['Ventura', 'California', 'USA'], 'Span': [(34.27699, -119.29905), (34.27698, -119.30070)]},
     "Vermilion [5b6n9v]": {
         'Region': ['Vermilion', 'Ohio', 'USA'],
         'Platforms': {
@@ -8312,6 +8556,7 @@ Stations = {
             'Track 2': {'Location': (34.00296, -118.24327), 'Span': [(34.00255, -118.24328), (34.00336, -118.24327)]},
         },
     },
+    "Via Princessa [7gh9zr]": {'Location': (34.40877, -118.46950), 'Region': ['Santa Clarita', 'California', 'USA'], 'Span': [(34.40909, -118.47127), (34.40873, -118.46769)]},
     "Victoria St [5c39vs]": {
         'Region': ['St. Paul', 'Minnesota', 'USA'],
         'Platforms': {
@@ -8326,11 +8571,25 @@ Stations = {
             'Track 2': {'Location': (41.89635, -87.97745), 'Span': [(41.89619, -87.97882), (41.89650, -87.97608)]},
         },
     },
+    "Vincent Grade/Acton [zjfs2y]": {
+        'Region': ['Acton', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.49791, -118.11816), 'Span': [(34.49720, -118.11866), (34.49863, -118.11767)]},
+            'Track 2': {'Location': (34.49788, -118.11811), 'Span': [(34.49717, -118.11860), (34.49860, -118.11763)]},
+        },
+    },
     "Vine City [97tdpp]": {
         'Region': ['Atlanta', 'Georgia', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (33.75660, -84.40433), 'Span': [(33.75656, -84.40519), (33.75664, -84.40347)]},
             'Track 2': {'Location': (33.75648, -84.40432), 'Span': [(33.75645, -84.40518), (33.75651, -84.40346)]},
+        },
+    },
+    "Vista Canyon [9vqhzq]": {
+        'Region': ['Santa Clarita', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.41286, -118.43430), 'Span': [(34.41231, -118.43520), (34.41342, -118.43340)]},
+            'Track 2': {'Location': (34.41278, -118.43422), 'Span': [(34.41222, -118.43512), (34.41333, -118.43332)]},
         },
     },
     "W 6th St [ngbbf9]": {
@@ -8956,6 +9215,7 @@ Stations = {
             'Track 4': {'Location': (41.96481, -87.65776), 'Span': [(41.96412, -87.65755), (41.96550, -87.65798)]},
         },
     },
+    "Wilsonville [bzsx3j]": {'Location': (45.31136, -122.77525), 'Region': ['Wilsonville', 'Oregon', 'USA'], 'Span': [(45.31156, -122.77525), (45.31116, -122.77525)]},
     "Windsor Park [2twpu2]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -9003,6 +9263,8 @@ Stations = {
             'Track 2': {'Location': (42.48276, -87.81620), 'Span': [(42.48248, -87.81619), (42.48304, -87.81622)]},
         },
     },
+    "Wisconsin Ave [p3q2sm]": {'Location': (43.03837, -87.90646), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.03828, -87.90645), (43.03847, -87.90647)]},
+    "Wisconsin Ave [vuhp5e]": {'Location': (43.03840, -87.90781), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.03850, -87.90782), (43.03831, -87.90780)]},
     "Wisconsin Dells [vy8wkt]": {'Location': (43.62630, -89.77748), 'Region': ['Mauston', 'Wisconsin', 'USA'], 'Span': [(43.62701, -89.77805), (43.62558, -89.77692)]},
     "Wood Dale [3s84hv]": {
         'Region': ['Wood Dale', 'Illinois', 'USA'],
@@ -9202,6 +9464,12 @@ Segments = {
     },
     "Getty Center / Tram / Lower - Upper": {
         "F": ['Lower Tram Station [aut97p] {Track 2}'],
+    },
+    "HOP / L-Line / Downtown Loop": {
+        "F": ['Historic Third Ward [av97gg]'],
+    },
+    "HOP / M-Line / Intermodal Station - Burns Commons": {
+        "F": ['Intermodal Station [dngq9n]'],
     },
     "KCAB / People Mover / CVG Airport": {
         "F": ['Main Terminal [zs6n4p] {Track 1}'],
@@ -9448,6 +9716,33 @@ Segments = {
     },
     "Sound Transit / T Line / Tacoma Streetcar": {
         "F": ['Tacoma Dome [qfmbjf] {Streetcar}'],
+    },
+    "TriMet / A Loop / Clockwise": {
+        "F": ['Union Station/NW 5th & Glisan [k4ex7b]'],
+    },
+    "TriMet / B Loop / Counter-Clockwise": {
+        "F": ['N Broadway & Ross [89dvr2] {Track 1}'],
+    },
+    "TriMet / Blue Line / Hillsboro - Gresham": {
+        "F": ['Hatfield Government Center [uu8nw3] {Track 1}'],
+    },
+    "TriMet / Green Line / Gateway - Clackamas": {
+        "F": ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}'],
+    },
+    "TriMet / NS Line / North South Line": {
+        "F": ['NW 10th & Northrup [efuhd7]'],
+    },
+    "TriMet / Orange Line / Milwaukie - Downtown": {
+        "F": [],
+    },
+    "TriMet / Red Line / Hillsboro - Airport": {
+        "F": ['Hillsboro Airport/Fairgrounds [yaw9s3] {Track 2}'],
+    },
+    "TriMet / WES / Beaverton - Wilsonville": {
+        "F": ['Beaverton Transit Center [j7dbu2] {WES}'],
+    },
+    "TriMet / Yellow Line / Expo Center - Downtown": {
+        "F": ['Expo Center [5xg7v8] {Track 1}'],
     },
     "WCAA / ExpressTram / Detroit Airport": {
         "F": ['North Station [6cxmew]'],
@@ -11446,6 +11741,166 @@ Segments = {
     },
     "~ Getty Center / Tram / Lower - Upper / Present +1": {
         "F": ['Lower Tram Station [aut97p] {Track 2}', 'Upper Tram Station [4dz5rx]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Fantasy": {
+        "F": ['HOP / L-Line / Downtown Loop'],
+        "Swap": [('Historic Third Ward [av97gg]', '~ HOP / L-Line / Downtown Loop / Fantasy +1'), ('Michigan & Jackson [mbw9ag]', '~ HOP / L-Line / Downtown Loop / Fantasy +2'), ('The Couture [fezcar]', '~ HOP / L-Line / Downtown Loop / Fantasy +3'), ('Clybourn & Jefferson [z7g2vw]', '~ HOP / L-Line / Downtown Loop / Fantasy +4'), ('Wisconsin Ave [p3q2sm]', '~ HOP / L-Line / Downtown Loop / Fantasy +5'), ('City Hall [yw4tmd]', '~ HOP / L-Line / Downtown Loop / Fantasy +6'), ('City Hall [thcb3y]', '~ HOP / L-Line / Downtown Loop / Fantasy +7')],
+    },
+    "~ HOP / L-Line / Downtown Loop / Fantasy +1": {
+        "F": ['Historic Third Ward [av97gg]', 'Michigan & Jackson [mbw9ag]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Fantasy +2": {
+        "F": ['Michigan & Jackson [mbw9ag]', 'The Couture [fezcar]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Fantasy +3": {
+        "F": ['The Couture [fezcar]', 'Clybourn & Jefferson [z7g2vw]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Fantasy +4": {
+        "F": ['Clybourn & Jefferson [z7g2vw]', 'Wisconsin Ave [p3q2sm]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Fantasy +5": {
+        "F": ['Wisconsin Ave [p3q2sm]', 'City Hall [yw4tmd]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Fantasy +6": {
+        "F": ['City Hall [yw4tmd]', 'City Hall [thcb3y]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Fantasy +7": {
+        "F": ['City Hall [thcb3y]', 'Wisconsin Ave [vuhp5e]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Present": {
+        "F": ['HOP / L-Line / Downtown Loop'],
+        "Swap": [('Historic Third Ward [av97gg]', '~ HOP / L-Line / Downtown Loop / Present +1'), ('Michigan & Jackson [mbw9ag]', '~ HOP / L-Line / Downtown Loop / Present +2'), ('The Couture [fezcar]', '~ HOP / L-Line / Downtown Loop / Present +3'), ('Clybourn & Jefferson [z7g2vw]', '~ HOP / L-Line / Downtown Loop / Present +4'), ('Wisconsin Ave [p3q2sm]', '~ HOP / L-Line / Downtown Loop / Present +5'), ('City Hall [yw4tmd]', '~ HOP / L-Line / Downtown Loop / Present +6'), ('City Hall [thcb3y]', '~ HOP / L-Line / Downtown Loop / Present +7')],
+    },
+    "~ HOP / L-Line / Downtown Loop / Present +1": {
+        "F": ['Historic Third Ward [av97gg]', 'Michigan & Jackson [mbw9ag]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Present +2": {
+        "F": ['Michigan & Jackson [mbw9ag]', 'The Couture [fezcar]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Present +3": {
+        "F": ['The Couture [fezcar]', 'Clybourn & Jefferson [z7g2vw]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Present +4": {
+        "F": ['Clybourn & Jefferson [z7g2vw]', 'Wisconsin Ave [p3q2sm]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Present +5": {
+        "F": ['Wisconsin Ave [p3q2sm]', 'City Hall [yw4tmd]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Present +6": {
+        "F": ['City Hall [yw4tmd]', 'City Hall [thcb3y]'],
+    },
+    "~ HOP / L-Line / Downtown Loop / Present +7": {
+        "F": ['City Hall [thcb3y]', 'Wisconsin Ave [vuhp5e]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy": {
+        "F": ['HOP / M-Line / Intermodal Station - Burns Commons'],
+        "Swap": [('Intermodal Station [dngq9n]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +1'), ('Saint Paul at Plankinton [fdnqaq] {Track 2}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +2'), ('Historic Third Ward [av97gg]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +3'), ('Wisconsin Ave [p3q2sm]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +4'), ('City Hall [yw4tmd]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +5'), ('Cathedral Square [et7v6c] {Track 2}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +6'), ('Jackson at Juneau [ay3kcd] {Track 2}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +7'), ('Ogden/Jackson [28r29d]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +8'), ('Ogden at Astor [bttnsd] {Track 1}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +9'), ('Burns Commons [4sty8u]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +10'), ('Ogden at Astor [bttnsd] {Track 2}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +11'), ('Ogden/Jackson [8e6ghm]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +12'), ('Jackson at Juneau [ay3kcd] {Track 1}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +13'), ('Cathedral Square [et7v6c] {Track 1}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +14'), ('City Hall [thcb3y]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +15'), ('Wisconsin Ave [vuhp5e]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +16'), ('Historic Third Ward [uyx4n5]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +17')],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +1": {
+        "F": ['Intermodal Station [dngq9n]', 'Saint Paul at Plankinton [fdnqaq] {Track 2}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +10": {
+        "F": ['Burns Commons [4sty8u]', 'Ogden at Astor [bttnsd] {Track 2}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +11": {
+        "F": ['Ogden at Astor [bttnsd] {Track 2}', 'Ogden/Jackson [8e6ghm]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +12": {
+        "F": ['Ogden/Jackson [8e6ghm]', 'Jackson at Juneau [ay3kcd] {Track 1}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +13": {
+        "F": ['Jackson at Juneau [ay3kcd] {Track 1}', 'Cathedral Square [et7v6c] {Track 1}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +14": {
+        "F": ['Cathedral Square [et7v6c] {Track 1}', 'City Hall [thcb3y]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +15": {
+        "F": ['City Hall [thcb3y]', 'Wisconsin Ave [vuhp5e]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +16": {
+        "F": ['Wisconsin Ave [vuhp5e]', 'Historic Third Ward [uyx4n5]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +17": {
+        "F": ['Historic Third Ward [uyx4n5]', 'Saint Paul at Plankinton [fdnqaq] {Track 1}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +2": {
+        "F": ['Saint Paul at Plankinton [fdnqaq] {Track 2}', 'Historic Third Ward [av97gg]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +3": {
+        "F": ['Historic Third Ward [av97gg]', 'Wisconsin Ave [p3q2sm]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +4": {
+        "F": ['Wisconsin Ave [p3q2sm]', 'City Hall [yw4tmd]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +5": {
+        "F": ['City Hall [yw4tmd]', 'Cathedral Square [et7v6c] {Track 2}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +6": {
+        "F": ['Cathedral Square [et7v6c] {Track 2}', 'Jackson at Juneau [ay3kcd] {Track 2}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +7": {
+        "F": ['Jackson at Juneau [ay3kcd] {Track 2}', 'Ogden/Jackson [28r29d]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +8": {
+        "F": ['Ogden/Jackson [28r29d]', 'Ogden at Astor [bttnsd] {Track 1}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy +9": {
+        "F": ['Ogden at Astor [bttnsd] {Track 1}', 'Burns Commons [4sty8u]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present": {
+        "F": ['HOP / M-Line / Intermodal Station - Burns Commons'],
+        "Swap": [('Intermodal Station [dngq9n]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +1'), ('Saint Paul at Plankinton [fdnqaq] {Track 2}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +2'), ('Historic Third Ward [av97gg]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +3'), ('Wisconsin Ave [p3q2sm]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +4'), ('City Hall [yw4tmd]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +5'), ('Cathedral Square [et7v6c] {Track 2}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +6'), ('Jackson at Juneau [ay3kcd] {Track 2}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +7'), ('Ogden/Jackson [28r29d]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +8'), ('Ogden at Astor [bttnsd] {Track 1}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +9'), ('Burns Commons [4sty8u]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +10'), ('Ogden at Astor [bttnsd] {Track 2}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +11'), ('Ogden/Jackson [8e6ghm]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +12'), ('Jackson at Juneau [ay3kcd] {Track 1}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +13'), ('Cathedral Square [et7v6c] {Track 1}', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +14'), ('City Hall [thcb3y]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +15'), ('Wisconsin Ave [vuhp5e]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +16'), ('Historic Third Ward [uyx4n5]', '~ HOP / M-Line / Intermodal Station - Burns Commons / Present +17')],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +1": {
+        "F": ['Intermodal Station [dngq9n]', 'Saint Paul at Plankinton [fdnqaq] {Track 2}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +10": {
+        "F": ['Burns Commons [4sty8u]', 'Ogden at Astor [bttnsd] {Track 2}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +11": {
+        "F": ['Ogden at Astor [bttnsd] {Track 2}', 'Ogden/Jackson [8e6ghm]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +12": {
+        "F": ['Ogden/Jackson [8e6ghm]', 'Jackson at Juneau [ay3kcd] {Track 1}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +13": {
+        "F": ['Jackson at Juneau [ay3kcd] {Track 1}', 'Cathedral Square [et7v6c] {Track 1}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +14": {
+        "F": ['Cathedral Square [et7v6c] {Track 1}', 'City Hall [thcb3y]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +15": {
+        "F": ['City Hall [thcb3y]', 'Wisconsin Ave [vuhp5e]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +16": {
+        "F": ['Wisconsin Ave [vuhp5e]', 'Historic Third Ward [uyx4n5]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +17": {
+        "F": ['Historic Third Ward [uyx4n5]', 'Saint Paul at Plankinton [fdnqaq] {Track 1}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +2": {
+        "F": ['Saint Paul at Plankinton [fdnqaq] {Track 2}', 'Historic Third Ward [av97gg]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +3": {
+        "F": ['Historic Third Ward [av97gg]', 'Wisconsin Ave [p3q2sm]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +4": {
+        "F": ['Wisconsin Ave [p3q2sm]', 'City Hall [yw4tmd]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +5": {
+        "F": ['City Hall [yw4tmd]', 'Cathedral Square [et7v6c] {Track 2}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +6": {
+        "F": ['Cathedral Square [et7v6c] {Track 2}', 'Jackson at Juneau [ay3kcd] {Track 2}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +7": {
+        "F": ['Jackson at Juneau [ay3kcd] {Track 2}', 'Ogden/Jackson [28r29d]'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +8": {
+        "F": ['Ogden/Jackson [28r29d]', 'Ogden at Astor [bttnsd] {Track 1}'],
+    },
+    "~ HOP / M-Line / Intermodal Station - Burns Commons / Present +9": {
+        "F": ['Ogden at Astor [bttnsd] {Track 1}', 'Burns Commons [4sty8u]'],
     },
     "~ KCAB / People Mover / CVG Airport / Fantasy": {
         "F": ['KCAB / People Mover / CVG Airport'],
@@ -17424,6 +17879,1128 @@ Segments = {
     "~ Sound Transit / T Line / Tacoma Streetcar / Present +9": {
         "F": ['6th Ave [j2nxza] {Track 1}', 'Hilltop District [zwques] {Track 1}'],
     },
+    "~ TriMet / A Loop / Clockwise / Fantasy": {
+        "F": ['N Broadway & Ross [89dvr2] {Track 2}', 'NE Weidler & 2nd [m5yqtx]', 'NE Weidler & Grand [x9dvwy]', 'NE 7th & Halsey [7uktgb]', 'NE 7th & Holladay [yqeye5]', 'NE Oregon & Grand [c6ubvd]', 'NE MLK & Hoyt [u9xdqd]', 'NE MLK & Burnside [azvk6c]', 'SE MLK & Stark [qqscea]', 'SE MLK & Morrison [whx88z]', 'SE MLK & Taylor [qma4n7]', 'SE MLK & Hawthorne [2jxv8a]', 'SE MLK & Mill [n4675w]', 'SE Water/OMSI [tqcwzh] {Track 1}', 'South Waterfront/South Moody [u7c4dq] {Track 3}', 'S Moody & Meade [xr3bpq] {Track 2}', 'S River Pkwy & Moody [6eaf9j] {Track 2}', 'SW Harrison St [ed2e85] {Track 2}', 'SW Harrison & 3rd [3du3xy] {Track 2}', 'PSU Urban Center [y834d9]', 'SW Mill & Park [fs4x7h]', 'SW 10th & Clay [ru9kvg]', 'Art Museum [trnmzy]', 'Central Library [m4n9nb]', 'NW 10th & Couch [9jpz6w]', 'NW 10th & Glisan [8c8vj2]', 'NW 10th & Johnson [fre9tb]', 'NW Lovejoy & 9th [bfkcs5]'],
+    },
+    "~ TriMet / A Loop / Clockwise / Present": {
+        "F": ['N Broadway & Ross [89dvr2] {Track 2}', 'NE Weidler & 2nd [m5yqtx]', 'NE Weidler & Grand [x9dvwy]', 'NE 7th & Halsey [7uktgb]', 'NE 7th & Holladay [yqeye5]', 'NE Oregon & Grand [c6ubvd]', 'NE MLK & Hoyt [u9xdqd]', 'NE MLK & Burnside [azvk6c]', 'SE MLK & Stark [qqscea]', 'SE MLK & Morrison [whx88z]', 'SE MLK & Taylor [qma4n7]', 'SE MLK & Hawthorne [2jxv8a]', 'SE MLK & Mill [n4675w]', 'SE Water/OMSI [tqcwzh] {Track 1}', 'South Waterfront/South Moody [u7c4dq] {Track 3}', 'S Moody & Meade [xr3bpq] {Track 2}', 'S River Pkwy & Moody [6eaf9j] {Track 2}', 'SW Harrison St [ed2e85] {Track 2}', 'SW Harrison & 3rd [3du3xy] {Track 2}', 'PSU Urban Center [y834d9]', 'SW Mill & Park [fs4x7h]', 'SW 10th & Clay [ru9kvg]', 'Art Museum [trnmzy]', 'Central Library [m4n9nb]', 'NW 10th & Couch [9jpz6w]', 'NW 10th & Glisan [8c8vj2]', 'NW 10th & Johnson [fre9tb]', 'NW Lovejoy & 9th [bfkcs5]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy": {
+        "F": ['TriMet / B Loop / Counter-Clockwise'],
+        "Swap": [('N Broadway & Ross [89dvr2] {Track 1}', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +1'), ('NW 10th & Northrup [efuhd7]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +2'), ('NW Northrup & 12th [pb744v]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +3'), ('NW Northrup & 14th [c99c5c]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +4'), ('NW Northrup & 18th [5qyrse]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +5'), ('NW Northrup & 21st [kneyhg]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +6'), ('NW Northrup & 22nd [c5mtad]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +7'), ('NW 23rd & Marshall [n27ugu]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +8'), ('NW Lovejoy & 22nd [mm6jfn]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +9'), ('NW Lovejoy & 21st [tg3kh2]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +10'), ('NW Lovejoy & 18th [wes5ap]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +11'), ('NW Lovejoy & 13th [9h4xbc]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +12'), ('NW 11th & Johnson [a595aw]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +13'), ('NW 11th & Glisan [b7mezq]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +14'), ('NW 11th & Couch [stvk88]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +15'), ('SW 11th & Alder [2m4zkk]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +16'), ('SW 11th & Taylor [f8ubp9]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +17'), ('SW 11th & Jefferson [ntmbd4]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +18'), ('SW 11th & Clay [9ccpcp]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +19'), ('SW Market & Park [636bdc]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +20'), ('SW Market & 5th [5k85ky]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +21'), ('SW 5th & Montgomery [ybkwh7] {Streetcar}', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +22'), ('SW Harrison & 3rd [3du3xy] {Track 1}', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +23'), ('SW Harrison St [ed2e85] {Track 1}', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +24'), ('S River Pkwy & Moody [6eaf9j] {Track 1}', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +25'), ('South Waterfront/South Moody [u7c4dq] {Track 4}', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +26'), ('SE Water/OMSI [tqcwzh] {Track 2}', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +27'), ('SE Grand & Mill [sbbjym]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +28'), ('SE Grand & Hawthorne [dk5ayt]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +29'), ('SE Grand & Taylor [myffy3]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +30'), ('SE Grand & Belmont [gqettc]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +31'), ('SE Grand & Stark [8fvmps]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +32'), ('SE Grand & Burnside [ydus4a]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +33'), ('NE Grand & Hoyt [ybp9y5]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +34'), ('NE Grand & Holladay [249nq2]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +35'), ('NE Grand & Multnomah [7mbuvj]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +36'), ('NE Grand & Broadway [rvs65m]', '~ TriMet / B Loop / Counter-Clockwise / Fantasy +37')],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +1": {
+        "F": ['N Broadway & Ross [89dvr2] {Track 1}', 'NW 10th & Northrup [efuhd7]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +10": {
+        "F": ['NW Lovejoy & 21st [tg3kh2]', 'NW Lovejoy & 18th [wes5ap]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +11": {
+        "F": ['NW Lovejoy & 18th [wes5ap]', 'NW Lovejoy & 13th [9h4xbc]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +12": {
+        "F": ['NW Lovejoy & 13th [9h4xbc]', 'NW 11th & Johnson [a595aw]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +13": {
+        "F": ['NW 11th & Johnson [a595aw]', 'NW 11th & Glisan [b7mezq]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +14": {
+        "F": ['NW 11th & Glisan [b7mezq]', 'NW 11th & Couch [stvk88]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +15": {
+        "F": ['NW 11th & Couch [stvk88]', 'SW 11th & Alder [2m4zkk]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +16": {
+        "F": ['SW 11th & Alder [2m4zkk]', 'SW 11th & Taylor [f8ubp9]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +17": {
+        "F": ['SW 11th & Taylor [f8ubp9]', 'SW 11th & Jefferson [ntmbd4]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +18": {
+        "F": ['SW 11th & Jefferson [ntmbd4]', 'SW 11th & Clay [9ccpcp]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +19": {
+        "F": ['SW 11th & Clay [9ccpcp]', 'SW Market & Park [636bdc]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +2": {
+        "F": ['NW 10th & Northrup [efuhd7]', 'NW Northrup & 12th [pb744v]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +20": {
+        "F": ['SW Market & Park [636bdc]', 'SW Market & 5th [5k85ky]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +21": {
+        "F": ['SW Market & 5th [5k85ky]', 'SW 5th & Montgomery [ybkwh7] {Streetcar}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +22": {
+        "F": ['SW 5th & Montgomery [ybkwh7] {Streetcar}', 'SW Harrison & 3rd [3du3xy] {Track 1}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +23": {
+        "F": ['SW Harrison & 3rd [3du3xy] {Track 1}', 'SW Harrison St [ed2e85] {Track 1}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +24": {
+        "F": ['SW Harrison St [ed2e85] {Track 1}', 'S River Pkwy & Moody [6eaf9j] {Track 1}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +25": {
+        "F": ['S River Pkwy & Moody [6eaf9j] {Track 1}', 'South Waterfront/South Moody [u7c4dq] {Track 4}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +26": {
+        "F": ['South Waterfront/South Moody [u7c4dq] {Track 4}', 'SE Water/OMSI [tqcwzh] {Track 2}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +27": {
+        "F": ['SE Water/OMSI [tqcwzh] {Track 2}', 'SE Grand & Mill [sbbjym]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +28": {
+        "F": ['SE Grand & Mill [sbbjym]', 'SE Grand & Hawthorne [dk5ayt]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +29": {
+        "F": ['SE Grand & Hawthorne [dk5ayt]', 'SE Grand & Taylor [myffy3]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +3": {
+        "F": ['NW Northrup & 12th [pb744v]', 'NW Northrup & 14th [c99c5c]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +30": {
+        "F": ['SE Grand & Taylor [myffy3]', 'SE Grand & Belmont [gqettc]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +31": {
+        "F": ['SE Grand & Belmont [gqettc]', 'SE Grand & Stark [8fvmps]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +32": {
+        "F": ['SE Grand & Stark [8fvmps]', 'SE Grand & Burnside [ydus4a]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +33": {
+        "F": ['SE Grand & Burnside [ydus4a]', 'NE Grand & Hoyt [ybp9y5]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +34": {
+        "F": ['NE Grand & Hoyt [ybp9y5]', 'NE Grand & Holladay [249nq2]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +35": {
+        "F": ['NE Grand & Holladay [249nq2]', 'NE Grand & Multnomah [7mbuvj]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +36": {
+        "F": ['NE Grand & Multnomah [7mbuvj]', 'NE Grand & Broadway [rvs65m]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +37": {
+        "F": ['NE Grand & Broadway [rvs65m]', 'NE Broadway & 2nd [sbae3k]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +4": {
+        "F": ['NW Northrup & 14th [c99c5c]', 'NW Northrup & 18th [5qyrse]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +5": {
+        "F": ['NW Northrup & 18th [5qyrse]', 'NW Northrup & 21st [kneyhg]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +6": {
+        "F": ['NW Northrup & 21st [kneyhg]', 'NW Northrup & 22nd [c5mtad]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +7": {
+        "F": ['NW Northrup & 22nd [c5mtad]', 'NW 23rd & Marshall [n27ugu]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +8": {
+        "F": ['NW 23rd & Marshall [n27ugu]', 'NW Lovejoy & 22nd [mm6jfn]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Fantasy +9": {
+        "F": ['NW Lovejoy & 22nd [mm6jfn]', 'NW Lovejoy & 21st [tg3kh2]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present": {
+        "F": ['TriMet / B Loop / Counter-Clockwise'],
+        "Swap": [('N Broadway & Ross [89dvr2] {Track 1}', '~ TriMet / B Loop / Counter-Clockwise / Present +1'), ('NW 10th & Northrup [efuhd7]', '~ TriMet / B Loop / Counter-Clockwise / Present +2'), ('NW Northrup & 12th [pb744v]', '~ TriMet / B Loop / Counter-Clockwise / Present +3'), ('NW Northrup & 14th [c99c5c]', '~ TriMet / B Loop / Counter-Clockwise / Present +4'), ('NW Northrup & 18th [5qyrse]', '~ TriMet / B Loop / Counter-Clockwise / Present +5'), ('NW Northrup & 21st [kneyhg]', '~ TriMet / B Loop / Counter-Clockwise / Present +6'), ('NW Northrup & 22nd [c5mtad]', '~ TriMet / B Loop / Counter-Clockwise / Present +7'), ('NW 23rd & Marshall [n27ugu]', '~ TriMet / B Loop / Counter-Clockwise / Present +8'), ('NW Lovejoy & 22nd [mm6jfn]', '~ TriMet / B Loop / Counter-Clockwise / Present +9'), ('NW Lovejoy & 21st [tg3kh2]', '~ TriMet / B Loop / Counter-Clockwise / Present +10'), ('NW Lovejoy & 18th [wes5ap]', '~ TriMet / B Loop / Counter-Clockwise / Present +11'), ('NW Lovejoy & 13th [9h4xbc]', '~ TriMet / B Loop / Counter-Clockwise / Present +12'), ('NW 11th & Johnson [a595aw]', '~ TriMet / B Loop / Counter-Clockwise / Present +13'), ('NW 11th & Glisan [b7mezq]', '~ TriMet / B Loop / Counter-Clockwise / Present +14'), ('NW 11th & Couch [stvk88]', '~ TriMet / B Loop / Counter-Clockwise / Present +15'), ('SW 11th & Alder [2m4zkk]', '~ TriMet / B Loop / Counter-Clockwise / Present +16'), ('SW 11th & Taylor [f8ubp9]', '~ TriMet / B Loop / Counter-Clockwise / Present +17'), ('SW 11th & Jefferson [ntmbd4]', '~ TriMet / B Loop / Counter-Clockwise / Present +18'), ('SW 11th & Clay [9ccpcp]', '~ TriMet / B Loop / Counter-Clockwise / Present +19'), ('SW Market & Park [636bdc]', '~ TriMet / B Loop / Counter-Clockwise / Present +20'), ('SW Market & 5th [5k85ky]', '~ TriMet / B Loop / Counter-Clockwise / Present +21'), ('SW 5th & Montgomery [ybkwh7] {Streetcar}', '~ TriMet / B Loop / Counter-Clockwise / Present +22'), ('SW Harrison & 3rd [3du3xy] {Track 1}', '~ TriMet / B Loop / Counter-Clockwise / Present +23'), ('SW Harrison St [ed2e85] {Track 1}', '~ TriMet / B Loop / Counter-Clockwise / Present +24'), ('S River Pkwy & Moody [6eaf9j] {Track 1}', '~ TriMet / B Loop / Counter-Clockwise / Present +25'), ('South Waterfront/South Moody [u7c4dq] {Track 4}', '~ TriMet / B Loop / Counter-Clockwise / Present +26'), ('SE Water/OMSI [tqcwzh] {Track 2}', '~ TriMet / B Loop / Counter-Clockwise / Present +27'), ('SE Grand & Mill [sbbjym]', '~ TriMet / B Loop / Counter-Clockwise / Present +28'), ('SE Grand & Hawthorne [dk5ayt]', '~ TriMet / B Loop / Counter-Clockwise / Present +29'), ('SE Grand & Taylor [myffy3]', '~ TriMet / B Loop / Counter-Clockwise / Present +30'), ('SE Grand & Belmont [gqettc]', '~ TriMet / B Loop / Counter-Clockwise / Present +31'), ('SE Grand & Stark [8fvmps]', '~ TriMet / B Loop / Counter-Clockwise / Present +32'), ('SE Grand & Burnside [ydus4a]', '~ TriMet / B Loop / Counter-Clockwise / Present +33'), ('NE Grand & Hoyt [ybp9y5]', '~ TriMet / B Loop / Counter-Clockwise / Present +34'), ('NE Grand & Holladay [249nq2]', '~ TriMet / B Loop / Counter-Clockwise / Present +35'), ('NE Grand & Multnomah [7mbuvj]', '~ TriMet / B Loop / Counter-Clockwise / Present +36'), ('NE Grand & Broadway [rvs65m]', '~ TriMet / B Loop / Counter-Clockwise / Present +37')],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +1": {
+        "F": ['N Broadway & Ross [89dvr2] {Track 1}', 'NW 10th & Northrup [efuhd7]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +10": {
+        "F": ['NW Lovejoy & 21st [tg3kh2]', 'NW Lovejoy & 18th [wes5ap]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +11": {
+        "F": ['NW Lovejoy & 18th [wes5ap]', 'NW Lovejoy & 13th [9h4xbc]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +12": {
+        "F": ['NW Lovejoy & 13th [9h4xbc]', 'NW 11th & Johnson [a595aw]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +13": {
+        "F": ['NW 11th & Johnson [a595aw]', 'NW 11th & Glisan [b7mezq]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +14": {
+        "F": ['NW 11th & Glisan [b7mezq]', 'NW 11th & Couch [stvk88]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +15": {
+        "F": ['NW 11th & Couch [stvk88]', 'SW 11th & Alder [2m4zkk]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +16": {
+        "F": ['SW 11th & Alder [2m4zkk]', 'SW 11th & Taylor [f8ubp9]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +17": {
+        "F": ['SW 11th & Taylor [f8ubp9]', 'SW 11th & Jefferson [ntmbd4]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +18": {
+        "F": ['SW 11th & Jefferson [ntmbd4]', 'SW 11th & Clay [9ccpcp]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +19": {
+        "F": ['SW 11th & Clay [9ccpcp]', 'SW Market & Park [636bdc]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +2": {
+        "F": ['NW 10th & Northrup [efuhd7]', 'NW Northrup & 12th [pb744v]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +20": {
+        "F": ['SW Market & Park [636bdc]', 'SW Market & 5th [5k85ky]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +21": {
+        "F": ['SW Market & 5th [5k85ky]', 'SW 5th & Montgomery [ybkwh7] {Streetcar}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +22": {
+        "F": ['SW 5th & Montgomery [ybkwh7] {Streetcar}', 'SW Harrison & 3rd [3du3xy] {Track 1}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +23": {
+        "F": ['SW Harrison & 3rd [3du3xy] {Track 1}', 'SW Harrison St [ed2e85] {Track 1}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +24": {
+        "F": ['SW Harrison St [ed2e85] {Track 1}', 'S River Pkwy & Moody [6eaf9j] {Track 1}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +25": {
+        "F": ['S River Pkwy & Moody [6eaf9j] {Track 1}', 'South Waterfront/South Moody [u7c4dq] {Track 4}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +26": {
+        "F": ['South Waterfront/South Moody [u7c4dq] {Track 4}', 'SE Water/OMSI [tqcwzh] {Track 2}'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +27": {
+        "F": ['SE Water/OMSI [tqcwzh] {Track 2}', 'SE Grand & Mill [sbbjym]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +28": {
+        "F": ['SE Grand & Mill [sbbjym]', 'SE Grand & Hawthorne [dk5ayt]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +29": {
+        "F": ['SE Grand & Hawthorne [dk5ayt]', 'SE Grand & Taylor [myffy3]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +3": {
+        "F": ['NW Northrup & 12th [pb744v]', 'NW Northrup & 14th [c99c5c]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +30": {
+        "F": ['SE Grand & Taylor [myffy3]', 'SE Grand & Belmont [gqettc]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +31": {
+        "F": ['SE Grand & Belmont [gqettc]', 'SE Grand & Stark [8fvmps]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +32": {
+        "F": ['SE Grand & Stark [8fvmps]', 'SE Grand & Burnside [ydus4a]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +33": {
+        "F": ['SE Grand & Burnside [ydus4a]', 'NE Grand & Hoyt [ybp9y5]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +34": {
+        "F": ['NE Grand & Hoyt [ybp9y5]', 'NE Grand & Holladay [249nq2]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +35": {
+        "F": ['NE Grand & Holladay [249nq2]', 'NE Grand & Multnomah [7mbuvj]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +36": {
+        "F": ['NE Grand & Multnomah [7mbuvj]', 'NE Grand & Broadway [rvs65m]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +37": {
+        "F": ['NE Grand & Broadway [rvs65m]', 'NE Broadway & 2nd [sbae3k]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +4": {
+        "F": ['NW Northrup & 14th [c99c5c]', 'NW Northrup & 18th [5qyrse]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +5": {
+        "F": ['NW Northrup & 18th [5qyrse]', 'NW Northrup & 21st [kneyhg]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +6": {
+        "F": ['NW Northrup & 21st [kneyhg]', 'NW Northrup & 22nd [c5mtad]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +7": {
+        "F": ['NW Northrup & 22nd [c5mtad]', 'NW 23rd & Marshall [n27ugu]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +8": {
+        "F": ['NW 23rd & Marshall [n27ugu]', 'NW Lovejoy & 22nd [mm6jfn]'],
+    },
+    "~ TriMet / B Loop / Counter-Clockwise / Present +9": {
+        "F": ['NW Lovejoy & 22nd [mm6jfn]', 'NW Lovejoy & 21st [tg3kh2]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy": {
+        "F": ['TriMet / Blue Line / Hillsboro - Gresham'],
+        "Swap": [('Hatfield Government Center [uu8nw3] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +1'), ('Hillsboro Central/SE 3rd Ave [afmc2a] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +2'), ('Hillsboro Health District [2ba4yz] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +3'), ('Washington/SE 12th Ave [pa4qkb] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +4'), ('Hillsboro Airport/Fairgrounds [yaw9s3] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +5'), ('Hawthorn Farm [55sqz2] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +6'), ('Orenco [evh96g] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +7'), ('Quatama [t9e4rr] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +8'), ('Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +9'), ('Elmonica/SW 170th Ave [vwb6xs] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +10'), ('Merlo Rd/SW 158th Ave [neawan] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +11'), ('Beaverton Creek [qfrg8g] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +12'), ('Millikan Way [pmkdu7] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +13'), ('Beaverton Central [ya8m5t] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +14'), ('Beaverton Transit Center [j7dbu2] {Track 3}', 'Beaverton Transit Center [j7dbu2] {Track 2}'), ('Beaverton Transit Center [j7dbu2] {Track 3}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +15'), ('Sunset Transit Center [nq877f] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +16'), ('Washington Park [6v3xun] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +17'), ('Goose Hollow/SW Jefferson St [pj6sfq] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +18'), ('Providence Park [au6hb2] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +19'), ('Galleria/SW 9th Ave [nn9gmh]', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +20'), ('Pioneer Square South [gbjqpy]', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +21'), ('Yamhill District [aettp8]', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +22'), ('Oak St/SW 1st Ave [whjz8m] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +23'), ('Old Town/Chinatown [hgpar5] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +24'), ('Rose Quarter Transit Center [wdf9jj] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +25'), ('Convention Center [rz3jup] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +26'), ('NE 7th Ave [vmpa7n] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +27'), ('Lloyd Center/NE 11th Ave [vndeeb] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +28'), ('Hollywood/NE 42nd Ave [3qjuj7] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +29'), ('NE 60th Ave [r3vvja] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +30'), ('NE 82nd Ave [56g8yr] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +31'), ('Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +32'), ('E 102nd Ave [ng94t5] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +33'), ('E 122nd Ave [vm9ucd] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +34'), ('E 148th Ave [2mxerc] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +35'), ('E 162nd Ave [87a2vg] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +36'), ('E 172nd Ave [3n69qh] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +37'), ('E 181st Ave [cxrbe7] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +38'), ('Rockwood/E 188th Ave [m2e97u] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +39'), ('Ruby Junction/E 197th Ave [999vew] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +40'), ('Civic Dr [kfqkkw] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +41'), ('Gresham City Hall [3qy7wd] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +42'), ('Gresham Central Transit Center [48nsmp] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +43'), ('Cleveland Ave [fe9hnf] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +44'), ('Gresham Central Transit Center [48nsmp] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +45'), ('Gresham City Hall [3qy7wd] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +46'), ('Civic Dr [kfqkkw] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +47'), ('Ruby Junction/E 197th Ave [999vew] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +48'), ('Rockwood/E 188th Ave [m2e97u] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +49'), ('E 181st Ave [cxrbe7] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +50'), ('E 172nd Ave [3n69qh] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +51'), ('E 162nd Ave [87a2vg] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +52'), ('E 148th Ave [2mxerc] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +53'), ('E 122nd Ave [vm9ucd] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +54'), ('E 102nd Ave [ng94t5] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +55'), ('Gateway/NE 99th Ave Transit Center [de5hzj] {Track 3}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}'), ('Gateway/NE 99th Ave Transit Center [de5hzj] {Track 3}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +56'), ('NE 82nd Ave [56g8yr] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +57'), ('NE 60th Ave [r3vvja] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +58'), ('Hollywood/NE 42nd Ave [3qjuj7] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +59'), ('Lloyd Center/NE 11th Ave [vndeeb] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +60'), ('NE 7th Ave [vmpa7n] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +61'), ('Convention Center [rz3jup] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +62'), ('Rose Quarter Transit Center [wdf9jj] {Track 3}', 'Rose Quarter Transit Center [wdf9jj] {Track 2}'), ('Rose Quarter Transit Center [wdf9jj] {Track 3}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +63'), ('Old Town/Chinatown [hgpar5] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +64'), ('Oak St/SW 1st Ave [whjz8m] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +65'), ('Morrison/SW 3rd Ave [awgfga]', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +66'), ('Pioneer Square North [3nazrs]', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +67'), ('Galleria/SW 10th Ave [t4wdk7]', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +68'), ('Providence Park [au6hb2] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +69'), ('Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +70'), ('Washington Park [6v3xun] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +71'), ('Sunset Transit Center [nq877f] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +72'), ('Beaverton Transit Center [j7dbu2] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +73'), ('Beaverton Central [ya8m5t] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +74'), ('Millikan Way [pmkdu7] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +75'), ('Beaverton Creek [qfrg8g] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +76'), ('Merlo Rd/SW 158th Ave [neawan] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +77'), ('Elmonica/SW 170th Ave [vwb6xs] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +78'), ('Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +79'), ('Quatama [t9e4rr] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +80'), ('Orenco [evh96g] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +81'), ('Hawthorn Farm [55sqz2] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +82'), ('Hillsboro Airport/Fairgrounds [yaw9s3] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +83'), ('Washington/SE 12th Ave [pa4qkb] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +84'), ('Hillsboro Health District [2ba4yz] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +85')],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +1": {
+        "F": ['Hatfield Government Center [uu8nw3] {Track 1}', 'Hillsboro Central/SE 3rd Ave [afmc2a] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +10": {
+        "F": ['Elmonica/SW 170th Ave [vwb6xs] {Track 1}', 'Merlo Rd/SW 158th Ave [neawan] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +11": {
+        "F": ['Merlo Rd/SW 158th Ave [neawan] {Track 1}', 'Beaverton Creek [qfrg8g] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +12": {
+        "F": ['Beaverton Creek [qfrg8g] {Track 1}', 'Millikan Way [pmkdu7] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +13": {
+        "F": ['Millikan Way [pmkdu7] {Track 1}', 'Beaverton Central [ya8m5t] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +14": {
+        "F": ['Beaverton Central [ya8m5t] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 3}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +15": {
+        "F": ['Beaverton Transit Center [j7dbu2] {Track 3}', 'Sunset Transit Center [nq877f] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +16": {
+        "F": ['Sunset Transit Center [nq877f] {Track 1}', 'Washington Park [6v3xun] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +17": {
+        "F": ['Washington Park [6v3xun] {Track 2}', 'Goose Hollow/SW Jefferson St [pj6sfq] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +18": {
+        "F": ['Goose Hollow/SW Jefferson St [pj6sfq] {Track 1}', 'Providence Park [au6hb2] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +19": {
+        "F": ['Providence Park [au6hb2] {Track 2}', 'Galleria/SW 9th Ave [nn9gmh]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +2": {
+        "F": ['Hillsboro Central/SE 3rd Ave [afmc2a] {Track 1}', 'Hillsboro Health District [2ba4yz] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +20": {
+        "F": ['Galleria/SW 9th Ave [nn9gmh]', 'Pioneer Square South [gbjqpy]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +21": {
+        "F": ['Pioneer Square South [gbjqpy]', 'Yamhill District [aettp8]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +22": {
+        "F": ['Yamhill District [aettp8]', 'Oak St/SW 1st Ave [whjz8m] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +23": {
+        "F": ['Oak St/SW 1st Ave [whjz8m] {Track 2}', 'Old Town/Chinatown [hgpar5] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +24": {
+        "F": ['Old Town/Chinatown [hgpar5] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +25": {
+        "F": ['Rose Quarter Transit Center [wdf9jj] {Track 1}', 'Convention Center [rz3jup] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +26": {
+        "F": ['Convention Center [rz3jup] {Track 1}', 'NE 7th Ave [vmpa7n] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +27": {
+        "F": ['NE 7th Ave [vmpa7n] {Track 1}', 'Lloyd Center/NE 11th Ave [vndeeb] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +28": {
+        "F": ['Lloyd Center/NE 11th Ave [vndeeb] {Track 1}', 'Hollywood/NE 42nd Ave [3qjuj7] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +29": {
+        "F": ['Hollywood/NE 42nd Ave [3qjuj7] {Track 1}', 'NE 60th Ave [r3vvja] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +3": {
+        "F": ['Hillsboro Health District [2ba4yz] {Track 1}', 'Washington/SE 12th Ave [pa4qkb] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +30": {
+        "F": ['NE 60th Ave [r3vvja] {Track 2}', 'NE 82nd Ave [56g8yr] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +31": {
+        "F": ['NE 82nd Ave [56g8yr] {Track 1}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +32": {
+        "F": ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}', 'E 102nd Ave [ng94t5] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +33": {
+        "F": ['E 102nd Ave [ng94t5] {Track 1}', 'E 122nd Ave [vm9ucd] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +34": {
+        "F": ['E 122nd Ave [vm9ucd] {Track 1}', 'E 148th Ave [2mxerc] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +35": {
+        "F": ['E 148th Ave [2mxerc] {Track 1}', 'E 162nd Ave [87a2vg] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +36": {
+        "F": ['E 162nd Ave [87a2vg] {Track 1}', 'E 172nd Ave [3n69qh] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +37": {
+        "F": ['E 172nd Ave [3n69qh] {Track 1}', 'E 181st Ave [cxrbe7] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +38": {
+        "F": ['E 181st Ave [cxrbe7] {Track 1}', 'Rockwood/E 188th Ave [m2e97u] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +39": {
+        "F": ['Rockwood/E 188th Ave [m2e97u] {Track 1}', 'Ruby Junction/E 197th Ave [999vew] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +4": {
+        "F": ['Washington/SE 12th Ave [pa4qkb] {Track 1}', 'Hillsboro Airport/Fairgrounds [yaw9s3] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +40": {
+        "F": ['Ruby Junction/E 197th Ave [999vew] {Track 1}', 'Civic Dr [kfqkkw] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +41": {
+        "F": ['Civic Dr [kfqkkw] {Track 1}', 'Gresham City Hall [3qy7wd] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +42": {
+        "F": ['Gresham City Hall [3qy7wd] {Track 1}', 'Gresham Central Transit Center [48nsmp] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +43": {
+        "F": ['Gresham Central Transit Center [48nsmp] {Track 1}', 'Cleveland Ave [fe9hnf] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +44": {
+        "F": ['Cleveland Ave [fe9hnf] {Track 1}', 'Gresham Central Transit Center [48nsmp] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +45": {
+        "F": ['Gresham Central Transit Center [48nsmp] {Track 2}', 'Gresham City Hall [3qy7wd] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +46": {
+        "F": ['Gresham City Hall [3qy7wd] {Track 2}', 'Civic Dr [kfqkkw] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +47": {
+        "F": ['Civic Dr [kfqkkw] {Track 2}', 'Ruby Junction/E 197th Ave [999vew] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +48": {
+        "F": ['Ruby Junction/E 197th Ave [999vew] {Track 2}', 'Rockwood/E 188th Ave [m2e97u] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +49": {
+        "F": ['Rockwood/E 188th Ave [m2e97u] {Track 2}', 'E 181st Ave [cxrbe7] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +5": {
+        "F": ['Hillsboro Airport/Fairgrounds [yaw9s3] {Track 2}', 'Hawthorn Farm [55sqz2] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +50": {
+        "F": ['E 181st Ave [cxrbe7] {Track 2}', 'E 172nd Ave [3n69qh] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +51": {
+        "F": ['E 172nd Ave [3n69qh] {Track 2}', 'E 162nd Ave [87a2vg] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +52": {
+        "F": ['E 162nd Ave [87a2vg] {Track 2}', 'E 148th Ave [2mxerc] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +53": {
+        "F": ['E 148th Ave [2mxerc] {Track 2}', 'E 122nd Ave [vm9ucd] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +54": {
+        "F": ['E 122nd Ave [vm9ucd] {Track 2}', 'E 102nd Ave [ng94t5] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +55": {
+        "F": ['E 102nd Ave [ng94t5] {Track 2}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 3}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +56": {
+        "F": ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 3}', 'NE 82nd Ave [56g8yr] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +57": {
+        "F": ['NE 82nd Ave [56g8yr] {Track 2}', 'NE 60th Ave [r3vvja] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +58": {
+        "F": ['NE 60th Ave [r3vvja] {Track 1}', 'Hollywood/NE 42nd Ave [3qjuj7] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +59": {
+        "F": ['Hollywood/NE 42nd Ave [3qjuj7] {Track 2}', 'Lloyd Center/NE 11th Ave [vndeeb] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +6": {
+        "F": ['Hawthorn Farm [55sqz2] {Track 2}', 'Orenco [evh96g] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +60": {
+        "F": ['Lloyd Center/NE 11th Ave [vndeeb] {Track 2}', 'NE 7th Ave [vmpa7n] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +61": {
+        "F": ['NE 7th Ave [vmpa7n] {Track 2}', 'Convention Center [rz3jup] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +62": {
+        "F": ['Convention Center [rz3jup] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 3}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +63": {
+        "F": ['Rose Quarter Transit Center [wdf9jj] {Track 3}', 'Old Town/Chinatown [hgpar5] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +64": {
+        "F": ['Old Town/Chinatown [hgpar5] {Track 1}', 'Oak St/SW 1st Ave [whjz8m] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +65": {
+        "F": ['Oak St/SW 1st Ave [whjz8m] {Track 1}', 'Morrison/SW 3rd Ave [awgfga]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +66": {
+        "F": ['Morrison/SW 3rd Ave [awgfga]', 'Pioneer Square North [3nazrs]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +67": {
+        "F": ['Pioneer Square North [3nazrs]', 'Galleria/SW 10th Ave [t4wdk7]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +68": {
+        "F": ['Galleria/SW 10th Ave [t4wdk7]', 'Providence Park [au6hb2] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +69": {
+        "F": ['Providence Park [au6hb2] {Track 1}', 'Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +7": {
+        "F": ['Orenco [evh96g] {Track 2}', 'Quatama [t9e4rr] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +70": {
+        "F": ['Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}', 'Washington Park [6v3xun] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +71": {
+        "F": ['Washington Park [6v3xun] {Track 1}', 'Sunset Transit Center [nq877f] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +72": {
+        "F": ['Sunset Transit Center [nq877f] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +73": {
+        "F": ['Beaverton Transit Center [j7dbu2] {Track 1}', 'Beaverton Central [ya8m5t] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +74": {
+        "F": ['Beaverton Central [ya8m5t] {Track 1}', 'Millikan Way [pmkdu7] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +75": {
+        "F": ['Millikan Way [pmkdu7] {Track 2}', 'Beaverton Creek [qfrg8g] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +76": {
+        "F": ['Beaverton Creek [qfrg8g] {Track 2}', 'Merlo Rd/SW 158th Ave [neawan] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +77": {
+        "F": ['Merlo Rd/SW 158th Ave [neawan] {Track 2}', 'Elmonica/SW 170th Ave [vwb6xs] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +78": {
+        "F": ['Elmonica/SW 170th Ave [vwb6xs] {Track 2}', 'Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +79": {
+        "F": ['Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}', 'Quatama [t9e4rr] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +8": {
+        "F": ['Quatama [t9e4rr] {Track 1}', 'Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +80": {
+        "F": ['Quatama [t9e4rr] {Track 2}', 'Orenco [evh96g] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +81": {
+        "F": ['Orenco [evh96g] {Track 1}', 'Hawthorn Farm [55sqz2] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +82": {
+        "F": ['Hawthorn Farm [55sqz2] {Track 1}', 'Hillsboro Airport/Fairgrounds [yaw9s3] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +83": {
+        "F": ['Hillsboro Airport/Fairgrounds [yaw9s3] {Track 1}', 'Washington/SE 12th Ave [pa4qkb] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +84": {
+        "F": ['Washington/SE 12th Ave [pa4qkb] {Track 2}', 'Hillsboro Health District [2ba4yz] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +85": {
+        "F": ['Hillsboro Health District [2ba4yz] {Track 2}', 'Hillsboro Central/SE 3rd Ave [afmc2a] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy +9": {
+        "F": ['Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 1}', 'Elmonica/SW 170th Ave [vwb6xs] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present": {
+        "F": ['TriMet / Blue Line / Hillsboro - Gresham'],
+        "Swap": [('Hatfield Government Center [uu8nw3] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +1'), ('Hillsboro Central/SE 3rd Ave [afmc2a] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +2'), ('Hillsboro Health District [2ba4yz] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +3'), ('Washington/SE 12th Ave [pa4qkb] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +4'), ('Hillsboro Airport/Fairgrounds [yaw9s3] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +5'), ('Hawthorn Farm [55sqz2] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +6'), ('Orenco [evh96g] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +7'), ('Quatama [t9e4rr] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +8'), ('Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +9'), ('Elmonica/SW 170th Ave [vwb6xs] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +10'), ('Merlo Rd/SW 158th Ave [neawan] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +11'), ('Beaverton Creek [qfrg8g] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +12'), ('Millikan Way [pmkdu7] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +13'), ('Beaverton Central [ya8m5t] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +14'), ('Beaverton Transit Center [j7dbu2] {Track 3}', 'Beaverton Transit Center [j7dbu2] {Track 2}'), ('Beaverton Transit Center [j7dbu2] {Track 3}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +15'), ('Sunset Transit Center [nq877f] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +16'), ('Washington Park [6v3xun] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +17'), ('Goose Hollow/SW Jefferson St [pj6sfq] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +18'), ('Providence Park [au6hb2] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +19'), ('Galleria/SW 9th Ave [nn9gmh]', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +20'), ('Pioneer Square South [gbjqpy]', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +21'), ('Yamhill District [aettp8]', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +22'), ('Oak St/SW 1st Ave [whjz8m] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +23'), ('Old Town/Chinatown [hgpar5] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +24'), ('Rose Quarter Transit Center [wdf9jj] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +25'), ('Convention Center [rz3jup] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +26'), ('NE 7th Ave [vmpa7n] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +27'), ('Lloyd Center/NE 11th Ave [vndeeb] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +28'), ('Hollywood/NE 42nd Ave [3qjuj7] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +29'), ('NE 60th Ave [r3vvja] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +30'), ('NE 82nd Ave [56g8yr] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +31'), ('Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +32'), ('E 102nd Ave [ng94t5] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +33'), ('E 122nd Ave [vm9ucd] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +34'), ('E 148th Ave [2mxerc] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +35'), ('E 162nd Ave [87a2vg] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +36'), ('E 172nd Ave [3n69qh] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +37'), ('E 181st Ave [cxrbe7] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +38'), ('Rockwood/E 188th Ave [m2e97u] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +39'), ('Ruby Junction/E 197th Ave [999vew] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +40'), ('Civic Dr [kfqkkw] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +41'), ('Gresham City Hall [3qy7wd] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +42'), ('Gresham Central Transit Center [48nsmp] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +43'), ('Cleveland Ave [fe9hnf] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +44'), ('Gresham Central Transit Center [48nsmp] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +45'), ('Gresham City Hall [3qy7wd] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +46'), ('Civic Dr [kfqkkw] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +47'), ('Ruby Junction/E 197th Ave [999vew] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +48'), ('Rockwood/E 188th Ave [m2e97u] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +49'), ('E 181st Ave [cxrbe7] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +50'), ('E 172nd Ave [3n69qh] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +51'), ('E 162nd Ave [87a2vg] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +52'), ('E 148th Ave [2mxerc] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +53'), ('E 122nd Ave [vm9ucd] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +54'), ('E 102nd Ave [ng94t5] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +55'), ('Gateway/NE 99th Ave Transit Center [de5hzj] {Track 3}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}'), ('Gateway/NE 99th Ave Transit Center [de5hzj] {Track 3}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +56'), ('NE 82nd Ave [56g8yr] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +57'), ('NE 60th Ave [r3vvja] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +58'), ('Hollywood/NE 42nd Ave [3qjuj7] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +59'), ('Lloyd Center/NE 11th Ave [vndeeb] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +60'), ('NE 7th Ave [vmpa7n] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +61'), ('Convention Center [rz3jup] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +62'), ('Rose Quarter Transit Center [wdf9jj] {Track 3}', 'Rose Quarter Transit Center [wdf9jj] {Track 2}'), ('Rose Quarter Transit Center [wdf9jj] {Track 3}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +63'), ('Old Town/Chinatown [hgpar5] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +64'), ('Oak St/SW 1st Ave [whjz8m] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +65'), ('Morrison/SW 3rd Ave [awgfga]', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +66'), ('Pioneer Square North [3nazrs]', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +67'), ('Galleria/SW 10th Ave [t4wdk7]', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +68'), ('Providence Park [au6hb2] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +69'), ('Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +70'), ('Washington Park [6v3xun] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +71'), ('Sunset Transit Center [nq877f] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +72'), ('Beaverton Transit Center [j7dbu2] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +73'), ('Beaverton Central [ya8m5t] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +74'), ('Millikan Way [pmkdu7] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +75'), ('Beaverton Creek [qfrg8g] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +76'), ('Merlo Rd/SW 158th Ave [neawan] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +77'), ('Elmonica/SW 170th Ave [vwb6xs] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +78'), ('Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +79'), ('Quatama [t9e4rr] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +80'), ('Orenco [evh96g] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +81'), ('Hawthorn Farm [55sqz2] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +82'), ('Hillsboro Airport/Fairgrounds [yaw9s3] {Track 1}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +83'), ('Washington/SE 12th Ave [pa4qkb] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +84'), ('Hillsboro Health District [2ba4yz] {Track 2}', '~ TriMet / Blue Line / Hillsboro - Gresham / Present +85')],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +1": {
+        "F": ['Hatfield Government Center [uu8nw3] {Track 1}', 'Hillsboro Central/SE 3rd Ave [afmc2a] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +10": {
+        "F": ['Elmonica/SW 170th Ave [vwb6xs] {Track 1}', 'Merlo Rd/SW 158th Ave [neawan] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +11": {
+        "F": ['Merlo Rd/SW 158th Ave [neawan] {Track 1}', 'Beaverton Creek [qfrg8g] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +12": {
+        "F": ['Beaverton Creek [qfrg8g] {Track 1}', 'Millikan Way [pmkdu7] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +13": {
+        "F": ['Millikan Way [pmkdu7] {Track 1}', 'Beaverton Central [ya8m5t] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +14": {
+        "F": ['Beaverton Central [ya8m5t] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 3}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +15": {
+        "F": ['Beaverton Transit Center [j7dbu2] {Track 3}', 'Sunset Transit Center [nq877f] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +16": {
+        "F": ['Sunset Transit Center [nq877f] {Track 1}', 'Washington Park [6v3xun] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +17": {
+        "F": ['Washington Park [6v3xun] {Track 2}', 'Goose Hollow/SW Jefferson St [pj6sfq] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +18": {
+        "F": ['Goose Hollow/SW Jefferson St [pj6sfq] {Track 1}', 'Providence Park [au6hb2] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +19": {
+        "F": ['Providence Park [au6hb2] {Track 2}', 'Galleria/SW 9th Ave [nn9gmh]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +2": {
+        "F": ['Hillsboro Central/SE 3rd Ave [afmc2a] {Track 1}', 'Hillsboro Health District [2ba4yz] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +20": {
+        "F": ['Galleria/SW 9th Ave [nn9gmh]', 'Pioneer Square South [gbjqpy]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +21": {
+        "F": ['Pioneer Square South [gbjqpy]', 'Yamhill District [aettp8]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +22": {
+        "F": ['Yamhill District [aettp8]', 'Oak St/SW 1st Ave [whjz8m] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +23": {
+        "F": ['Oak St/SW 1st Ave [whjz8m] {Track 2}', 'Old Town/Chinatown [hgpar5] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +24": {
+        "F": ['Old Town/Chinatown [hgpar5] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +25": {
+        "F": ['Rose Quarter Transit Center [wdf9jj] {Track 1}', 'Convention Center [rz3jup] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +26": {
+        "F": ['Convention Center [rz3jup] {Track 1}', 'NE 7th Ave [vmpa7n] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +27": {
+        "F": ['NE 7th Ave [vmpa7n] {Track 1}', 'Lloyd Center/NE 11th Ave [vndeeb] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +28": {
+        "F": ['Lloyd Center/NE 11th Ave [vndeeb] {Track 1}', 'Hollywood/NE 42nd Ave [3qjuj7] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +29": {
+        "F": ['Hollywood/NE 42nd Ave [3qjuj7] {Track 1}', 'NE 60th Ave [r3vvja] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +3": {
+        "F": ['Hillsboro Health District [2ba4yz] {Track 1}', 'Washington/SE 12th Ave [pa4qkb] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +30": {
+        "F": ['NE 60th Ave [r3vvja] {Track 2}', 'NE 82nd Ave [56g8yr] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +31": {
+        "F": ['NE 82nd Ave [56g8yr] {Track 1}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +32": {
+        "F": ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}', 'E 102nd Ave [ng94t5] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +33": {
+        "F": ['E 102nd Ave [ng94t5] {Track 1}', 'E 122nd Ave [vm9ucd] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +34": {
+        "F": ['E 122nd Ave [vm9ucd] {Track 1}', 'E 148th Ave [2mxerc] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +35": {
+        "F": ['E 148th Ave [2mxerc] {Track 1}', 'E 162nd Ave [87a2vg] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +36": {
+        "F": ['E 162nd Ave [87a2vg] {Track 1}', 'E 172nd Ave [3n69qh] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +37": {
+        "F": ['E 172nd Ave [3n69qh] {Track 1}', 'E 181st Ave [cxrbe7] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +38": {
+        "F": ['E 181st Ave [cxrbe7] {Track 1}', 'Rockwood/E 188th Ave [m2e97u] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +39": {
+        "F": ['Rockwood/E 188th Ave [m2e97u] {Track 1}', 'Ruby Junction/E 197th Ave [999vew] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +4": {
+        "F": ['Washington/SE 12th Ave [pa4qkb] {Track 1}', 'Hillsboro Airport/Fairgrounds [yaw9s3] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +40": {
+        "F": ['Ruby Junction/E 197th Ave [999vew] {Track 1}', 'Civic Dr [kfqkkw] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +41": {
+        "F": ['Civic Dr [kfqkkw] {Track 1}', 'Gresham City Hall [3qy7wd] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +42": {
+        "F": ['Gresham City Hall [3qy7wd] {Track 1}', 'Gresham Central Transit Center [48nsmp] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +43": {
+        "F": ['Gresham Central Transit Center [48nsmp] {Track 1}', 'Cleveland Ave [fe9hnf] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +44": {
+        "F": ['Cleveland Ave [fe9hnf] {Track 1}', 'Gresham Central Transit Center [48nsmp] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +45": {
+        "F": ['Gresham Central Transit Center [48nsmp] {Track 2}', 'Gresham City Hall [3qy7wd] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +46": {
+        "F": ['Gresham City Hall [3qy7wd] {Track 2}', 'Civic Dr [kfqkkw] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +47": {
+        "F": ['Civic Dr [kfqkkw] {Track 2}', 'Ruby Junction/E 197th Ave [999vew] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +48": {
+        "F": ['Ruby Junction/E 197th Ave [999vew] {Track 2}', 'Rockwood/E 188th Ave [m2e97u] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +49": {
+        "F": ['Rockwood/E 188th Ave [m2e97u] {Track 2}', 'E 181st Ave [cxrbe7] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +5": {
+        "F": ['Hillsboro Airport/Fairgrounds [yaw9s3] {Track 2}', 'Hawthorn Farm [55sqz2] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +50": {
+        "F": ['E 181st Ave [cxrbe7] {Track 2}', 'E 172nd Ave [3n69qh] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +51": {
+        "F": ['E 172nd Ave [3n69qh] {Track 2}', 'E 162nd Ave [87a2vg] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +52": {
+        "F": ['E 162nd Ave [87a2vg] {Track 2}', 'E 148th Ave [2mxerc] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +53": {
+        "F": ['E 148th Ave [2mxerc] {Track 2}', 'E 122nd Ave [vm9ucd] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +54": {
+        "F": ['E 122nd Ave [vm9ucd] {Track 2}', 'E 102nd Ave [ng94t5] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +55": {
+        "F": ['E 102nd Ave [ng94t5] {Track 2}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 3}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +56": {
+        "F": ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 3}', 'NE 82nd Ave [56g8yr] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +57": {
+        "F": ['NE 82nd Ave [56g8yr] {Track 2}', 'NE 60th Ave [r3vvja] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +58": {
+        "F": ['NE 60th Ave [r3vvja] {Track 1}', 'Hollywood/NE 42nd Ave [3qjuj7] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +59": {
+        "F": ['Hollywood/NE 42nd Ave [3qjuj7] {Track 2}', 'Lloyd Center/NE 11th Ave [vndeeb] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +6": {
+        "F": ['Hawthorn Farm [55sqz2] {Track 2}', 'Orenco [evh96g] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +60": {
+        "F": ['Lloyd Center/NE 11th Ave [vndeeb] {Track 2}', 'NE 7th Ave [vmpa7n] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +61": {
+        "F": ['NE 7th Ave [vmpa7n] {Track 2}', 'Convention Center [rz3jup] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +62": {
+        "F": ['Convention Center [rz3jup] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 3}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +63": {
+        "F": ['Rose Quarter Transit Center [wdf9jj] {Track 3}', 'Old Town/Chinatown [hgpar5] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +64": {
+        "F": ['Old Town/Chinatown [hgpar5] {Track 1}', 'Oak St/SW 1st Ave [whjz8m] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +65": {
+        "F": ['Oak St/SW 1st Ave [whjz8m] {Track 1}', 'Morrison/SW 3rd Ave [awgfga]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +66": {
+        "F": ['Morrison/SW 3rd Ave [awgfga]', 'Pioneer Square North [3nazrs]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +67": {
+        "F": ['Pioneer Square North [3nazrs]', 'Galleria/SW 10th Ave [t4wdk7]'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +68": {
+        "F": ['Galleria/SW 10th Ave [t4wdk7]', 'Providence Park [au6hb2] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +69": {
+        "F": ['Providence Park [au6hb2] {Track 1}', 'Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +7": {
+        "F": ['Orenco [evh96g] {Track 2}', 'Quatama [t9e4rr] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +70": {
+        "F": ['Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}', 'Washington Park [6v3xun] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +71": {
+        "F": ['Washington Park [6v3xun] {Track 1}', 'Sunset Transit Center [nq877f] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +72": {
+        "F": ['Sunset Transit Center [nq877f] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +73": {
+        "F": ['Beaverton Transit Center [j7dbu2] {Track 1}', 'Beaverton Central [ya8m5t] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +74": {
+        "F": ['Beaverton Central [ya8m5t] {Track 1}', 'Millikan Way [pmkdu7] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +75": {
+        "F": ['Millikan Way [pmkdu7] {Track 2}', 'Beaverton Creek [qfrg8g] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +76": {
+        "F": ['Beaverton Creek [qfrg8g] {Track 2}', 'Merlo Rd/SW 158th Ave [neawan] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +77": {
+        "F": ['Merlo Rd/SW 158th Ave [neawan] {Track 2}', 'Elmonica/SW 170th Ave [vwb6xs] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +78": {
+        "F": ['Elmonica/SW 170th Ave [vwb6xs] {Track 2}', 'Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +79": {
+        "F": ['Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}', 'Quatama [t9e4rr] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +8": {
+        "F": ['Quatama [t9e4rr] {Track 1}', 'Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +80": {
+        "F": ['Quatama [t9e4rr] {Track 2}', 'Orenco [evh96g] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +81": {
+        "F": ['Orenco [evh96g] {Track 1}', 'Hawthorn Farm [55sqz2] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +82": {
+        "F": ['Hawthorn Farm [55sqz2] {Track 1}', 'Hillsboro Airport/Fairgrounds [yaw9s3] {Track 1}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +83": {
+        "F": ['Hillsboro Airport/Fairgrounds [yaw9s3] {Track 1}', 'Washington/SE 12th Ave [pa4qkb] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +84": {
+        "F": ['Washington/SE 12th Ave [pa4qkb] {Track 2}', 'Hillsboro Health District [2ba4yz] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +85": {
+        "F": ['Hillsboro Health District [2ba4yz] {Track 2}', 'Hillsboro Central/SE 3rd Ave [afmc2a] {Track 2}'],
+    },
+    "~ TriMet / Blue Line / Hillsboro - Gresham / Present +9": {
+        "F": ['Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 1}', 'Elmonica/SW 170th Ave [vwb6xs] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy": {
+        "F": ['TriMet / Green Line / Gateway - Clackamas'],
+        "Swap": [('Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +1'), ('SE Main St [zyfahx] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +2'), ('SE Division St [vkkzg7] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +3'), ('SE Powell Blvd [8x2wez] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +4'), ('SE Holgate Blvd [crmgfm] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +5'), ('Lents Town Center/SE Foster Rd [4btwht] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +6'), ('SE Flavel St [4ajnpx] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +7'), ('SE Fuller Rd [xrjrxs] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +8'), ('Clackamas Town Center [9xmabd] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +9'), ('SE Fuller Rd [xrjrxs] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +10'), ('SE Flavel St [4ajnpx] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +11'), ('Lents Town Center/SE Foster Rd [4btwht] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +12'), ('SE Holgate Blvd [crmgfm] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +13'), ('SE Powell Blvd [8x2wez] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +14'), ('SE Division St [vkkzg7] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Fantasy +15')],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +1": {
+        "F": ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}', 'SE Main St [zyfahx] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +10": {
+        "F": ['SE Fuller Rd [xrjrxs] {Track 2}', 'SE Flavel St [4ajnpx] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +11": {
+        "F": ['SE Flavel St [4ajnpx] {Track 2}', 'Lents Town Center/SE Foster Rd [4btwht] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +12": {
+        "F": ['Lents Town Center/SE Foster Rd [4btwht] {Track 2}', 'SE Holgate Blvd [crmgfm] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +13": {
+        "F": ['SE Holgate Blvd [crmgfm] {Track 2}', 'SE Powell Blvd [8x2wez] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +14": {
+        "F": ['SE Powell Blvd [8x2wez] {Track 2}', 'SE Division St [vkkzg7] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +15": {
+        "F": ['SE Division St [vkkzg7] {Track 2}', 'SE Main St [zyfahx] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +2": {
+        "F": ['SE Main St [zyfahx] {Track 1}', 'SE Division St [vkkzg7] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +3": {
+        "F": ['SE Division St [vkkzg7] {Track 1}', 'SE Powell Blvd [8x2wez] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +4": {
+        "F": ['SE Powell Blvd [8x2wez] {Track 1}', 'SE Holgate Blvd [crmgfm] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +5": {
+        "F": ['SE Holgate Blvd [crmgfm] {Track 1}', 'Lents Town Center/SE Foster Rd [4btwht] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +6": {
+        "F": ['Lents Town Center/SE Foster Rd [4btwht] {Track 1}', 'SE Flavel St [4ajnpx] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +7": {
+        "F": ['SE Flavel St [4ajnpx] {Track 1}', 'SE Fuller Rd [xrjrxs] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +8": {
+        "F": ['SE Fuller Rd [xrjrxs] {Track 1}', 'Clackamas Town Center [9xmabd] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Fantasy +9": {
+        "F": ['Clackamas Town Center [9xmabd] {Track 1}', 'SE Fuller Rd [xrjrxs] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present": {
+        "F": ['TriMet / Green Line / Gateway - Clackamas'],
+        "Swap": [('Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Present +1'), ('SE Main St [zyfahx] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Present +2'), ('SE Division St [vkkzg7] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Present +3'), ('SE Powell Blvd [8x2wez] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Present +4'), ('SE Holgate Blvd [crmgfm] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Present +5'), ('Lents Town Center/SE Foster Rd [4btwht] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Present +6'), ('SE Flavel St [4ajnpx] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Present +7'), ('SE Fuller Rd [xrjrxs] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Present +8'), ('Clackamas Town Center [9xmabd] {Track 1}', '~ TriMet / Green Line / Gateway - Clackamas / Present +9'), ('SE Fuller Rd [xrjrxs] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Present +10'), ('SE Flavel St [4ajnpx] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Present +11'), ('Lents Town Center/SE Foster Rd [4btwht] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Present +12'), ('SE Holgate Blvd [crmgfm] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Present +13'), ('SE Powell Blvd [8x2wez] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Present +14'), ('SE Division St [vkkzg7] {Track 2}', '~ TriMet / Green Line / Gateway - Clackamas / Present +15')],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +1": {
+        "F": ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}', 'SE Main St [zyfahx] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +10": {
+        "F": ['SE Fuller Rd [xrjrxs] {Track 2}', 'SE Flavel St [4ajnpx] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +11": {
+        "F": ['SE Flavel St [4ajnpx] {Track 2}', 'Lents Town Center/SE Foster Rd [4btwht] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +12": {
+        "F": ['Lents Town Center/SE Foster Rd [4btwht] {Track 2}', 'SE Holgate Blvd [crmgfm] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +13": {
+        "F": ['SE Holgate Blvd [crmgfm] {Track 2}', 'SE Powell Blvd [8x2wez] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +14": {
+        "F": ['SE Powell Blvd [8x2wez] {Track 2}', 'SE Division St [vkkzg7] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +15": {
+        "F": ['SE Division St [vkkzg7] {Track 2}', 'SE Main St [zyfahx] {Track 2}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +2": {
+        "F": ['SE Main St [zyfahx] {Track 1}', 'SE Division St [vkkzg7] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +3": {
+        "F": ['SE Division St [vkkzg7] {Track 1}', 'SE Powell Blvd [8x2wez] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +4": {
+        "F": ['SE Powell Blvd [8x2wez] {Track 1}', 'SE Holgate Blvd [crmgfm] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +5": {
+        "F": ['SE Holgate Blvd [crmgfm] {Track 1}', 'Lents Town Center/SE Foster Rd [4btwht] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +6": {
+        "F": ['Lents Town Center/SE Foster Rd [4btwht] {Track 1}', 'SE Flavel St [4ajnpx] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +7": {
+        "F": ['SE Flavel St [4ajnpx] {Track 1}', 'SE Fuller Rd [xrjrxs] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +8": {
+        "F": ['SE Fuller Rd [xrjrxs] {Track 1}', 'Clackamas Town Center [9xmabd] {Track 1}'],
+    },
+    "~ TriMet / Green Line / Gateway - Clackamas / Present +9": {
+        "F": ['Clackamas Town Center [9xmabd] {Track 1}', 'SE Fuller Rd [xrjrxs] {Track 2}'],
+    },
+    "~ TriMet / NS Line / North South Line / Fantasy": {
+        "F": ['NW 10th & Northrup [efuhd7]', 'NW Northrup & 12th [pb744v]', 'NW Northrup & 14th [c99c5c]', 'NW Northrup & 18th [5qyrse]', 'NW Northrup & 21st [kneyhg]', 'NW Northrup & 22nd [c5mtad]', 'NW 23rd & Marshall [n27ugu]', 'NW Lovejoy & 22nd [mm6jfn]', 'NW Lovejoy & 21st [tg3kh2]', 'NW Lovejoy & 18th [wes5ap]', 'NW Lovejoy & 13th [9h4xbc]', 'NW 11th & Johnson [a595aw]', 'NW 11th & Glisan [b7mezq]', 'NW 11th & Couch [stvk88]', 'SW 11th & Alder [2m4zkk]', 'SW 11th & Taylor [f8ubp9]', 'SW 11th & Jefferson [ntmbd4]', 'SW 11th & Clay [9ccpcp]', 'SW Market & Park [636bdc]', 'SW Market & 5th [5k85ky]', 'SW 5th & Montgomery [ybkwh7] {Streetcar}', 'SW Harrison & 3rd [3du3xy] {Track 1}', 'SW Harrison St [ed2e85] {Track 1}', 'S River Pkwy & Moody [6eaf9j] {Track 1}', 'S Moody & Meade [xr3bpq] {Track 1}', 'S Moody & Gibbs [9ytcex]', 'S Moody & Gaines [zhtxt7]', 'S Lowell & Bond [944psc]', 'S Bond & Lane [d5dkhb]', 'OHSU Commons [22kcgp]', 'S Moody & Meade [xr3bpq] {Track 2}', 'S River Pkwy & Moody [6eaf9j] {Track 2}', 'SW Harrison St [ed2e85] {Track 2}', 'SW Harrison & 3rd [3du3xy] {Track 2}', 'PSU Urban Center [y834d9]', 'SW Mill & Park [fs4x7h]', 'SW 10th & Clay [ru9kvg]', 'Art Museum [trnmzy]', 'Central Library [m4n9nb]', 'SW 10th & Alder [k9sp7h]', 'NW 10th & Couch [9jpz6w]', 'NW 10th & Glisan [8c8vj2]', 'NW 10th & Johnson [fre9tb]'],
+    },
+    "~ TriMet / NS Line / North South Line / Present": {
+        "F": ['NW 10th & Northrup [efuhd7]', 'NW Northrup & 12th [pb744v]', 'NW Northrup & 14th [c99c5c]', 'NW Northrup & 18th [5qyrse]', 'NW Northrup & 21st [kneyhg]', 'NW Northrup & 22nd [c5mtad]', 'NW 23rd & Marshall [n27ugu]', 'NW Lovejoy & 22nd [mm6jfn]', 'NW Lovejoy & 21st [tg3kh2]', 'NW Lovejoy & 18th [wes5ap]', 'NW Lovejoy & 13th [9h4xbc]', 'NW 11th & Johnson [a595aw]', 'NW 11th & Glisan [b7mezq]', 'NW 11th & Couch [stvk88]', 'SW 11th & Alder [2m4zkk]', 'SW 11th & Taylor [f8ubp9]', 'SW 11th & Jefferson [ntmbd4]', 'SW 11th & Clay [9ccpcp]', 'SW Market & Park [636bdc]', 'SW Market & 5th [5k85ky]', 'SW 5th & Montgomery [ybkwh7] {Streetcar}', 'SW Harrison & 3rd [3du3xy] {Track 1}', 'SW Harrison St [ed2e85] {Track 1}', 'S River Pkwy & Moody [6eaf9j] {Track 1}', 'S Moody & Meade [xr3bpq] {Track 1}', 'S Moody & Gibbs [9ytcex]', 'S Moody & Gaines [zhtxt7]', 'S Lowell & Bond [944psc]', 'S Bond & Lane [d5dkhb]', 'OHSU Commons [22kcgp]', 'S Moody & Meade [xr3bpq] {Track 2}', 'S River Pkwy & Moody [6eaf9j] {Track 2}', 'SW Harrison St [ed2e85] {Track 2}', 'SW Harrison & 3rd [3du3xy] {Track 2}', 'PSU Urban Center [y834d9]', 'SW Mill & Park [fs4x7h]', 'SW 10th & Clay [ru9kvg]', 'Art Museum [trnmzy]', 'Central Library [m4n9nb]', 'SW 10th & Alder [k9sp7h]', 'NW 10th & Couch [9jpz6w]', 'NW 10th & Glisan [8c8vj2]', 'NW 10th & Johnson [fre9tb]'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy": {
+        "F": ['Hillsboro Airport/Fairgrounds [yaw9s3] {Track 2}', 'Hawthorn Farm [55sqz2] {Track 2}', 'Orenco [evh96g] {Track 2}', 'Quatama [t9e4rr] {Track 1}', 'Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 1}', 'Elmonica/SW 170th Ave [vwb6xs] {Track 1}', 'Merlo Rd/SW 158th Ave [neawan] {Track 1}', 'Beaverton Creek [qfrg8g] {Track 1}', 'Millikan Way [pmkdu7] {Track 1}', 'Beaverton Central [ya8m5t] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 2}', 'Sunset Transit Center [nq877f] {Track 1}', 'Washington Park [6v3xun] {Track 2}', 'Goose Hollow/SW Jefferson St [pj6sfq] {Track 1}', 'Providence Park [au6hb2] {Track 2}', 'Galleria/SW 9th Ave [nn9gmh]', 'Pioneer Square South [gbjqpy]', 'Yamhill District [aettp8]', 'Oak St/SW 1st Ave [whjz8m] {Track 2}', 'Old Town/Chinatown [hgpar5] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 1}', 'Convention Center [rz3jup] {Track 1}', 'NE 7th Ave [vmpa7n] {Track 1}', 'Lloyd Center/NE 11th Ave [vndeeb] {Track 1}', 'Hollywood/NE 42nd Ave [3qjuj7] {Track 1}', 'NE 60th Ave [r3vvja] {Track 2}', 'NE 82nd Ave [56g8yr] {Track 1}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}', 'Gateway North [ahzgv5] {Track 2}', 'Cascades [g4aaqs] {Track 2}', 'Mt. Hood Ave [99j9da] {Track 2}', 'Portland International Airport [xmdkpq] {Track 1}', 'Mt. Hood Ave [99j9da] {Track 1}', 'Cascades [g4aaqs] {Track 1}', 'Gateway North [ahzgv5] {Track 1}', 'Gateway North [ahzgv5] {Parkrose/Sumner Transit Center}', 'NE 82nd Ave [56g8yr] {Track 2}', 'NE 60th Ave [r3vvja] {Track 1}', 'Hollywood/NE 42nd Ave [3qjuj7] {Track 2}', 'Lloyd Center/NE 11th Ave [vndeeb] {Track 2}', 'NE 7th Ave [vmpa7n] {Track 2}', 'Convention Center [rz3jup] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 2}', 'Old Town/Chinatown [hgpar5] {Track 1}', 'Oak St/SW 1st Ave [whjz8m] {Track 1}', 'Morrison/SW 3rd Ave [awgfga]', 'Pioneer Square North [3nazrs]', 'Galleria/SW 10th Ave [t4wdk7]', 'Providence Park [au6hb2] {Track 1}', 'Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}'],
+        "Swap": [('Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +1'), ('Washington Park [6v3xun] {Track 1}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +2'), ('Sunset Transit Center [nq877f] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +3'), ('Beaverton Transit Center [j7dbu2] {Track 1}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +4'), ('Beaverton Central [ya8m5t] {Track 1}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +5'), ('Millikan Way [pmkdu7] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +6'), ('Beaverton Creek [qfrg8g] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +7'), ('Merlo Rd/SW 158th Ave [neawan] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +8'), ('Elmonica/SW 170th Ave [vwb6xs] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +9'), ('Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +10'), ('Quatama [t9e4rr] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +11'), ('Orenco [evh96g] {Track 1}', '~ TriMet / Red Line / Hillsboro - Airport / Fantasy +12')],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +1": {
+        "F": ['Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}', 'Washington Park [6v3xun] {Track 1}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +10": {
+        "F": ['Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}', 'Quatama [t9e4rr] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +11": {
+        "F": ['Quatama [t9e4rr] {Track 2}', 'Orenco [evh96g] {Track 1}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +12": {
+        "F": ['Orenco [evh96g] {Track 1}', 'Hawthorn Farm [55sqz2] {Track 1}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +2": {
+        "F": ['Washington Park [6v3xun] {Track 1}', 'Sunset Transit Center [nq877f] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +3": {
+        "F": ['Sunset Transit Center [nq877f] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 1}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +4": {
+        "F": ['Beaverton Transit Center [j7dbu2] {Track 1}', 'Beaverton Central [ya8m5t] {Track 1}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +5": {
+        "F": ['Beaverton Central [ya8m5t] {Track 1}', 'Millikan Way [pmkdu7] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +6": {
+        "F": ['Millikan Way [pmkdu7] {Track 2}', 'Beaverton Creek [qfrg8g] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +7": {
+        "F": ['Beaverton Creek [qfrg8g] {Track 2}', 'Merlo Rd/SW 158th Ave [neawan] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +8": {
+        "F": ['Merlo Rd/SW 158th Ave [neawan] {Track 2}', 'Elmonica/SW 170th Ave [vwb6xs] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Fantasy +9": {
+        "F": ['Elmonica/SW 170th Ave [vwb6xs] {Track 2}', 'Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present": {
+        "F": ['Hillsboro Airport/Fairgrounds [yaw9s3] {Track 2}', 'Hawthorn Farm [55sqz2] {Track 2}', 'Orenco [evh96g] {Track 2}', 'Quatama [t9e4rr] {Track 1}', 'Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 1}', 'Elmonica/SW 170th Ave [vwb6xs] {Track 1}', 'Merlo Rd/SW 158th Ave [neawan] {Track 1}', 'Beaverton Creek [qfrg8g] {Track 1}', 'Millikan Way [pmkdu7] {Track 1}', 'Beaverton Central [ya8m5t] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 2}', 'Sunset Transit Center [nq877f] {Track 1}', 'Washington Park [6v3xun] {Track 2}', 'Goose Hollow/SW Jefferson St [pj6sfq] {Track 1}', 'Providence Park [au6hb2] {Track 2}', 'Galleria/SW 9th Ave [nn9gmh]', 'Pioneer Square South [gbjqpy]', 'Yamhill District [aettp8]', 'Oak St/SW 1st Ave [whjz8m] {Track 2}', 'Old Town/Chinatown [hgpar5] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 1}', 'Convention Center [rz3jup] {Track 1}', 'NE 7th Ave [vmpa7n] {Track 1}', 'Lloyd Center/NE 11th Ave [vndeeb] {Track 1}', 'Hollywood/NE 42nd Ave [3qjuj7] {Track 1}', 'NE 60th Ave [r3vvja] {Track 2}', 'NE 82nd Ave [56g8yr] {Track 1}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}', 'Gateway North [ahzgv5] {Track 2}', 'Cascades [g4aaqs] {Track 2}', 'Mt. Hood Ave [99j9da] {Track 2}', 'Portland International Airport [xmdkpq] {Track 1}', 'Mt. Hood Ave [99j9da] {Track 1}', 'Cascades [g4aaqs] {Track 1}', 'Gateway North [ahzgv5] {Track 1}', 'Gateway North [ahzgv5] {Parkrose/Sumner Transit Center}', 'NE 82nd Ave [56g8yr] {Track 2}', 'NE 60th Ave [r3vvja] {Track 1}', 'Hollywood/NE 42nd Ave [3qjuj7] {Track 2}', 'Lloyd Center/NE 11th Ave [vndeeb] {Track 2}', 'NE 7th Ave [vmpa7n] {Track 2}', 'Convention Center [rz3jup] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 2}', 'Old Town/Chinatown [hgpar5] {Track 1}', 'Oak St/SW 1st Ave [whjz8m] {Track 1}', 'Morrison/SW 3rd Ave [awgfga]', 'Pioneer Square North [3nazrs]', 'Galleria/SW 10th Ave [t4wdk7]', 'Providence Park [au6hb2] {Track 1}', 'Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}'],
+        "Swap": [('Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Present +1'), ('Washington Park [6v3xun] {Track 1}', '~ TriMet / Red Line / Hillsboro - Airport / Present +2'), ('Sunset Transit Center [nq877f] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Present +3'), ('Beaverton Transit Center [j7dbu2] {Track 1}', '~ TriMet / Red Line / Hillsboro - Airport / Present +4'), ('Beaverton Central [ya8m5t] {Track 1}', '~ TriMet / Red Line / Hillsboro - Airport / Present +5'), ('Millikan Way [pmkdu7] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Present +6'), ('Beaverton Creek [qfrg8g] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Present +7'), ('Merlo Rd/SW 158th Ave [neawan] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Present +8'), ('Elmonica/SW 170th Ave [vwb6xs] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Present +9'), ('Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Present +10'), ('Quatama [t9e4rr] {Track 2}', '~ TriMet / Red Line / Hillsboro - Airport / Present +11'), ('Orenco [evh96g] {Track 1}', '~ TriMet / Red Line / Hillsboro - Airport / Present +12')],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +1": {
+        "F": ['Goose Hollow/SW Jefferson St [pj6sfq] {Track 2}', 'Washington Park [6v3xun] {Track 1}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +10": {
+        "F": ['Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}', 'Quatama [t9e4rr] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +11": {
+        "F": ['Quatama [t9e4rr] {Track 2}', 'Orenco [evh96g] {Track 1}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +12": {
+        "F": ['Orenco [evh96g] {Track 1}', 'Hawthorn Farm [55sqz2] {Track 1}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +2": {
+        "F": ['Washington Park [6v3xun] {Track 1}', 'Sunset Transit Center [nq877f] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +3": {
+        "F": ['Sunset Transit Center [nq877f] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 1}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +4": {
+        "F": ['Beaverton Transit Center [j7dbu2] {Track 1}', 'Beaverton Central [ya8m5t] {Track 1}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +5": {
+        "F": ['Beaverton Central [ya8m5t] {Track 1}', 'Millikan Way [pmkdu7] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +6": {
+        "F": ['Millikan Way [pmkdu7] {Track 2}', 'Beaverton Creek [qfrg8g] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +7": {
+        "F": ['Beaverton Creek [qfrg8g] {Track 2}', 'Merlo Rd/SW 158th Ave [neawan] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +8": {
+        "F": ['Merlo Rd/SW 158th Ave [neawan] {Track 2}', 'Elmonica/SW 170th Ave [vwb6xs] {Track 2}'],
+    },
+    "~ TriMet / Red Line / Hillsboro - Airport / Present +9": {
+        "F": ['Elmonica/SW 170th Ave [vwb6xs] {Track 2}', 'Willow Creek/SW 85th Ave Transit Center [vvh55d] {Track 2}'],
+    },
+    "~ TriMet / WES / Beaverton - Wilsonville / Fantasy": {
+        "F": ['Beaverton Transit Center [j7dbu2] {WES}', 'Hall/Nimbus [qd5fef]', 'Tigard Transit Center [wcxksy] {Track 1}', 'Tualatin [cur4cf]', 'Wilsonville [bzsx3j]', 'Tualatin [cur4cf]', 'Tigard Transit Center [wcxksy] {Track 2}'],
+        "Swap": [('Tigard Transit Center [wcxksy] {Track 2}', '~ TriMet / WES / Beaverton - Wilsonville / Fantasy +1')],
+    },
+    "~ TriMet / WES / Beaverton - Wilsonville / Fantasy +1": {
+        "F": ['Tigard Transit Center [wcxksy] {Track 2}', 'Hall/Nimbus [qd5fef]'],
+    },
+    "~ TriMet / WES / Beaverton - Wilsonville / Present": {
+        "F": ['Beaverton Transit Center [j7dbu2] {WES}', 'Hall/Nimbus [qd5fef]', 'Tigard Transit Center [wcxksy] {Track 1}', 'Tualatin [cur4cf]', 'Wilsonville [bzsx3j]', 'Tualatin [cur4cf]', 'Tigard Transit Center [wcxksy] {Track 2}'],
+        "Swap": [('Tigard Transit Center [wcxksy] {Track 2}', '~ TriMet / WES / Beaverton - Wilsonville / Present +1')],
+    },
+    "~ TriMet / WES / Beaverton - Wilsonville / Present +1": {
+        "F": ['Tigard Transit Center [wcxksy] {Track 2}', 'Hall/Nimbus [qd5fef]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy": {
+        "F": ['Clark College [xp9ygb]', 'Delta Park/Vanport [cxu4cf] {Track 1}', 'Kenton/North Denver Ave [es54wp] {Track 1}', 'North Lombard Transit Center [6fxr68] {Track 1}', 'Rosa Parks [b7ka4b] {Track 1}', 'North Killingsworth St [34p2nw] {Track 1}', 'North Prescott St [y8cfeb] {Track 1}', 'Overlook Park [eub3r3] {Track 1}', 'Albina/Mississippi [wfz4cz] {Track 1}', 'Interstate/Rose Quarter [aw36mq] {Track 1}', 'Union Station/NW 5th & Glisan [k4ex7b]', 'NW 5th & Couch [6fm33d]', 'SW 5th & Oak [bvdrj7]', 'Pioneer Place/SW 5th Ave [e2yexx]', 'City Hall/SW 5th & Jefferson [pasug5]', 'SW 5th & Montgomery [ybkwh7] {MAX}', 'PSU South/SW 5th & Jackson [g3m6kf]', 'Lincoln St/SW 3rd Ave [596m6d] {Track 1}', 'South Waterfront/South Moody [u7c4dq] {Track 2}', 'OMSI/SE Water [338bjn] {Track 1}', 'Clinton St/SE 12th Ave [57ymqp] {Track 1}', 'SE 17th Ave & Rhine St [3ra4tv] {Track 1}', 'SE 17th Ave & Holgate Blvd [d23ngh] {Track 1}', 'SE Bybee Blvd [3rcnab] {Track 1}', 'SE Tacoma/Johnson Creek [ys9kd5] {Track 1}', 'Milwaukie/Main St [8285pv] {Track 1}', 'SE Park Ave [dswn4k] {Track 1}', 'Milwaukie/Main St [8285pv] {Track 2}', 'SE Tacoma/Johnson Creek [ys9kd5] {Track 2}', 'SE Bybee Blvd [3rcnab] {Track 2}', 'SE 17th Ave & Holgate Blvd [d23ngh] {Track 2}', 'SE 17th Ave & Rhine St [3ra4tv] {Track 2}', 'Clinton St/SE 12th Ave [57ymqp] {Track 2}', 'OMSI/SE Water [338bjn] {Track 2}', 'South Waterfront/South Moody [u7c4dq] {Track 1}', 'Lincoln St/SW 3rd Ave [596m6d] {Track 2}', 'PSU South/SW 6th & College [bg5vcr]', 'PSU Urban Center/SW 6th & Montgomery [tdq7qe]', 'SW 6th & Madison [u3nhpu]', 'Pioneer Courthouse/SW 6th Ave [efx3zt]', 'SW 6th & Pine [8bkmud]', 'NW 6th & Davis [hz8p24]', 'Union Station/NW 6th & Hoyt [rcnm9g]', 'Interstate/Rose Quarter [aw36mq] {Track 2}', 'Albina/Mississippi [wfz4cz] {Track 2}', 'Overlook Park [eub3r3] {Track 2}', 'North Prescott St [y8cfeb] {Track 2}', 'North Killingsworth St [34p2nw] {Track 2}', 'Rosa Parks [b7ka4b] {Track 2}', 'North Lombard Transit Center [6fxr68] {Track 2}', 'Kenton/North Denver Ave [es54wp] {Track 2}', 'Delta Park/Vanport [cxu4cf] {Track 2}'],
+        "Swap": [('Clark College [xp9ygb]', '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +1'), ('Washington & 15th St [epjzaa]', '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +2'), ('Washington & Evergreen [7w758x]', '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +3'), ('W 6th St [ngbbf9] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +4'), ('Hayden Island [bgt732] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +5'), ('Delta Park/Vanport [cxu4cf] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +6'), ('Expo Center [5xg7v8] {Track 3}', '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +7'), ('Hayden Island [bgt732] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +8'), ('W 6th St [ngbbf9] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +9'), ('Broadway & Evergreen [ujetex]', '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +10')],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +1": {
+        "F": ['Clark College [xp9ygb]', 'Washington & 15th St [epjzaa]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +10": {
+        "F": ['Broadway & Evergreen [ujetex]', 'Broadway & 15th St [cgz83r]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +2": {
+        "F": ['Washington & 15th St [epjzaa]', 'Washington & Evergreen [7w758x]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +3": {
+        "F": ['Washington & Evergreen [7w758x]', 'W 6th St [ngbbf9] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +4": {
+        "F": ['W 6th St [ngbbf9] {Track 1}', 'Hayden Island [bgt732] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +5": {
+        "F": ['Hayden Island [bgt732] {Track 1}', 'Expo Center [5xg7v8] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +6": {
+        "F": ['Delta Park/Vanport [cxu4cf] {Track 2}', 'Expo Center [5xg7v8] {Track 3}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +7": {
+        "F": ['Expo Center [5xg7v8] {Track 3}', 'Hayden Island [bgt732] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +8": {
+        "F": ['Hayden Island [bgt732] {Track 2}', 'W 6th St [ngbbf9] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy +9": {
+        "F": ['W 6th St [ngbbf9] {Track 2}', 'Broadway & Evergreen [ujetex]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present": {
+        "F": ['Expo Center [5xg7v8] {Track 1}', 'Delta Park/Vanport [cxu4cf] {Track 1}', 'Kenton/North Denver Ave [es54wp] {Track 1}', 'North Lombard Transit Center [6fxr68] {Track 1}', 'Rosa Parks [b7ka4b] {Track 1}', 'North Killingsworth St [34p2nw] {Track 1}', 'North Prescott St [y8cfeb] {Track 1}', 'Overlook Park [eub3r3] {Track 1}'],
+        "Swap": [('Overlook Park [eub3r3] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +1'), ('Albina/Mississippi [wfz4cz] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +2'), ('Interstate/Rose Quarter [aw36mq] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +3'), ('Union Station/NW 5th & Glisan [k4ex7b]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +4'), ('NW 5th & Couch [6fm33d]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +5'), ('SW 5th & Oak [bvdrj7]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +6'), ('Pioneer Place/SW 5th Ave [e2yexx]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +7'), ('City Hall/SW 5th & Jefferson [pasug5]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +8'), ('SW 5th & Montgomery [ybkwh7] {MAX}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +9'), ('PSU South/SW 5th & Jackson [g3m6kf]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +10'), ('Lincoln St/SW 3rd Ave [596m6d] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +11'), ('South Waterfront/South Moody [u7c4dq] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +12'), ('OMSI/SE Water [338bjn] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +13'), ('Clinton St/SE 12th Ave [57ymqp] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +14'), ('SE 17th Ave & Rhine St [3ra4tv] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +15'), ('SE 17th Ave & Holgate Blvd [d23ngh] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +16'), ('SE Bybee Blvd [3rcnab] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +17'), ('SE Tacoma/Johnson Creek [ys9kd5] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +18'), ('Milwaukie/Main St [8285pv] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +19'), ('SE Park Ave [dswn4k] {Track 3}', 'SE Park Ave [dswn4k] {Track 1}'), ('SE Park Ave [dswn4k] {Track 3}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +20'), ('Milwaukie/Main St [8285pv] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +21'), ('SE Tacoma/Johnson Creek [ys9kd5] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +22'), ('SE Bybee Blvd [3rcnab] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +23'), ('SE 17th Ave & Holgate Blvd [d23ngh] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +24'), ('SE 17th Ave & Rhine St [3ra4tv] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +25'), ('Clinton St/SE 12th Ave [57ymqp] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +26'), ('OMSI/SE Water [338bjn] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +27'), ('South Waterfront/South Moody [u7c4dq] {Track 1}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +28'), ('Lincoln St/SW 3rd Ave [596m6d] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +29'), ('PSU South/SW 6th & College [bg5vcr]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +30'), ('PSU Urban Center/SW 6th & Montgomery [tdq7qe]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +31'), ('SW 6th & Madison [u3nhpu]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +32'), ('Pioneer Courthouse/SW 6th Ave [efx3zt]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +33'), ('SW 6th & Pine [8bkmud]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +34'), ('NW 6th & Davis [hz8p24]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +35'), ('Union Station/NW 6th & Hoyt [rcnm9g]', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +36'), ('Interstate/Rose Quarter [aw36mq] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +37'), ('Albina/Mississippi [wfz4cz] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +38'), ('Overlook Park [eub3r3] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +39'), ('North Prescott St [y8cfeb] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +40'), ('North Killingsworth St [34p2nw] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +41'), ('Rosa Parks [b7ka4b] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +42'), ('North Lombard Transit Center [6fxr68] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +43'), ('Kenton/North Denver Ave [es54wp] {Track 2}', '~ TriMet / Yellow Line / Expo Center - Downtown / Present +44')],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +1": {
+        "F": ['Overlook Park [eub3r3] {Track 1}', 'Albina/Mississippi [wfz4cz] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +10": {
+        "F": ['PSU South/SW 5th & Jackson [g3m6kf]', 'Lincoln St/SW 3rd Ave [596m6d] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +11": {
+        "F": ['Lincoln St/SW 3rd Ave [596m6d] {Track 1}', 'South Waterfront/South Moody [u7c4dq] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +12": {
+        "F": ['South Waterfront/South Moody [u7c4dq] {Track 2}', 'OMSI/SE Water [338bjn] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +13": {
+        "F": ['OMSI/SE Water [338bjn] {Track 1}', 'Clinton St/SE 12th Ave [57ymqp] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +14": {
+        "F": ['Clinton St/SE 12th Ave [57ymqp] {Track 1}', 'SE 17th Ave & Rhine St [3ra4tv] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +15": {
+        "F": ['SE 17th Ave & Rhine St [3ra4tv] {Track 1}', 'SE 17th Ave & Holgate Blvd [d23ngh] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +16": {
+        "F": ['SE 17th Ave & Holgate Blvd [d23ngh] {Track 1}', 'SE Bybee Blvd [3rcnab] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +17": {
+        "F": ['SE Bybee Blvd [3rcnab] {Track 1}', 'SE Tacoma/Johnson Creek [ys9kd5] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +18": {
+        "F": ['SE Tacoma/Johnson Creek [ys9kd5] {Track 1}', 'Milwaukie/Main St [8285pv] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +19": {
+        "F": ['Milwaukie/Main St [8285pv] {Track 1}', 'SE Park Ave [dswn4k] {Track 3}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +2": {
+        "F": ['Albina/Mississippi [wfz4cz] {Track 1}', 'Interstate/Rose Quarter [aw36mq] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +20": {
+        "F": ['SE Park Ave [dswn4k] {Track 3}', 'Milwaukie/Main St [8285pv] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +21": {
+        "F": ['Milwaukie/Main St [8285pv] {Track 2}', 'SE Tacoma/Johnson Creek [ys9kd5] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +22": {
+        "F": ['SE Tacoma/Johnson Creek [ys9kd5] {Track 2}', 'SE Bybee Blvd [3rcnab] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +23": {
+        "F": ['SE Bybee Blvd [3rcnab] {Track 2}', 'SE 17th Ave & Holgate Blvd [d23ngh] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +24": {
+        "F": ['SE 17th Ave & Holgate Blvd [d23ngh] {Track 2}', 'SE 17th Ave & Rhine St [3ra4tv] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +25": {
+        "F": ['SE 17th Ave & Rhine St [3ra4tv] {Track 2}', 'Clinton St/SE 12th Ave [57ymqp] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +26": {
+        "F": ['Clinton St/SE 12th Ave [57ymqp] {Track 2}', 'OMSI/SE Water [338bjn] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +27": {
+        "F": ['OMSI/SE Water [338bjn] {Track 2}', 'South Waterfront/South Moody [u7c4dq] {Track 1}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +28": {
+        "F": ['South Waterfront/South Moody [u7c4dq] {Track 1}', 'Lincoln St/SW 3rd Ave [596m6d] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +29": {
+        "F": ['Lincoln St/SW 3rd Ave [596m6d] {Track 2}', 'PSU South/SW 6th & College [bg5vcr]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +3": {
+        "F": ['Interstate/Rose Quarter [aw36mq] {Track 1}', 'Union Station/NW 5th & Glisan [k4ex7b]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +30": {
+        "F": ['PSU South/SW 6th & College [bg5vcr]', 'PSU Urban Center/SW 6th & Montgomery [tdq7qe]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +31": {
+        "F": ['PSU Urban Center/SW 6th & Montgomery [tdq7qe]', 'SW 6th & Madison [u3nhpu]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +32": {
+        "F": ['SW 6th & Madison [u3nhpu]', 'Pioneer Courthouse/SW 6th Ave [efx3zt]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +33": {
+        "F": ['Pioneer Courthouse/SW 6th Ave [efx3zt]', 'SW 6th & Pine [8bkmud]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +34": {
+        "F": ['SW 6th & Pine [8bkmud]', 'NW 6th & Davis [hz8p24]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +35": {
+        "F": ['NW 6th & Davis [hz8p24]', 'Union Station/NW 6th & Hoyt [rcnm9g]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +36": {
+        "F": ['Union Station/NW 6th & Hoyt [rcnm9g]', 'Interstate/Rose Quarter [aw36mq] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +37": {
+        "F": ['Interstate/Rose Quarter [aw36mq] {Track 2}', 'Albina/Mississippi [wfz4cz] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +38": {
+        "F": ['Albina/Mississippi [wfz4cz] {Track 2}', 'Overlook Park [eub3r3] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +39": {
+        "F": ['Overlook Park [eub3r3] {Track 2}', 'North Prescott St [y8cfeb] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +4": {
+        "F": ['Union Station/NW 5th & Glisan [k4ex7b]', 'NW 5th & Couch [6fm33d]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +40": {
+        "F": ['North Prescott St [y8cfeb] {Track 2}', 'North Killingsworth St [34p2nw] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +41": {
+        "F": ['North Killingsworth St [34p2nw] {Track 2}', 'Rosa Parks [b7ka4b] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +42": {
+        "F": ['Rosa Parks [b7ka4b] {Track 2}', 'North Lombard Transit Center [6fxr68] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +43": {
+        "F": ['North Lombard Transit Center [6fxr68] {Track 2}', 'Kenton/North Denver Ave [es54wp] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +44": {
+        "F": ['Kenton/North Denver Ave [es54wp] {Track 2}', 'Delta Park/Vanport [cxu4cf] {Track 2}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +5": {
+        "F": ['NW 5th & Couch [6fm33d]', 'SW 5th & Oak [bvdrj7]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +6": {
+        "F": ['SW 5th & Oak [bvdrj7]', 'Pioneer Place/SW 5th Ave [e2yexx]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +7": {
+        "F": ['Pioneer Place/SW 5th Ave [e2yexx]', 'City Hall/SW 5th & Jefferson [pasug5]'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +8": {
+        "F": ['City Hall/SW 5th & Jefferson [pasug5]', 'SW 5th & Montgomery [ybkwh7] {MAX}'],
+    },
+    "~ TriMet / Yellow Line / Expo Center - Downtown / Present +9": {
+        "F": ['SW 5th & Montgomery [ybkwh7] {MAX}', 'PSU South/SW 5th & Jackson [g3m6kf]'],
+    },
     "~ WCAA / ExpressTram / Detroit Airport / Fantasy": {
         "F": ['WCAA / ExpressTram / Detroit Airport'],
         "Swap": [('North Station [6cxmew]', '~ WCAA / ExpressTram / Detroit Airport / Fantasy +1'), ('Terminal Station [znrgre] {Track 1}', '~ WCAA / ExpressTram / Detroit Airport / Fantasy +2'), ('South Station [wfpdj3]', '~ WCAA / ExpressTram / Detroit Airport / Fantasy +3')],
@@ -17758,6 +19335,24 @@ Lines = {
             },
             "Present": {
                 "Lower - Upper": {'Mode': 'Peoplemover', 'Stations': '~ Getty Center / Tram / Lower - Upper / Present', 'Color': '#1A48B8', 'Alt': [['Lower Tram Station [aut97p] {Track 1}', 'Lower Tram Station [aut97p] {Track 2}']]},
+            },
+        },
+    },
+    "HOP": {
+        "L-Line": {
+            "Fantasy": {
+                "Downtown Loop": {'Mode': 'Streetcar', 'Stations': '~ HOP / L-Line / Downtown Loop / Fantasy', 'Color': '#D9AC2C'},
+            },
+            "Present": {
+                "Downtown Loop": {'Mode': 'Streetcar', 'Stations': '~ HOP / L-Line / Downtown Loop / Present', 'Color': '#D9AC2C'},
+            },
+        },
+        "M-Line": {
+            "Fantasy": {
+                "Intermodal Station - Burns Commons": {'Mode': 'Streetcar', 'Stations': '~ HOP / M-Line / Intermodal Station - Burns Commons / Fantasy', 'Color': '#478CCA'},
+            },
+            "Present": {
+                "Intermodal Station - Burns Commons": {'Mode': 'Streetcar', 'Stations': '~ HOP / M-Line / Intermodal Station - Burns Commons / Present', 'Color': '#478CCA'},
             },
         },
     },
@@ -18344,6 +19939,80 @@ Lines = {
             },
         },
     },
+    "TriMet": {
+        "A Loop": {
+            "Fantasy": {
+                "Clockwise": {'Mode': 'Streetcar', 'Stations': '~ TriMet / A Loop / Clockwise / Fantasy', 'Color': '#D72890'},
+            },
+            "Present": {
+                "Clockwise": {'Mode': 'Streetcar', 'Stations': '~ TriMet / A Loop / Clockwise / Present', 'Color': '#D72890'},
+            },
+        },
+        "B Loop": {
+            "Fantasy": {
+                "Counter-Clockwise": {'Mode': 'Streetcar', 'Stations': '~ TriMet / B Loop / Counter-Clockwise / Fantasy', 'Color': '#0393B6'},
+            },
+            "Present": {
+                "Counter-Clockwise": {'Mode': 'Streetcar', 'Stations': '~ TriMet / B Loop / Counter-Clockwise / Present', 'Color': '#0393B6'},
+            },
+        },
+        "Blue Line": {
+            "Fantasy": {
+                "Hillsboro - Gresham": {'Mode': 'Light Rail', 'Stations': '~ TriMet / Blue Line / Hillsboro - Gresham / Fantasy', 'Color': '#0069AA', 'Alt': [['Hatfield Government Center [uu8nw3] {Track 1}', 'Hatfield Government Center [uu8nw3] {Track 2}', 'Hatfield Government Center [uu8nw3] {Track 3}'], ['Beaverton Transit Center [j7dbu2] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 3}'], ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}'], ['Cleveland Ave [fe9hnf] {Track 1}', 'Cleveland Ave [fe9hnf] {Track 2}'], ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 3}'], ['Rose Quarter Transit Center [wdf9jj] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 3}']]},
+            },
+            "Present": {
+                "Hillsboro - Gresham": {'Mode': 'Light Rail', 'Stations': '~ TriMet / Blue Line / Hillsboro - Gresham / Present', 'Color': '#0069AA', 'Alt': [['Hatfield Government Center [uu8nw3] {Track 1}', 'Hatfield Government Center [uu8nw3] {Track 2}', 'Hatfield Government Center [uu8nw3] {Track 3}'], ['Beaverton Transit Center [j7dbu2] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 3}'], ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}'], ['Cleveland Ave [fe9hnf] {Track 1}', 'Cleveland Ave [fe9hnf] {Track 2}'], ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 3}'], ['Rose Quarter Transit Center [wdf9jj] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 3}']]},
+            },
+        },
+        "Green Line": {
+            "Fantasy": {
+                "Gateway - Clackamas": {'Mode': 'Light Rail', 'Stations': '~ TriMet / Green Line / Gateway - Clackamas / Fantasy', 'Color': '#008752', 'Alt': [['Clackamas Town Center [9xmabd] {Track 1}', 'Clackamas Town Center [9xmabd] {Track 2}']]},
+            },
+            "Present": {
+                "Gateway - Clackamas": {'Mode': 'Light Rail', 'Stations': '~ TriMet / Green Line / Gateway - Clackamas / Present', 'Color': '#008752', 'Alt': [['Clackamas Town Center [9xmabd] {Track 1}', 'Clackamas Town Center [9xmabd] {Track 2}']]},
+            },
+        },
+        "NS Line": {
+            "Fantasy": {
+                "North South Line": {'Mode': 'Streetcar', 'Stations': '~ TriMet / NS Line / North South Line / Fantasy', 'Color': '#90C245'},
+            },
+            "Present": {
+                "North South Line": {'Mode': 'Streetcar', 'Stations': '~ TriMet / NS Line / North South Line / Present', 'Color': '#90C245'},
+            },
+        },
+        "Orange Line": {
+            "Fantasy": {
+                "Milwaukie - Downtown": {'Mode': 'Light Rail', 'Stations': 'TriMet / Orange Line / Milwaukie - Downtown', 'Color': '#D05D15'},
+            },
+            "Present": {
+                "Milwaukie - Downtown": {'Mode': 'Light Rail', 'Stations': 'TriMet / Orange Line / Milwaukie - Downtown', 'Color': '#D05D15'},
+            },
+        },
+        "Red Line": {
+            "Fantasy": {
+                "Hillsboro - Airport": {'Mode': 'Light Rail', 'Stations': '~ TriMet / Red Line / Hillsboro - Airport / Fantasy', 'Color': '#D11241', 'Alt': [['Beaverton Transit Center [j7dbu2] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 3}'], ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}'], ['Portland International Airport [xmdkpq] {Track 1}', 'Portland International Airport [xmdkpq] {Track 2}'], ['Rose Quarter Transit Center [wdf9jj] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 3}'], ['Beaverton Transit Center [j7dbu2] {Track 1}', 'Beaverton Transit Center [j7dbu2] {Track 2}']]},
+            },
+            "Present": {
+                "Hillsboro - Airport": {'Mode': 'Light Rail', 'Stations': '~ TriMet / Red Line / Hillsboro - Airport / Present', 'Color': '#D11241', 'Alt': [['Beaverton Transit Center [j7dbu2] {Track 2}', 'Beaverton Transit Center [j7dbu2] {Track 3}'], ['Gateway/NE 99th Ave Transit Center [de5hzj] {Track 1}', 'Gateway/NE 99th Ave Transit Center [de5hzj] {Track 2}'], ['Portland International Airport [xmdkpq] {Track 1}', 'Portland International Airport [xmdkpq] {Track 2}'], ['Rose Quarter Transit Center [wdf9jj] {Track 2}', 'Rose Quarter Transit Center [wdf9jj] {Track 3}'], ['Beaverton Transit Center [j7dbu2] {Track 1}', 'Beaverton Transit Center [j7dbu2] {Track 2}']]},
+            },
+        },
+        "WES": {
+            "Fantasy": {
+                "Beaverton - Wilsonville": {'Mode': 'Heavy Rail', 'Stations': '~ TriMet / WES / Beaverton - Wilsonville / Fantasy', 'Color': '#0C4D8C'},
+            },
+            "Present": {
+                "Beaverton - Wilsonville": {'Mode': 'Heavy Rail', 'Stations': '~ TriMet / WES / Beaverton - Wilsonville / Present', 'Color': '#0C4D8C'},
+            },
+        },
+        "Yellow Line": {
+            "Fantasy": {
+                "Expo Center - Downtown": {'Mode': 'Light Rail', 'Stations': '~ TriMet / Yellow Line / Expo Center - Downtown / Fantasy', 'Color': '#FEC323', 'Alt': [['Expo Center [5xg7v8] {Track 1}', 'Expo Center [5xg7v8] {Track 2}'], ['SE Park Ave [dswn4k] {Track 1}', 'SE Park Ave [dswn4k] {Track 2}', 'SE Park Ave [dswn4k] {Track 3}']], 'Becomes': [('Union Station/NW 5th & Glisan [k4ex7b]', 'Orange Line'), ('PSU South/SW 6th & College [bg5vcr]', 'Yellow Line')], 'Name': 'Vancouver - Downtown'},
+            },
+            "Present": {
+                "Expo Center - Downtown": {'Mode': 'Light Rail', 'Stations': '~ TriMet / Yellow Line / Expo Center - Downtown / Present', 'Alt': [['Expo Center [5xg7v8] {Track 1}', 'Expo Center [5xg7v8] {Track 2}'], ['SE Park Ave [dswn4k] {Track 1}', 'SE Park Ave [dswn4k] {Track 2}', 'SE Park Ave [dswn4k] {Track 3}']], 'Color': '#FEC323', 'Becomes': [('Union Station/NW 5th & Glisan [k4ex7b]', 'Orange Line'), ('PSU South/SW 6th & College [bg5vcr]', 'Yellow Line')]},
+            },
+        },
+    },
     "WCAA": {
         "ExpressTram": {
             "Fantasy": {
@@ -18400,6 +20069,7 @@ Destinations = {
         '(GYY) Gary/Chicago International Airport': {"Location": (41.61774, -87.40842), "Exists": ['Present', 'Fantasy'], "Image": 'https://gary.capitalbnews.org/wp-content/uploads/2025/01/GaryChicagoInternationalAirport-scaled.jpg'},
         '(HAV) Habana José Martí International Airport': {"Location": (22.99779, -82.40767), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.havana-airport.org/wp-content/uploads/2019/09/3.jpg'},
         '(HOU) Houston William P. Hobby Airport': {"Location": (29.65413, -95.27659), "Exists": ['Present', 'Fantasy'], "Image": 'https://storage.googleapis.com/stateless-the-airchive/2023/05/IMG_5095-1.jpeg'},
+        '(HSV) Huntsville International Airport': {"Location": (34.63769, -86.77682), "Exists": ['Present', 'Fantasy'], "Image": 'https://tsaandtacos.com/wp-content/uploads/2022/06/HSV-airport.jpeg'},
         '(IAD) Washington Dulles International Airport': {"Location": (38.95271, -77.44846), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.axios.com/6VnwCcTisBIgMUAsvEESiBrEIlw=/2026/07/29/1785356871148.jpeg'},
         '(IAH) Houston George Bush Intercontinental Airport': {"Location": (29.98670, -95.33852), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2021/05/08-Houston-FIS-Arrivals-Oculus-to-Departures-Level-1900-x1270.jpg'},
         '(ICT) Wichita Dwight D. Eisenhower National Airport': {"Location": (37.65362, -97.43105), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/wichita/Airport0-b5dbbacf5056a36_b5dbbc45-5056-a36a-07a540237a46fbe7.jpg'},
@@ -18482,6 +20152,7 @@ Destinations = {
     },
     'Campuses': {
         'Adams State University': {"Location": (37.47427, -105.87985), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.adams.edu/wp-content/uploads/2018/09/adams-state-campus-viewbook.jpg'},
+        'Alabama A&M University': {"Location": (34.78338, -86.57210), "Exists": ['Present', 'Fantasy'], "Image": 'https://encyclopediaofalabama.org/wp-content/uploads/2023/04/Alabama-AM-entrance.jpg'},
         'American University': {"Location": (38.93801, -77.08892), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRllPb1-CKSK5NmxVKAW5YNIoQRfghRFnkauiw8LgTPABLtSB177ZES6PAE&s=10'},
         'Anne Arundel Community College': {"Location": (39.05013, -76.51396), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.aacc.edu/media/college/images/facilities/exterior/arnold-campus-aerial_D302416_c2_1200x600.jpg'},
         'Arizona State University': {"Location": (33.42299, -111.92783), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.studyabroadfoundation.org/sites/default/files/styles/hero_section_desktop/public/2022-07/Arizona_State_University_Content_019_0.jpg?h=fab29234&itok=5nvfbYks'},
@@ -18605,6 +20276,7 @@ Destinations = {
         'Minnesota State University, Mankato': {"Location": (44.14555, -93.99916), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.mnsu.edu/globalassets/maverick/visit-campus/on-campus-open-house/msu_fountain.jpg'},
         'Montana State University': {"Location": (45.66735, -111.05462), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.montana.edu/marketing/about-msu/history/images/campus-in-2020_1060x480.jpg'},
         'Montclair State University': {"Location": (40.86660, -74.19764), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBbKRnsvRbxvu4iV58VwUW9T-2BccqkJmgfpMamDx5An8BvHMXkm91H10&s=10'},
+        'Moorpark College': {"Location": (34.30156, -118.83640), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.moorparkcollege.edu/sites/default/files/styles/location/public/map-locations/MC%20Acad%20Ctr%20ext%201000x562.jpg?h=73545cb6&itok=n6FyjbXG'},
         'Morehouse College': {"Location": (33.74734, -84.41552), "Exists": ['Present', 'Fantasy'], "Image": 'https://morehouse.edu/hubfs/home_determine-more-1.jpg'},
         'Morgan State University': {"Location": (39.34379, -76.58438), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGxJqzAkz9MSllnkPxgXydhHxPTAijFod3yu8rzY2-3w&s=10'},
         'Morris Brown College': {"Location": (33.75493, -84.40858), "Stations": ['Vine City [97tdpp]'], "FutureStations": ['Vine City [97tdpp]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.gpb.org/sites/default/files/styles/flexheight/public/2020-08/fountainhall-1280x960.jpg?itok=VapfYgbq'},
@@ -18624,7 +20296,7 @@ Destinations = {
         'Oregon Health & Science University': {"Location": (45.49809, -122.68562), "Exists": ['Present', 'Fantasy'], "Image": 'https://iprsoftwaremedia.com/296/files/20180/Aerial%20Photogrpahy.jpg'},
         'Oregon State University': {"Location": (44.56180, -123.28226), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjhzsb45z98wqHSWg-uzWJNkhfv2br2i6we8UcgonOKWClzQzCLq7QB0Uy&s=10'},
         'Pasadena City College': {"Location": (34.14394, -118.11876), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.visitpasadena.com/imager/assets_simpleviewinc_com/simpleview/image/upload/crm/pasadenaca/Pasadena-City-College_38AFB336-D4C0-55FE-2C98539A73BE635F-38afab440cd1365_38afc888-f60b-df1e-6b97b4acc877face_e45adf5f6bc0c5c2a30a39868f44eab6.jpg'},
-        'Portland State University': {"Location": (45.51111, -122.68333), "Stations": ['PSU Urban Center/SW 6th & Montgomery [tdq7qe]', 'SW 5th & Montgomery [ybkwh7]'], "FutureStations": ['PSU Urban Center/SW 6th & Montgomery [tdq7qe]', 'SW 5th & Montgomery [ybkwh7]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIozElNrk_QKzP5ZWT3_3uDKK6KmlyBt1r1Cw4I-Kocb1zVnFqisYOiI&s=10'},
+        'Portland State University': {"Location": (45.51111, -122.68333), "Stations": ['PSU Urban Center [y834d9]', 'PSU Urban Center/SW 6th & Montgomery [tdq7qe]', 'SW 5th & Montgomery [ybkwh7]'], "FutureStations": ['PSU Urban Center [y834d9]', 'PSU Urban Center/SW 6th & Montgomery [tdq7qe]', 'SW 5th & Montgomery [ybkwh7]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIozElNrk_QKzP5ZWT3_3uDKK6KmlyBt1r1Cw4I-Kocb1zVnFqisYOiI&s=10'},
         'Princeton University': {"Location": (40.34309, -74.65507), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/24/5e/fa/caption.jpg?w=674&h=446&s=1'},
         'Purdue University': {"Location": (40.42370, -86.92119), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9_VYidI9MAAf2XdJXVJ1xWD72H4Yx237-ha3b7m6pq54Ean8GrdujMB4&s=10'},
         "Queen's University": {"Location": (44.22527, -76.49514), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCWYMGNs2n5mLg2ofckMiKNftix_8OapxJxrxKx1V4uoWQRW-hXKLL70nQ&s=10'},
@@ -18790,6 +20462,7 @@ Destinations = {
         'Université du Québec à Trois-Rivières': {"Location": (46.34712, -72.57651), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.uqtr.ca/u20-img/p-logement-et-residences/residence-uqtr.jpg'},
         'Valparaiso University': {"Location": (41.46393, -87.04388), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.valpo.edu/wp-content/uploads/2025/06/Campus-Fall-Aerial-2024-1024x611.webp'},
         'Vanderbilt University': {"Location": (36.14470, -86.80265), "Exists": ['Present', 'Fantasy'], "Image": 'https://admissions.vanderbilt.edu/wp-content/uploads/sites/4/2021/06/20181108JR003-scaled.jpg'},
+        'Ventura College': {"Location": (34.27724, -119.23240), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.venturacollege.edu/sites/default/files/styles/location/public/map-locations/VC%20-%20Admin%20FRONT%20ext%201000x562_0.jpg?h=73545cb6&itok=nQeOYSLt'},
         'Villanova University': {"Location": (40.03689, -75.34257), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEXZ8I-pP0BjLAPeXdBMN0y4PitTjo04ymRFrwh_W37BCxbrr8XeIB58ru&s=10'},
         'Vincennes University': {"Location": (38.68782, -87.52157), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.vinu.edu/_resources/images/campus-activity-photos/vincennes/One%20of%20Americas%20Most%20Historically%20Significant%20Universities.jpg'},
         'Virginia Polytechnic Institute': {"Location": (37.22838, -80.42341), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.cnn.com/api/v1/images/stellar/prod/200814210354-virginia-tech-campus-stock.jpg?q=w_1600,h_1068,x_0,y_0,c_fill/w_860'},
@@ -18819,6 +20492,7 @@ Destinations = {
         'Adirondack Bank Center': {"Location": (43.10495, -75.23340), "Exists": ['Present', 'Fantasy'], "Image": 'https://bloximages.chicago2.vip.townnews.com/romesentinel.com/content/tncms/assets/v3/editorial/8/3d/83d52374-1f4e-44b0-85ec-7f5e7f553884/69a1d5ac8755a.image.jpg?resize=1396%2C930'},
         'Agganis Arena': {"Location": (42.35219, -71.11770), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy-1mbxwJEtqAhAXj22d-DGcJSxCRGDoQiOorT-K1t4MyBdzlFgoXc6WRG&s=10'},
         'Al Lang Stadium': {"Location": (27.76810, -82.63308), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.coliseum-online.com/2026/01/Coliseum-GSVA-News-Al-Lang-Stadium-in-St-Petersburg-will-not-be-torn-down.webp'},
+        'Alabama A&M Event Center': {"Location": (34.78085, -86.58140), "Exists": ['Present', 'Fantasy'], "Image": 'https://archemydesign.com/app/uploads/2021/08/eventCenter2.png'},
         'Alamodome': {"Location": (29.41698, -98.47881), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.alamodome.com/assets/img/Alamodome-V2_856x560-456737df34.jpg'},
         'Alaska Airlines Arena': {"Location": (47.65206, -122.30214), "Stations": ['University of Washington [99k2rc]'], "FutureStations": ['University of Washington [99k2rc]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://archipedia-images.s3.amazonaws.com/full/WA-01-033-0085-12_001.jpg'},
         'Albertsons Stadium': {"Location": (43.60285, -116.19585), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.boisestate.edu/about/wp-content/uploads/sites/738/2026/03/Blue-Turf-Photo-3-1024x683.jpg'},
@@ -18938,6 +20612,7 @@ Destinations = {
         'Cotton Bowl Stadium': {"Location": (32.77961, -96.75958), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUCATlHpSAckIFqdICSf2o1scETd7Lr8RSBlOE_eZKR-wLK4IbLfaSSd2I&s=10'},
         'Covelli Centre': {"Location": (41.09625, -80.64798), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.jacmg.com/wp-content/uploads/2020/02/CovelliCentre.gif'},
         'Covenant Health Park': {"Location": (35.97243, -83.91479), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-tz2y5DXIiuS46rso47C13jm2kPdAfGhPEcKW2IaPG_Um9U3qvF6t4xe-&s=10'},
+        'Cramton Bowl': {"Location": (32.37952, -86.29302), "Exists": ['Present', 'Fantasy'], "Image": 'https://blog.sportsturf.net/hubfs/3-Mar-29-2023-06-19-01-5018-PM.png'},
         'Crisler Center': {"Location": (42.26504, -83.74666), "Exists": ['Present', 'Fantasy'], "Image": 'https://perkinswill.com/wp-content/uploads/2019/05/PDC-Exterior-795x564.jpg'},
         'Crypto.com Arena': {"Location": (34.04301, -118.26725), "Stations": ['Pico [7pjk4n]'], "FutureStations": ['Pico [7pjk4n]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://adn.harmanpro.com/news/news_photos/4284_1731525524/Crypto_Outside_original.jpg'},
         'Daikin Park': {"Location": (29.75720, -95.35525), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVKmNB3V1-nZ1XacuwFWWj5JzAxRo2MXaux1aKjR1ZdOP0XtyzzOYM9ng&s=10'},
@@ -19100,6 +20775,7 @@ Destinations = {
         'L&N Federal Credit Union Stadium': {"Location": (38.20591, -85.75879), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_XU3s6lq0889JCj739p1-zvDf2YZLpJOTGWmJhvvBCHNIGBdETxb3Sj7s&s=10'},
         'LA Memorial Coliseum': {"Location": (34.01366, -118.28783), "Stations": ['Expo Park/USC [xr3nn4]', 'Expo/Vermont [rq8w8r]'], "FutureStations": ['Expo Park/USC [xr3nn4]', 'Expo/Vermont [rq8w8r]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.lacoliseum.com/wp-content/uploads/news_05@2x.jpg'},
         'LaVell Edwards Stadium': {"Location": (40.25728, -111.65461), "Exists": ['Present', 'Fantasy'], "Image": 'https://byucougars.com/imgproxy/EXrL9DwAjfXBFu317IsmmKGrJg10iSusYTNexOPm83c/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2J5dWNvdWdhcnMtcHJvZC8yMDIzLzA3LzE4LzhpOXdkY05iQk5UbThNdG1HWVJpTEpCSFlBZkIwTXdpQXRoRUE2SlUucG5n.png'},
+        'Ladd-Peebles Stadium': {"Location": (30.67307, -88.07562), "Exists": ['Present', 'Fantasy'], "Image": 'https://stadiumconnection.com/simages/5208.jpg'},
         'Lambeau Field': {"Location": (44.50134, -88.06220), "Exists": ['Present', 'Fantasy'], "Image": 'https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/pxicaca3n8keqfihnwrn'},
         'Lamport Stadium': {"Location": (43.63898, -79.42323), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRj0dX5u2G64R6ysoH9yQvxDFtisRhlK2HmBuFyehNhM9mfj7sBD6v20&s=10'},
         'Lane Stadium': {"Location": (37.21998, -80.41806), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ87uNvCjGTybWQUne3X-zWSW4DrgYaBAllUu5kpZ44z33NF85MlsbsQqU&s=10'},
@@ -19110,6 +20786,7 @@ Destinations = {
         'Lawlor Events Center': {"Location": (39.54508, -119.81830), "Exists": ['Present', 'Fantasy'], "Image": 'https://media.eventective.com/3956751_lg.jpg'},
         "Lee's Family Forum": {"Location": (36.01921, -115.08135), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.cityofhenderson.com/home/showpublishedimage/12699/638478167878430000'},
         'Legacy Arena': {"Location": (33.52387, -86.81285), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV096U0_q1hWZtAG7xgqp4vRht-ocamdNuk5AgjL1czA&s=10'},
+        'Legion Field': {"Location": (33.51134, -86.84267), "Exists": ['Present', 'Fantasy'], "Image": 'https://bloximages.newyork1.vip.townnews.com/postandcourier.com/content/tncms/assets/v3/editorial/c/2a/c2a4d462-c310-11e6-8fad-c31e9960a6d5/585311287d566.image.jpg?resize=626%2C500'},
         'Lenovo Center': {"Location": (35.80329, -78.72169), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRojKkrMXUBwb3WW8O7AcyUmpsbW7b4EQvycfGKrS9JZcIokTcwUiYUXZk&s=10'},
         "Levi's Stadium": {"Location": (37.40331, -121.96937), "Exists": ['Present', 'Fantasy'], "Image": 'https://static1.squarespace.com/static/6284780465d33b5496b68ad2/628485c5b2722a7d5457f079/62e42d55d81d4d7dcd363be2/1771606214095/Levis+Stadium.jpg?format=1500w'},
         'Lexington SC Stadium': {"Location": (37.96032, -84.39201), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQobnldZAXNLr0l7tV6MV7ej_jCNbNdZvSZq_lVzh1jIhcfJiz5fd1AOxSx&s=10'},
@@ -19119,6 +20796,7 @@ Destinations = {
         'LoanDepot Park': {"Location": (25.77814, -80.21959), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/c_fit,w_1440,h_900/crm/miamifl/220303-loanDepot-park-003-2-_A242FF6E-A192-4B7E-A70FECE28E9D9649_799a8beb-c086-4dd3-b068a732233fabf7.jpg'},
         'Long Beach Convention and Entertainment Center': {"Location": (44.97801, -93.22806), "Stations": ['East Bank [d28j5d]', 'Stadium Village [cg8swq]'], "FutureStations": ['East Bank [d28j5d]', 'Stadium Village [cg8swq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgophersports.com%2Fimages%2F2023%2F3%2F15%2FFacility_19_Interior.jpg&width=540&type=webp'},
         'Los Angeles Convention Center': {"Location": (34.04032, -118.26956), "Stations": ['Pico [7pjk4n]'], "FutureStations": ['Pico [7pjk4n]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.dailynews.com/wp-content/uploads/2023/12/LDN-L-SB-SIGNS-0204-01.jpg?w=1600&resize=1600,900'},
+        'Louis Crews Stadium': {"Location": (34.78362, -86.57836), "Exists": ['Present', 'Fantasy'], "Image": 'https://aamusports.com/images/2023/8/26/Louis_Crews_rktfg.jpg'},
         'Louisville Slugger Field': {"Location": (38.25613, -85.74466), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkaiDyo6bY5kqjwkqZdvoj_fC3OEZtDsf4rVGn8XZFiXqgNg8N-2hN0rs&s=10'},
         'Lucas Oil Stadium': {"Location": (39.76010, -86.16388), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.adsttc.com/media/images/55e8/8c73/e258/46a8/1e00/0008/newsletter/09454_067.jpg?1441303659'},
         'Lumen Field': {"Location": (47.59515, -122.33163), "Stations": ['International District/Chinatown [wvs768]', 'Seattle King St Station [e9nwtv]'], "FutureStations": ['International District/Chinatown [wvs768]', 'Seattle King St Station [e9nwtv]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://static.clubs.nfl.com/image/private/t_landscape_tablet/seahawks/tldx20ompmg1lbzoavkp.jpg'},
@@ -19184,7 +20862,7 @@ Destinations = {
         'Oneok Field': {"Location": (36.16054, -95.98825), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/tulsa/ONEOK-Field-015e7f5a5056a36_015e85c6-5056-a36a-0a397ba430192f16.jpg'},
         'Oracle Park': {"Location": (37.77836, -122.38991), "Exists": ['Present', 'Fantasy'], "Image": 'https://populous.com/uploads/2018/01/GettyImages-1387843786-Do-not-use-after-31MAR2025.jpg'},
         'Orange County Convention Center': {"Location": (28.42471, -81.46993), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRal5um7U5bMuhVYR_GfMUvKDnYbml5-_JSSVevQ8kfoCXTNVhaY8uh9vw&s=10'},
-        'Oregon Convention Center': {"Location": (45.52853, -122.66300), "Stations": ['Convention Center [rz3jup]', 'Rose Quarter Transit Center [wdf9jj]'], "FutureStations": ['Convention Center [rz3jup]', 'Rose Quarter Transit Center [wdf9jj]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.oregonmetro.gov/sites/default/files/2025-09/oregon-convention-center-occ-exterior-towers-at-sunset.png'},
+        'Oregon Convention Center': {"Location": (45.52853, -122.66300), "Stations": ['Convention Center [rz3jup]', 'NE MLK & Hoyt [u9xdqd]', 'NE Oregon & Grand [c6ubvd]', 'Rose Quarter Transit Center [wdf9jj]'], "FutureStations": ['Convention Center [rz3jup]', 'NE MLK & Hoyt [u9xdqd]', 'NE Oregon & Grand [c6ubvd]', 'Rose Quarter Transit Center [wdf9jj]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.oregonmetro.gov/sites/default/files/2025-09/oregon-convention-center-occ-exterior-towers-at-sunset.png'},
         'Oriole Park at Camden Yards': {"Location": (39.28351, -76.62190), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmUG6mMZ_mww9GH1mpnXQcSBnCHJZEzSzysXiH8KxOE3n24Y-TSiPBPCOv&s=10'},
         'PNC Park': {"Location": (40.44746, -80.00716), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCVZhKWBudpTGOz4tBImt0NdRovQGJvSmGaFmydPaAag&s=10'},
         'PPG Paints Arena': {"Location": (40.43930, -79.98955), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRanoPYjp50rmPZkHvPwmBfDEBGoW1D02avjzNmRVcQp6ARIDgCj6esaTVc&s=10'},
@@ -19223,6 +20901,7 @@ Destinations = {
         'RGCU Field at Isotopes Park': {"Location": (35.06919, -106.62997), "Exists": ['Present', 'Fantasy'], "Image": 'https://suiteview.com/tour/isotopes/indexdata/thumbnail.jpg'},
         'Rate Field': {"Location": (41.83018, -87.63423), "Stations": ['35th St [3j82qp]', 'Sox-35th [9zp9xd]'], "FutureStations": ['35th St [3j82qp]', 'Sox-35th [9zp9xd]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://ballparkratings.com/wp-content/uploads/1-1-8-3.jpeg'},
         'Raymond James Stadium': {"Location": (27.97709, -82.50258), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHV_1Sy7VZW9dJ8NUiS4lqWur3ZvR2wOaPjpz-3bR7IgdlEGqdzchGD1o3&s=10'},
+        'Red Rocks Park and Amphitheatre': {"Location": (39.66553, -105.20521), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.redrocksonline.com/wp-content/uploads/2024/05/06100549/TurnpikeTroubadours_RRX2022_0515_200959-5502_ALIVECOVERAGE-1920x1280.jpg'},
         'Reed Arena': {"Location": (30.60600, -96.34623), "Exists": ['Present', 'Fantasy'], "Image": 'https://bloximages.chicago2.vip.townnews.com/myaggienation.com/content/tncms/assets/v3/editorial/b/54/b5410388-9a85-11e3-b3e9-001a4bcf887a/52179962170dd.image.jpg'},
         'Regions Field': {"Location": (33.50745, -86.81050), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/af/5a/98/regions-field.jpg?w=600&h=600&s=1'},
         'Reliant Astrodome': {"Location": (29.68499, -95.40777), "Exists": ['Present', 'Fantasy'], "Image": 'https://static2.gensler.com/uploads/image/96270/Astro-carnival_1738281756.jpg'},
@@ -19339,6 +21018,7 @@ Destinations = {
         'Victory Field': {"Location": (39.76474, -86.16867), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.axios.com/GUn0I3FFbEOj2Gd1iQYU2rV79IA=/0x0:1358x1358/1920x1920/2026/04/24/1777037168068.jpeg'},
         'Viejas Arena': {"Location": (32.77402, -117.07464), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQotMnLZ-8qoVDIVZDFT8wGOAC2bkhMzGNZUrAOqqD8ngxKjR1EFVCXzm6O&s=10'},
         'VisitLethbridge.com Arena': {"Location": (49.66688, -112.80546), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPnzzYro4KhReL8uNMZCs6luSAKsLl41aYHk22GIRFtg&s=10'},
+        'Von Braun Center': {"Location": (34.72699, -86.59089), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ttadLIomik_bhV-C82IjIduMih5BagkMbTxPMcFU-OrKIL9QMweSwdAU&s=10'},
         'WFCU Centre': {"Location": (42.31924, -82.92784), "Exists": ['Present', 'Fantasy'], "Image": 'https://wfcu-centre.com/images/uploads/b6a9fc34a411f2c228ec2ef121bfef9d.jpg'},
         'WakeMed Soccer Park': {"Location": (35.78617, -78.75430), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_utgUbyI0LvcQNzzawQVfiX6gtHVX85PspTgginqCyP6vTQa_w3UC5niX&s=10'},
         'Walter E. Washington Convention Center': {"Location": (38.90488, -77.02299), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/3/32/Walter_E._Washington_Convention_Center_-_November_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'},
