@@ -5438,7 +5438,7 @@ Stations = {
     "Fifth Ave [Trolley]": {'Location': (32.71676, -117.15970), 'Region': ['San Diego', 'California', 'USA']},
     "Fifth Street": {'Location': (25.76914, -80.19222), 'Region': ['Miami', 'Florida', 'USA']},
     "Figueroa": {'Location': (34.13781, -118.18826), 'Region': ['Los Angeles', 'California', 'USA']},
-    "Fillipinotown": {'Location': (34.07026, -118.26803), 'Region': ['Los Angeles', 'California', 'USA']},
+    "Filipinotown": {'Location': (34.07026, -118.26803), 'Region': ['Los Angeles', 'California', 'USA']},
     "Fillmore St": {'Location': (38.87378, -104.81959), 'Region': ['Colorado Springs', 'Colorado', 'USA']},
     "Fillmore [Metro]": {'Location': (34.13352, -118.14812), 'Region': ['Pasadena', 'California', 'USA']},
     "Fillmore [Metrolink]": {'Location': (34.39925, -118.91047), 'Region': ['Fillmore', 'California', 'USA']},
@@ -18571,7 +18571,7 @@ Segments = {
         "F": ['Glendora Ave', 'West Covina', '[X] Los Angeles I-10 E', '[X] Los Angeles I-10 W', 'Francisquito Ave', 'Baldwin Park Medical Center', 'Five Points [Los Angeles]', 'Garvey/Peck', 'Garvey/Santa Anita', 'Garvey/Rosemead', 'Garvey/San Gabriel', 'Garvey/New', 'Garvey/Garfield', 'Garvey/Atlantic', 'Cal State LA', 'Soto St', '[X] Los Angeles Taylor Junction', 'Los Angeles Union Station {X}', 'Toy District', 'Gallery Row', 'Santee Alley', 'South Park [Los Angeles]', 'Pico-Union {X}', 'Pico/Vermont', 'Pico/Normandie', 'Pico/Western', 'Pico/Arlington', 'Midtown Crossing {X}', 'Venice/Hauser', 'Venice/La Cienega', 'Culver City {X}', 'Venice/Hughes', 'Venice/Overland', 'Sepulveda/Venice {X}', 'Venice/Centinela', 'Venice/Lincoln {X}', 'Venice/Abbot Kinney', 'Venice/Pacific'],
     },
     "Los Angeles Subway (Westlake - Montrose)": {
-        "F": ['Westlake/MacArthur Park {V}', 'Fillipinotown', 'Echo Park', 'Reservoir [Los Angeles]', 'Glendale Metrolink', 'Chevy Chase [V]', 'Glendale/Colorado', 'Glendale Community College', 'Montrose [CA]'],
+        "F": ['Westlake/MacArthur Park {V}', 'Filipinotown', 'Echo Park', 'Reservoir [Los Angeles]', 'Glendale Metrolink', 'Chevy Chase [V]', 'Glendale/Colorado', 'Glendale Community College', 'Montrose [CA]'],
     },
     "Los Angeles Subway (Westlake - Port of LA)": {
         "F": ['Los Angeles Subway (Westlake - Torrance)', 'Western/Carson', 'Western/Sepulveda', 'Western/Lomita', 'Western/PCH', 'Western/Palos Verdes', 'Western/Westmont', 'Peck Park', 'LCSP Medical Center', '6th/Gaffey', 'Downtown San Pedro', 'Port of LA'],

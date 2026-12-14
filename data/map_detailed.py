@@ -498,6 +498,13 @@ Stations = {
             'Track 2': {'Location': (34.03800, -118.22887), 'Span': [(34.03726, -118.22869), (34.03874, -118.22903)]},
         },
     },
+    "6th/Gaffney [mvc3nk]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.73880, -118.29224), 'Span': [(33.73880, -118.29270), (33.73880, -118.29178)]},
+            'Track 2': {'Location': (33.73876, -118.29224), 'Span': [(33.73877, -118.29270), (33.73876, -118.29178)]},
+        },
+    },
     "75th St (Grand Crossing) [fpdh8x]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -684,6 +691,13 @@ Stations = {
             'Track 2': {'Location': (34.13678, -117.89170), 'Span': [(34.13673, -117.89214), (34.13683, -117.89126)]},
         },
     },
+    "Acworth [fybt8f]": {
+        'Region': ['Acworth', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.06624, -84.67728), 'Span': [(34.06602, -84.67681), (34.06646, -84.67776)]},
+            'Track 2': {'Location': (34.06628, -84.67726), 'Span': [(34.06606, -84.67678), (34.06650, -84.67773)]},
+        },
+    },
     "Adams/Wabash [7bmcyv]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -722,6 +736,15 @@ Stations = {
             'Track 2': {'Location': (36.06867, -115.14730), 'Span': [(36.06848, -115.14650), (36.06887, -115.14810)]},
             'Track 3': {'Location': (36.06856, -115.14737), 'Airport': None, 'Span': [(36.06821, -115.14751), (36.06890, -115.14723)]},
             'Track 4': {'Location': (36.06854, -115.14733), 'Airport': None, 'Span': [(36.06820, -115.14746), (36.06889, -115.14719)]},
+        },
+    },
+    "Airport West [h7cn2q]": {
+        'Airport': 'True', 'Region': ['College Park', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.64397, -84.45262), 'Airport': 'True', 'Span': [(33.64344, -84.45328), (33.64450, -84.45196)]},
+            'Track 2': {'Location': (33.64394, -84.45259), 'Airport': 'True', 'Span': [(33.64341, -84.45325), (33.64447, -84.45193)]},
+            'Track 3': {'Location': (33.64359, -84.45271), 'Airport': None, 'Span': [(33.64329, -84.45232), (33.64390, -84.45311)]},
+            'Track 4': {'Location': (33.64362, -84.45269), 'Airport': None, 'Span': [(33.64331, -84.45230), (33.64394, -84.45307)]},
         },
     },
     "Airport [c7gn2n]": {
@@ -913,6 +936,17 @@ Stations = {
             'Track 2': {'Location': (41.91795, -87.65257), 'Span': [(41.91738, -87.65255), (41.91853, -87.65259)]},
         },
     },
+    "Armour Yards [ymc74y]": {
+        'Region': ['Atlanta', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.81562, -84.37362), 'Span': [(33.81492, -84.37421), (33.81632, -84.37304)]},
+            'Track 2': {'Location': (33.81559, -84.37357), 'Span': [(33.81489, -84.37417), (33.81629, -84.37298)]},
+            'Track 3': {'Location': (33.81671, -84.37338), 'Span': [(33.81611, -84.37374), (33.81734, -84.37308)]},
+            'Track 4': {'Location': (33.81670, -84.37333), 'Span': [(33.81610, -84.37371), (33.81732, -84.37304)]},
+            'Track 5': {'Location': (33.81529, -84.37326), 'Span': [(33.81518, -84.37246), (33.81538, -84.37407)]},
+            'Track 6': {'Location': (33.81533, -84.37326), 'Span': [(33.81522, -84.37246), (33.81542, -84.37406)]},
+        },
+    },
     "Armour [ueffgm]": {
         'Region': ['Kansas City', 'Missouri', 'USA'],
         'Platforms': {
@@ -990,6 +1024,15 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.77900, -87.66406), 'Span': [(41.77898, -87.66501), (41.77901, -87.66310)]},
             'Track 2': {'Location': (41.77890, -87.66405), 'Span': [(41.77889, -87.66501), (41.77892, -87.66310)]},
+        },
+    },
+    "Atlanta Central Station [2264cj]": {
+        'Major': True, 'Region': ['Atlanta', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.75526, -84.39736), 'Span': [(33.75391, -84.39730), (33.75660, -84.39742)]},
+            'Track 2': {'Location': (33.75526, -84.39727), 'Span': [(33.75391, -84.39720), (33.75661, -84.39732)]},
+            'Track 3': {'Location': (33.75526, -84.39717), 'Span': [(33.75391, -84.39710), (33.75661, -84.39722)]},
+            'Track 4': {'Location': (33.75527, -84.39707), 'Span': [(33.75392, -84.39701), (33.75661, -84.39713)]},
         },
     },
     "Atlanta [cawjry]": {
@@ -1149,6 +1192,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (33.92350, -116.87798), 'Span': [(33.92350, -116.87879), (33.92350, -116.87717)]},
             'Track 2': {'Location': (33.92345, -116.87798), 'Span': [(33.92345, -116.87879), (33.92345, -116.87717)]},
+        },
+    },
+    "Barretts Pkwy [7f2xcy]": {
+        'Region': ['Marietta', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.98408, -84.60766), 'Span': [(33.98354, -84.60717), (33.98462, -84.60814)]},
+            'Track 2': {'Location': (33.98411, -84.60762), 'Span': [(33.98357, -84.60713), (33.98465, -84.60810)]},
         },
     },
     "Barrington [dv9j7a]": {
@@ -1350,6 +1400,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.95692, -87.94137), 'Span': [(41.95676, -87.94031), (41.95708, -87.94242)]},
             'Track 2': {'Location': (41.95696, -87.94139), 'Span': [(41.95680, -87.94032), (41.95712, -87.94246)]},
+        },
+    },
+    "Berkeley Lake [u7uyrt]": {
+        'Region': ['Duluth', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.98014, -84.16105), 'Span': [(33.97971, -84.16168), (33.98058, -84.16043)]},
+            'Track 2': {'Location': (33.98011, -84.16102), 'Span': [(33.97967, -84.16164), (33.98054, -84.16040)]},
         },
     },
     "Berkeley [j2mmgt]": {
@@ -1641,6 +1698,13 @@ Stations = {
             'Track 2': {'Location': (36.15913, -115.26137), 'Span': [(36.15913, -115.26093), (36.15913, -115.26182)]},
         },
     },
+    "Buford [9n9thc]": {
+        'Region': ['Buford', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.12170, -84.00413), 'Span': [(34.12130, -84.00478), (34.12211, -84.00348)]},
+            'Track 2': {'Location': (34.12167, -84.00410), 'Span': [(34.12127, -84.00475), (34.12208, -84.00345)]},
+        },
+    },
     "Burbank Airport-North [6sfqm9]": {'Location': (34.20650, -118.35014), 'Airport': 'True', 'Region': ['Burbank', 'California', 'USA'], 'Span': [(34.20727, -118.35127), (34.20573, -118.34901)]},
     "Burbank Airport-South [vx266j]": {
         'Airport': 'True', 'Region': ['Burbank', 'California', 'USA'],
@@ -1763,9 +1827,23 @@ Stations = {
             'Track 2': {'Location': (39.27912, -89.88945), 'Span': [(39.27869, -89.88974), (39.27955, -89.88916)]},
         },
     },
+    "Carlsbad Poinsettia [tdhp45]": {
+        'Region': ['Carlsbad', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.10847, -117.31905), 'Span': [(33.10719, -117.31845), (33.10974, -117.31966)]},
+            'Track 2': {'Location': (33.10849, -117.31900), 'Span': [(33.10721, -117.31840), (33.10976, -117.31961)]},
+        },
+    },
     "Carnegie at Spring [65qfed]": {'Location': (33.75951, -84.38967), 'Region': ['Atlanta', 'Georgia', 'USA'], 'Span': [(33.75944, -84.38959), (33.75959, -84.38975)]},
     "Carpinteria [rpfek2]": {'Location': (34.39661, -119.52309), 'Region': ['Carpinteria', 'California', 'USA'], 'Span': [(34.39744, -119.52378), (34.39579, -119.52239)]},
     "Carroll Ave [wpurrp]": {'Location': (41.71331, -86.86755), 'Region': ['Michigan City', 'Indiana', 'USA'], 'Span': [(41.71331, -86.86807), (41.71328, -86.86704)]},
+    "Cartersville [8qg74n]": {
+        'Region': ['Cartersville', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.16686, -84.79619), 'Span': [(34.16623, -84.79591), (34.16749, -84.79650)]},
+            'Track 2': {'Location': (34.16688, -84.79615), 'Span': [(34.16625, -84.79586), (34.16750, -84.79645)]},
+        },
+    },
     "Cary [cfsjr2]": {
         'Region': ['Cary', 'Illinois', 'USA'],
         'Platforms': {
@@ -1816,6 +1894,13 @@ Stations = {
         },
     },
     "Centennial Olympic Park [pew2ta]": {'Location': (33.75939, -84.39202), 'Region': ['Atlanta', 'Georgia', 'USA'], 'Span': [(33.75929, -84.39202), (33.75949, -84.39202)]},
+    "Centennial Place [kqcc35]": {
+        'Region': ['Atlanta', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.77060, -84.40009), 'Span': [(33.77009, -84.39955), (33.77102, -84.40072)]},
+            'Track 2': {'Location': (33.77063, -84.40006), 'Span': [(33.77012, -84.39953), (33.77105, -84.40069)]},
+        },
+    },
     "Centennial [bvwam6]": {
         'Region': ['North Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -1940,6 +2025,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.25307, -118.59956), 'Span': [(34.25235, -118.59956), (34.25379, -118.59956)]},
             'Track 2': {'Location': (34.25297, -118.59950), 'Span': [(34.25235, -118.59950), (34.25359, -118.59950)]},
+        },
+    },
+    "Chevy Chase [j34792]": {
+        'Region': ['Glendale', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.13342, -118.25474), 'Span': [(34.13305, -118.25486), (34.13379, -118.25462)]},
+            'Track 2': {'Location': (34.13341, -118.25469), 'Span': [(34.13304, -118.25481), (34.13378, -118.25458)]},
         },
     },
     "Cheyenne [bjbypf]": {
@@ -2378,6 +2470,13 @@ Stations = {
             'Track 2': {'Location': (38.63024, -90.18935), 'Span': [(38.63019, -90.18910), (38.63029, -90.18960)]},
         },
     },
+    "Cooks Crossing [3nwxnu]": {
+        'Region': ['College Park', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.62730, -84.47341), 'Span': [(33.62683, -84.47399), (33.62777, -84.47283)]},
+            'Track 2': {'Location': (33.62727, -84.47338), 'Span': [(33.62681, -84.47396), (33.62774, -84.47280)]},
+        },
+    },
     "Coon Rapids-Riverdale [kxrbtw]": {
         'Region': ['Coon Rapids', 'Minnesota', 'USA'],
         'Platforms': {
@@ -2487,6 +2586,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.02784, -118.38890), 'Span': [(34.02780, -118.38845), (34.02788, -118.38935)]},
             'Track 2': {'Location': (34.02793, -118.38889), 'Span': [(34.02788, -118.38844), (34.02797, -118.38933)]},
+        },
+    },
+    "Cumberland Mall [rh8eks]": {
+        'Region': ['Vinings', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.87856, -84.47163), 'Span': [(33.87823, -84.47092), (33.87890, -84.47233)]},
+            'Track 2': {'Location': (33.87860, -84.47160), 'Span': [(33.87827, -84.47089), (33.87893, -84.47231)]},
         },
     },
     "Cumberland [4dbhzq]": {
@@ -2756,6 +2862,8 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (33.90306, -84.28026), 'Span': [(33.90251, -84.28100), (33.90359, -84.27951)]},
             'Track 2': {'Location': (33.90298, -84.28017), 'Span': [(33.90243, -84.28091), (33.90351, -84.27943)]},
+            'Track 3': {'Location': (33.90396, -84.27947), 'Span': [(33.90352, -84.28008), (33.90440, -84.27885)]},
+            'Track 4': {'Location': (33.90393, -84.27944), 'Span': [(33.90349, -84.28005), (33.90437, -84.27882)]},
         },
     },
     "Douglas [vt22q5]": {
@@ -2794,6 +2902,13 @@ Stations = {
             'Track 2': {'Location': (34.17892, -118.31263), 'Span': [(34.17830, -118.31181), (34.17955, -118.31344)]},
         },
     },
+    "Downtown Duluth [3j8mcr]": {
+        'Region': ['Duluth', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.00202, -84.14493), 'Span': [(34.00153, -84.14548), (34.00250, -84.14435)]},
+            'Track 2': {'Location': (34.00199, -84.14489), 'Span': [(34.00150, -84.14544), (34.00247, -84.14432)]},
+        },
+    },
     "Downtown Golden [5j8ffd]": {'Location': (39.75948, -105.22447), 'Region': ['Golden', 'Colorado', 'USA'], 'Span': [(39.75933, -105.22476), (39.75964, -105.22418)]},
     "Downtown Hopkins [gzd7g5]": {
         'Region': ['Hopkins', 'Minnesota', 'USA'],
@@ -2816,6 +2931,13 @@ Stations = {
             'Track 2': {'Location': (33.76801, -118.19296), 'Span': [(33.76801, -118.19333), (33.76801, -118.19259)]},
         },
     },
+    "Downtown Marietta [z3gs8v]": {
+        'Region': ['Marietta', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.95411, -84.55115), 'Span': [(33.95343, -84.55116), (33.95478, -84.55113)]},
+            'Track 2': {'Location': (33.95411, -84.55110), 'Span': [(33.95343, -84.55112), (33.95478, -84.55109)]},
+        },
+    },
     "Downtown Perris [h8jsnf]": {'Location': (33.78421, -117.22939), 'Region': ['Perris', 'California', 'USA'], 'Span': [(33.78543, -117.22928), (33.78298, -117.22950)]},
     "Downtown Redmond [szmm4e]": {
         'Region': ['Redmond', 'Washington', 'USA'],
@@ -2824,11 +2946,25 @@ Stations = {
             'Track 2': {'Location': (47.67171, -122.11850), 'Span': [(47.67154, -122.11778), (47.67188, -122.11922)]},
         },
     },
+    "Downtown Redondo Beach [ux44q9]": {
+        'Region': ['Redondo Beach', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.83798, -118.38563), 'Span': [(33.83796, -118.38517), (33.83799, -118.38609)]},
+            'Track 2': {'Location': (33.83802, -118.38563), 'Span': [(33.83800, -118.38517), (33.83803, -118.38609)]},
+        },
+    },
     "Downtown Robbinsdale [5vu6rm]": {
         'Region': ['Robbinsdale', 'Minnesota', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (45.02882, -93.33431), 'Span': [(45.02853, -93.33399), (45.02910, -93.33464)]},
             'Track 2': {'Location': (45.02880, -93.33436), 'Span': [(45.02851, -93.33404), (45.02908, -93.33468)]},
+        },
+    },
+    "Downtown San Pedro [aypmd3]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.73890, -118.28423), 'Span': [(33.73889, -118.28377), (33.73890, -118.28469)]},
+            'Track 2': {'Location': (33.73894, -118.28423), 'Span': [(33.73893, -118.28377), (33.73894, -118.28469)]},
         },
     },
     "Downtown Santa Monica [5xd6k7]": {
@@ -2846,6 +2982,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (36.15543, -115.33072), 'Span': [(36.15507, -115.33071), (36.15579, -115.33072)]},
             'Track 2': {'Location': (36.15543, -115.33067), 'Span': [(36.15507, -115.33066), (36.15579, -115.33067)]},
+        },
+    },
+    "Downtown Torrance [cttytj]": {
+        'Region': ['Torrance', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.83772, -118.31853), 'Span': [(33.83744, -118.31822), (33.83800, -118.31884)]},
+            'Track 2': {'Location': (33.83775, -118.31850), 'Span': [(33.83747, -118.31819), (33.83803, -118.31881)]},
         },
     },
     "Downtown Westminster [6b4tdj]": {
@@ -3039,6 +3182,20 @@ Stations = {
             'Track 2': {'Location': (41.61203, -87.47971), 'Span': [(41.61133, -87.47825), (41.61272, -87.48118)]},
         },
     },
+    "East Duluth [ewzys2]": {
+        'Region': ['Duluth', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.02319, -84.11279), 'Span': [(34.02284, -84.11349), (34.02353, -84.11208)]},
+            'Track 2': {'Location': (34.02315, -84.11276), 'Span': [(34.02281, -84.11346), (34.02349, -84.11206)]},
+        },
+    },
+    "East Fairburn [3em9q8]": {
+        'Region': ['Fairburn', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.54577, -84.54344), 'Span': [(33.54514, -84.54315), (33.54640, -84.54373)]},
+            'Track 2': {'Location': (33.54578, -84.54340), 'Span': [(33.54515, -84.54311), (33.54641, -84.54368)]},
+        },
+    },
     "East LA Civic Center [y9bn8b]": {
         'Region': ['East Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -3079,6 +3236,10 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (33.67707, -84.44074), 'Span': [(33.67631, -84.44100), (33.67784, -84.44048)]},
             'Track 2': {'Location': (33.67704, -84.44062), 'Span': [(33.67628, -84.44088), (33.67781, -84.44036)]},
+            'Track 3': {'Location': (33.67845, -84.43955), 'Span': [(33.67778, -84.43942), (33.67911, -84.43967)]},
+            'Track 4': {'Location': (33.67845, -84.43950), 'Span': [(33.67779, -84.43937), (33.67912, -84.43962)]},
+            'Track 5': {'Location': (33.67847, -84.43940), 'Span': [(33.67780, -84.43927), (33.67913, -84.43953)]},
+            'Track 6': {'Location': (33.67847, -84.43936), 'Span': [(33.67781, -84.43923), (33.67914, -84.43949)]},
         },
     },
     "East Riverfront [9atd9r]": {
@@ -3112,6 +3273,13 @@ Stations = {
         },
     },
     "Eau Claire [zzxu6q]": {'Location': (44.81694, -91.49658), 'Region': ['Eau Claire', 'Wisconsin', 'USA'], 'Span': [(44.81695, -91.49579), (44.81694, -91.49738)]},
+    "Echo Park [vcgqzw]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.07755, -118.26356), 'Span': [(34.07722, -118.26377), (34.07789, -118.26335)]},
+            'Track 2': {'Location': (34.07754, -118.26351), 'Span': [(34.07720, -118.26372), (34.07788, -118.26330)]},
+        },
+    },
     "Edgebrook [hjrnd6]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -3224,6 +3392,7 @@ Stations = {
             'Track 2': {'Location': (39.74348, -105.01312), 'Span': [(39.74343, -105.01253), (39.74353, -105.01371)]},
         },
     },
+    "Encinitas [bzn8gt]": {'Location': (33.04702, -117.29318), 'Region': ['Encinitas', 'California', 'USA'], 'Span': [(33.04618, -117.29306), (33.04786, -117.29330)]},
     "Encore [qjxxp4]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
@@ -3365,6 +3534,8 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.01823, -118.29077), 'Span': [(34.01823, -118.29032), (34.01823, -118.29122)]},
             'Track 2': {'Location': (34.01828, -118.29257), 'Span': [(34.01828, -118.29211), (34.01828, -118.29303)]},
+            'Track 3': {'Location': (34.01837, -118.29160), 'Span': [(34.01799, -118.29160), (34.01875, -118.29160)]},
+            'Track 4': {'Location': (34.01837, -118.29155), 'Span': [(34.01799, -118.29155), (34.01875, -118.29155)]},
         },
     },
     "Expo/Western [prjs3u]": {
@@ -3375,6 +3546,13 @@ Stations = {
         },
     },
     "F Gates & International Terminal [3tw8ja]": {'Location': (33.64060, -84.42106), 'Region': ['College Park', 'Georgia', 'USA'], 'Span': [(33.64051, -84.42082), (33.64069, -84.42131)]},
+    "Fair Oaks [ed5q7x]": {
+        'Region': ['Fair Oaks', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.92073, -84.54223), 'Span': [(33.92009, -84.54200), (33.92139, -84.54240)]},
+            'Track 2': {'Location': (33.92074, -84.54219), 'Span': [(33.92010, -84.54195), (33.92140, -84.54236)]},
+        },
+    },
     "Fairfax/Beverly [h78wkd]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -3424,6 +3602,13 @@ Stations = {
             'Track 2': {'Location': (33.97517, -118.33621), 'Span': [(33.97499, -118.33658), (33.97534, -118.33584)]},
         },
     },
+    "Falcon Field Airport [yrn9tq]": {
+        'Region': ['Peachtree City', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.35942, -84.56516), 'Span': [(33.35878, -84.56493), (33.36007, -84.56539)]},
+            'Track 2': {'Location': (33.35943, -84.56511), 'Span': [(33.35879, -84.56488), (33.36008, -84.56534)]},
+        },
+    },
     "Fargo [j58p59]": {'Location': (46.88119, -96.78620), 'Region': ['Fargo', 'North Dakota', 'USA'], 'Span': [(46.88119, -96.78485), (46.88118, -96.78755)]},
     "Farmdale [dwbnqv]": {
         'Region': ['Los Angeles', 'California', 'USA'],
@@ -3459,6 +3644,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (42.36123, -83.06738), 'Span': [(42.36113, -83.06731), (42.36134, -83.06744)]},
             'Track 2': {'Location': (42.36086, -83.06686), 'Span': [(42.36073, -83.06677), (42.36098, -83.06694)]},
+        },
+    },
+    "Filipinotown [zrcedf]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.07023, -118.26810), 'Span': [(34.06989, -118.26831), (34.07057, -118.26788)]},
+            'Track 2': {'Location': (34.07021, -118.26806), 'Span': [(34.06988, -118.26827), (34.07055, -118.26784)]},
         },
     },
     "Fillmore [unbn9r]": {
@@ -3721,6 +3913,7 @@ Stations = {
             'Track 2': {'Location': (33.64378, -84.45663), 'Span': [(33.64341, -84.45698), (33.64415, -84.45629)]},
         },
     },
+    "Gainesville [9vyzc6]": {'Location': (34.28845, -83.81976), 'Region': ['Gainesville', 'Georgia', 'USA'], 'Span': [(34.28903, -83.81904), (34.28786, -83.82049)]},
     "Galesburg [c9canp]": {
         'Region': ['Galesburg', 'Illinois', 'USA'],
         'Platforms': {
@@ -3849,11 +4042,32 @@ Stations = {
             'Track 2': {'Location': (42.13577, -87.75837), 'Span': [(42.13513, -87.75784), (42.13641, -87.75891)]},
         },
     },
+    "Glendale Community College [9b95vv]": {
+        'Region': ['Glendale', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.16606, -118.23126), 'Span': [(34.16576, -118.23154), (34.16636, -118.23097)]},
+            'Track 2': {'Location': (34.16603, -118.23122), 'Span': [(34.16573, -118.23150), (34.16633, -118.23093)]},
+        },
+    },
+    "Glendale Station [es5u7q]": {
+        'Region': ['Glendale', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.12242, -118.25718), 'Span': [(34.12205, -118.25728), (34.12279, -118.25707)]},
+            'Track 2': {'Location': (34.12241, -118.25713), 'Span': [(34.12204, -118.25724), (34.12278, -118.25702)]},
+        },
+    },
     "Glendale [uk8g9s]": {
         'Region': ['Glendale', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (34.12402, -118.25962), 'Span': [(34.12291, -118.25861), (34.12518, -118.26055)]},
             'Track 2': {'Location': (34.12409, -118.25957), 'Span': [(34.12294, -118.25856), (34.12528, -118.26053)]},
+        },
+    },
+    "Glendale/Colorado [3g5a9p]": {
+        'Region': ['Glendale', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.14631, -118.24684), 'Span': [(34.14598, -118.24708), (34.14664, -118.24661)]},
+            'Track 2': {'Location': (34.14629, -118.24680), 'Span': [(34.14596, -118.24703), (34.14662, -118.24657)]},
         },
     },
     "Glendora [qxjb4r]": {
@@ -4066,6 +4280,8 @@ Stations = {
             'Track 2': {'Location': (44.88137, -93.20623), 'Span': [(44.88129, -93.20604), (44.88145, -93.20642)]},
         },
     },
+    "Grover Beach [vbmy53]": {'Location': (35.12071, -120.62888), 'Region': ['Grover Beach', 'California', 'USA'], 'Span': [(35.12175, -120.62937), (35.11966, -120.62840)]},
+    "Guadalupe-Santa Maria [vphf7a]": {'Location': (34.96312, -120.57334), 'Region': ['Guadalupe', 'California', 'USA'], 'Span': [(34.96396, -120.57331), (34.96228, -120.57338)]},
     "Hacienda [2ng269]": {
         'Region': ['Paradise', 'Nevada', 'USA'],
         'Platforms': {
@@ -4876,6 +5092,20 @@ Stations = {
             'Track 2': {'Location': (41.46658, -81.55406), 'Span': [(41.46658, -81.55449), (41.46658, -81.55362)]},
         },
     },
+    "Kennesaw [uh26vy]": {
+        'Region': ['Kennesaw', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.02259, -84.61467), 'Span': [(34.02197, -84.61437), (34.02325, -84.61485)]},
+            'Track 2': {'Location': (34.02260, -84.61463), 'Span': [(34.02198, -84.61433), (34.02326, -84.61480)]},
+        },
+    },
+    "Kennestone Medical Center [zf877z]": {
+        'Region': ['Marietta', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.97032, -84.55833), 'Span': [(33.96971, -84.55868), (33.97093, -84.55798)]},
+            'Track 2': {'Location': (33.97030, -84.55829), 'Span': [(33.96969, -84.55863), (33.97091, -84.55793)]},
+        },
+    },
     "Kenosha [2yh4q3]": {
         'Region': ['Kenosha', 'Wisconsin', 'USA'],
         'Platforms': {
@@ -4987,6 +5217,13 @@ Stations = {
             'Track 4': {'Location': (33.94959, -118.37773), 'Airport': None, 'Label': 'Transit Center', 'Level': 'Elevated', 'Span': [(33.94958, -118.37834), (33.94959, -118.37712)]},
             'Track 5': {'Location': (33.94962, -118.37830), 'Level': 'Underground', 'Span': [(33.94947, -118.37788), (33.94977, -118.37873)]},
             'Track 6': {'Location': (33.94969, -118.37827), 'Level': 'Underground', 'Span': [(33.94953, -118.37784), (33.94984, -118.37870)]},
+        },
+    },
+    "LCSP Medical Center [5drntf]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.74005, -118.30576), 'Span': [(33.73980, -118.30541), (33.74030, -118.30610)]},
+            'Track 2': {'Location': (33.74008, -118.30572), 'Span': [(33.73983, -118.30538), (33.74033, -118.30607)]},
         },
     },
     "La Brea/Santa Monica [gs96xa]": {
@@ -5297,6 +5534,8 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (33.84573, -84.35765), 'Span': [(33.84532, -84.35845), (33.84614, -84.35685)]},
             'Track 2': {'Location': (33.84562, -84.35756), 'Span': [(33.84521, -84.35837), (33.84603, -84.35676)]},
+            'Track 3': {'Location': (33.84599, -84.35619), 'Span': [(33.84561, -84.35685), (33.84638, -84.35553)]},
+            'Track 4': {'Location': (33.84596, -84.35616), 'Span': [(33.84557, -84.35683), (33.84635, -84.35550)]},
         },
     },
     "Lents Town Center/SE Foster Rd [4btwht]": {
@@ -5445,6 +5684,7 @@ Stations = {
             'Track 2': {'Location': (41.88600, -88.02009), 'Span': [(41.88555, -88.02158), (41.88645, -88.01861)]},
         },
     },
+    "Lompoc-Surf [guwdak]": {'Location': (34.68204, -120.60536), 'Region': ['Vandenberg Space Force Base', 'California', 'USA'], 'Span': [(34.68091, -120.60567), (34.68317, -120.60501)]},
     "Lone Mountain [yreybc]": {
         'Region': ['North Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -5998,6 +6238,13 @@ Stations = {
             'Track 2': {'Location': (34.00710, -118.12560), 'Span': [(34.00702, -118.12462), (34.00718, -118.12658)]},
         },
     },
+    "Montrose [gm3zwy]": {
+        'Region': ['Glendale', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.20514, -118.22519), 'Span': [(34.20480, -118.22541), (34.20547, -118.22496)]},
+            'Track 2': {'Location': (34.20512, -118.22515), 'Span': [(34.20478, -118.22537), (34.20545, -118.22492)]},
+        },
+    },
     "Montrose [rbhp5z]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -6010,6 +6257,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.96149, -87.74370), 'Span': [(41.96102, -87.74313), (41.96194, -87.74431)]},
             'Track 2': {'Location': (41.96153, -87.74363), 'Span': [(41.96106, -87.74306), (41.96198, -87.74425)]},
+        },
+    },
+    "Moores Mill [9rnjhk]": {
+        'Region': ['Atlanta', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.82197, -84.44850), 'Span': [(33.82168, -84.44777), (33.82226, -84.44923)]},
+            'Track 2': {'Location': (33.82201, -84.44848), 'Span': [(33.82172, -84.44774), (33.82230, -84.44921)]},
         },
     },
     "Moorpark [r67kr6]": {
@@ -6235,6 +6489,27 @@ Stations = {
             'Track 2': {'Location': (39.65761, -104.84513), 'Span': [(39.65735, -104.84564), (39.65787, -104.84461)]},
         },
     },
+    "Norcross-Peachtree Corners [t4n7b5]": {
+        'Region': ['Norcross', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.93460, -84.22247), 'Span': [(33.93426, -84.22317), (33.93494, -84.22177)]},
+            'Track 2': {'Location': (33.93456, -84.22245), 'Span': [(33.93423, -84.22315), (33.93491, -84.22175)]},
+        },
+    },
+    "Normandie/190th [5w2n4u]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.85760, -118.29948), 'Span': [(33.85722, -118.29947), (33.85799, -118.29948)]},
+            'Track 2': {'Location': (33.85760, -118.29942), 'Span': [(33.85722, -118.29942), (33.85799, -118.29943)]},
+        },
+    },
+    "Normandie/Artesia [8nu268]": {
+        'Region': ['Gardena', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.87321, -118.29914), 'Span': [(33.87282, -118.29915), (33.87359, -118.29913)]},
+            'Track 2': {'Location': (33.87320, -118.29909), 'Span': [(33.87282, -118.29910), (33.87359, -118.29908)]},
+        },
+    },
     "North Ave [pbun7d]": {
         'Region': ['Atlanta', 'Georgia', 'USA'],
         'Platforms': {
@@ -6351,6 +6626,13 @@ Stations = {
     },
     "Northglenn & 112th [4wdrz7]": {'Location': (39.90276, -104.96016), 'Region': ['Northglenn', 'Colorado', 'USA'], 'Span': [(39.90230, -104.96024), (39.90323, -104.96008)]},
     "Northridge [v7w45a]": {'Location': (34.23067, -118.54507), 'Region': ['Los Angeles', 'California', 'USA'], 'Span': [(34.23051, -118.54426), (34.23083, -118.54589)]},
+    "Northside Dr [rbhard]": {
+        'Region': ['Atlanta', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.79956, -84.40675), 'Span': [(33.79909, -84.40734), (33.80004, -84.40619)]},
+            'Track 2': {'Location': (33.79953, -84.40672), 'Span': [(33.79906, -84.40731), (33.80001, -84.40615)]},
+        },
+    },
     "Norwalk [qr9n5s]": {
         'Region': ['Norwalk', 'California', 'USA'],
         'Platforms': {
@@ -6473,6 +6755,8 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (33.71691, -84.42524), 'Span': [(33.71612, -84.42550), (33.71770, -84.42498)]},
             'Track 2': {'Location': (33.71688, -84.42512), 'Span': [(33.71609, -84.42538), (33.71767, -84.42487)]},
+            'Track 3': {'Location': (33.71695, -84.42500), 'Span': [(33.71630, -84.42521), (33.71760, -84.42477)]},
+            'Track 4': {'Location': (33.71694, -84.42495), 'Span': [(33.71629, -84.42517), (33.71759, -84.42472)]},
         },
     },
     "Oakton-Skokie [37zbvm]": {
@@ -6480,6 +6764,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (42.02710, -87.74764), 'Span': [(42.02674, -87.74753), (42.02746, -87.74775)]},
             'Track 2': {'Location': (42.02712, -87.74751), 'Span': [(42.02676, -87.74739), (42.02748, -87.74762)]},
+        },
+    },
+    "Oakwood [48wwv3]": {
+        'Region': ['Oakwood', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.22831, -83.88403), 'Span': [(34.22785, -83.88462), (34.22877, -83.88344)]},
+            'Track 2': {'Location': (34.22828, -83.88400), 'Span': [(34.22782, -83.88459), (34.22874, -83.88340)]},
         },
     },
     "Occidental Mall [4pzu4f]": {'Location': (47.59922, -122.33327), 'Region': ['Seattle', 'Washington', 'USA'], 'Span': [(47.59922, -122.33350), (47.59922, -122.33304)]},
@@ -6544,6 +6835,15 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (44.84075, -93.24419), 'Span': [(44.84044, -93.24393), (44.84106, -93.24445)]},
             'Track 2': {'Location': (44.84073, -93.24424), 'Span': [(44.84104, -93.24450), (44.84042, -93.24398)]},
+        },
+    },
+    "Old Town Transit Center [9z3z93]": {
+        'Region': ['San Diego', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (32.75423, -117.19952), 'Span': [(32.75343, -117.19920), (32.75504, -117.19983)]},
+            'Track 2': {'Location': (32.75425, -117.19944), 'Span': [(32.75344, -117.19910), (32.75506, -117.19976)]},
+            'Track 3': {'Location': (32.75479, -117.19957), 'Span': [(32.75432, -117.19938), (32.75525, -117.19975)]},
+            'Track 4': {'Location': (32.75481, -117.19948), 'Span': [(32.75434, -117.19929), (32.75528, -117.19966)]},
         },
     },
     "Old Town/Chinatown [hgpar5]": {
@@ -6759,11 +7059,25 @@ Stations = {
             'Track 2': {'Location': (33.75952, -84.38756), 'Span': [(33.75889, -84.38756), (33.76015, -84.38755)]},
         },
     },
+    "Peachtree City [vynjjt]": {
+        'Region': ['Peachtree City', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.39826, -84.59636), 'Label': 'Peachtree City', 'Span': [(33.39766, -84.59601), (33.39888, -84.59670)]},
+            'Track 2': {'Location': (33.39828, -84.59632), 'Span': [(33.39768, -84.59596), (33.39890, -84.59665)]},
+        },
+    },
     "Pebble [j4x37v]": {
         'Region': ['Enterprise', 'Nevada', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (36.02804, -115.17237), 'Span': [(36.02729, -115.17237), (36.02879, -115.17238)]},
             'Track 2': {'Location': (36.02804, -115.17232), 'Span': [(36.02729, -115.17232), (36.02879, -115.17233)]},
+        },
+    },
+    "Peck Park [xbfrqj]": {
+        'Region': ['Rancho Palos Verdes', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.75000, -118.30927), 'Span': [(33.74962, -118.30932), (33.75038, -118.30922)]},
+            'Track 2': {'Location': (33.74999, -118.30922), 'Span': [(33.74961, -118.30927), (33.75037, -118.30917)]},
         },
     },
     "Pecos Junction [ge8xh3]": {
@@ -6837,6 +7151,20 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.04762, -118.22606), 'Span': [(34.04758, -118.22557), (34.04765, -118.22655)]},
             'Track 2': {'Location': (34.04769, -118.22605), 'Span': [(34.04765, -118.22556), (34.04772, -118.22654)]},
+        },
+    },
+    "Pico/Union [prw5ws]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.04734, -118.28270), 'Span': [(34.04700, -118.28292), (34.04768, -118.28249)]},
+            'Track 2': {'Location': (34.04732, -118.28266), 'Span': [(34.04698, -118.28288), (34.04766, -118.28244)]},
+        },
+    },
+    "Piedmont Hospital [2e8wsp]": {
+        'Region': ['Atlanta', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.81123, -84.39463), 'Span': [(33.81095, -84.39536), (33.81144, -84.39386)]},
+            'Track 2': {'Location': (33.81120, -84.39461), 'Span': [(33.81091, -84.39535), (33.81141, -84.39384)]},
         },
     },
     "Pinehurst [ege3rb]": {
@@ -6938,6 +7266,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (42.96063, -82.44465), 'Span': [(42.96056, -82.44336), (42.96073, -82.44594)]},
             'Track 2': {'Location': (42.96069, -82.44464), 'Span': [(42.96061, -82.44335), (42.96078, -82.44593)]},
+        },
+    },
+    "Port of LA [93ujnx]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.73883, -118.26823), 'Span': [(33.73883, -118.26777), (33.73883, -118.26869)]},
+            'Track 2': {'Location': (33.73887, -118.26823), 'Span': [(33.73887, -118.26777), (33.73887, -118.26869)]},
         },
     },
     "Portage [y2qebm]": {
@@ -7162,6 +7497,13 @@ Stations = {
             'Track 2': {'Location': (44.96306, -93.19546), 'Span': [(44.96288, -93.19501), (44.96324, -93.19591)]},
         },
     },
+    "Red Oak [m627vu]": {
+        'Region': ['South Fulton', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.62200, -84.49829), 'Span': [(33.62193, -84.49910), (33.62208, -84.49749)]},
+            'Track 2': {'Location': (33.62196, -84.49829), 'Span': [(33.62189, -84.49909), (33.62204, -84.49748)]},
+        },
+    },
     "Red Rocks College [3rpev4]": {
         'Region': ['Lakewood', 'Colorado', 'USA'],
         'Platforms': {
@@ -7192,6 +7534,13 @@ Stations = {
             'Track 2': {'Location': (47.64480, -122.13357), 'Span': [(47.64424, -122.13346), (47.64537, -122.13368)]},
         },
     },
+    "Redondo Beach [5ccm8j]": {
+        'Region': ['Redondo Beach', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.86682, -118.35897), 'Span': [(33.86648, -118.35896), (33.86715, -118.35897)]},
+            'Track 2': {'Location': (33.86682, -118.35892), 'Span': [(33.86648, -118.35892), (33.86715, -118.35892)]},
+        },
+    },
     "Redondo Beach [ag2qke]": {
         'Region': ['Hawthorne', 'California', 'USA'],
         'Platforms': {
@@ -7220,6 +7569,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (33.63998, -84.46438), 'Span': [(33.63998, -84.46366), (33.63998, -84.46510)]},
             'Track 2': {'Location': (33.63981, -84.46438), 'Span': [(33.63981, -84.46510), (33.63981, -84.46366)]},
+        },
+    },
+    "Reservoir [pr9wvh]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.09814, -118.25929), 'Span': [(34.09776, -118.25930), (34.09852, -118.25929)]},
+            'Track 2': {'Location': (34.09814, -118.25924), 'Span': [(34.09776, -118.25925), (34.09852, -118.25924)]},
         },
     },
     "Rialto [zjtnzj]": {'Location': (34.09674, -117.37208), 'Region': ['Rialto', 'California', 'USA'], 'Span': [(34.09677, -117.37091), (34.09672, -117.37325)]},
@@ -7654,6 +8010,17 @@ Stations = {
     "San Bernardino-Tippecanoe [ur6ftu]": {'Location': (34.07359, -117.26053), 'Region': ['San Bernardino', 'California', 'USA'], 'Span': [(34.07359, -117.26081), (34.07359, -117.26025)]},
     "San Clemente Pier [mzvrne]": {'Location': (33.41909, -117.61938), 'Region': ['San Clemente', 'California', 'USA'], 'Span': [(33.41967, -117.61984), (33.41850, -117.61892)]},
     "San Clemente [28bx4k]": {'Location': (33.43200, -117.63287), 'Region': ['San Clemente', 'California', 'USA'], 'Span': [(33.43240, -117.63338), (33.43159, -117.63237)]},
+    "San Diego Santa Fe Depot [85g6z9]": {
+        'Major': True, 'Region': ['San Diego', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (32.71779, -117.17017), 'Span': [(32.71638, -117.17016), (32.71920, -117.17017)]},
+            'Track 2': {'Location': (32.71779, -117.17012), 'Span': [(32.71638, -117.17013), (32.71920, -117.17012)]},
+            'Track 3': {'Location': (32.71779, -117.17001), 'Span': [(32.71638, -117.17005), (32.71920, -117.17004)]},
+            'Track 4': {'Location': (32.71779, -117.16996), 'Span': [(32.71638, -117.17000), (32.71920, -117.17000)]},
+            'Track 5': {'Location': (32.71736, -117.16984), 'Label': 'Santa Fe Depot', 'Span': [(32.71664, -117.16984), (32.71807, -117.16984)]},
+            'Track 6': {'Location': (32.71736, -117.16980), 'Label': 'Santa Fe Depot', 'Span': [(32.71664, -117.16980), (32.71807, -117.16979)]},
+        },
+    },
     "San Dimas [h5w26a]": {
         'Region': ['San Dimas', 'California', 'USA'],
         'Platforms': {
@@ -7669,6 +8036,13 @@ Stations = {
         },
     },
     "San Juan Capistrano [s3g4h5]": {'Location': (33.50135, -117.66405), 'Region': ['San Juan Capistrano', 'California', 'USA'], 'Span': [(33.50237, -117.66418), (33.50034, -117.66393)]},
+    "San Luis Obispo [fq4n5a]": {
+        'Region': ['San Luis Obispo', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.27636, -120.65449), 'Span': [(35.27534, -120.65519), (35.27741, -120.65385)]},
+            'Track 2': {'Location': (35.27633, -120.65441), 'Span': [(35.27530, -120.65511), (35.27738, -120.65376)]},
+        },
+    },
     "San Pedro St [pr5x3b]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -7676,6 +8050,7 @@ Stations = {
             'Track 2': {'Location': (34.02686, -118.25553), 'Span': [(34.02666, -118.25509), (34.02706, -118.25596)]},
         },
     },
+    "San Ysidro [xsayt3]": {'Location': (32.54477, -117.02875), 'Region': ['San Diego', 'California', 'USA'], 'Span': [(32.54539, -117.02923), (32.54415, -117.02827)]},
     "Sandia Pueblo [995a9x]": {'Location': (35.21037, -106.59762), 'Region': ['Edith Enclave', 'New Mexico', 'USA'], 'Span': [(35.21069, -106.59743), (35.21005, -106.59780)]},
     "Sandoval County/US 550 [ung8nh]": {'Location': (35.31583, -106.53861), 'Region': ['Bernalillo', 'New Mexico', 'USA'], 'Span': [(35.31624, -106.53833), (35.31542, -106.53890)]},
     "Sands [95f73j]": {
@@ -7776,6 +8151,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.91042, -87.63894), 'Span': [(41.91043, -87.63972), (41.91043, -87.63816)]},
             'Track 2': {'Location': (41.91039, -87.63894), 'Span': [(41.91040, -87.63972), (41.91040, -87.63816)]},
+        },
+    },
+    "Senoia [fm57x6]": {
+        'Region': ['Senoia', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.30839, -84.55215), 'Span': [(33.30779, -84.55180), (33.30900, -84.55249)]},
+            'Track 2': {'Location': (33.30841, -84.55210), 'Span': [(33.30781, -84.55175), (33.30902, -84.55245)]},
         },
     },
     "Sepulveda/Culver [9ep4t4]": {
@@ -7916,6 +8298,13 @@ Stations = {
         },
     },
     "Slinger [egxgym]": {'Location': (43.33753, -88.29074), 'Region': ['Slinger', 'Wisconsin', 'USA'], 'Span': [(43.33807, -88.29079), (43.33699, -88.29069)]},
+    "Smyrna [c726fg]": {
+        'Region': ['Smyrna', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.88330, -84.51344), 'Span': [(33.88280, -84.51290), (33.88387, -84.51388)]},
+            'Track 2': {'Location': (33.88332, -84.51340), 'Span': [(33.88283, -84.51286), (33.88389, -84.51384)]},
+        },
+    },
     "Snelling Ave [mjded5]": {
         'Region': ['St. Paul', 'Minnesota', 'USA'],
         'Platforms': {
@@ -7926,6 +8315,19 @@ Stations = {
         },
     },
     "Snohomish [qxrxk4]": {'Location': (47.90831, -122.10071), 'Region': ['Snohomish', 'Washington', 'USA'], 'Span': [(47.90808, -122.09967), (47.90855, -122.10175)]},
+    "Solana Beach [v5dejx]": {
+        'Region': ['Solana Beach', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (32.99356, -117.27175), 'Span': [(32.99222, -117.27143), (32.99488, -117.27213)]},
+            'Track 2': {'Location': (32.99357, -117.27170), 'Span': [(32.99223, -117.27137), (32.99491, -117.27207)]},
+        },
+    },
+    "Sorrento Valley [c5ktva]": {
+        'Platforms': {
+            'Track 1': {'Location': (32.90277, -117.22519), 'Span': [(32.90221, -117.22465), (32.90333, -117.22573)]},
+            'Track 2': {'Location': (32.90279, -117.22515), 'Span': [(32.90223, -117.22462), (32.90335, -117.22569)]},
+        },
+    },
     "Soto [uca6vu]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -8239,6 +8641,13 @@ Stations = {
             'Track 2': {'Location': (42.71844, -87.90586), 'Span': [(42.71803, -87.90584), (42.71886, -87.90588)]},
         },
     },
+    "Sugar Hill [2v4hna]": {
+        'Region': ['Sugar Hill', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.10397, -84.02818), 'Span': [(34.10334, -84.02846), (34.10460, -84.02789)]},
+            'Track 2': {'Location': (34.10396, -84.02814), 'Span': [(34.10333, -84.02842), (34.10459, -84.02785)]},
+        },
+    },
     "Summit [6ycmat]": {
         'Region': ['Summit', 'Illinois', 'USA'],
         'Platforms': {
@@ -8276,6 +8685,13 @@ Stations = {
         },
     },
     "Superior [52p3sr]": {'Location': (46.71951, -92.11008), 'Region': ['Superior', 'Wisconsin', 'USA'], 'Span': [(46.71884, -92.10994), (46.72017, -92.11021)]},
+    "Suwanee [aquckv]": {
+        'Region': ['Suwanee', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.05736, -84.06640), 'Span': [(34.05686, -84.06693), (34.05787, -84.06586)]},
+            'Track 2': {'Location': (34.05734, -84.06636), 'Span': [(34.05683, -84.06690), (34.05784, -84.06582)]},
+        },
+    },
     "Swansea [rk4q52]": {
         'Region': ['Swansea', 'Illinois', 'USA'],
         'Platforms': {
@@ -8479,6 +8895,7 @@ Stations = {
             'Track 2': {'Location': (45.43011, -122.76964), 'Span': [(45.42996, -122.76945), (45.43026, -122.76984)]},
         },
     },
+    "Tijuana [bwny74]": {'Location': (32.54224, -117.02591), 'Region': ['Tijuana', 'Baja California', 'MEX'], 'Span': [(32.54261, -117.02648), (32.54187, -117.02534)]},
     "Tillicum [xumvtn]": {'Location': (47.11953, -122.55635), 'Region': ['Lakewood', 'Washington', 'USA'], 'Span': [(47.11915, -122.55700), (47.11991, -122.55570)]},
     "Times Square [gdffy3]": {'Location': (42.33362, -83.05217), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.33373, -83.05215), (42.33351, -83.05218)]},
     "Tinley Park [rd4xxk]": {
@@ -8498,6 +8915,43 @@ Stations = {
     "Toledo [s5sv6n]": {'Location': (41.63799, -83.54130), 'Region': ['Toledo', 'Ohio', 'USA'], 'Span': [(41.63775, -83.53906), (41.63804, -83.54359)]},
     "Tomah [akt7q9]": {'Location': (43.98614, -90.50538), 'Region': ['Tomah', 'Wisconsin', 'USA'], 'Span': [(43.98629, -90.50597), (43.98599, -90.50480)]},
     "Topeka [emzxzv]": {'Location': (39.05146, -95.66459), 'Region': ['Topeka', 'Kansas', 'USA'], 'Span': [(39.05236, -95.66420), (39.05055, -95.66498)]},
+    "Torrance Civic Center [qbam6u]": {
+        'Region': ['Torrance', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.83846, -118.34279), 'Span': [(33.83825, -118.34318), (33.83866, -118.34240)]},
+            'Track 2': {'Location': (33.83842, -118.34277), 'Span': [(33.83822, -118.34315), (33.83863, -118.34238)]},
+        },
+    },
+    "Torrance Transit Center [rt5ek7]": {
+        'Region': ['Torrance', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.84129, -118.32994), 'Span': [(33.84152, -118.33023), (33.84106, -118.32964)]},
+            'Track 2': {'Location': (33.84132, -118.32990), 'Span': [(33.84109, -118.32961), (33.84155, -118.33020)]},
+            'Track 3': {'Location': (33.84095, -118.32865), 'Span': [(33.84094, -118.32911), (33.84096, -118.32819)]},
+            'Track 4': {'Location': (33.84091, -118.32865), 'Span': [(33.84090, -118.32911), (33.84092, -118.32819)]},
+        },
+    },
+    "Torrance/Hawthorne [9qyzjh]": {
+        'Region': ['Torrance', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.83756, -118.35469), 'Span': [(33.83756, -118.35423), (33.83756, -118.35515)]},
+            'Track 2': {'Location': (33.83760, -118.35469), 'Span': [(33.83760, -118.35423), (33.83760, -118.35515)]},
+        },
+    },
+    "Torrance/Prospect [xkas73]": {
+        'Region': ['Redondo Beach', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.83757, -118.37704), 'Span': [(33.83757, -118.37658), (33.83757, -118.37750)]},
+            'Track 2': {'Location': (33.83761, -118.37704), 'Span': [(33.83761, -118.37658), (33.83761, -118.37750)]},
+        },
+    },
+    "Torrance/Western [r76fce]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.83890, -118.30813), 'Span': [(33.83865, -118.30848), (33.83915, -118.30778)]},
+            'Track 2': {'Location': (33.83887, -118.30810), 'Span': [(33.83862, -118.30845), (33.83911, -118.30774)]},
+        },
+    },
     "Tower City [rud5pw]": {
         'Major': True, 'Region': ['Cleveland', 'Ohio', 'USA'],
         'Platforms': {
@@ -8594,6 +9048,13 @@ Stations = {
             'Track 2': {'Location': (36.12285, -115.13734), 'Span': [(36.12249, -115.13737), (36.12321, -115.13732)]},
         },
     },
+    "Tyrone [9q7vrm]": {
+        'Region': ['Tyrone', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.48049, -84.58792), 'Span': [(33.47999, -84.58846), (33.48098, -84.58738)]},
+            'Track 2': {'Location': (33.48046, -84.58788), 'Span': [(33.47996, -84.58843), (33.48096, -84.58734)]},
+        },
+    },
     "U District [rsfw7s]": {
         'Region': ['Seattle', 'Washington', 'USA'],
         'Platforms': {
@@ -8651,6 +9112,13 @@ Stations = {
         },
     },
     "Uhrichsville [ux53kf]": {'Location': (40.39252, -81.34450), 'Region': ['Uhrichsville', 'Ohio', 'USA'], 'Span': [(40.39254, -81.34506), (40.39249, -81.34394)]},
+    "Union City [43sk8h]": {
+        'Region': ['Union City', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.57958, -84.55011), 'Span': [(33.57899, -84.55049), (33.58018, -84.54973)]},
+            'Track 2': {'Location': (33.57956, -84.55006), 'Span': [(33.57896, -84.55044), (33.58015, -84.54968)]},
+        },
+    },
     "Union Depot [8vckhh]": {
         'Region': ['St. Paul', 'Minnesota', 'USA'],
         'Platforms': {
@@ -8747,6 +9215,7 @@ Stations = {
     },
     "Upland [z2ekfw]": {'Location': (34.09441, -117.64711), 'Region': ['Upland', 'California', 'USA'], 'Span': [(34.09442, -117.64826), (34.09442, -117.64596)]},
     "Upper Tram Station [4dz5rx]": {'Location': (34.07835, -118.47498), 'Region': ['Los Angeles', 'California', 'USA'], 'Span': [(34.07823, -118.47488), (34.07846, -118.47507)]},
+    "Upper Westside [nbn358]": {'Location': (33.80027, -84.42357), 'Region': ['Atlanta', 'Georgia', 'USA'], 'Span': [(33.79972, -84.42311), (33.80083, -84.42402)]},
     "VA Medical Center [jp65eq]": {
         'Region': ['Minneapolis', 'Minnesota', 'USA'],
         'Platforms': {
@@ -8846,11 +9315,20 @@ Stations = {
             'Track 2': {'Location': (41.42110, -82.36344), 'Span': [(41.42110, -82.36254), (41.42111, -82.36434)]},
         },
     },
+    "Vermont/Adams [3su8bq]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.03260, -118.29159), 'Span': [(34.03222, -118.29159), (34.03298, -118.29159)]},
+            'Track 2': {'Location': (34.03260, -118.29154), 'Span': [(34.03222, -118.29154), (34.03298, -118.29154)]},
+        },
+    },
     "Vermont/Athens [egaazq]": {
         'Region': ['West Athens', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (33.92874, -118.29178), 'Span': [(33.92874, -118.29232), (33.92874, -118.29123)]},
             'Track 2': {'Location': (33.92865, -118.29178), 'Span': [(33.92864, -118.29232), (33.92865, -118.29123)]},
+            'Track 3': {'Location': (33.92888, -118.29182), 'Span': [(33.92849, -118.29182), (33.92926, -118.29182)]},
+            'Track 4': {'Location': (33.92888, -118.29177), 'Span': [(33.92849, -118.29177), (33.92926, -118.29177)]},
         },
     },
     "Vermont/Beverly [csv6xc]": {
@@ -8860,6 +9338,55 @@ Stations = {
             'Track 2': {'Location': (34.07715, -118.29167), 'Span': [(34.07640, -118.29167), (34.07791, -118.29168)]},
         },
     },
+    "Vermont/Century [s3r33h]": {
+        'Region': ['Westmont', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.94630, -118.29179), 'Span': [(33.94592, -118.29179), (33.94668, -118.29179)]},
+            'Track 2': {'Location': (33.94630, -118.29174), 'Span': [(33.94592, -118.29174), (33.94668, -118.29174)]},
+        },
+    },
+    "Vermont/El Segundo [8etmhm]": {
+        'Region': ['West Athens', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.91657, -118.29177), 'Span': [(33.91619, -118.29176), (33.91695, -118.29178)]},
+            'Track 2': {'Location': (33.91657, -118.29172), 'Span': [(33.91619, -118.29172), (33.91696, -118.29173)]},
+        },
+    },
+    "Vermont/Florence [tvfr84]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.97455, -118.29170), 'Span': [(33.97417, -118.29170), (33.97493, -118.29170)]},
+            'Track 2': {'Location': (33.97455, -118.29165), 'Span': [(33.97417, -118.29165), (33.97493, -118.29165)]},
+        },
+    },
+    "Vermont/Gardena [v86t63]": {
+        'Region': ['Gardena', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.88232, -118.29142), 'Span': [(33.88194, -118.29140), (33.88270, -118.29143)]},
+            'Track 2': {'Location': (33.88232, -118.29137), 'Span': [(33.88194, -118.29135), (33.88270, -118.29139)]},
+        },
+    },
+    "Vermont/Manchester [u8jz27]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.95993, -118.29173), 'Span': [(33.95955, -118.29174), (33.96032, -118.29173)]},
+            'Track 2': {'Location': (33.95993, -118.29168), 'Span': [(33.95955, -118.29169), (33.96032, -118.29168)]},
+        },
+    },
+    "Vermont/Redondo Beach [2s3852]": {
+        'Region': ['Gardena', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.89261, -118.29191), 'Span': [(33.89223, -118.29189), (33.89300, -118.29192)]},
+            'Track 2': {'Location': (33.89262, -118.29186), 'Span': [(33.89223, -118.29184), (33.89300, -118.29187)]},
+        },
+    },
+    "Vermont/Rosecrans [mgkyeh]": {
+        'Region': ['Gardena', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.90205, -118.29184), 'Span': [(33.90167, -118.29184), (33.90243, -118.29184)]},
+            'Track 2': {'Location': (33.90205, -118.29179), 'Span': [(33.90167, -118.29179), (33.90243, -118.29179)]},
+        },
+    },
     "Vermont/Santa Monica [e9ktmf]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -8867,11 +9394,25 @@ Stations = {
             'Track 2': {'Location': (34.08997, -118.29170), 'Span': [(34.08922, -118.29170), (34.09072, -118.29170)]},
         },
     },
+    "Vermont/Slauson [9a2bde]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.98909, -118.29154), 'Span': [(33.98871, -118.29154), (33.98947, -118.29154)]},
+            'Track 2': {'Location': (33.98909, -118.29149), 'Span': [(33.98871, -118.29149), (33.98947, -118.29149)]},
+        },
+    },
     "Vermont/Sunset [cbm3zu]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (34.09901, -118.29180), 'Span': [(34.09826, -118.29179), (34.09976, -118.29181)]},
             'Track 2': {'Location': (34.09901, -118.29172), 'Span': [(34.09826, -118.29171), (34.09976, -118.29173)]},
+        },
+    },
+    "Vermont/Vernon [4tyy86]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.00353, -118.29159), 'Span': [(34.00315, -118.29159), (34.00391, -118.29159)]},
+            'Track 2': {'Location': (34.00353, -118.29154), 'Span': [(34.00315, -118.29154), (34.00391, -118.29154)]},
         },
     },
     "Vernon Hills [2mrbch]": {
@@ -9304,6 +9845,48 @@ Stations = {
             'Track 2': {'Location': (41.96624, -87.68819), 'Span': [(41.96623, -87.68897), (41.96625, -87.68741)]},
         },
     },
+    "Western/Carson [tny8ga]": {
+        'Region': ['Torrance', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.83080, -118.30926), 'Span': [(33.83042, -118.30925), (33.83119, -118.30926)]},
+            'Track 2': {'Location': (33.83080, -118.30921), 'Span': [(33.83042, -118.30921), (33.83119, -118.30921)]},
+        },
+    },
+    "Western/Lomita [qvjggh]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.79800, -118.30762), 'Span': [(33.79762, -118.30763), (33.79838, -118.30762)]},
+            'Track 2': {'Location': (33.79800, -118.30757), 'Span': [(33.79762, -118.30758), (33.79838, -118.30757)]},
+        },
+    },
+    "Western/PCH [f5h4dx]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.78938, -118.30767), 'Span': [(33.78900, -118.30767), (33.78976, -118.30766)]},
+            'Track 2': {'Location': (33.78938, -118.30762), 'Span': [(33.78900, -118.30762), (33.78976, -118.30761)]},
+        },
+    },
+    "Western/Palos Verdes [bv768z]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.77936, -118.30844), 'Span': [(33.77898, -118.30848), (33.77975, -118.30840)]},
+            'Track 2': {'Location': (33.77936, -118.30840), 'Span': [(33.77898, -118.30844), (33.77974, -118.30836)]},
+        },
+    },
+    "Western/Sepulveda [q2p2th]": {
+        'Region': ['Los Angeles', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.81624, -118.30892), 'Span': [(33.81585, -118.30892), (33.81662, -118.30892)]},
+            'Track 2': {'Location': (33.81624, -118.30887), 'Span': [(33.81585, -118.30887), (33.81662, -118.30887)]},
+        },
+    },
+    "Western/Westmont [59ensm]": {
+        'Region': ['Rancho Palos Verdes', 'California', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.76427, -118.31132), 'Span': [(33.76390, -118.31143), (33.76464, -118.31121)]},
+            'Track 2': {'Location': (33.76426, -118.31127), 'Span': [(33.76389, -118.31138), (33.76463, -118.31116)]},
+        },
+    },
     "Westgate [8dxdmc]": {
         'Region': ['St. Paul', 'Minnesota', 'USA'],
         'Platforms': {
@@ -9347,6 +9930,8 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (34.05670, -118.27552), 'Span': [(34.05629, -118.27496), (34.05711, -118.27608)]},
             'Track 2': {'Location': (34.05678, -118.27544), 'Span': [(34.05637, -118.27488), (34.05719, -118.27600)]},
+            'Track 3': {'Location': (34.05747, -118.27624), 'Span': [(34.05713, -118.27645), (34.05781, -118.27602)]},
+            'Track 4': {'Location': (34.05745, -118.27619), 'Span': [(34.05711, -118.27641), (34.05779, -118.27598)]},
         },
     },
     "Westminster [mx8rq7]": {'Location': (39.82279, -105.02916), 'Region': ['Westminster', 'Colorado', 'USA'], 'Span': [(39.82261, -105.02881), (39.82296, -105.02952)]},
@@ -9362,6 +9947,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (39.05598, -94.58619), 'Span': [(39.05588, -94.58619), (39.05609, -94.58618)]},
             'Track 2': {'Location': (39.05686, -94.58604), 'Span': [(39.05676, -94.58604), (39.05697, -94.58603)]},
+        },
+    },
+    "Westside Provisions [bjmusm]": {
+        'Region': ['Atlanta', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (33.78020, -84.41334), 'Span': [(33.77970, -84.41280), (33.78070, -84.41389)]},
+            'Track 2': {'Location': (33.78022, -84.41331), 'Span': [(33.77972, -84.41276), (33.78072, -84.41385)]},
         },
     },
     "Westwood/Rancho Park [58xgyv]": {
@@ -9612,6 +10204,13 @@ Stations = {
             'Track 2': {'Location': (41.96247, -87.97502), 'Span': [(41.96206, -87.97369), (41.96291, -87.97633)]},
         },
     },
+    "Woodbridge-Flowery Branch [wdxsgn]": {
+        'Region': ['Buford', 'Georgia', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.16773, -83.95224), 'Span': [(34.16718, -83.95272), (34.16827, -83.95175)]},
+            'Track 2': {'Location': (34.16770, -83.95220), 'Span': [(34.16716, -83.95268), (34.16824, -83.95171)]},
+        },
+    },
     "Wooddale Ave [7w45ss]": {
         'Region': ['St. Louis Park', 'Minnesota', 'USA'],
         'Platforms': {
@@ -9738,6 +10337,9 @@ Segments = {
     "Amtrak / Northern Lights Express / Minneapolis - Duluth": {
         "F": ['Minneapolis Target Field [4rs4vp]', 'Foley Blvd [mtuv5y] {Track 1}', 'Cambridge [nknpfc]', 'Hinckley [a9us7a]', 'Superior [52p3sr]', 'Duluth Union Depot [mbpt7f] {Track 1}', 'Superior [52p3sr]', 'Hinckley [a9us7a]', 'Cambridge [nknpfc]', 'Foley Blvd [mtuv5y] {Track 2}'],
     },
+    "Amtrak / Pacific Surfliner / San Luis Obispo - San Diego": {
+        "F": ['San Luis Obispo [fq4n5a] {Track 1}'],
+    },
     "Amtrak / Pere Marquette / Chicago - Grand Rapids": {
         "F": ['Chicago Union Station [dfvd8t] {Track 26}'],
     },
@@ -9849,6 +10451,9 @@ Segments = {
     "LA Metro / S Line / LAX - Van Nuys": {
         "F": ['LAX/Metro Transit Center [ujspyk] {Track 6}', 'Sepulveda/Manchester [yw4wmw] {Track 2}', 'Sepulveda/Jefferson [728tm3] {Track 2}', 'Sepulveda/Culver [9ep4t4] {Track 2}', 'Sepulveda/Venice [mzsh2d] {Track 2}', 'Expo/Sepulveda [2m76gx] {Track 4}', 'Sepulveda/Santa Monica [6cbtxp] {Track 2}', 'Westwood/UCLA [dax5rp] {Track 4}', 'UCLA [u7m9wc] {Track 2}', 'Van Nuys/Ventura [mdn8tc] {Track 2}', 'Van Nuys/G Line [ud69pn] {Track 2}', 'Van Nuys/Sherman [buqwny] {Track 2}', 'Van Nuys Metrolink [94xh3x] {Track 1}', 'Van Nuys/Sherman [buqwny] {Track 1}', 'Van Nuys/G Line [ud69pn] {Track 1}', 'Van Nuys/Ventura [mdn8tc] {Track 1}', 'UCLA [u7m9wc] {Track 1}', 'Westwood/UCLA [dax5rp] {Track 3}', 'Sepulveda/Santa Monica [6cbtxp] {Track 1}', 'Expo/Sepulveda [2m76gx] {Track 3}', 'Sepulveda/Venice [mzsh2d] {Track 1}', 'Sepulveda/Culver [9ep4t4] {Track 1}', 'Sepulveda/Jefferson [728tm3] {Track 1}', 'Sepulveda/Manchester [yw4wmw] {Track 1}'],
     },
+    "LA Metro / V Line / Montrose - Redondo Beach": {
+        "F": ['Montrose [gm3zwy] {Track 1}', 'Glendale Community College [9b95vv] {Track 1}', 'Glendale/Colorado [3g5a9p] {Track 1}', 'Chevy Chase [j34792] {Track 1}', 'Glendale Station [es5u7q] {Track 1}', 'Reservoir [pr9wvh] {Track 1}', 'Echo Park [vcgqzw] {Track 1}', 'Filipinotown [zrcedf] {Track 1}', 'Westlake/MacArthur Park [4ht2zf] {Track 3}', 'Pico/Union [prw5ws] {Track 1}', 'Vermont/Adams [3su8bq] {Track 1}', 'Expo/Vermont [rq8w8r] {Track 3}', 'Vermont/Vernon [4tyy86] {Track 1}', 'Vermont/Slauson [9a2bde] {Track 1}', 'Vermont/Florence [tvfr84] {Track 1}', 'Vermont/Manchester [u8jz27] {Track 1}', 'Vermont/Century [s3r33h] {Track 1}', 'Vermont/Athens [egaazq] {Track 3}', 'Vermont/El Segundo [8etmhm] {Track 1}', 'Vermont/Rosecrans [mgkyeh] {Track 1}', 'Vermont/Redondo Beach [2s3852] {Track 1}', 'Vermont/Gardena [v86t63] {Track 1}', 'Normandie/Artesia [8nu268] {Track 1}', 'Normandie/190th [5w2n4u] {Track 1}', 'Torrance/Western [r76fce] {Track 1}', 'Downtown Torrance [cttytj] {Track 2}', 'Torrance Transit Center [rt5ek7] {Track 3}', 'Torrance Civic Center [qbam6u] {Track 1}', 'Torrance/Hawthorne [9qyzjh] {Track 2}', 'Torrance/Prospect [xkas73] {Track 2}', 'Downtown Redondo Beach [ux44q9] {Track 1}', 'Torrance/Prospect [xkas73] {Track 1}', 'Torrance/Hawthorne [9qyzjh] {Track 1}', 'Torrance Civic Center [qbam6u] {Track 2}', 'Torrance Transit Center [rt5ek7] {Track 4}', 'Downtown Torrance [cttytj] {Track 1}', 'Torrance/Western [r76fce] {Track 2}', 'Normandie/190th [5w2n4u] {Track 2}', 'Normandie/Artesia [8nu268] {Track 2}', 'Vermont/Gardena [v86t63] {Track 2}', 'Vermont/Redondo Beach [2s3852] {Track 2}', 'Vermont/Rosecrans [mgkyeh] {Track 2}', 'Vermont/El Segundo [8etmhm] {Track 2}', 'Vermont/Athens [egaazq] {Track 4}', 'Vermont/Century [s3r33h] {Track 2}', 'Vermont/Manchester [u8jz27] {Track 2}', 'Vermont/Florence [tvfr84] {Track 2}', 'Vermont/Slauson [9a2bde] {Track 2}', 'Vermont/Vernon [4tyy86] {Track 2}', 'Expo/Vermont [rq8w8r] {Track 4}', 'Vermont/Adams [3su8bq] {Track 2}', 'Pico/Union [prw5ws] {Track 2}', 'Westlake/MacArthur Park [4ht2zf] {Track 4}', 'Filipinotown [zrcedf] {Track 2}', 'Echo Park [vcgqzw] {Track 2}', 'Reservoir [pr9wvh] {Track 2}', 'Glendale Station [es5u7q] {Track 2}', 'Chevy Chase [j34792] {Track 2}', 'Glendale/Colorado [3g5a9p] {Track 2}', 'Glendale Community College [9b95vv] {Track 2}'],
+    },
     "LAWA / SkyLink / LAX Peoplemover": {
         "F": ['Rental Car Center [8xju54] {Track 1}', 'LAX/Metro Transit Center [ujspyk] {Track 3}', 'Ground Transportation Center [fczpz6] {Track 1}', 'Terminals 1 & 7 [fghp66] {Track 1}', 'Terminals 2, 5, & 6 [xv52j4] {Track 1}', 'TBIT, Terminals 3 & 4 [wk4z2n] {Track 1}', 'Terminals 2, 5, & 6 [xv52j4] {Track 2}', 'Terminals 1 & 7 [fghp66] {Track 2}', 'Ground Transportation Center [fczpz6] {Track 2}', 'LAX/Metro Transit Center [ujspyk] {Track 4}'],
     },
@@ -9864,6 +10469,12 @@ Segments = {
     "MARTA / Blue Line / Indian Creek - Hamilton E. Holmes": {
         "F": ['Indian Creek [vm9kyg] {Track 2}'],
     },
+    "MARTA / Cartersville Line / Atlanta - Cartersville": {
+        "F": ['Atlanta Central Station [2264cj] {Track 1}', 'Centennial Place [kqcc35] {Track 2}', 'Westside Provisions [bjmusm] {Track 2}', 'Upper Westside [nbn358]', 'Moores Mill [9rnjhk] {Track 2}', 'Cumberland Mall [rh8eks] {Track 2}', 'Smyrna [c726fg] {Track 2}', 'Fair Oaks [ed5q7x] {Track 2}', 'Downtown Marietta [z3gs8v] {Track 2}', 'Kennestone Medical Center [zf877z] {Track 2}', 'Barretts Pkwy [7f2xcy] {Track 2}', 'Kennesaw [uh26vy] {Track 2}', 'Acworth [fybt8f] {Track 2}', 'Cartersville [8qg74n] {Track 1}', 'Acworth [fybt8f] {Track 1}', 'Kennesaw [uh26vy] {Track 1}', 'Barretts Pkwy [7f2xcy] {Track 1}', 'Kennestone Medical Center [zf877z] {Track 1}', 'Downtown Marietta [z3gs8v] {Track 1}', 'Fair Oaks [ed5q7x] {Track 1}', 'Smyrna [c726fg] {Track 1}', 'Cumberland Mall [rh8eks] {Track 1}', 'Moores Mill [9rnjhk] {Track 1}', 'Upper Westside [nbn358]', 'Westside Provisions [bjmusm] {Track 1}', 'Centennial Place [kqcc35] {Track 1}'],
+    },
+    "MARTA / Gainesville Line / Atlanta - Gainesville": {
+        "F": ['Atlanta Central Station [2264cj] {Track 1}', 'Centennial Place [kqcc35] {Track 2}', 'Westside Provisions [bjmusm] {Track 2}', 'Northside Dr [rbhard] {Track 2}', 'Piedmont Hospital [2e8wsp] {Track 2}', 'Armour Yards [ymc74y] {Track 4}', 'Lenox [74xhaq] {Track 4}', 'Doraville [q8xzz4] {Track 4}', 'Norcross-Peachtree Corners [t4n7b5] {Track 2}', 'Berkeley Lake [u7uyrt] {Track 2}', 'Downtown Duluth [3j8mcr] {Track 2}', 'East Duluth [ewzys2] {Track 2}', 'Suwanee [aquckv] {Track 2}', 'Sugar Hill [2v4hna] {Track 2}', 'Buford [9n9thc] {Track 2}', 'Woodbridge-Flowery Branch [wdxsgn] {Track 2}', 'Oakwood [48wwv3] {Track 2}', 'Gainesville [9vyzc6]', 'Oakwood [48wwv3] {Track 1}', 'Woodbridge-Flowery Branch [wdxsgn] {Track 1}', 'Buford [9n9thc] {Track 1}', 'Sugar Hill [2v4hna] {Track 1}', 'Suwanee [aquckv] {Track 1}', 'East Duluth [ewzys2] {Track 1}', 'Downtown Duluth [3j8mcr] {Track 1}', 'Berkeley Lake [u7uyrt] {Track 1}', 'Norcross-Peachtree Corners [t4n7b5] {Track 1}', 'Doraville [q8xzz4] {Track 3}', 'Lenox [74xhaq] {Track 3}', 'Armour Yards [ymc74y] {Track 3}', 'Piedmont Hospital [2e8wsp] {Track 1}', 'Northside Dr [rbhard] {Track 1}', 'Westside Provisions [bjmusm] {Track 1}', 'Centennial Place [kqcc35] {Track 1}'],
+    },
     "MARTA / Gold Line / Airport - Doraville": {
         "F": ['Airport [uxprss] {Track 2}'],
     },
@@ -9872,6 +10483,9 @@ Segments = {
     },
     "MARTA / Red Line / Airport - North Springs": {
         "F": ['Airport [uxprss] {Track 2}'],
+    },
+    "MARTA / Senoia Line / Atlanta - Senoia": {
+        "F": ['Atlanta Central Station [2264cj] {Track 1}', 'Oakland City [rf8suv] {Track 3}', 'East Point [9gbzf6] {Track 3}', 'Airport West [h7cn2q] {Track 1}', 'Cooks Crossing [3nwxnu] {Track 1}', 'Red Oak [m627vu] {Track 1}', 'Union City [43sk8h] {Track 1}', 'East Fairburn [3em9q8] {Track 1}', 'Tyrone [9q7vrm] {Track 1}', 'Peachtree City [vynjjt] {Track 1}', 'Falcon Field Airport [yrn9tq] {Track 1}', 'Senoia [fm57x6] {Track 1}', 'Falcon Field Airport [yrn9tq] {Track 2}', 'Peachtree City [vynjjt] {Track 2}', 'Tyrone [9q7vrm] {Track 2}', 'East Fairburn [3em9q8] {Track 2}', 'Union City [43sk8h] {Track 2}', 'Red Oak [m627vu] {Track 2}', 'Cooks Crossing [3nwxnu] {Track 2}', 'Airport West [h7cn2q] {Track 2}', 'East Point [9gbzf6] {Track 4}', 'Oakland City [rf8suv] {Track 4}'],
     },
     "MGM Resorts / ARIA Express / Park MGM - Bellagio": {
         "F": ['Park MGM [ge9s59] {Track 2}'],
@@ -9962,6 +10576,9 @@ Segments = {
     },
     "Metrolink / Ventura County Line / Los Angeles - Lancaster": {
         "F": ['Los Angeles Union Station [ktwfay] {Track 7}'],
+    },
+    "NCTD / Coaster / San Diego - Oceanside": {
+        "F": ['San Diego Santa Fe Depot [85g6z9] {Track 1}'],
     },
     "NICTD / South Shore Line / Millennium - South Bend Airport": {
         "F": ['Millennium Station [vbckv3] {Track 7}'],
@@ -10123,17 +10740,11 @@ Segments = {
         "F": ['Domestic Terminal [q7uq9h]', 'T Gates [sh92uw]', 'A Gates [kyuyke]', 'B Gates [2a9dyq]', 'C Gates [dt58sh]', 'D Gates [t9nj3v]', 'E Gates [nd7eqz]', 'F Gates & International Terminal [3tw8ja]', 'E Gates [nd7eqz]', 'D Gates [t9nj3v]', 'C Gates [dt58sh]', 'B Gates [2a9dyq]', 'A Gates [kyuyke]', 'T Gates [sh92uw]'],
     },
     "~ ADOA / SkyTrain / Landside / Fantasy": {
-        "F": ['ADOA / SkyTrain / Landside'],
-        "Swap": [('Rental Car Center [wvppjh] {Track 2}', 'Rental Car Center [wvppjh] {Track 1}'), ('Rental Car Center [wvppjh] {Track 2}', '~ ADOA / SkyTrain / Landside / Fantasy +1'), ('GICC/Gateway Center [8axn6b] {Track 2}', '~ ADOA / SkyTrain / Landside / Fantasy +2'), ('Airport [uxprss] {Track 3}', '~ ADOA / SkyTrain / Landside / Fantasy +3')],
+        "F": ['Rental Car Center [wvppjh] {Track 1}', 'GICC/Gateway Center [8axn6b] {Track 2}', 'Airport West [h7cn2q] {Track 3}', 'Airport [uxprss] {Track 3}', 'GICC/Gateway Center [8axn6b] {Track 1}'],
+        "Swap": [('Airport [uxprss] {Track 3}', '~ ADOA / SkyTrain / Landside / Fantasy +1')],
     },
     "~ ADOA / SkyTrain / Landside / Fantasy +1": {
-        "F": ['Rental Car Center [wvppjh] {Track 2}', 'GICC/Gateway Center [8axn6b] {Track 2}'],
-    },
-    "~ ADOA / SkyTrain / Landside / Fantasy +2": {
-        "F": ['GICC/Gateway Center [8axn6b] {Track 2}', 'Airport [uxprss] {Track 3}'],
-    },
-    "~ ADOA / SkyTrain / Landside / Fantasy +3": {
-        "F": ['Airport [uxprss] {Track 3}', 'GICC/Gateway Center [8axn6b] {Track 1}'],
+        "F": ['Airport [uxprss] {Track 3}', 'Airport West [h7cn2q] {Track 4}'],
     },
     "~ ADOA / SkyTrain / Landside / Present": {
         "F": ['ADOA / SkyTrain / Landside'],
@@ -10334,6 +10945,16 @@ Segments = {
     },
     "~ Amtrak / Missouri River Runner / St. Louis - Kansas City / Present +3": {
         "F": ['Washington [tq5tyn] {Track 1}', 'Kirkwood [s2czbn] {Track 2}'],
+    },
+    "~ Amtrak / Pacific Surfliner / San Luis Obispo - San Diego / Fantasy": {
+        "F": ['San Luis Obispo [fq4n5a] {Track 1}', 'Grover Beach [vbmy53]', 'Guadalupe-Santa Maria [vphf7a]', 'Lompoc-Surf [guwdak]', 'Goleta [3tvhw2]', 'Santa Barbara [6uqges] {Track 2}', 'Carpinteria [rpfek2]', 'Ventura [gtm5wd]', 'Oxnard [szn799]', 'Camarillo [93u4fj] {Track 2}', 'Moorpark [r67kr6] {Track 2}', 'Simi Valley [pyt899]', 'Chatsworth [mx49yu] {Track 1}', 'Northridge [v7w45a]', 'Van Nuys [vrw8hj] {Track 1}', 'Burbank Airport-South [vx266j] {Track 1}', 'Downtown Burbank [43ee58] {Track 1}', 'Glendale [uk8g9s] {Track 1}', 'Los Angeles Union Station [ktwfay] {Track 3}', 'Fullerton [wmnjfw] {Track 2}', 'Anaheim Intermodal Center [ua9gmu] {Track 1}', 'Santa Ana Transit Center [s55xkn] {Track 1}', 'Irvine [w8j4t6] {Track 1}', 'San Juan Capistrano [s3g4h5]', 'San Clemente Pier [mzvrne]', 'Oceanside [mnj8d7] {Track 1}', 'Solana Beach [v5dejx] {Track 1}', 'Old Town Transit Center [9z3z93] {Track 1}', 'San Diego Santa Fe Depot [85g6z9] {Track 1}', 'San Ysidro [xsayt3]', 'Tijuana [bwny74]', 'San Diego Santa Fe Depot [85g6z9] {Track 3}', 'Old Town Transit Center [9z3z93] {Track 2}', 'Solana Beach [v5dejx] {Track 2}', 'Oceanside [mnj8d7] {Track 2}', 'San Clemente Pier [mzvrne]', 'San Juan Capistrano [s3g4h5]', 'Irvine [w8j4t6] {Track 2}', 'Santa Ana Transit Center [s55xkn] {Track 2}', 'Anaheim Intermodal Center [ua9gmu] {Track 2}', 'Fullerton [wmnjfw] {Track 1}', 'Los Angeles Union Station [ktwfay] {Track 9}', 'Glendale [uk8g9s] {Track 2}', 'Downtown Burbank [43ee58] {Track 2}', 'Burbank Airport-South [vx266j] {Track 2}', 'Van Nuys [vrw8hj] {Track 2}', 'Northridge [v7w45a]', 'Chatsworth [mx49yu] {Track 2}', 'Simi Valley [pyt899]', 'Moorpark [r67kr6] {Track 1}', 'Camarillo [93u4fj] {Track 1}', 'Oxnard [szn799]', 'Ventura [gtm5wd]', 'Carpinteria [rpfek2]', 'Santa Barbara [6uqges] {Track 1}', 'Goleta [3tvhw2]', 'Lompoc-Surf [guwdak]', 'Guadalupe-Santa Maria [vphf7a]', 'Grover Beach [vbmy53]'],
+        "Swap": [('Tijuana [bwny74]', '~ Amtrak / Pacific Surfliner / San Luis Obispo - San Diego / Fantasy +1')],
+    },
+    "~ Amtrak / Pacific Surfliner / San Luis Obispo - San Diego / Fantasy +1": {
+        "F": ['Tijuana [bwny74]', 'San Ysidro [xsayt3]'],
+    },
+    "~ Amtrak / Pacific Surfliner / San Luis Obispo - San Diego / Present": {
+        "F": ['San Luis Obispo [fq4n5a] {Track 1}', 'Grover Beach [vbmy53]', 'Guadalupe-Santa Maria [vphf7a]', 'Lompoc-Surf [guwdak]', 'Goleta [3tvhw2]', 'Santa Barbara [6uqges] {Track 2}', 'Carpinteria [rpfek2]', 'Ventura [gtm5wd]', 'Oxnard [szn799]', 'Camarillo [93u4fj] {Track 2}', 'Moorpark [r67kr6] {Track 2}', 'Simi Valley [pyt899]', 'Chatsworth [mx49yu] {Track 1}', 'Northridge [v7w45a]', 'Van Nuys [vrw8hj] {Track 1}', 'Burbank Airport-South [vx266j] {Track 1}', 'Downtown Burbank [43ee58] {Track 1}', 'Glendale [uk8g9s] {Track 1}', 'Los Angeles Union Station [ktwfay] {Track 12}', 'Fullerton [wmnjfw] {Track 2}', 'Anaheim Intermodal Center [ua9gmu] {Track 1}', 'Santa Ana Transit Center [s55xkn] {Track 1}', 'Irvine [w8j4t6] {Track 1}', 'San Juan Capistrano [s3g4h5]', 'San Clemente Pier [mzvrne]', 'Oceanside [mnj8d7] {Track 1}', 'Solana Beach [v5dejx] {Track 1}', 'Old Town Transit Center [9z3z93] {Track 1}', 'San Diego Santa Fe Depot [85g6z9] {Track 1}', 'Old Town Transit Center [9z3z93] {Track 2}', 'Solana Beach [v5dejx] {Track 2}', 'Oceanside [mnj8d7] {Track 2}', 'San Clemente Pier [mzvrne]', 'San Juan Capistrano [s3g4h5]', 'Irvine [w8j4t6] {Track 2}', 'Santa Ana Transit Center [s55xkn] {Track 2}', 'Anaheim Intermodal Center [ua9gmu] {Track 2}', 'Fullerton [wmnjfw] {Track 1}', 'Los Angeles Union Station [ktwfay] {Track 9}', 'Glendale [uk8g9s] {Track 2}', 'Downtown Burbank [43ee58] {Track 2}', 'Burbank Airport-South [vx266j] {Track 2}', 'Van Nuys [vrw8hj] {Track 2}', 'Northridge [v7w45a]', 'Chatsworth [mx49yu] {Track 2}', 'Simi Valley [pyt899]', 'Moorpark [r67kr6] {Track 1}', 'Camarillo [93u4fj] {Track 1}', 'Oxnard [szn799]', 'Ventura [gtm5wd]', 'Carpinteria [rpfek2]', 'Santa Barbara [6uqges] {Track 1}', 'Goleta [3tvhw2]', 'Lompoc-Surf [guwdak]', 'Guadalupe-Santa Maria [vphf7a]', 'Grover Beach [vbmy53]'],
     },
     "~ Amtrak / Pere Marquette / Chicago - Grand Rapids / Fantasy": {
         "F": ['Chicago Union Station [dfvd8t] {Track 26}', 'St. Joseph [45ws7f]', 'Bangor [mv45vs]', 'Holland [rm5n3d]', 'Grand Rapids [xufjcg]', 'Holland [rm5n3d]', 'Bangor [mv45vs]', 'St. Joseph [45ws7f]'],
@@ -13090,7 +13711,7 @@ Segments = {
     },
     "~ LA Metro / K Line / Expo - Marine / Fantasy": {
         "F": ['Hollywood Bowl [3umqbe] {Track 1}', 'Martin Luther King Jr. [fps8yp] {Track 1}', 'Leimert Park [bzm6w6] {Track 1}', 'Hyde Park [5qv37g] {Track 1}', 'Fairview Heights [rs8258] {Track 1}', 'Downtown Inglewood [q49xz4] {Track 1}', 'Westchester/Veterans [5zvhw3] {Track 1}', 'LAX/Metro Transit Center [ujspyk] {Track 1}', 'Aviation/Century [9ms6ma] {Track 1}', 'Mariposa [dw234k] {Track 1}', 'El Segundo [urxtg5] {Track 1}', 'Douglas [vt22q5] {Track 1}', 'Redondo Beach [ag2qke] {Track 1}', 'Douglas [vt22q5] {Track 2}', 'El Segundo [urxtg5] {Track 2}', 'Mariposa [dw234k] {Track 2}', 'Aviation/Century [9ms6ma] {Track 2}', 'LAX/Metro Transit Center [ujspyk] {Track 2}', 'Westchester/Veterans [5zvhw3] {Track 2}', 'Downtown Inglewood [q49xz4] {Track 2}', 'Fairview Heights [rs8258] {Track 2}', 'Hyde Park [5qv37g] {Track 2}', 'Leimert Park [bzm6w6] {Track 2}', 'Martin Luther King Jr. [fps8yp] {Track 2}'],
-        "Swap": [('Hollywood Bowl [3umqbe] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +1'), ('Hollywood/Highland [q7ctrh] {Track 3}', '~ LA Metro / K Line / Expo - Marine / Fantasy +2'), ('La Brea/Santa Monica [gs96xa] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +3'), ('Fairfax/Santa Monica [bpscvg] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +4'), ('Melrose [kytzbm] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +5'), ('Fairfax/Beverly [h78wkd] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +6'), ('Wilshire/Fairfax [wsjjf2] {Track 3}', '~ LA Metro / K Line / Expo - Marine / Fantasy +7'), ('Midtown Crossing [5dqj93] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +8'), ('West Adams [ndgx4s] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +9'), ('Martin Luther King Jr. [fps8yp] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +10'), ('Expo/Crenshaw [pbj8xs] {Track 4}', '~ LA Metro / K Line / Expo - Marine / Fantasy +11'), ('West Adams [ndgx4s] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +12'), ('Midtown Crossing [5dqj93] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +13'), ('Wilshire/Fairfax [wsjjf2] {Track 4}', '~ LA Metro / K Line / Expo - Marine / Fantasy +14'), ('Fairfax/Beverly [h78wkd] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +15'), ('Melrose [kytzbm] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +16'), ('Fairfax/Santa Monica [bpscvg] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +17'), ('La Brea/Santa Monica [gs96xa] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +18')],
+        "Swap": [('Hollywood Bowl [3umqbe] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +1'), ('Hollywood/Highland [q7ctrh] {Track 3}', '~ LA Metro / K Line / Expo - Marine / Fantasy +2'), ('La Brea/Santa Monica [gs96xa] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +3'), ('Fairfax/Santa Monica [bpscvg] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +4'), ('Melrose [kytzbm] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +5'), ('Fairfax/Beverly [h78wkd] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +6'), ('Wilshire/Fairfax [wsjjf2] {Track 3}', '~ LA Metro / K Line / Expo - Marine / Fantasy +7'), ('Midtown Crossing [5dqj93] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +8'), ('West Adams [ndgx4s] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +9'), ('Martin Luther King Jr. [fps8yp] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +10'), ('Expo/Crenshaw [pbj8xs] {Track 4}', '~ LA Metro / K Line / Expo - Marine / Fantasy +11'), ('West Adams [ndgx4s] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +12'), ('Midtown Crossing [5dqj93] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +13'), ('Wilshire/Fairfax [wsjjf2] {Track 4}', '~ LA Metro / K Line / Expo - Marine / Fantasy +14'), ('Fairfax/Beverly [h78wkd] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +15'), ('Melrose [kytzbm] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +16'), ('Fairfax/Santa Monica [bpscvg] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +17'), ('La Brea/Santa Monica [gs96xa] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +18'), ('Redondo Beach [ag2qke] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +19'), ('Redondo Beach [5ccm8j] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +20'), ('Torrance Transit Center [rt5ek7] {Track 1}', '~ LA Metro / K Line / Expo - Marine / Fantasy +21'), ('Redondo Beach [5ccm8j] {Track 2}', '~ LA Metro / K Line / Expo - Marine / Fantasy +22')],
     },
     "~ LA Metro / K Line / Expo - Marine / Fantasy +1": {
         "F": ['Hollywood Bowl [3umqbe] {Track 1}', 'Hollywood/Highland [q7ctrh] {Track 3}'],
@@ -13122,8 +13743,20 @@ Segments = {
     "~ LA Metro / K Line / Expo - Marine / Fantasy +18": {
         "F": ['La Brea/Santa Monica [gs96xa] {Track 1}', 'Hollywood/Highland [q7ctrh] {Track 4}'],
     },
+    "~ LA Metro / K Line / Expo - Marine / Fantasy +19": {
+        "F": ['Redondo Beach [ag2qke] {Track 1}', 'Redondo Beach [5ccm8j] {Track 1}'],
+    },
     "~ LA Metro / K Line / Expo - Marine / Fantasy +2": {
         "F": ['Hollywood/Highland [q7ctrh] {Track 3}', 'La Brea/Santa Monica [gs96xa] {Track 2}'],
+    },
+    "~ LA Metro / K Line / Expo - Marine / Fantasy +20": {
+        "F": ['Redondo Beach [5ccm8j] {Track 1}', 'Torrance Transit Center [rt5ek7] {Track 1}'],
+    },
+    "~ LA Metro / K Line / Expo - Marine / Fantasy +21": {
+        "F": ['Torrance Transit Center [rt5ek7] {Track 1}', 'Redondo Beach [5ccm8j] {Track 2}'],
+    },
+    "~ LA Metro / K Line / Expo - Marine / Fantasy +22": {
+        "F": ['Redondo Beach [5ccm8j] {Track 2}', 'Redondo Beach [ag2qke] {Track 2}'],
     },
     "~ LA Metro / K Line / Expo - Marine / Fantasy +3": {
         "F": ['La Brea/Santa Monica [gs96xa] {Track 2}', 'Fairfax/Santa Monica [bpscvg] {Track 1}'],
@@ -13218,6 +13851,74 @@ Segments = {
     },
     "~ LA Metro / K Line / Expo - Marine / Present +9": {
         "F": ['Aviation/Century [9ms6ma] {Track 1}', 'Mariposa [dw234k] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy": {
+        "F": ['LA Metro / V Line / Montrose - Redondo Beach'],
+        "Skip": ['Downtown Redondo Beach [ux44q9] {Track 1}', 'Downtown Torrance [cttytj] {Track 1}', 'Downtown Torrance [cttytj] {Track 2}', 'Torrance Civic Center [qbam6u] {Track 1}', 'Torrance Civic Center [qbam6u] {Track 2}', 'Torrance Transit Center [rt5ek7] {Track 3}', 'Torrance Transit Center [rt5ek7] {Track 4}', 'Torrance/Hawthorne [9qyzjh] {Track 1}', 'Torrance/Hawthorne [9qyzjh] {Track 2}', 'Torrance/Prospect [xkas73] {Track 1}', 'Torrance/Prospect [xkas73] {Track 2}'],
+        "Swap": [('Torrance/Western [r76fce] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +1'), ('Western/Carson [tny8ga] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +2'), ('Western/Sepulveda [q2p2th] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +3'), ('Western/Lomita [qvjggh] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +4'), ('Western/PCH [f5h4dx] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +5'), ('Western/Palos Verdes [bv768z] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +6'), ('Western/Westmont [59ensm] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +7'), ('Peck Park [xbfrqj] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +8'), ('LCSP Medical Center [5drntf] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +9'), ('6th/Gaffney [mvc3nk] {Track 2}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +10'), ('Downtown San Pedro [aypmd3] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +11'), ('Port of LA [93ujnx] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +12'), ('Downtown San Pedro [aypmd3] {Track 2}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +13'), ('6th/Gaffney [mvc3nk] {Track 1}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +14'), ('LCSP Medical Center [5drntf] {Track 2}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +15'), ('Peck Park [xbfrqj] {Track 2}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +16'), ('Western/Westmont [59ensm] {Track 2}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +17'), ('Western/Palos Verdes [bv768z] {Track 2}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +18'), ('Western/PCH [f5h4dx] {Track 2}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +19'), ('Western/Lomita [qvjggh] {Track 2}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +20'), ('Western/Sepulveda [q2p2th] {Track 2}', '~ LA Metro / V Line / Montrose - Port of LA / Fantasy +21')],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +1": {
+        "F": ['Torrance/Western [r76fce] {Track 1}', 'Western/Carson [tny8ga] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +10": {
+        "F": ['6th/Gaffney [mvc3nk] {Track 2}', 'Downtown San Pedro [aypmd3] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +11": {
+        "F": ['Downtown San Pedro [aypmd3] {Track 1}', 'Port of LA [93ujnx] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +12": {
+        "F": ['Port of LA [93ujnx] {Track 1}', 'Downtown San Pedro [aypmd3] {Track 2}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +13": {
+        "F": ['Downtown San Pedro [aypmd3] {Track 2}', '6th/Gaffney [mvc3nk] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +14": {
+        "F": ['6th/Gaffney [mvc3nk] {Track 1}', 'LCSP Medical Center [5drntf] {Track 2}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +15": {
+        "F": ['LCSP Medical Center [5drntf] {Track 2}', 'Peck Park [xbfrqj] {Track 2}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +16": {
+        "F": ['Peck Park [xbfrqj] {Track 2}', 'Western/Westmont [59ensm] {Track 2}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +17": {
+        "F": ['Western/Westmont [59ensm] {Track 2}', 'Western/Palos Verdes [bv768z] {Track 2}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +18": {
+        "F": ['Western/Palos Verdes [bv768z] {Track 2}', 'Western/PCH [f5h4dx] {Track 2}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +19": {
+        "F": ['Western/PCH [f5h4dx] {Track 2}', 'Western/Lomita [qvjggh] {Track 2}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +2": {
+        "F": ['Western/Carson [tny8ga] {Track 1}', 'Western/Sepulveda [q2p2th] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +20": {
+        "F": ['Western/Lomita [qvjggh] {Track 2}', 'Western/Sepulveda [q2p2th] {Track 2}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +21": {
+        "F": ['Western/Sepulveda [q2p2th] {Track 2}', 'Western/Carson [tny8ga] {Track 2}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +3": {
+        "F": ['Western/Sepulveda [q2p2th] {Track 1}', 'Western/Lomita [qvjggh] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +4": {
+        "F": ['Western/Lomita [qvjggh] {Track 1}', 'Western/PCH [f5h4dx] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +5": {
+        "F": ['Western/PCH [f5h4dx] {Track 1}', 'Western/Palos Verdes [bv768z] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +6": {
+        "F": ['Western/Palos Verdes [bv768z] {Track 1}', 'Western/Westmont [59ensm] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +7": {
+        "F": ['Western/Westmont [59ensm] {Track 1}', 'Peck Park [xbfrqj] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +8": {
+        "F": ['Peck Park [xbfrqj] {Track 1}', 'LCSP Medical Center [5drntf] {Track 1}'],
+    },
+    "~ LA Metro / V Line / Montrose - Port of LA / Fantasy +9": {
+        "F": ['LCSP Medical Center [5drntf] {Track 1}', '6th/Gaffney [mvc3nk] {Track 2}'],
     },
     "~ MAC / Concourse C Tram / Airside / Fantasy": {
         "F": ['Gate C1 [cm8syv]'],
@@ -13396,107 +14097,11 @@ Segments = {
         "F": ['Avondale [xxmny2] {Track 2}', 'Kensington [84znnw] {Track 1}'],
     },
     "~ MARTA / Gold Line / Airport - Doraville / Fantasy": {
-        "F": ['MARTA / Gold Line / Airport - Doraville'],
-        "Swap": [('Airport [uxprss] {Track 2}', 'Airport [uxprss] {Track 1}'), ('Airport [uxprss] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +1'), ('College Park [fd3n6v] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +2'), ('East Point [9gbzf6] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +3'), ('Lakewood/Fort McPherson [5ujx7h] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +4'), ('Oakland City [rf8suv] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +5'), ('West End [2cqx3d] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +6'), ('Garnett [gh2pma] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +7'), ('Five Points [u5q798] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +8'), ('Peachtree Center [ncsmvz] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +9'), ('Civic Center [y2wc55] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +10'), ('North Ave [pbun7d] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +11'), ('Midtown [8egg4y] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +12'), ('Arts Center [df9ht6] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +13'), ('Lindbergh Center [gaucpq] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +14'), ('Lenox [74xhaq] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +15'), ('Brookhaven [nhskbx] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +16'), ('Chamblee [qsczqx] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +17'), ('Doraville [q8xzz4] {Track 2}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +18'), ('Chamblee [qsczqx] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +19'), ('Brookhaven [nhskbx] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +20'), ('Lenox [74xhaq] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +21'), ('Lindbergh Center [gaucpq] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +22'), ('Arts Center [df9ht6] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +23'), ('Midtown [8egg4y] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +24'), ('North Ave [pbun7d] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +25'), ('Civic Center [y2wc55] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +26'), ('Peachtree Center [ncsmvz] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +27'), ('Five Points [u5q798] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +28'), ('Garnett [gh2pma] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +29'), ('West End [2cqx3d] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +30'), ('Oakland City [rf8suv] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +31'), ('Lakewood/Fort McPherson [5ujx7h] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +32'), ('East Point [9gbzf6] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +33')],
+        "F": ['Airport [uxprss] {Track 1}', 'College Park [fd3n6v] {Track 2}', 'East Point [9gbzf6] {Track 2}', 'Lakewood/Fort McPherson [5ujx7h] {Track 2}', 'Oakland City [rf8suv] {Track 2}', 'West End [2cqx3d] {Track 2}', 'Garnett [gh2pma] {Track 2}', 'Five Points [u5q798] {Track 2}', 'Peachtree Center [ncsmvz] {Track 2}', 'Civic Center [y2wc55] {Track 2}', 'North Ave [pbun7d] {Track 2}', 'Midtown [8egg4y] {Track 2}', 'Arts Center [df9ht6] {Track 2}', 'Armour Yards [ymc74y] {Track 2}', 'Lindbergh Center [gaucpq] {Track 2}', 'Lenox [74xhaq] {Track 2}', 'Brookhaven [nhskbx] {Track 2}', 'Chamblee [qsczqx] {Track 2}', 'Doraville [q8xzz4] {Track 2}', 'Chamblee [qsczqx] {Track 1}', 'Brookhaven [nhskbx] {Track 1}', 'Lenox [74xhaq] {Track 1}', 'Lindbergh Center [gaucpq] {Track 1}', 'Arts Center [df9ht6] {Track 1}', 'Midtown [8egg4y] {Track 1}', 'North Ave [pbun7d] {Track 1}', 'Civic Center [y2wc55] {Track 1}', 'Peachtree Center [ncsmvz] {Track 1}', 'Five Points [u5q798] {Track 1}', 'Garnett [gh2pma] {Track 1}', 'West End [2cqx3d] {Track 1}', 'Oakland City [rf8suv] {Track 1}', 'Lakewood/Fort McPherson [5ujx7h] {Track 1}', 'East Point [9gbzf6] {Track 1}', 'College Park [fd3n6v] {Track 1}'],
+        "Swap": [('Lindbergh Center [gaucpq] {Track 1}', '~ MARTA / Gold Line / Airport - Doraville / Fantasy +1')],
     },
     "~ MARTA / Gold Line / Airport - Doraville / Fantasy +1": {
-        "F": ['Airport [uxprss] {Track 2}', 'College Park [fd3n6v] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +10": {
-        "F": ['Civic Center [y2wc55] {Track 2}', 'North Ave [pbun7d] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +11": {
-        "F": ['North Ave [pbun7d] {Track 2}', 'Midtown [8egg4y] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +12": {
-        "F": ['Midtown [8egg4y] {Track 2}', 'Arts Center [df9ht6] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +13": {
-        "F": ['Arts Center [df9ht6] {Track 2}', 'Lindbergh Center [gaucpq] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +14": {
-        "F": ['Lindbergh Center [gaucpq] {Track 2}', 'Lenox [74xhaq] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +15": {
-        "F": ['Lenox [74xhaq] {Track 2}', 'Brookhaven [nhskbx] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +16": {
-        "F": ['Brookhaven [nhskbx] {Track 2}', 'Chamblee [qsczqx] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +17": {
-        "F": ['Chamblee [qsczqx] {Track 2}', 'Doraville [q8xzz4] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +18": {
-        "F": ['Doraville [q8xzz4] {Track 2}', 'Chamblee [qsczqx] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +19": {
-        "F": ['Chamblee [qsczqx] {Track 1}', 'Brookhaven [nhskbx] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +2": {
-        "F": ['College Park [fd3n6v] {Track 2}', 'East Point [9gbzf6] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +20": {
-        "F": ['Brookhaven [nhskbx] {Track 1}', 'Lenox [74xhaq] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +21": {
-        "F": ['Lenox [74xhaq] {Track 1}', 'Lindbergh Center [gaucpq] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +22": {
-        "F": ['Lindbergh Center [gaucpq] {Track 1}', 'Arts Center [df9ht6] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +23": {
-        "F": ['Arts Center [df9ht6] {Track 1}', 'Midtown [8egg4y] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +24": {
-        "F": ['Midtown [8egg4y] {Track 1}', 'North Ave [pbun7d] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +25": {
-        "F": ['North Ave [pbun7d] {Track 1}', 'Civic Center [y2wc55] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +26": {
-        "F": ['Civic Center [y2wc55] {Track 1}', 'Peachtree Center [ncsmvz] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +27": {
-        "F": ['Peachtree Center [ncsmvz] {Track 1}', 'Five Points [u5q798] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +28": {
-        "F": ['Five Points [u5q798] {Track 1}', 'Garnett [gh2pma] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +29": {
-        "F": ['Garnett [gh2pma] {Track 1}', 'West End [2cqx3d] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +3": {
-        "F": ['East Point [9gbzf6] {Track 2}', 'Lakewood/Fort McPherson [5ujx7h] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +30": {
-        "F": ['West End [2cqx3d] {Track 1}', 'Oakland City [rf8suv] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +31": {
-        "F": ['Oakland City [rf8suv] {Track 1}', 'Lakewood/Fort McPherson [5ujx7h] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +32": {
-        "F": ['Lakewood/Fort McPherson [5ujx7h] {Track 1}', 'East Point [9gbzf6] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +33": {
-        "F": ['East Point [9gbzf6] {Track 1}', 'College Park [fd3n6v] {Track 1}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +4": {
-        "F": ['Lakewood/Fort McPherson [5ujx7h] {Track 2}', 'Oakland City [rf8suv] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +5": {
-        "F": ['Oakland City [rf8suv] {Track 2}', 'West End [2cqx3d] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +6": {
-        "F": ['West End [2cqx3d] {Track 2}', 'Garnett [gh2pma] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +7": {
-        "F": ['Garnett [gh2pma] {Track 2}', 'Five Points [u5q798] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +8": {
-        "F": ['Five Points [u5q798] {Track 2}', 'Peachtree Center [ncsmvz] {Track 2}'],
-    },
-    "~ MARTA / Gold Line / Airport - Doraville / Fantasy +9": {
-        "F": ['Peachtree Center [ncsmvz] {Track 2}', 'Civic Center [y2wc55] {Track 2}'],
+        "F": ['Lindbergh Center [gaucpq] {Track 1}', 'Armour Yards [ymc74y] {Track 1}'],
     },
     "~ MARTA / Gold Line / Airport - Doraville / Present": {
         "F": ['MARTA / Gold Line / Airport - Doraville'],
@@ -13712,113 +14317,11 @@ Segments = {
         "F": ['Bankhead [nccvc7] {Track 2}', 'Bankhead [nccvc7] {Track 1}'],
     },
     "~ MARTA / Red Line / Airport - North Springs / Fantasy": {
-        "F": ['MARTA / Red Line / Airport - North Springs'],
-        "Swap": [('Airport [uxprss] {Track 2}', 'Airport [uxprss] {Track 1}'), ('Airport [uxprss] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +1'), ('College Park [fd3n6v] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +2'), ('East Point [9gbzf6] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +3'), ('Lakewood/Fort McPherson [5ujx7h] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +4'), ('Oakland City [rf8suv] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +5'), ('West End [2cqx3d] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +6'), ('Garnett [gh2pma] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +7'), ('Five Points [u5q798] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +8'), ('Peachtree Center [ncsmvz] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +9'), ('Civic Center [y2wc55] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +10'), ('North Ave [pbun7d] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +11'), ('Midtown [8egg4y] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +12'), ('Arts Center [df9ht6] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +13'), ('Lindbergh Center [gaucpq] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +14'), ('Buckhead [mm46nq] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +15'), ('Medical Center [55hc26] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +16'), ('Dunwoody [a672fh] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +17'), ('Sandy Springs [2qfg7m] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +18'), ('North Springs [h7aysq] {Track 2}', 'North Springs [h7aysq] {Track 1}'), ('North Springs [h7aysq] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +19'), ('Sandy Springs [2qfg7m] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +20'), ('Dunwoody [a672fh] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +21'), ('Medical Center [55hc26] {Track 2}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +22'), ('Buckhead [mm46nq] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +23'), ('Lindbergh Center [gaucpq] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +24'), ('Arts Center [df9ht6] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +25'), ('Midtown [8egg4y] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +26'), ('North Ave [pbun7d] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +27'), ('Civic Center [y2wc55] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +28'), ('Peachtree Center [ncsmvz] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +29'), ('Five Points [u5q798] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +30'), ('Garnett [gh2pma] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +31'), ('West End [2cqx3d] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +32'), ('Oakland City [rf8suv] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +33'), ('Lakewood/Fort McPherson [5ujx7h] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +34'), ('East Point [9gbzf6] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +35')],
+        "F": ['Airport [uxprss] {Track 1}', 'College Park [fd3n6v] {Track 2}', 'East Point [9gbzf6] {Track 2}', 'Lakewood/Fort McPherson [5ujx7h] {Track 2}', 'Oakland City [rf8suv] {Track 2}', 'West End [2cqx3d] {Track 2}', 'Garnett [gh2pma] {Track 2}', 'Five Points [u5q798] {Track 2}', 'Peachtree Center [ncsmvz] {Track 2}', 'Civic Center [y2wc55] {Track 2}', 'North Ave [pbun7d] {Track 2}', 'Midtown [8egg4y] {Track 2}', 'Arts Center [df9ht6] {Track 2}', 'Armour Yards [ymc74y] {Track 2}', 'Lindbergh Center [gaucpq] {Track 2}', 'Buckhead [mm46nq] {Track 2}', 'Medical Center [55hc26] {Track 1}', 'Dunwoody [a672fh] {Track 2}', 'Sandy Springs [2qfg7m] {Track 2}', 'North Springs [h7aysq] {Track 1}', 'Sandy Springs [2qfg7m] {Track 1}', 'Dunwoody [a672fh] {Track 1}', 'Medical Center [55hc26] {Track 2}', 'Buckhead [mm46nq] {Track 1}', 'Lindbergh Center [gaucpq] {Track 1}', 'Arts Center [df9ht6] {Track 1}', 'Midtown [8egg4y] {Track 1}', 'North Ave [pbun7d] {Track 1}', 'Civic Center [y2wc55] {Track 1}', 'Peachtree Center [ncsmvz] {Track 1}', 'Five Points [u5q798] {Track 1}', 'Garnett [gh2pma] {Track 1}', 'West End [2cqx3d] {Track 1}', 'Oakland City [rf8suv] {Track 1}', 'Lakewood/Fort McPherson [5ujx7h] {Track 1}', 'East Point [9gbzf6] {Track 1}', 'College Park [fd3n6v] {Track 1}'],
+        "Swap": [('Lindbergh Center [gaucpq] {Track 1}', '~ MARTA / Red Line / Airport - North Springs / Fantasy +1')],
     },
     "~ MARTA / Red Line / Airport - North Springs / Fantasy +1": {
-        "F": ['Airport [uxprss] {Track 2}', 'College Park [fd3n6v] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +10": {
-        "F": ['Civic Center [y2wc55] {Track 2}', 'North Ave [pbun7d] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +11": {
-        "F": ['North Ave [pbun7d] {Track 2}', 'Midtown [8egg4y] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +12": {
-        "F": ['Midtown [8egg4y] {Track 2}', 'Arts Center [df9ht6] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +13": {
-        "F": ['Arts Center [df9ht6] {Track 2}', 'Lindbergh Center [gaucpq] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +14": {
-        "F": ['Lindbergh Center [gaucpq] {Track 2}', 'Buckhead [mm46nq] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +15": {
-        "F": ['Buckhead [mm46nq] {Track 2}', 'Medical Center [55hc26] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +16": {
-        "F": ['Medical Center [55hc26] {Track 1}', 'Dunwoody [a672fh] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +17": {
-        "F": ['Dunwoody [a672fh] {Track 2}', 'Sandy Springs [2qfg7m] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +18": {
-        "F": ['Sandy Springs [2qfg7m] {Track 2}', 'North Springs [h7aysq] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +19": {
-        "F": ['North Springs [h7aysq] {Track 2}', 'Sandy Springs [2qfg7m] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +2": {
-        "F": ['College Park [fd3n6v] {Track 2}', 'East Point [9gbzf6] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +20": {
-        "F": ['Sandy Springs [2qfg7m] {Track 1}', 'Dunwoody [a672fh] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +21": {
-        "F": ['Dunwoody [a672fh] {Track 1}', 'Medical Center [55hc26] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +22": {
-        "F": ['Medical Center [55hc26] {Track 2}', 'Buckhead [mm46nq] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +23": {
-        "F": ['Buckhead [mm46nq] {Track 1}', 'Lindbergh Center [gaucpq] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +24": {
-        "F": ['Lindbergh Center [gaucpq] {Track 1}', 'Arts Center [df9ht6] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +25": {
-        "F": ['Arts Center [df9ht6] {Track 1}', 'Midtown [8egg4y] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +26": {
-        "F": ['Midtown [8egg4y] {Track 1}', 'North Ave [pbun7d] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +27": {
-        "F": ['North Ave [pbun7d] {Track 1}', 'Civic Center [y2wc55] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +28": {
-        "F": ['Civic Center [y2wc55] {Track 1}', 'Peachtree Center [ncsmvz] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +29": {
-        "F": ['Peachtree Center [ncsmvz] {Track 1}', 'Five Points [u5q798] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +3": {
-        "F": ['East Point [9gbzf6] {Track 2}', 'Lakewood/Fort McPherson [5ujx7h] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +30": {
-        "F": ['Five Points [u5q798] {Track 1}', 'Garnett [gh2pma] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +31": {
-        "F": ['Garnett [gh2pma] {Track 1}', 'West End [2cqx3d] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +32": {
-        "F": ['West End [2cqx3d] {Track 1}', 'Oakland City [rf8suv] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +33": {
-        "F": ['Oakland City [rf8suv] {Track 1}', 'Lakewood/Fort McPherson [5ujx7h] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +34": {
-        "F": ['Lakewood/Fort McPherson [5ujx7h] {Track 1}', 'East Point [9gbzf6] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +35": {
-        "F": ['East Point [9gbzf6] {Track 1}', 'College Park [fd3n6v] {Track 1}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +4": {
-        "F": ['Lakewood/Fort McPherson [5ujx7h] {Track 2}', 'Oakland City [rf8suv] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +5": {
-        "F": ['Oakland City [rf8suv] {Track 2}', 'West End [2cqx3d] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +6": {
-        "F": ['West End [2cqx3d] {Track 2}', 'Garnett [gh2pma] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +7": {
-        "F": ['Garnett [gh2pma] {Track 2}', 'Five Points [u5q798] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +8": {
-        "F": ['Five Points [u5q798] {Track 2}', 'Peachtree Center [ncsmvz] {Track 2}'],
-    },
-    "~ MARTA / Red Line / Airport - North Springs / Fantasy +9": {
-        "F": ['Peachtree Center [ncsmvz] {Track 2}', 'Civic Center [y2wc55] {Track 2}'],
+        "F": ['Lindbergh Center [gaucpq] {Track 1}', 'Armour Yards [ymc74y] {Track 1}'],
     },
     "~ MARTA / Red Line / Airport - North Springs / Present": {
         "F": ['MARTA / Red Line / Airport - North Springs'],
@@ -16899,6 +17402,26 @@ Segments = {
     "~ Metrolink / Ventura County Line / Los Angeles - Piru / Fantasy": {
         "F": ['Los Angeles Union Station [ktwfay] {Track 8}', 'Glendale [uk8g9s] {Track 2}', 'Downtown Burbank [43ee58] {Track 2}', 'Burbank Airport-South [vx266j] {Track 2}', 'Van Nuys [vrw8hj] {Track 2}', 'Northridge [v7w45a]', 'Chatsworth [mx49yu] {Track 2}', 'Simi Valley [pyt899]', 'Moorpark [r67kr6] {Track 1}', 'Camarillo [93u4fj] {Track 1}', 'Oxnard [szn799]', 'East Ventura [p6epxe]', 'Santa Paula [cahb9t] {Track 2}', 'Fillmore [va4zcm] {Track 2}', 'Piru [ppf35g]', 'Fillmore [va4zcm] {Track 1}', 'Santa Paula [cahb9t] {Track 1}', 'East Ventura [p6epxe]', 'Oxnard [szn799]', 'Camarillo [93u4fj] {Track 2}', 'Moorpark [r67kr6] {Track 2}', 'Simi Valley [pyt899]', 'Chatsworth [mx49yu] {Track 1}', 'Northridge [v7w45a]', 'Van Nuys [vrw8hj] {Track 1}', 'Burbank Airport-South [vx266j] {Track 1}', 'Downtown Burbank [43ee58] {Track 1}', 'Glendale [uk8g9s] {Track 1}'],
     },
+    "~ NCTD / Coaster / San Diego - Oceanside / Fantasy": {
+        "F": ['San Diego Santa Fe Depot [85g6z9] {Track 1}', 'Old Town Transit Center [9z3z93] {Track 2}', 'Sorrento Valley [c5ktva] {Track 2}', 'Solana Beach [v5dejx] {Track 2}', 'Encinitas [bzn8gt]', 'Carlsbad Poinsettia [tdhp45] {Track 2}', 'Oceanside [mnj8d7] {Track 3}', 'Carlsbad Poinsettia [tdhp45] {Track 1}', 'Encinitas [bzn8gt]', 'Solana Beach [v5dejx] {Track 1}'],
+        "Swap": [('Solana Beach [v5dejx] {Track 1}', '~ NCTD / Coaster / San Diego - Oceanside / Fantasy +1'), ('Sorrento Valley [c5ktva] {Track 1}', '~ NCTD / Coaster / San Diego - Oceanside / Fantasy +2')],
+    },
+    "~ NCTD / Coaster / San Diego - Oceanside / Fantasy +1": {
+        "F": ['Solana Beach [v5dejx] {Track 1}', 'Sorrento Valley [c5ktva] {Track 1}'],
+    },
+    "~ NCTD / Coaster / San Diego - Oceanside / Fantasy +2": {
+        "F": ['Sorrento Valley [c5ktva] {Track 1}', 'Old Town Transit Center [9z3z93] {Track 1}'],
+    },
+    "~ NCTD / Coaster / San Diego - Oceanside / Present": {
+        "F": ['San Diego Santa Fe Depot [85g6z9] {Track 1}', 'Old Town Transit Center [9z3z93] {Track 2}', 'Sorrento Valley [c5ktva] {Track 2}', 'Solana Beach [v5dejx] {Track 2}', 'Encinitas [bzn8gt]', 'Carlsbad Poinsettia [tdhp45] {Track 2}', 'Oceanside [mnj8d7] {Track 3}', 'Carlsbad Poinsettia [tdhp45] {Track 1}', 'Encinitas [bzn8gt]', 'Solana Beach [v5dejx] {Track 1}'],
+        "Swap": [('Solana Beach [v5dejx] {Track 1}', '~ NCTD / Coaster / San Diego - Oceanside / Present +1'), ('Sorrento Valley [c5ktva] {Track 1}', '~ NCTD / Coaster / San Diego - Oceanside / Present +2')],
+    },
+    "~ NCTD / Coaster / San Diego - Oceanside / Present +1": {
+        "F": ['Solana Beach [v5dejx] {Track 1}', 'Sorrento Valley [c5ktva] {Track 1}'],
+    },
+    "~ NCTD / Coaster / San Diego - Oceanside / Present +2": {
+        "F": ['Sorrento Valley [c5ktva] {Track 1}', 'Old Town Transit Center [9z3z93] {Track 1}'],
+    },
     "~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy": {
         "F": ['Millennium Station [vbckv3] {Track 7}', 'Van Buren St [d2fd5a] {Track 2}', 'Museum Campus/11th St [uadyrj] {Track 1}', '55th-56th-57th St [fjv8dk] {Track 1}', '63rd St [yyf52j] {Track 1}', 'Hegewisch [cdpu4p] {Track 1}', 'Hammond Gateway [ahtdke] {Track 2}', 'East Chicago [ps5uzw] {Track 1}', 'Gary/Chicago Airport [6m3z9k] {Track 2}', 'Gary Metro Center [kw95hb] {Track 1}', 'Miller [qczcsp] {Track 2}', 'Portage/Ogden Dunes [xxyyma] {Track 2}', 'Dune Park [jx5rd5] {Track 2}', 'Beverly Shores [vm8d7w] {Track 2}', 'Michigan City-11th St [t96rxx] {Track 2}', 'Carroll Ave [wpurrp]', 'Hudson Lake [wtb7d4]', 'South Bend Airport [jkqbb4] {Track 2}', 'Hudson Lake [wtb7d4]', 'Carroll Ave [wpurrp]', 'Michigan City-11th St [t96rxx] {Track 1}', 'Beverly Shores [vm8d7w] {Track 1}', 'Dune Park [jx5rd5] {Track 1}', 'Portage/Ogden Dunes [xxyyma] {Track 1}', 'Miller [qczcsp] {Track 1}', 'Gary Metro Center [kw95hb] {Track 2}', 'Gary/Chicago Airport [6m3z9k] {Track 1}', 'Hammond Gateway [ahtdke] {Track 1}', 'Hegewisch [cdpu4p] {Track 2}', '63rd St [yyf52j] {Track 4}', '55th-56th-57th St [fjv8dk] {Track 4}', 'Museum Campus/11th St [uadyrj] {Track 4}'],
         "Swap": [('Museum Campus/11th St [uadyrj] {Track 4}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +1'), ('63rd St [yyf52j] {Track 1}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +2'), ('Hegewisch [cdpu4p] {Track 2}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +3'), ('Gary/Chicago Airport [6m3z9k] {Track 1}', '~ NICTD / South Shore Line / Millennium - South Bend Airport / Fantasy +4')],
@@ -19716,6 +20239,14 @@ Lines = {
                 "Minneapolis - Duluth": {'Mode': 'Intercity Rail', 'Stations': 'Amtrak / Northern Lights Express / Minneapolis - Duluth'},
             },
         },
+        "Pacific Surfliner": {
+            "Fantasy": {
+                "San Luis Obispo - San Diego": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Pacific Surfliner / San Luis Obispo - San Diego / Fantasy', 'Alt': [['San Diego Santa Fe Depot [85g6z9] {Track 3}', 'San Diego Santa Fe Depot [85g6z9] {Track 4}'], ['San Diego Santa Fe Depot [85g6z9] {Track 1}', 'San Diego Santa Fe Depot [85g6z9] {Track 2}']], 'Name': 'San Luis Obispo - Tijuana'},
+            },
+            "Present": {
+                "San Luis Obispo - San Diego": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Pacific Surfliner / San Luis Obispo - San Diego / Present', 'Alt': [['San Diego Santa Fe Depot [85g6z9] {Track 1}', 'San Diego Santa Fe Depot [85g6z9] {Track 2}', 'San Diego Santa Fe Depot [85g6z9] {Track 3}', 'San Diego Santa Fe Depot [85g6z9] {Track 4}']]},
+            },
+        },
         "Pere Marquette": {
             "Fantasy": {
                 "Chicago - Grand Rapids": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Pere Marquette / Chicago - Grand Rapids / Fantasy'},
@@ -20014,6 +20545,12 @@ Lines = {
                 "LAX - Van Nuys": {'Mode': 'Heavy Metro', 'Stations': 'LA Metro / S Line / LAX - Van Nuys', 'Color': '#B62775', 'Alt': [['Van Nuys Metrolink [94xh3x] {Track 1}', 'Van Nuys Metrolink [94xh3x] {Track 2}']]},
             },
         },
+        "V Line": {
+            "Fantasy": {
+                "Montrose - Port of LA": {'Mode': 'Heavy Metro', 'Stations': '~ LA Metro / V Line / Montrose - Port of LA / Fantasy', 'Color': '#A8E194', 'Alt': [['Montrose [gm3zwy] {Track 1}', 'Montrose [gm3zwy] {Track 2}'], ['Port of LA [93ujnx] {Track 1}', 'Port of LA [93ujnx] {Track 2}']]},
+                "Montrose - Redondo Beach": {'Mode': 'Heavy Metro', 'Stations': 'LA Metro / V Line / Montrose - Redondo Beach', 'Color': '#A8E194', 'Alt': [['Montrose [gm3zwy] {Track 1}', 'Montrose [gm3zwy] {Track 2}'], ['Downtown Redondo Beach [ux44q9] {Track 1}', 'Downtown Redondo Beach [ux44q9] {Track 2}']]},
+            },
+        },
     },
     "LAWA": {
         "SkyLink": {
@@ -20057,6 +20594,16 @@ Lines = {
                 "Indian Creek - Hamilton E. Holmes": {'Mode': 'Heavy Metro', 'Stations': '~ MARTA / Blue Line / Indian Creek - Hamilton E. Holmes / Present', 'Color': '#006FB7', 'Alt': [['Indian Creek [vm9kyg] {Track 1}', 'Indian Creek [vm9kyg] {Track 2}'], ['Hamilton E. Holmes [jj4jr6] {Track 1}', 'Hamilton E. Holmes [jj4jr6] {Track 2}']]},
             },
         },
+        "Cartersville Line": {
+            "Fantasy": {
+                "Atlanta - Cartersville": {'Mode': 'Heavy Rail', 'Stations': 'MARTA / Cartersville Line / Atlanta - Cartersville', 'Alt': [['Cartersville [8qg74n] {Track 1}', 'Cartersville [8qg74n] {Track 2}']]},
+            },
+        },
+        "Gainesville Line": {
+            "Fantasy": {
+                "Atlanta - Gainesville": {'Mode': 'Heavy Rail', 'Stations': 'MARTA / Gainesville Line / Atlanta - Gainesville', 'Color': '#A529C7', 'Alt': [['Atlanta Central Station [2264cj] {Track 1}', 'Atlanta Central Station [2264cj] {Track 2}', 'Atlanta Central Station [2264cj] {Track 3}', 'Atlanta Central Station [2264cj] {Track 4}']]},
+            },
+        },
         "Gold Line": {
             "Fantasy": {
                 "Airport - Doraville": {'Mode': 'Heavy Metro', 'Stations': '~ MARTA / Gold Line / Airport - Doraville / Fantasy', 'Color': '#D8A901', 'Alt': [['Airport [uxprss] {Track 1}', 'Airport [uxprss] {Track 2}']]},
@@ -20079,6 +20626,11 @@ Lines = {
             },
             "Present": {
                 "Airport - North Springs": {'Mode': 'Heavy Metro', 'Stations': '~ MARTA / Red Line / Airport - North Springs / Present', 'Color': '#D00E12', 'Alt': [['Airport [uxprss] {Track 1}', 'Airport [uxprss] {Track 2}'], ['North Springs [h7aysq] {Track 1}', 'North Springs [h7aysq] {Track 2}']]},
+            },
+        },
+        "Senoia Line": {
+            "Fantasy": {
+                "Atlanta - Senoia": {'Mode': 'Heavy Rail', 'Stations': 'MARTA / Senoia Line / Atlanta - Senoia', 'Color': '#01B20D', 'Alt': [['Senoia [fm57x6] {Track 1}', 'Senoia [fm57x6] {Track 2}'], ['Atlanta Central Station [2264cj] {Track 1}', 'Atlanta Central Station [2264cj] {Track 2}', 'Atlanta Central Station [2264cj] {Track 3}', 'Atlanta Central Station [2264cj] {Track 4}']]},
             },
         },
     },
@@ -20300,6 +20852,16 @@ Lines = {
             },
             "Present": {
                 "Los Angeles - Lancaster": {'Mode': 'Heavy Rail', 'Stations': '~ Metrolink / Ventura County Line / Los Angeles - Lancaster / Present', 'Color': '#F3B548', 'Name': 'Los Angeles - East Ventura'},
+            },
+        },
+    },
+    "NCTD": {
+        "Coaster": {
+            "Fantasy": {
+                "San Diego - Oceanside": {'Mode': 'Heavy Rail', 'Stations': '~ NCTD / Coaster / San Diego - Oceanside / Fantasy', 'Color': '#0254A3', 'Alt': [['San Diego Santa Fe Depot [85g6z9] {Track 1}', 'San Diego Santa Fe Depot [85g6z9] {Track 2}', 'San Diego Santa Fe Depot [85g6z9] {Track 3}', 'San Diego Santa Fe Depot [85g6z9] {Track 4}']]},
+            },
+            "Present": {
+                "San Diego - Oceanside": {'Mode': 'Heavy Rail', 'Stations': '~ NCTD / Coaster / San Diego - Oceanside / Present', 'Color': '#0254A3', 'Alt': [['San Diego Santa Fe Depot [85g6z9] {Track 1}', 'San Diego Santa Fe Depot [85g6z9] {Track 2}', 'San Diego Santa Fe Depot [85g6z9] {Track 3}', 'San Diego Santa Fe Depot [85g6z9] {Track 4}']]},
             },
         },
     },
@@ -20661,7 +21223,7 @@ Destinations = {
         '(ABQ) Albuquerque International Sunport': {"Location": (35.04748, -106.61671), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.abqsunport.com/wp-content/uploads/2020/08/Sunport-Observation-Deck2.jpg'},
         '(ALB) Albany International Airport': {"Location": (42.74561, -73.80948), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBg7bqHLtqFs2NpydX45mieaZHjThC5Lxzyb3k-oKpd9WAMp6cZdzMQccs&s=10'},
         '(AMA) Rick Husband Amarillo International Airport': {"Location": (35.21855, -101.70549), "Exists": ['Present', 'Fantasy'], "Image": 'https://res.cloudinary.com/dzorevsqu/image/upload/v1764686882/large_Signature_Aviation_Amarillo_AMA_028_e01a1abd10.jpg'},
-        '(ATL) Hartsfield-Jackson Atlanta International Airport': {"Location": (33.64082, -84.43261), "Stations": ['Airport [uxprss]'], "FutureStations": ['Airport [uxprss]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.remitly.com/blog/wp-content/uploads/2025/09/shutterstock_1749923102-1.jpg'},
+        '(ATL) Hartsfield-Jackson Atlanta International Airport': {"Location": (33.64082, -84.43261), "Stations": ['Airport [uxprss]'], "FutureStations": ['Airport West [h7cn2q]', 'Airport [uxprss]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.remitly.com/blog/wp-content/uploads/2025/09/shutterstock_1749923102-1.jpg'},
         '(AUA) Queen Beatrix International Airport': {"Location": (12.50393, -70.00773), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.caribjournal.com/wp-content/uploads/2025/04/aruba-airport-check-in.jpg'},
         '(AUS) Austin-Bergstrom International Airport': {"Location": (30.20216, -97.66694), "Exists": ['Present', 'Fantasy'], "Image": 'https://guidetoaustinarchitecture.com/wp-content/uploads/2021/12/ABIA-01-Tim-Griffith.jpg'},
         '(AVP) Wilkes-Barre Scranton International Airport': {"Location": (41.33738, -75.72929), "Exists": ['Present', 'Fantasy'], "Image": 'https://sordoni.com/wp-content/uploads/2019/01/WB-Scranton-Airport-Terminal_04.jpg'},
@@ -20685,6 +21247,7 @@ Destinations = {
         '(CMH) Columbus John Glenn International Airport': {"Location": (39.99804, -82.88391), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.axios.com/kd-SAEF7pAtIvO5a3TYnD87ziog=/0x23:2500x1429/1920x1080/2024/02/12/1707766512296.jpg'},
         '(CUN) Aeropuerto Internacional de Cancún': {"Location": (21.03975, -86.87430), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.cancuniairport.com/wp-content/uploads/2026/06/cancun-airport-departures.jpg'},
         '(CUR) Curaçao International Airport': {"Location": (12.18484, -68.95688), "Exists": ['Present', 'Fantasy'], "Image": 'https://airport-world.com/wp-content/uploads/2023/09/AW4-2023-010923.jpg'},
+        '(CUU) Aeropuerto Internacional de Chihuahua': {"Location": (28.70400, -105.96896), "Exists": ['Present', 'Fantasy'], "Image": 'https://t21.com.mx/wp-content/uploads/2023/08/OMA%20CHIHUAHUA%202%20OK_1.jpg'},
         '(CVG) Cincinnati/Northern Kentucky International Airport': {"Location": (39.05333, -84.65616), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.ctfassets.net/38z8fjm5i4nh/3oc0AL3eczEiT58YasjbEg/02e8a5a1c881615981851213b6d6495a/2024-11-12_CVG_Content_Refresh_B-7.jpg'},
         '(DAB) Daytona Beach International Airport': {"Location": (29.18016, -81.05977), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/visitflorida/58963_zy2dwk4zk49th5az729fryxdob7st0hu_c9494a47-9cac-760a-1a8de7e1f0ed6fd9.jpg'},
         '(DAL) Dallas Love Field': {"Location": (32.84443, -96.84978), "Exists": ['Fantasy'], "Image": 'https://southlandind.com/sites/default/files/styles/carousel_project/public/media/images/192_0.png?itok=bFjkk6Z0'},
@@ -20721,6 +21284,7 @@ Destinations = {
         '(JAN) Jackson-Medgar Wiley Evers International Airport': {"Location": (32.31010, -90.07518), "Exists": ['Present', 'Fantasy'], "Image": 'https://gray-wlbt-prod.gtv-cdn.com/resizer/v2/PSR3SJXTYVGCFPHJKGKJJWKB2U.jpg?auth=59a67b2dbca3f1ab6f6d894efc137ed70ac0a40a009a59ae464646ea2bf8ce41&width=1200&height=600&smart=true'},
         '(JAX) Jacksonville International Airport': {"Location": (30.49161, -81.68499), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTFvbgbxTuFCsk-8ozVB2NuMJ-bM9GpgXnPVOibKlExg&s'},
         '(JFK) John F. Kennedy International Airport': {"Location": (40.64257, -73.78766), "Exists": ['Present', 'Fantasy'], "Image": 'https://i.insider.com/6202c50abd50410019193c99?width=886&format=jpeg'},
+        '(KIN) Norman Manley International Airport': {"Location": (17.93748, -76.77840), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.squarespace-cdn.com/content/v1/60bfdcb0a5048a742b5f1d0a/1624568266118-EMRQKNBZ4UTY1T3PDQRJ/NMIA+checkin.jpg'},
         '(LAS) Harry Reid International Airport': {"Location": (36.08514, -115.15056), "FutureStations": ['Terminal 1 [5ugrgu]', 'Terminal 3 [sjsjk2]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/6/69/Baggage_claim_carousels_at_Harry_Reid_International_Airport_in_Las_Vegas%2C_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(LAX) Los Angeles International Airport': {"Location": (33.94472, -118.40391), "FutureStations": ['LAX/Metro Transit Center [ujspyk]'], "Exists": ['Fantasy'], "Image": 'https://www.flylax.com/sites/lax/files/styles/page_banner_full/public/2024-09/8.jpg?itok=Swt_tt1w'},
         '(LEX) Lexington Blue Grass Airport': {"Location": (38.03740, -84.59848), "Exists": ['Present', 'Fantasy'], "Image": 'https://cloudfront-us-east-1.images.arcpublishing.com/gray/V7YWKDMWDBC3BNXAWKFXR6OCVI.jpg'},
@@ -20737,6 +21301,7 @@ Destinations = {
         '(MFE) McAllen International Airport': {"Location": (26.18090, -98.23960), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.mcallenairport.com/images/advertise1%20(2).jpg'},
         '(MGA) Aeropuerto Internacional Augusto C. Sandino': {"Location": (12.14453, -86.17132), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/3/31/Sandino_International_Airport_-_Sculptures.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(MIA) Miami International Airport': {"Location": (25.79504, -80.27908), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.miami-airport.com/images/pic_pages_noname002_NTD.jpg'},
+        '(MID) Aeropuerto Internacional de Mérida': {"Location": (20.93389, -89.66301), "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/7/76/M%C3%A9rida_International_Airport_%28Aeropuerto_Internacional_de_M%C3%A9rida_Manuel_Crescencio_Rej%C3%B3n%29_Feb_2021_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'},
         '(MKE) Milwaukee Mitchell International Airport': {"Location": (42.94792, -87.90204), "Exists": ['Fantasy'], "Image": 'https://milwaukeerecord.com/wp-content/uploads/2025/07/mkeairportterminal252.jpg'},
         '(MSO) Missoula Montana Airport': {"Location": (46.91923, -114.08435), "Exists": ['Present', 'Fantasy'], "Image": 'https://ae.design/wp-content/uploads/2023/10/interior-design-airport-terminal-missoula-montana-airport-ae-design.webp?ver=1741100765'},
         '(MSP) Minneapolis-St. Paul International Airport': {"Location": (44.88289, -93.21018), "Stations": ['Terminal 1 [8thb65]', 'Terminal 2 [pnxh3z]'], "FutureStations": ['Terminal 1 [8thb65]', 'Terminal 2 [pnxh3z]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://metroairports.org/sites/default/files/styles/exo_style_57ade2f58666cdbc6f5d67/public/2023-08/MSP%20560x475.jpg?h=29ecc4d4&itok=LkK-yPle'},
@@ -20746,12 +21311,14 @@ Destinations = {
         '(NAS) Lynden Pindling International Airport': {"Location": (25.05003, -77.46616), "Exists": ['Present', 'Fantasy'], "Image": 'https://nassaulpia.com/wp-content/uploads/2025/06/Interior-Airport-Sculpture-Artwork-min-scaled.jpg'},
         '(NLU) Mexico City Felipe Ángeles International Airport': {"Location": (19.73415, -99.02450), "Exists": ['Present', 'Fantasy'], "Image": 'https://api.airportir.com/assets/article/investor-spotlight/feature-images/mod-mexico-felipe-angeles-lead-pic__FocusFillWyIwLjAwIiwiMC4wMCIsMTI4MCw3MjBd.jpg'},
         '(OAK) Oakland San Francisco Bay Airport': {"Location": (37.71279, -122.21395), "Exists": ['Present', 'Fantasy'], "Image": 'https://oaklandside.org/wp-content/uploads/2024/05/08_26_20oakland_airport-27.jpeg'},
+        '(OAX) Aeropuerto Internacional de Oaxaca': {"Location": (17.00077, -96.72190), "Exists": ['Present', 'Fantasy'], "Image": 'https://oaxacaculture.com/wp-content/uploads/2011/07/DSC_01751-724x484.jpg'},
         '(OKC) Oklahoma City Will Rogers International Airport': {"Location": (35.39528, -97.59610), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.hok.com/wp-content/uploads/2022/05/14_03021_00_N15_print.jpg'},
         '(OMA) Omaha Eppley Airfield': {"Location": (41.29952, -95.89900), "Exists": ['Present', 'Fantasy'], "Image": 'https://i0.wp.com/omahaexploration.com/wp-content/uploads/2025/01/eppley-central-security-2_rendering.webp?resize=1600%2C900&ssl=1'},
         '(ONT) Ontario International Airport': {"Location": (34.05599, -117.59809), "FutureStations": ['Ontario Airport [hs3ebk]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://metrolinktrains.com/globalassets/explore/san-bernardino/flyont-.jpeg'},
         "(ORD) Chicago O'Hare International Airport": {"Location": (41.97655, -87.90509), "Stations": ["O'Hare Transfer [hccmbu]", "O'Hare [vsmghv]"], "FutureStations": ["O'Hare Transfer [hccmbu]", "O'Hare [vsmghv]"], "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/crm/aurorail/chicago-terminals-engin-yapici-unsplash_80C0BC46-FD99-EF94-4BE7658DE66E3A51-80c0bb3bd91ffcc_80c0c7ac-a122-221c-8f9cfbfd6e0fa2ee.jpg'},
         '(ORF) Norfolk International Airport': {"Location": (36.89828, -76.20449), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkECqT-Hdt9c7T34jM1yphJo82tIdFaOSwn-8lZ4KuJQ&s'},
         '(PAE) Seattle Paine Field International Airport': {"Location": (47.90814, -122.28139), "Exists": ['Present', 'Fantasy'], "Image": 'https://populous.com/uploads/2025/07/PAE_Passenger-waiting-Mike-Siegel-The-Seattle-Times.jpg'},
+        '(PAP) Aeroport International Toussaint Louverture': {"Location": (18.57566, -72.29494), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.caribjournal.com/wp-content/uploads/2012/11/haiti22.jpg'},
         '(PBI) West Palm Beach International Airport': {"Location": (26.68574, -80.09281), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.thepalmbeaches.com/wp-content/uploads/2022/11/PBIA_1_0.jpg'},
         '(PDX) Portland International Airport': {"Location": (45.58921, -122.59365), "Stations": ['Portland International Airport [xmdkpq]'], "FutureStations": ['Portland International Airport [xmdkpq]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://imgproxy.divecdn.com/flexFEVbGDwX-x5J4eytAhuQE4jkthMtoFmGhEnI3X8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9QRFhfQWlycG9ydF9NYWluX1Rlcm1pbmFsLmpwZw==.webp'},
         '(PHL) Philadelphia International Airport': {"Location": (39.87618, -75.24294), "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/PHL_AIRPORT_%287507146218%29.jpg/330px-PHL_AIRPORT_%287507146218%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail'},
@@ -20763,11 +21330,13 @@ Destinations = {
         '(PUJ) Aeropuerto Internacional de Punta Cana': {"Location": (18.56227, -68.36847), "Exists": ['Present', 'Fantasy'], "Image": 'https://live.staticflickr.com/1219/1438848419_4c6dd400e7_b.jpg'},
         '(PVD) Rhode Island T.F. Green International Airport': {"Location": (41.72351, -71.42698), "Exists": ['Present', 'Fantasy'], "Image": 'https://avgeek.travel/images/t-f-green-providence-airport-pvd-interior.jpg'},
         '(PWM) Portland International Jetport': {"Location": (43.64731, -70.31096), "Exists": ['Present', 'Fantasy'], "Image": 'https://thinkwood-wordpress.s3.amazonaws.com/wp-content/uploads/2020/08/22165231/04-portland-jetport-interior-scaled.jpg'},
+        '(QRO) Aeropuerto Internacional de Querétaro': {"Location": (20.62251, -100.18753), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaJKrilNtUV_nwIptx5BtpeNXMikj6p_DcIVtPTsBvd-Q1WmWq5LZ2bgA&s=10'},
         '(RDU) Raleigh-Durham International Airport': {"Location": (35.87976, -78.78555), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnzMoRjC-Z-PnmQRaD7HcdoCsh9V-W00yk1oYtfEB78ApUgJYvm0VMgR4&s=10'},
         '(RIC) Richmond International Airport': {"Location": (37.50826, -77.33279), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.grpva.com/wp-content/uploads/2024/08/Website-headers-1-1.jpg'},
         '(RNO) Reno-Tahoe International Airport': {"Location": (39.50582, -119.77520), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.renoairport.com/wp-content/uploads/2022/07/dow_61485possible-choice-retouched-cropped-Large-1600x757.jpg'},
         '(ROC) Frederick Douglass Greater Rochester International Airport': {"Location": (43.12759, -77.66520), "Exists": ['Present', 'Fantasy'], "Image": 'https://integraseating.com/wp-content/uploads/2026/03/Integra_Project-Spotlight_Rochester_Airport_01-scaled.jpg'},
         '(RSW) Southwest Florida International Airport': {"Location": (26.52802, -81.75522), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdLxy6V6c_H_8M41mNu_r4FyPztFR7ILpLq4OhcvurkKZRydaop5DAYFk&s=10'},
+        '(SAL) Aeropuerto Internacional de El Salvador San Óscar Arnulfo Romero y Galdámez': {"Location": (13.44484, -89.05710), "Exists": ['Present', 'Fantasy'], "Image": 'https://i0.wp.com/elsalvadorinenglish.com/wp-content/uploads/2025/03/aeropuerto-viajeros-cover.png?fit=1170%2C610&ssl=1'},
         '(SAN) San Diego International Airport': {"Location": (32.73165, -117.19442), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.san.org/wp-content/uploads/2025/08/media-object-3-business-cert.webp'},
         '(SAT) San Antonio International Airport': {"Location": (29.52698, -98.47213), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmACXUrH74-ZyHGk9TGi3hlmELCysjl6maIic3ydEig8VPP7P8TJ438as&s=10'},
         '(SAV) Savannah/Hilton Head International Airport': {"Location": (32.13564, -81.20966), "Exists": ['Present', 'Fantasy'], "Image": 'https://img1.10bestmedia.com/Images/Photos/425822/SavannahHilton-Head-International-Airport-SAV_54_990x660.jpg?auto=webp&width=3840&quality=75'},
@@ -20890,9 +21459,9 @@ Destinations = {
         'Franklin University': {"Location": (39.95835, -82.99034), "FutureStations": ['Mound St [8d9j2p]', 'Statehouse/Metro Center [6yj2qa]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.cscc.edu/academics/transfer/images/franklin%20footer%20image.jpg'},
         'Fullerton College': {"Location": (33.87584, -117.91738), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOe21fQPaavE9ui8Bg5AO04QxNmQ1i6AxRb27YGMjt-xCbkMllamowCPY&s=10'},
         'George Washington University': {"Location": (38.89917, -77.04709), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA68ZZd_j4KOWnSZ8dCmLRgt52qgG7HtvsD803IEqW9u9puKO_-TrkhHQ&s=10'},
-        'Georgia Institute of Technology': {"Location": (33.77797, -84.39796), "Stations": ['Midtown [8egg4y]', 'North Ave [pbun7d]'], "FutureStations": ['Midtown [8egg4y]', 'North Ave [pbun7d]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn-ileoeah.nitrocdn.com/pBVPlxkqxnkIifgYsfOqhhsQzCeSvZVv/assets/images/optimized/rev-95fcff3/www.ivywise.com/wp-content/uploads/2025/07/how-to-get-into-georgia-tech-379x214.jpeg'},
+        'Georgia Institute of Technology': {"Location": (33.77797, -84.39796), "Stations": ['Midtown [8egg4y]', 'North Ave [pbun7d]'], "FutureStations": ['Centennial Place [kqcc35]', 'Midtown [8egg4y]', 'North Ave [pbun7d]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://cdn-ileoeah.nitrocdn.com/pBVPlxkqxnkIifgYsfOqhhsQzCeSvZVv/assets/images/optimized/rev-95fcff3/www.ivywise.com/wp-content/uploads/2025/07/how-to-get-into-georgia-tech-379x214.jpeg'},
         'Georgia State University': {"Location": (33.75306, -84.38528), "Stations": ['Georgia State [z64xes]'], "FutureStations": ['Georgia State [z64xes]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://bunny-wp-pullzone-cjamrcljf0.b-cdn.net/wp-content/uploads/2021/02/georgia-state-university_011.jpg'},
-        'Glendale Community College': {"Location": (34.16635, -118.22812), "Exists": ['Present', 'Fantasy'], "Image": 'https://keystoneacademic-res.cloudinary.com/image/upload/c_fill,w_1920,h_636,g_auto/dpr_1/f_auto/q_auto/v1/element/63/63842_cover.jpg'},
+        'Glendale Community College': {"Location": (34.16635, -118.22812), "FutureStations": ['Glendale Community College [9b95vv]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://keystoneacademic-res.cloudinary.com/image/upload/c_fill,w_1920,h_636,g_auto/dpr_1/f_auto/q_auto/v1/element/63/63842_cover.jpg'},
         'Governors State University': {"Location": (41.44839, -87.71618), "Stations": ['University Park [zgmdnn]'], "FutureStations": ['University Park [zgmdnn]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://collegevine.imgix.net/0dd690ee-294a-4743-ae64-a18319c439b0.jpg?fit=crop&crop=edges&auto=format'},
         'Hartnell College': {"Location": (36.67442, -121.66604), "Exists": ['Present', 'Fantasy'], "Image": 'https://kingcityrustler.com/wp-content/uploads/sites/9/2021/09/Hartnell-Main-Campus-Salinas-STEM-Center.jpg'},
         'Harvard University': {"Location": (42.37443, -71.11824), "Exists": ['Present', 'Fantasy'], "Image": 'https://alec.org/wp-content/uploads/2023/10/harvard.jpg'},
@@ -20952,11 +21521,13 @@ Destinations = {
         'Northern Alberta Institute of Technology': {"Location": (53.56806, -113.50164), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.nait.ca/NAIT/media/nait-ca-content/home-banner-spring.jpg?ext=.jpg'},
         'Northern Arizona University': {"Location": (35.18026, -111.65403), "Exists": ['Present', 'Fantasy'], "Image": 'https://athleticademix.se/custom/uploads/2020/05/image-05-05-2020-at-21-27-800x533.jpg'},
         'Northwestern University': {"Location": (42.05645, -87.67526), "Stations": ['Foster [dphb53]', 'Noyes [gx9qcy]'], "FutureStations": ['Foster [dphb53]', 'Noyes [gx9qcy]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQOPRycpwHRS3cf0160QYPZDzDetDfeKmaEC12sRyAV6JLsuniB7lBirI_&s=10'},
+        'Occidental College': {"Location": (34.12736, -118.21047), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.oxy.edu/sites/default/files/styles/article_main_image/public/assets/Admission_Aid/JSC_895x500.png'},
         'Ohio Dominican University': {"Location": (39.99403, -82.93988), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGySyqlzXDDETUlH5rQjrdnoUyIhg5YeTgCZqQZ4jDyjmxfLoejIO-3Wo&s=10'},
         'Ohio University': {"Location": (39.32435, -82.10138), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.ohio.edu/sites/default/files/styles/max_1300x1300/public/2024-07/Living-Learning-Athens_Hero.jpg?itok=V6UD0jaA'},
         'Oregon Health & Science University': {"Location": (45.49809, -122.68562), "Exists": ['Present', 'Fantasy'], "Image": 'https://iprsoftwaremedia.com/296/files/20180/Aerial%20Photogrpahy.jpg'},
         'Oregon State University': {"Location": (44.56180, -123.28226), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjhzsb45z98wqHSWg-uzWJNkhfv2br2i6we8UcgonOKWClzQzCLq7QB0Uy&s=10'},
         'Pasadena City College': {"Location": (34.14394, -118.11876), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.visitpasadena.com/imager/assets_simpleviewinc_com/simpleview/image/upload/crm/pasadenaca/Pasadena-City-College_38AFB336-D4C0-55FE-2C98539A73BE635F-38afab440cd1365_38afc888-f60b-df1e-6b97b4acc877face_e45adf5f6bc0c5c2a30a39868f44eab6.jpg'},
+        'Pepperdine University': {"Location": (34.04150, -118.70959), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.pepperdine.edu/about/images/222375-malibu-campus-full.jpg'},
         'Portland State University': {"Location": (45.51111, -122.68333), "Stations": ['PSU Urban Center [y834d9]', 'PSU Urban Center/SW 6th & Montgomery [tdq7qe]', 'SW 5th & Montgomery [ybkwh7]'], "FutureStations": ['PSU Urban Center [y834d9]', 'PSU Urban Center/SW 6th & Montgomery [tdq7qe]', 'SW 5th & Montgomery [ybkwh7]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIozElNrk_QKzP5ZWT3_3uDKK6KmlyBt1r1Cw4I-Kocb1zVnFqisYOiI&s=10'},
         'Princeton University': {"Location": (40.34309, -74.65507), "Exists": ['Present', 'Fantasy'], "Image": 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/24/5e/fa/caption.jpg?w=674&h=446&s=1'},
         'Purdue University': {"Location": (40.42370, -86.92119), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9_VYidI9MAAf2XdJXVJ1xWD72H4Yx237-ha3b7m6pq54Ean8GrdujMB4&s=10'},
@@ -20971,6 +21542,7 @@ Destinations = {
         'San Diego State University': {"Location": (32.77546, -117.07118), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.usnews.com/dims4/USNEWS/35e19e4/17177859217/resize/800x540%3E/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F5e%2Fa01bbfda5cdcb8b1297c462f2d45c4%2FSickels_plaza_By_Scott_Hargorve.jpg'},
         'San José State University': {"Location": (37.33518, -121.88107), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyzhV_BCmwLNUJgEb47PYVCZUNkg-Yyns2RlnznJ1JvDjeQLdSi_rNFqp1&s=10'},
         'Santa Ana College': {"Location": (33.75797, -117.88888), "Exists": ['Present', 'Fantasy'], "Image": 'https://ik.imagekit.io/eduKudu/wsh4/logos/cb99b5b1-bf7e-418b-bc0a-c341910bddd9.jpg'},
+        'Santa Monica College': {"Location": (34.01678, -118.47091), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.smc.edu/images/hero-images-landing/Landing-Hero-33.jpg'},
         'Seattle University': {"Location": (47.60838, -122.31750), "Stations": ['Broadway & Marion [patvng]'], "FutureStations": ['Broadway & Marion [patvng]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.seattleu.edu/media/seattle-university/school-of-education/images/SURoofTops_yck_001.jpg'},
         'Seneca Polytechnic Newnham Campus': {"Location": (43.79602, -79.34858), "Exists": ['Present', 'Fantasy'], "Image": 'https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F520873329%2F327880201965%2F1%2Foriginal.20230523-163938?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C139%2C724%2C362&s=0f38b8807213e6569fccb654d814fa17'},
         'Simon Fraser University': {"Location": (49.27908, -122.92017), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMpyn3KZJLFQRPr2rztm9cenJ8oOC0VSTdlgjj3yA3bR7-3OKAiKwbWOQ&s=10'},
@@ -20990,6 +21562,8 @@ Destinations = {
         'Stony Brook University': {"Location": (40.91322, -73.12610), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF__51B2ruKFibAVolalQZUlkt9fnZ33jTn4-UU8kYl0zuHaxTARb29LM&s=10'},
         'Syracuse University': {"Location": (43.03865, -76.13369), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT38Aidkj6DxHmzZRNGwwX2RQu6WF6NI-XuJTs8aFeprKPFhYBx-T9T7Z8&s=10'},
         'Tacoma Community College': {"Location": (47.24655, -122.52169), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.tacomacc.edu/_images/harned-center_carousel/1031x576_LRGcarousel-1.jpg'},
+        'Tecnológico de Monterrey': {"Location": (25.65164, -100.29186), "Exists": ['Present', 'Fantasy'], "Image": 'https://conecta.tec.mx/sites/default/files/2026-09/tec-de-monterrey-15-universidades-para-estudiantes-estados-unidos-forbes-usa.jpg'},
+        'Tecnológico de Monterrey Queretaro': {"Location": (20.61309, -100.40588), "Exists": ['Present', 'Fantasy'], "Image": 'https://tec.mx/sites/default/files/styles/16_9/public/repositorio/Campus/Queretaro/Instalaciones/biblioteca-campus-queretaro-tec.webp?itok=l_2QsBjr'},
         'Temple University': {"Location": (39.98119, -75.15535), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5842WkGFVTsqaVjW1Hqi2e79GetLj9ei6xlLZw0g7FMZv6xCHdWgJQwQ&s=10'},
         'Tennessee State University': {"Location": (36.16837, -86.82585), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThSZiTSojEHIMeLUBWNn9924OIslosleJ-w-nZRD3uE1UPWYrepmxMsimd&s=10'},
         'Texas A&M University': {"Location": (30.61866, -96.33642), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.tamu.edu/_files/images/academics/tamu-aerial-view-academic-buildling.jpg'},
@@ -21367,7 +21941,7 @@ Destinations = {
         'Gaylord Family - Oklahoma Memorial Stadium': {"Location": (35.20585, -97.44231), "Exists": ['Present', 'Fantasy'], "Image": 'https://bloximages.newyork1.vip.townnews.com/oudaily.com/content/tncms/assets/v3/editorial/3/06/30662ccb-d738-4707-ab01-3659ebc441ce/6920ab77c5fe6.image.jpg?resize=1200%2C746'},
         'George R. Brown Convention Center': {"Location": (29.75183, -95.35830), "Exists": ['Present', 'Fantasy'], "Image": 'https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,g_center,h_216,q_60,w_640/v1/clients/houston/579_0601_square_fb_01_2k_6e664eb8-541c-400b-9318-23f62a84c82e.jpg'},
         'Georgia International Convention Center': {"Location": (33.64562, -84.45753), "Stations": ['GICC/Gateway Center [8axn6b]'], "FutureStations": ['GICC/Gateway Center [8axn6b]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTGGHYJl64jFzlqJgB1rY_XghlINVQmfdf6vg-2ZUpW4pEYxgxnUJETHg&s=10'},
-        'Georgia World Congress Center': {"Location": (33.75823, -84.39710), "Stations": ['SEC District [vc59fx]'], "FutureStations": ['SEC District [vc59fx]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.gwcc.com/wp-content/uploads/2026/03/Building-C-and-MBS-web_1-p-1600.jpg'},
+        'Georgia World Congress Center': {"Location": (33.75823, -84.39710), "Stations": ['SEC District [vc59fx]'], "FutureStations": ['Atlanta Central Station [2264cj]', 'SEC District [vc59fx]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.gwcc.com/wp-content/uploads/2026/03/Building-C-and-MBS-web_1-p-1600.jpg'},
         'Giant Center': {"Location": (40.28642, -76.66909), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH8fn4NBDqGXLghfIoeYA1mmk375DeM8hFVeQXsebfDd-O9gtHu0L75kw&s=10'},
         'Gill Coliseum': {"Location": (44.56126, -123.28056), "Exists": ['Present', 'Fantasy'], "Image": 'https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Foregonstate.sidearmsports.com%2Fimages%2F2016%2F10%2F20%2F0186_OSU_1618WEB.jpg&height=300&type=webp'},
         'Gillette Stadium': {"Location": (42.09092, -71.26436), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYXNgR_kdh_OEy6SDNJpuk5khGqwt1FBXB7_NW666bVbZd6aAxrePyxlM&s=10'},
@@ -21481,7 +22055,7 @@ Destinations = {
         'Meadowlands Arena': {"Location": (40.81168, -74.06760), "Exists": ['Present'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/IZOD_Center_%283994376582%29.jpg/1280px-IZOD_Center_%283994376582%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail'},
         'Memorial Stadium (Clemson)': {"Location": (34.67857, -82.84398), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgRF3UACycbSsxcvRXSrMwYvks6857FpRNsRQ5ZThzatafSKEvSLOpMVii&s=10'},
         'Memorial Stadium (Lincoln)': {"Location": (40.82069, -96.70558), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlrxV5eEFgVpIiKQS70vIY60O2IpabYUL2nuwtwc8A7uCeIPFoiPo9juQ&s=10'},
-        'Mercedes-Benz Stadium': {"Location": (33.75532, -84.40059), "Stations": ['SEC District [vc59fx]'], "FutureStations": ['SEC District [vc59fx]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ3aySVzg5Z3jrcEkNxGTg8xunxV-OnXy7c8UdYcvbrYgDAOEYHKA-eDk&s=10'},
+        'Mercedes-Benz Stadium': {"Location": (33.75532, -84.40059), "Stations": ['SEC District [vc59fx]'], "FutureStations": ['Atlanta Central Station [2264cj]', 'SEC District [vc59fx]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ3aySVzg5Z3jrcEkNxGTg8xunxV-OnXy7c8UdYcvbrYgDAOEYHKA-eDk&s=10'},
         'Meridian Centre': {"Location": (43.15627, -79.24398), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQptMzK9WffgAPc4V1bz3W86-MAJ0eskvBjv3i_XZ8gtjdTz7vPaWES9Cc&s=10'},
         'MetLife Stadium': {"Location": (40.81350, -74.07445), "Exists": ['Present', 'Fantasy'], "Image": 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Metlife_stadium_%28Aerial_view%29.jpg/1280px-Metlife_stadium_%28Aerial_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail'},
         'Metro Toronto Convention Centre': {"Location": (43.64379, -79.38667), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.mtccc.com/wp-content/uploads/2025/06/MTCC-SB_NoCars_2430.jpg'},
@@ -21623,7 +22197,7 @@ Destinations = {
         'St. John Arena': {"Location": (40.00531, -83.01933), "FutureStations": ['University District [bwbpxa]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://upload.wikimedia.org/wikipedia/commons/a/aa/St._John_Arena_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'},
         'Stade Saputo': {"Location": (45.56307, -73.55265), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfUs6lrOrwwcl3s-alo9ExXzd2OF2bCLD9HnbqKnFQs2mzh82rSlA0yEE&s=10'},
         'Stadium Bowl': {"Location": (47.26705, -122.44904), "Stations": ['Stadium District [kawswd]'], "FutureStations": ['Stadium District [kawswd]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://preview.redd.it/stadium-bowl-stadium-hs-tacoma-wa-v0-30qrfn5iitwd1.jpeg?auto=webp&s=c299272fa2e4c4ab6c8d0d9a43b9a7ef68a0d160'},
-        'State Farm Arena': {"Location": (33.75740, -84.39623), "Stations": ['SEC District [vc59fx]'], "FutureStations": ['SEC District [vc59fx]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.retroseasons.com/retroimages/stadium-atlanta-state-farm-arena.jpg'},
+        'State Farm Arena': {"Location": (33.75740, -84.39623), "Stations": ['SEC District [vc59fx]'], "FutureStations": ['Atlanta Central Station [2264cj]', 'SEC District [vc59fx]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.retroseasons.com/retroimages/stadium-atlanta-state-farm-arena.jpg'},
         'State Farm Stadium': {"Location": (33.52762, -112.26255), "Exists": ['Present', 'Fantasy'], "Image": 'https://freight.cargo.site/t/original/i/85469701d57100274188ac560fdc494e9c1d70f4d35be8ba583f9e386735da6b/36.jpg'},
         'Subaru Park': {"Location": (39.83268, -75.37839), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3tEBsAcHfrMxYp5Kt_OSw9n59cDl7LEpajuP0cEJuf6jWQY_ipYCHMTlp&s=10'},
         'Sudbury Community Arena': {"Location": (46.48869, -80.99234), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU04pdoEkjGqyk9dAf8YstpdwzmPkC3_kQ8bK6-r0uaQ&s=10'},
