@@ -1262,6 +1262,13 @@ Stations = {
             'Track 2': {'Location': (39.74855, -105.00980), 'Span': [(39.74836, -105.01022), (39.74874, -105.00938)]},
         },
     },
+    "Ballantyne [r752g9]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.05862, -80.85807), 'Span': [(35.05857, -80.85775), (35.05867, -80.85839)]},
+            'Track 2': {'Location': (35.05866, -80.85806), 'Span': [(35.05861, -80.85774), (35.05871, -80.85838)]},
+        },
+    },
     "Baltimore Street [kayskp]": {
         'Region': ['Detroit', 'Michigan', 'USA'],
         'Platforms': {
@@ -1947,6 +1954,13 @@ Stations = {
         },
     },
     "Cambridge [nknpfc]": {'Location': (45.57117, -93.22116), 'Region': ['Cambridge', 'Minnesota', 'USA'], 'Span': [(45.57052, -93.22142), (45.57181, -93.22089)]},
+    "Camp North End [fhs83h]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.24839, -80.82997), 'Span': [(35.24800, -80.83024), (35.24878, -80.82970)]},
+            'Track 2': {'Location': (35.24837, -80.82992), 'Span': [(35.24798, -80.83020), (35.24876, -80.82965)]},
+        },
+    },
     "Campbell [u3aanx]": {
         'Region': ['Las Vegas', 'Nevada', 'USA'],
         'Platforms': {
@@ -2006,6 +2020,20 @@ Stations = {
         },
     },
     "Carnegie at Spring [65qfed]": {'Location': (33.75951, -84.38967), 'Region': ['Atlanta', 'Georgia', 'USA'], 'Span': [(33.75944, -84.38959), (33.75959, -84.38975)]},
+    "Carolina Place [xm9ckv]": {
+        'Region': ['Pineville', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.08195, -80.87937), 'Span': [(35.08170, -80.87926), (35.08220, -80.87948)]},
+            'Track 2': {'Location': (35.08196, -80.87932), 'Span': [(35.08171, -80.87921), (35.08222, -80.87944)]},
+        },
+    },
+    "Carolinas Medical Center [vgfndb]": {
+        'Region': ['Concord', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.43645, -80.60732), 'Span': [(35.43579, -80.60716), (35.43711, -80.60750)]},
+            'Track 2': {'Location': (35.43646, -80.60728), 'Span': [(35.43580, -80.60712), (35.43712, -80.60746)]},
+        },
+    },
     "Carpinteria [rpfek2]": {'Location': (34.39661, -119.52309), 'Region': ['Carpinteria', 'California', 'USA'], 'Span': [(34.39744, -119.52378), (34.39579, -119.52239)]},
     "Carroll Ave [wpurrp]": {'Location': (41.71331, -86.86755), 'Region': ['Michigan City', 'Indiana', 'USA'], 'Span': [(41.71331, -86.86807), (41.71328, -86.86704)]},
     "Carson [vf7j79]": {
@@ -2149,6 +2177,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (38.52724, -89.13641), 'Span': [(38.52657, -89.13662), (38.52791, -89.13621)]},
             'Track 2': {'Location': (38.52723, -89.13636), 'Span': [(38.52656, -89.13657), (38.52790, -89.13616)]},
+        },
+    },
+    "Centrum [766k3c]": {
+        'Region': ['Pineville', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.09300, -80.87587), 'Span': [(35.09273, -80.87581), (35.09327, -80.87592)]},
+            'Track 2': {'Location': (35.09301, -80.87582), 'Span': [(35.09274, -80.87576), (35.09327, -80.87587)]},
         },
     },
     "Century City [ype2rw]": {
@@ -2338,6 +2373,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.89663, -87.62824), 'Span': [(41.89617, -87.62823), (41.89709, -87.62825)]},
             'Track 2': {'Location': (41.89663, -87.62818), 'Span': [(41.89617, -87.62816), (41.89709, -87.62819)]},
+        },
+    },
+    "China Grove [936tr3]": {
+        'Region': ['China Grove', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.57032, -80.57853), 'Span': [(35.56998, -80.57925), (35.57062, -80.57779)]},
+            'Track 2': {'Location': (35.57029, -80.57851), 'Span': [(35.56995, -80.57922), (35.57058, -80.57777)]},
         },
     },
     "Chinatown [8dukd7]": {
@@ -2657,11 +2699,25 @@ Stations = {
             'Track 2': {'Location': (36.15889, -115.15566), 'Span': [(36.15888, -115.15521), (36.15889, -115.15610)]},
         },
     },
+    "Community House [bn6e3y]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.06120, -80.83894), 'Span': [(35.06111, -80.83925), (35.06130, -80.83864)]},
+            'Track 2': {'Location': (35.06117, -80.83893), 'Span': [(35.06107, -80.83923), (35.06126, -80.83862)]},
+        },
+    },
     "Compton [zqybh9]": {
         'Region': ['Compton', 'California', 'USA'],
         'Platforms': {
             'Track 1': {'Location': (33.89754, -118.22431), 'Span': [(33.89713, -118.22429), (33.89795, -118.22434)]},
             'Track 2': {'Location': (33.89754, -118.22423), 'Span': [(33.89713, -118.22420), (33.89795, -118.22426)]},
+        },
+    },
+    "Concord [nacsbe]": {
+        'Region': ['Concord', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.40257, -80.59136), 'Span': [(35.40196, -80.59101), (35.40317, -80.59174)]},
+            'Track 2': {'Location': (35.40258, -80.59132), 'Span': [(35.40198, -80.59097), (35.40319, -80.59170)]},
         },
     },
     "Concourse A [sczspg]": {
@@ -2754,6 +2810,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (31.96908, -83.78489), 'Span': [(31.96840, -83.78488), (31.96975, -83.78491)]},
             'Track 2': {'Location': (31.96908, -83.78483), 'Span': [(31.96840, -83.78482), (31.96975, -83.78485)]},
+        },
+    },
+    "Cornelius [a5642j]": {
+        'Region': ['Cornelius', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.47990, -80.85687), 'Span': [(35.47950, -80.85661), (35.48030, -80.85713)]},
+            'Track 2': {'Location': (35.47992, -80.85683), 'Span': [(35.47952, -80.85656), (35.48032, -80.85708)]},
         },
     },
     "Corona-North Main [27h4aq]": {
@@ -2976,6 +3039,13 @@ Stations = {
             'Track 2': {'Location': (35.22278, -80.83779), 'Span': [(35.22270, -80.83770), (35.22286, -80.83789)]},
         },
     },
+    "Davidson [csxsqx]": {
+        'Region': ['Davidson', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.50106, -80.84941), 'Span': [(35.50064, -80.84961), (35.50148, -80.84920)]},
+            'Track 2': {'Location': (35.50105, -80.84936), 'Span': [(35.50063, -80.84956), (35.50146, -80.84916)]},
+        },
+    },
     "Dayton Union Station [67m7yg]": {'Location': (39.75482, -84.19510), 'Region': ['Dayton', 'Ohio', 'USA'], 'Span': [(39.75463, -84.19624), (39.75500, -84.19395)]},
     "Dayton [5z6gbx]": {
         'Region': ['Greenwood Village', 'Colorado', 'USA'],
@@ -3111,6 +3181,13 @@ Stations = {
             'Track 7': {'Location': (39.75418, -105.00032), 'Span': [(39.75503, -104.99924), (39.75334, -105.00140)]},
             'Track 8': {'Location': (39.75458, -104.99989), 'Span': [(39.75522, -104.99906), (39.75394, -105.00072)]},
             'Track 9': {'Location': (39.75537, -105.00303), 'Span': [(39.75490, -105.00342), (39.75584, -105.00263)]},
+        },
+    },
+    "Derita [kng558]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.29988, -80.80234), 'Span': [(35.29947, -80.80168), (35.30023, -80.80304)]},
+            'Track 2': {'Location': (35.29991, -80.80231), 'Span': [(35.29950, -80.80165), (35.30026, -80.80301)]},
         },
     },
     "Des Plaines [vms6yp]": {
@@ -3596,6 +3673,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (35.21202, -80.85911), 'Span': [(35.21170, -80.85938), (35.21235, -80.85884)]},
             'Track 2': {'Location': (35.21202, -80.85907), 'Span': [(35.21170, -80.85932), (35.21233, -80.85881)]},
+        },
+    },
+    "Eastfield [6j7st2]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.36809, -80.82211), 'Span': [(35.36772, -80.82143), (35.36840, -80.82285)]},
+            'Track 2': {'Location': (35.36813, -80.82208), 'Span': [(35.36775, -80.82140), (35.36843, -80.82282)]},
         },
     },
     "Eastlake & 124th [d4j54s]": {
@@ -4213,6 +4297,13 @@ Stations = {
             'Track 2': {'Location': (40.55353, -105.08001), 'Span': [(40.55412, -105.07999), (40.55295, -105.08003)]},
         },
     },
+    "Fort Mill [rtztgf]": {
+        'Region': ['Fort Mill', 'South Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.00646, -80.94505), 'Span': [(35.00578, -80.94506), (35.00713, -80.94505)]},
+            'Track 2': {'Location': (35.00646, -80.94500), 'Span': [(35.00578, -80.94502), (35.00713, -80.94500)]},
+        },
+    },
     "Fort Sheridan [nxen4d]": {
         'Region': ['Highwood', 'Illinois', 'USA'],
         'Platforms': {
@@ -4789,6 +4880,13 @@ Stations = {
             'Track 2': {'Location': (41.84690, -87.64805), 'Span': [(41.84657, -87.64869), (41.84722, -87.64741)]},
         },
     },
+    "Hambright [xm7seh]": {
+        'Region': ['Huntersville', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.37864, -80.83099), 'Span': [(35.37804, -80.83061), (35.37924, -80.83137)]},
+            'Track 2': {'Location': (35.37866, -80.83094), 'Span': [(35.37806, -80.83056), (35.37925, -80.83133)]},
+        },
+    },
     "Hamilton E. Holmes [jj4jr6]": {
         'Region': ['Atlanta', 'Georgia', 'USA'],
         'Platforms': {
@@ -4912,6 +5010,20 @@ Stations = {
             'Track 2': {'Location': (41.87689, -87.62896), 'Span': [(41.87688, -87.62979), (41.87690, -87.62813)]},
         },
     },
+    "Harris [m89vkj]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.33430, -80.82435), 'Span': [(35.33386, -80.82445), (35.33474, -80.82425)]},
+            'Track 2': {'Location': (35.33429, -80.82430), 'Span': [(35.33385, -80.82440), (35.33473, -80.82421)]},
+        },
+    },
+    "Harrisburg [e78td3]": {
+        'Region': ['Harrisburg', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.31795, -80.64662), 'Span': [(35.31760, -80.64733), (35.31832, -80.64593)]},
+            'Track 2': {'Location': (35.31791, -80.64659), 'Span': [(35.31757, -80.64730), (35.31829, -80.64590)]},
+        },
+    },
     "Harrison [6j3zjr]": {
         'Region': ['Chicago', 'Illinois', 'USA'],
         'Platforms': {
@@ -4960,6 +5072,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (35.21650, -80.82127), 'Span': [(35.21643, -80.82135), (35.21656, -80.82119)]},
             'Track 2': {'Location': (35.21646, -80.82122), 'Span': [(35.21639, -80.82130), (35.21652, -80.82114)]},
+        },
+    },
+    "Hawthorne [g3desd]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.22252, -80.81748), 'Span': [(35.22213, -80.81720), (35.22289, -80.81779)]},
+            'Track 2': {'Location': (35.22254, -80.81744), 'Span': [(35.22216, -80.81716), (35.22291, -80.81775)]},
         },
     },
     "Hawthorne/Lennox [jcjq2r]": {
@@ -5237,6 +5356,13 @@ Stations = {
         },
     },
     "Hunt Park [83n6ez]": {'Location': (33.75446, -84.38541), 'Region': ['Atlanta', 'Georgia', 'USA'], 'Span': [(33.75446, -84.38558), (33.75446, -84.38524)]},
+    "Huntersville [5x6z66]": {
+        'Region': ['Huntersville', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.41014, -80.84072), 'Span': [(35.40970, -80.84061), (35.41058, -80.84082)]},
+            'Track 2': {'Location': (35.41014, -80.84067), 'Span': [(35.40970, -80.84056), (35.41059, -80.84078)]},
+        },
+    },
     "Huntington Place [m43c56]": {'Location': (42.32813, -83.04988), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.32823, -83.04995), (42.32803, -83.04980)]},
     "Hyde Park [5qv37g]": {
         'Region': ['Los Angeles', 'California', 'USA'],
@@ -5295,6 +5421,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (42.09468, -87.72386), 'Span': [(42.09383, -87.72315), (42.09554, -87.72458)]},
             'Track 2': {'Location': (42.09419, -87.72339), 'Span': [(42.09378, -87.72305), (42.09459, -87.72372)]},
+        },
+    },
+    "Indian Trail [9bq7yu]": {
+        'Region': ['Indian Trail', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.07818, -80.66881), 'Span': [(35.07771, -80.66822), (35.07865, -80.66940)]},
+            'Track 2': {'Location': (35.07821, -80.66877), 'Span': [(35.07774, -80.66818), (35.07868, -80.66936)]},
         },
     },
     "Indiana [ufm97d]": {
@@ -5548,6 +5681,13 @@ Stations = {
             'Track 2': {'Location': (31.60563, -81.88182), 'Span': [(31.60531, -81.88218), (31.60596, -81.88145)]},
         },
     },
+    "John Kirk/UNC [835b9p]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.30458, -80.72210), 'Span': [(35.30398, -80.72248), (35.30516, -80.72167)]},
+            'Track 2': {'Location': (35.30456, -80.72205), 'Span': [(35.30396, -80.72244), (35.30514, -80.72163)]},
+        },
+    },
     "Johnson & Wales [kg9r5g]": {
         'Region': ['Charlotte', 'North Carolina', 'USA'],
         'Platforms': {
@@ -5563,6 +5703,13 @@ Stations = {
         },
     },
     "Johnson City [72w7ws]": {'Location': (36.31514, -82.35354), 'Region': ['Johnson City', 'Tennessee', 'USA'], 'Span': [(36.31451, -82.35384), (36.31579, -82.35332)]},
+    "Johnston [j5q5rq]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.05805, -80.85030), 'Span': [(35.05796, -80.84999), (35.05814, -80.85061)]},
+            'Track 2': {'Location': (35.05809, -80.85028), 'Span': [(35.05799, -80.84997), (35.05818, -80.85059)]},
+        },
+    },
     "Joliet [2mrjq8]": {
         'Region': ['Joliet', 'Illinois', 'USA'],
         'Platforms': {
@@ -6082,6 +6229,13 @@ Stations = {
         },
     },
     "Lancaster [ry8ng8]": {'Location': (34.69654, -118.13607), 'Region': ['Lancaster', 'California', 'USA'], 'Span': [(34.69747, -118.13621), (34.69562, -118.13592)]},
+    "Landis [drg4bh]": {
+        'Region': ['Landis', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.54732, -80.60917), 'Span': [(35.54684, -80.60976), (35.54779, -80.60858)]},
+            'Track 2': {'Location': (35.54729, -80.60914), 'Span': [(35.54682, -80.60973), (35.54776, -80.60855)]},
+        },
+    },
     "Lapeer [b2rhve]": {
         'Region': ['Lapeer', 'Michigan', 'USA'],
         'Platforms': {
@@ -6621,6 +6775,7 @@ Stations = {
             'Track 2': {'Location': (41.91926, -87.79436), 'Span': [(41.91904, -87.79374), (41.91948, -87.79498)]},
         },
     },
+    "Marshville [4rd7vd]": {'Location': (34.98782, -80.36593), 'Region': ['Marshville', 'North Carolina', 'USA'], 'Span': [(34.98777, -80.36675), (34.98786, -80.36511)]},
     "Martin Luther King Jr. [fps8yp]": {
         'Region': ['Los Angeles', 'California', 'USA'],
         'Platforms': {
@@ -6643,6 +6798,13 @@ Stations = {
             'Track 2': {'Location': (41.49791, -87.70272), 'Span': [(41.49730, -87.70304), (41.49852, -87.70239)]},
         },
     },
+    "Matthews [8f8b56]": {
+        'Region': ['Matthews', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.11593, -80.71943), 'Span': [(35.11551, -80.71878), (35.11634, -80.72008)]},
+            'Track 2': {'Location': (35.11596, -80.71940), 'Span': [(35.11555, -80.71875), (35.11637, -80.72005)]},
+        },
+    },
     "Mattoon [rx5q8m]": {
         'Region': ['Mattoon', 'Illinois', 'USA'],
         'Platforms': {
@@ -6662,6 +6824,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (41.88826, -87.83829), 'Span': [(41.88818, -87.83759), (41.88834, -87.83899)]},
             'Track 2': {'Location': (41.88835, -87.83833), 'Span': [(41.88827, -87.83761), (41.88844, -87.83905)]},
+        },
+    },
+    "McAlpine [zfna3v]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.14961, -80.74452), 'Span': [(35.14925, -80.74383), (35.15003, -80.74517)]},
+            'Track 2': {'Location': (35.14965, -80.74450), 'Span': [(35.14928, -80.74380), (35.15007, -80.74514)]},
         },
     },
     "McAndrews Rd [3ja9ym]": {
@@ -7044,6 +7213,7 @@ Stations = {
             'Track 2': {'Location': (33.82201, -84.44848), 'Span': [(33.82172, -84.44774), (33.82230, -84.44921)]},
         },
     },
+    "Mooresville [afyjdu]": {'Location': (35.58332, -80.81239), 'Region': ['Mooresville', 'North Carolina', 'USA'], 'Span': [(35.58284, -80.81296), (35.58381, -80.81182)]},
     "Moorpark [r67kr6]": {
         'Region': ['Moorpark', 'California', 'USA'],
         'Platforms': {
@@ -7121,6 +7291,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (45.57710, -122.56718), 'Span': [(45.57684, -122.56711), (45.57737, -122.56725)]},
             'Track 2': {'Location': (45.57711, -122.56713), 'Span': [(45.57685, -122.56705), (45.57738, -122.56720)]},
+        },
+    },
+    "Mt. Mourne [e85yyq]": {
+        'Region': ['Mooresville', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.54380, -80.84828), 'Span': [(35.54335, -80.84827), (35.54425, -80.84829)]},
+            'Track 2': {'Location': (35.54380, -80.84823), 'Span': [(35.54335, -80.84822), (35.54425, -80.84824)]},
         },
     },
     "Mt. Prospect [u4n8xn]": {
@@ -7620,6 +7797,13 @@ Stations = {
             'Track 2': {'Location': (36.15101, -115.13700), 'Span': [(36.15065, -115.13700), (36.15137, -115.13700)]},
         },
     },
+    "Oakhurst [u2e3nq]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.19504, -80.79212), 'Span': [(35.19483, -80.79164), (35.19526, -80.79261)]},
+            'Track 2': {'Location': (35.19508, -80.79210), 'Span': [(35.19487, -80.79162), (35.19529, -80.79258)]},
+        },
+    },
     "Oakland City [rf8suv]": {
         'Region': ['Atlanta', 'Georgia', 'USA'],
         'Platforms': {
@@ -7704,6 +7888,8 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (35.25996, -80.77281), 'Span': [(35.25959, -80.77287), (35.26034, -80.77275)]},
             'Track 2': {'Location': (35.25996, -80.77276), 'Span': [(35.25958, -80.77282), (35.26034, -80.77271)]},
+            'Track 3': {'Location': (35.25913, -80.77192), 'Span': [(35.25873, -80.77258), (35.25950, -80.77123)]},
+            'Track 4': {'Location': (35.25910, -80.77188), 'Span': [(35.25870, -80.77255), (35.25947, -80.77120)]},
         },
     },
     "Old North [9axbwq]": {'Location': (43.11265, -87.96189), 'Region': ['Milwaukee', 'Wisconsin', 'USA'], 'Span': [(43.11223, -87.96143), (43.11307, -87.96236)]},
@@ -7994,6 +8180,13 @@ Stations = {
             'Track 2': {'Location': (36.15883, -115.10019), 'Span': [(36.15883, -115.10063), (36.15883, -115.09974)]},
         },
     },
+    "Peeler [gupexk]": {
+        'Region': ['Salisbury', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.62474, -80.52713), 'Span': [(35.62424, -80.52769), (35.62525, -80.52658)]},
+            'Track 2': {'Location': (35.62472, -80.52711), 'Span': [(35.62422, -80.52766), (35.62522, -80.52655)]},
+        },
+    },
     "Pembroke [h3xd7w]": {
         'Region': ['Pembroke', 'North Carolina', 'USA'],
         'Platforms': {
@@ -8079,6 +8272,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (47.72401, -122.32386), 'Span': [(47.72353, -122.32388), (47.72449, -122.32384)]},
             'Track 2': {'Location': (47.72401, -122.32380), 'Span': [(47.72353, -122.32381), (47.72449, -122.32378)]},
+        },
+    },
+    "Pineville [gn72mb]": {
+        'Region': ['Pineville', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.08664, -80.89058), 'Span': [(35.08618, -80.89118), (35.08716, -80.89005)]},
+            'Track 2': {'Location': (35.08661, -80.89055), 'Span': [(35.08615, -80.89115), (35.08713, -80.89001)]},
         },
     },
     "Pingree Rd [22mr45]": {
@@ -8376,6 +8576,13 @@ Stations = {
             'Track 2': {'Location': (35.77595, -78.64657), 'Span': [(35.77508, -78.64544), (35.77678, -78.64773)]},
         },
     },
+    "Rama [k6kj8f]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.17804, -80.77043), 'Span': [(35.17759, -80.76981), (35.17849, -80.77105)]},
+            'Track 2': {'Location': (35.17807, -80.77040), 'Span': [(35.17762, -80.76978), (35.17852, -80.77101)]},
+        },
+    },
     "Ramsey [4vgupj]": {
         'Region': ['Ramsey', 'Minnesota', 'USA'],
         'Platforms': {
@@ -8432,6 +8639,13 @@ Stations = {
             'Track 2': {'Location': (33.62196, -84.49829), 'Span': [(33.62189, -84.49909), (33.62204, -84.49748)]},
         },
     },
+    "Red River [u3nn39]": {
+        'Region': ['Rock Hill', 'South Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (34.95900, -80.96340), 'Span': [(34.95848, -80.96392), (34.95952, -80.96289)]},
+            'Track 2': {'Location': (34.95898, -80.96337), 'Span': [(34.95845, -80.96388), (34.95950, -80.96285)]},
+        },
+    },
     "Red Rocks College [3rpev4]": {
         'Region': ['Lakewood', 'Colorado', 'USA'],
         'Platforms': {
@@ -8481,6 +8695,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (33.89459, -118.36920), 'Span': [(33.89436, -118.36890), (33.89482, -118.36950)]},
             'Track 2': {'Location': (33.89466, -118.36912), 'Span': [(33.89443, -118.36882), (33.89489, -118.36942)]},
+        },
+    },
+    "Reid Park [suefxz]": {
+        'Region': ['Charlotte', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.20800, -80.91246), 'Span': [(35.20734, -80.91230), (35.20866, -80.91262)]},
+            'Track 2': {'Location': (35.20801, -80.91241), 'Span': [(35.20734, -80.91225), (35.20867, -80.91257)]},
         },
     },
     "Renaissance Center [mntzj7]": {'Location': (42.33024, -83.03999), 'Region': ['Detroit', 'Michigan', 'USA'], 'Span': [(42.33015, -83.04018), (42.33032, -83.03980)]},
@@ -8623,6 +8844,20 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (45.52055, -122.47084), 'Span': [(45.52041, -122.47052), (45.52069, -122.47117)]},
             'Track 2': {'Location': (45.52058, -122.47082), 'Span': [(45.52044, -122.47049), (45.52072, -122.47114)]},
+        },
+    },
+    "Rocky River [44ye2r]": {
+        'Region': ['Monroe', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.02611, -80.60300), 'Span': [(35.02565, -80.60241), (35.02658, -80.60359)]},
+            'Track 2': {'Location': (35.02614, -80.60297), 'Span': [(35.02567, -80.60237), (35.02661, -80.60356)]},
+        },
+    },
+    "Rocky River [8vxvjj]": {
+        'Region': ['Concord', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.34755, -80.59644), 'Span': [(35.34697, -80.59686), (35.34814, -80.59603)]},
+            'Track 2': {'Location': (35.34754, -80.59640), 'Span': [(35.34695, -80.59682), (35.34812, -80.59599)]},
         },
     },
     "Rogers Park [5dfmh4]": {
@@ -8930,6 +9165,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (35.66724, -80.46566), 'Span': [(35.66668, -80.46639), (35.66781, -80.46493)]},
             'Track 2': {'Location': (35.66721, -80.46562), 'Span': [(35.66665, -80.46635), (35.66778, -80.46489)]},
+        },
+    },
+    "Sam Furr [rwg6yk]": {
+        'Region': ['Huntersville', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.43977, -80.84333), 'Span': [(35.43912, -80.84310), (35.44041, -80.84355)]},
+            'Track 2': {'Location': (35.43978, -80.84328), 'Span': [(35.43913, -80.84305), (35.44042, -80.84351)]},
         },
     },
     "San Bernardino Depot [w9vsjb]": {
@@ -9486,6 +9728,13 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (47.62381, -122.17845), 'Span': [(47.62372, -122.17920), (47.62391, -122.17771)]},
             'Track 2': {'Location': (47.62378, -122.17843), 'Span': [(47.62368, -122.17918), (47.62387, -122.17769)]},
+        },
+    },
+    "Springfield [bfpfnv]": {
+        'Region': ['Fort Mill', 'South Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.04604, -80.92094), 'Span': [(35.04537, -80.92107), (35.04670, -80.92081)]},
+            'Track 2': {'Location': (35.04603, -80.92089), 'Span': [(35.04537, -80.92102), (35.04670, -80.92076)]},
         },
     },
     "Springfield [ndhk4j]": {'Location': (39.92228, -83.81147), 'Region': ['Springfield', 'Ohio', 'USA'], 'Span': [(39.92233, -83.81229), (39.92223, -83.81065)]},
@@ -10126,6 +10375,8 @@ Stations = {
         'Platforms': {
             'Track 1': {'Location': (35.16294, -80.87760), 'Span': [(35.16269, -80.87761), (35.16319, -80.87759)]},
             'Track 2': {'Location': (35.16294, -80.87747), 'Span': [(35.16269, -80.87748), (35.16319, -80.87747)]},
+            'Track 3': {'Location': (35.16266, -80.87882), 'Span': [(35.16206, -80.87844), (35.16326, -80.87920)]},
+            'Track 4': {'Location': (35.16268, -80.87878), 'Span': [(35.16208, -80.87840), (35.16328, -80.87915)]},
         },
     },
     "U District [rsfw7s]": {
@@ -11205,6 +11456,13 @@ Stations = {
         },
     },
     "Wilmington [y5fdgb]": {'Location': (34.21870, -77.94472), 'Region': ['Wilmington', 'North Carolina', 'USA'], 'Span': [(34.21883, -77.94518), (34.21857, -77.94425)]},
+    "Wilshire [wqrxge]": {
+        'Region': ['Concord', 'North Carolina', 'USA'],
+        'Platforms': {
+            'Track 1': {'Location': (35.38012, -80.58925), 'Span': [(35.37945, -80.58923), (35.38079, -80.58927)]},
+            'Track 2': {'Location': (35.38012, -80.58921), 'Span': [(35.37945, -80.58919), (35.38079, -80.58922)]},
+        },
+    },
     "Wilshire/14th [zc3sg2]": {
         'Region': ['Santa Monica', 'California', 'USA'],
         'Platforms': {
@@ -11303,6 +11561,7 @@ Stations = {
             'Track 2': {'Location': (41.86991, -88.15664), 'Span': [(41.86970, -88.15521), (41.87018, -88.15806)]},
         },
     },
+    "Wingate [j6z9rc]": {'Location': (34.98355, -80.44578), 'Region': ['Wingate', 'North Carolina', 'USA'], 'Span': [(34.98350, -80.44660), (34.98359, -80.44496)]},
     "Winnetka [73hcjn]": {
         'Region': ['Winnetka', 'Illinois', 'USA'],
         'Platforms': {
@@ -11447,7 +11706,7 @@ Segments = {
         "F": ['Chicago Union Station [dfvd8t] {Track 22}', 'Hammond-Whiting [8qc7p8]', 'Valparaiso [t4x8e3]', 'Plymouth [dmx4ge]', 'Warsaw [gfgcn6]', 'Fort Wayne [rjy2c8]', 'Lima [zsgz8s]', 'Kenton [wvuz6g]', 'Marysville [fggk32]', 'Columbus Union Station [ppr3tr] {Track 2}', 'Newark [wwpz4s] {Track 2}', 'Coshocton [uag7md]', 'Uhrichsville [ux53kf]', 'Steubenville [pggbtp] {Track 2}', 'Pittsburgh Union Station [85xmpr] {Track 2}', 'Steubenville [pggbtp] {Track 2}', 'Uhrichsville [ux53kf]', 'Coshocton [uag7md]', 'Newark [wwpz4s] {Track 1}', 'Columbus Union Station [ppr3tr] {Track 1}', 'Marysville [fggk32]', 'Kenton [wvuz6g]', 'Lima [zsgz8s]', 'Fort Wayne [rjy2c8]', 'Warsaw [gfgcn6]', 'Plymouth [dmx4ge]', 'Valparaiso [t4x8e3]', 'Hammond-Whiting [8qc7p8]'],
     },
     "Amtrak / Cape Fear / Charlotte - Wilmington": {
-        "F": ['Charlotte Gateway Station [nw82bf] {Track 1}', 'Monroe [xwrdsf]', 'Hamlet [ezcb5a] {Track 2}', 'Pembroke [h3xd7w] {Track 1}', 'Lumberton [swqts8]', 'Clarkton [4x777u]', 'Wilmington [y5fdgb]', 'Clarkton [4x777u]', 'Lumberton [swqts8]', 'Pembroke [h3xd7w] {Track 1}', 'Hamlet [ezcb5a] {Track 2}', 'Monroe [xwrdsf]'],
+        "F": ['Charlotte Gateway Station [nw82bf] {Track 1}', 'Matthews [8f8b56] {Track 1}', 'Monroe [xwrdsf]', 'Hamlet [ezcb5a] {Track 2}', 'Pembroke [h3xd7w] {Track 1}', 'Lumberton [swqts8]', 'Clarkton [4x777u]', 'Wilmington [y5fdgb]', 'Clarkton [4x777u]', 'Lumberton [swqts8]', 'Pembroke [h3xd7w] {Track 1}', 'Hamlet [ezcb5a] {Track 2}', 'Monroe [xwrdsf]', 'Matthews [8f8b56] {Track 2}'],
     },
     "Amtrak / Carnation / Cincinnati - Cleveland": {
         "F": ['Cincinnati Union Terminal [7pwynm] {Track 1}', 'Hamilton [frubc8] {Track 2}', 'Dayton Union Station [67m7yg]', 'Springfield [ndhk4j]', 'Columbus Union Station [ppr3tr] {Track 2}', 'Delaware [djamyu]', 'Crestline [sk323r] {Track 2}', 'Cleveland Airport [wdpvch] {Track 2}', 'Cleveland [nh47en] {Track 2}', 'Cleveland Airport [wdpvch] {Track 1}', 'Crestline [sk323r] {Track 1}', 'Delaware [djamyu]', 'Columbus Union Station [ppr3tr] {Track 1}', 'Springfield [ndhk4j]', 'Dayton Union Station [67m7yg]', 'Hamilton [frubc8] {Track 1}'],
@@ -11560,11 +11819,23 @@ Segments = {
     "CATS / Blue Line / UNC - South Blvd": {
         "F": ['UNC Charlotte-Main [qbmu7q] {Track 2}'],
     },
-    "CATS / Gastonia Line / Charlotte - Kings Mountain": {
-        "F": ['Charlotte Gateway Station [nw82bf] {Track 1}', 'Charlotte Airport [ua8ps6] {Track 2}', 'Belmont [4xtcbx] {Track 2}', 'Lowell [99veqj] {Track 2}', 'Gastonia [ydpbsp] {Track 1}', 'Bessemer City [jk3b8v]', 'Kings Mountain [pjhkp9] {Track 1}', 'Bessemer City [jk3b8v]', 'Gastonia [ydpbsp] {Track 2}', 'Lowell [99veqj] {Track 1}', 'Belmont [4xtcbx] {Track 1}', 'Charlotte Airport [ua8ps6] {Track 1}'],
-    },
     "CATS / Gold Line / French St - Sunnyside Ave": {
         "F": ['French St [j27weh] {Track 1}'],
+    },
+    "CATS / Green Line / Charlotte - Kings Mountain": {
+        "F": ['Charlotte Gateway Station [nw82bf] {Track 1}', 'Charlotte Airport [ua8ps6] {Track 2}', 'Belmont [4xtcbx] {Track 2}', 'Lowell [99veqj] {Track 2}', 'Gastonia [ydpbsp] {Track 1}', 'Bessemer City [jk3b8v]', 'Kings Mountain [pjhkp9] {Track 1}', 'Bessemer City [jk3b8v]', 'Gastonia [ydpbsp] {Track 2}', 'Lowell [99veqj] {Track 1}', 'Belmont [4xtcbx] {Track 1}', 'Charlotte Airport [ua8ps6] {Track 1}'],
+    },
+    "CATS / Orange Line / Charlotte - Rock Hill": {
+        "F": ['Charlotte Gateway Station [nw82bf] {Track 1}', 'Reid Park [suefxz] {Track 1}', 'Tyvola [7pdndj] {Track 3}', 'Pineville [gn72mb] {Track 1}', 'Springfield [bfpfnv] {Track 1}', 'Fort Mill [rtztgf] {Track 1}', 'Red River [u3nn39] {Track 1}', 'Rock Hill [cbrufq]', 'Red River [u3nn39] {Track 2}', 'Fort Mill [rtztgf] {Track 2}', 'Springfield [bfpfnv] {Track 2}', 'Pineville [gn72mb] {Track 2}', 'Tyvola [7pdndj] {Track 4}', 'Reid Park [suefxz] {Track 2}'],
+    },
+    "CATS / Purple Line / Charlotte - Marshville": {
+        "F": ['Charlotte Gateway Station [nw82bf] {Track 1}', 'Hawthorne [g3desd] {Track 1}', 'Oakhurst [u2e3nq] {Track 1}', 'Rama [k6kj8f] {Track 1}', 'McAlpine [zfna3v] {Track 1}', 'Matthews [8f8b56] {Track 1}', 'Indian Trail [9bq7yu] {Track 1}', 'Rocky River [44ye2r] {Track 1}', 'Monroe [xwrdsf]', 'Wingate [j6z9rc]', 'Marshville [4rd7vd]', 'Wingate [j6z9rc]', 'Monroe [xwrdsf]', 'Rocky River [44ye2r] {Track 2}', 'Indian Trail [9bq7yu] {Track 2}', 'Matthews [8f8b56] {Track 2}', 'McAlpine [zfna3v] {Track 2}', 'Rama [k6kj8f] {Track 2}', 'Oakhurst [u2e3nq] {Track 2}', 'Hawthorne [g3desd] {Track 2}'],
+    },
+    "CATS / Red Line / Charlotte - Mooresville": {
+        "F": ['Charlotte Gateway Station [nw82bf] {Track 1}', 'Camp North End [fhs83h] {Track 2}', 'Derita [kng558] {Track 2}', 'Harris [m89vkj] {Track 2}', 'Eastfield [6j7st2] {Track 2}', 'Hambright [xm7seh] {Track 2}', 'Huntersville [5x6z66] {Track 2}', 'Sam Furr [rwg6yk] {Track 2}', 'Cornelius [a5642j] {Track 2}', 'Davidson [csxsqx] {Track 2}', 'Mt. Mourne [e85yyq] {Track 2}', 'Mooresville [afyjdu]', 'Mt. Mourne [e85yyq] {Track 1}', 'Davidson [csxsqx] {Track 1}', 'Cornelius [a5642j] {Track 1}', 'Sam Furr [rwg6yk] {Track 1}', 'Huntersville [5x6z66] {Track 1}', 'Hambright [xm7seh] {Track 1}', 'Eastfield [6j7st2] {Track 1}', 'Harris [m89vkj] {Track 1}', 'Derita [kng558] {Track 1}', 'Camp North End [fhs83h] {Track 1}'],
+    },
+    "CATS / Yellow Line / Charlotte - Salisbury": {
+        "F": ['Charlotte Gateway Station [nw82bf] {Track 1}', 'Camp North End [fhs83h] {Track 2}', 'Derita [kng558] {Track 2}'],
     },
     "CCDOA / Airport Trams / Terminal 1 - C Gates": {
         "F": [],
@@ -12000,9 +12271,6 @@ Segments = {
     "~ ADOA / SkyTrain / Landside / Present +3": {
         "F": ['Airport [uxprss] {Track 3}', 'GICC/Gateway Center [8axn6b] {Track 1}'],
     },
-    "~ Amtrak / Black River / Raleigh - Wilmington / Fantasy": {
-        "F": ['Raleigh Union Station [cgfy9h] {Track 1}', 'Fuquay-Varina [w2fuwb]', 'Lillington [j8brn4]', 'Fayetteville [6r6a33] {Track 1}', 'Lumberton [swqts8]', 'Clarkton [4x777u]', 'Wilmington [y5fdgb]', 'Clarkton [4x777u]', 'Lumberton [swqts8]', 'Fayetteville [6r6a33] {Track 2}', 'Lillington [j8brn4]', 'Fuquay-Varina [w2fuwb]'],
-    },
     "~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy": {
         "F": ['Chicago Union Station [dfvd8t] {Track 20}', 'New Buffalo [umgc8v]', 'Niles [965bd3] {Track 2}', 'Dowagiac [tsd64c] {Track 2}', 'Kalamazoo [x4tsad] {Track 2}', 'Battle Creek [ggxh3v] {Track 1}', 'East Lansing [579kgc] {Track 1}', 'Durand [np93w6] {Track 2}', 'Flint [t9qmf8] {Track 2}', 'Lapeer [b2rhve] {Track 2}', 'Port Huron [uzz9rp] {Track 1}', 'Lapeer [b2rhve] {Track 1}'],
         "Swap": [('Lapeer [b2rhve] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +1'), ('Flint [t9qmf8] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +2'), ('Durand [np93w6] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +3'), ('East Lansing [579kgc] {Track 2}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +4'), ('Battle Creek [ggxh3v] {Track 2}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +5'), ('Kalamazoo [x4tsad] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +6'), ('Dowagiac [tsd64c] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +7'), ('Niles [965bd3] {Track 1}', '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy +8')],
@@ -12234,155 +12502,35 @@ Segments = {
         "F": ['Windsor [jr5wqt]', 'Michigan Central Station [vryf7q] {Track 2}'],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Fantasy": {
-        "F": ['CATS / Blue Line / UNC - South Blvd'],
-        "Swap": [('UNC Charlotte-Main [qbmu7q] {Track 2}', 'UNC Charlotte-Main [qbmu7q] {Track 1}'), ('UNC Charlotte-Main [qbmu7q] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +1'), ('JW Clay Blvd/UNC Charlotte [94n758] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +2'), ('McCullough [9rc657] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +3'), ('University City Blvd [x6e3cm] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +4'), ('Tom Hunter [y46p25] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +5'), ('Old Concord Rd [r3ep8d] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +6'), ('Sugar Creek [5y9nhv] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +7'), ('36th St [qyc6e7] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +8'), ('25th St [hdvctu] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +9'), ('Parkwood [agg92h] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +10'), ('9th St [jbgd5w] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +11'), ('7th St [ammcjr] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +12'), ('CTC/Arena [wzf8xm] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +13'), ('3rd St/Convention Center [8gux49] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +14'), ('Brooklyn Village [9fqx48] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +15'), ('Carson [vf7j79] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +16'), ('Bland St [tsa6m9] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +17'), ('East West Blvd [x9zqv7] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +18'), ('New Bern [ay5set] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +19'), ('Scaleybark [7u9rw6] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +20'), ('Woodlawn [btcvqb] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +21'), ('Tyvola [7pdndj] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +22'), ('Archdale [8xkk98] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +23'), ('Arrowood [ncyqr4] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +24'), ('Sharon Rd West [e7pmce] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +25'), ('I-485/South Blvd [arhc9b] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +26'), ('Sharon Rd West [e7pmce] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +27'), ('Arrowood [ncyqr4] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +28'), ('Archdale [8xkk98] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +29'), ('Tyvola [7pdndj] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +30'), ('Woodlawn [btcvqb] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +31'), ('Scaleybark [7u9rw6] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +32'), ('New Bern [ay5set] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +33'), ('East West Blvd [x9zqv7] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +34'), ('Bland St [tsa6m9] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +35'), ('Carson [vf7j79] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +36'), ('Brooklyn Village [9fqx48] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +37'), ('3rd St/Convention Center [8gux49] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +38'), ('CTC/Arena [wzf8xm] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +39'), ('7th St [ammcjr] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +40'), ('9th St [jbgd5w] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +41'), ('Parkwood [agg92h] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +42'), ('25th St [hdvctu] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +43'), ('36th St [qyc6e7] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +44'), ('Sugar Creek [5y9nhv] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +45'), ('Old Concord Rd [r3ep8d] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +46'), ('Tom Hunter [y46p25] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +47'), ('University City Blvd [x6e3cm] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +48'), ('McCullough [9rc657] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +49')],
+        "F": ['UNC Charlotte-Main [qbmu7q] {Track 1}', 'JW Clay Blvd/UNC Charlotte [94n758] {Track 1}', 'McCullough [9rc657] {Track 1}', 'University City Blvd [x6e3cm] {Track 1}', 'Tom Hunter [y46p25] {Track 1}', 'Old Concord Rd [r3ep8d] {Track 1}', 'Sugar Creek [5y9nhv] {Track 1}', '36th St [qyc6e7] {Track 1}', '25th St [hdvctu] {Track 1}', 'Parkwood [agg92h] {Track 1}', '9th St [jbgd5w] {Track 1}', '7th St [ammcjr] {Track 1}', 'CTC/Arena [wzf8xm] {Track 1}', '3rd St/Convention Center [8gux49] {Track 1}', 'Brooklyn Village [9fqx48] {Track 1}', 'Carson [vf7j79] {Track 1}', 'Bland St [tsa6m9] {Track 1}', 'East West Blvd [x9zqv7] {Track 1}', 'New Bern [ay5set] {Track 1}', 'Scaleybark [7u9rw6] {Track 1}', 'Woodlawn [btcvqb] {Track 1}', 'Tyvola [7pdndj] {Track 1}', 'Archdale [8xkk98] {Track 1}', 'Arrowood [ncyqr4] {Track 1}', 'Sharon Rd West [e7pmce] {Track 1}', 'I-485/South Blvd [arhc9b] {Track 1}', 'Centrum [766k3c] {Track 1}', 'Sharon Rd West [e7pmce] {Track 2}', 'Arrowood [ncyqr4] {Track 2}', 'Archdale [8xkk98] {Track 2}', 'Tyvola [7pdndj] {Track 2}', 'Woodlawn [btcvqb] {Track 2}', 'Scaleybark [7u9rw6] {Track 2}', 'New Bern [ay5set] {Track 2}', 'East West Blvd [x9zqv7] {Track 2}', 'Bland St [tsa6m9] {Track 2}', 'Carson [vf7j79] {Track 2}', 'Brooklyn Village [9fqx48] {Track 2}', '3rd St/Convention Center [8gux49] {Track 2}', 'CTC/Arena [wzf8xm] {Track 2}', '7th St [ammcjr] {Track 2}', '9th St [jbgd5w] {Track 2}', 'Parkwood [agg92h] {Track 2}', '25th St [hdvctu] {Track 2}', '36th St [qyc6e7] {Track 2}', 'Sugar Creek [5y9nhv] {Track 2}', 'Old Concord Rd [r3ep8d] {Track 2}', 'Tom Hunter [y46p25] {Track 2}', 'University City Blvd [x6e3cm] {Track 2}', 'McCullough [9rc657] {Track 2}', 'JW Clay Blvd/UNC Charlotte [94n758] {Track 2}'],
+        "Swap": [('Centrum [766k3c] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +1'), ('Carolina Place [xm9ckv] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +2'), ('Ballantyne [r752g9] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +3'), ('Johnston [j5q5rq] {Track 1}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +4'), ('Community House [bn6e3y] {Track 2}', 'Community House [bn6e3y] {Track 1}'), ('Community House [bn6e3y] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +5'), ('Johnston [j5q5rq] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +6'), ('Ballantyne [r752g9] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +7'), ('Carolina Place [xm9ckv] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +8'), ('Centrum [766k3c] {Track 2}', '~ CATS / Blue Line / UNC - South Blvd / Fantasy +9')],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Fantasy +1": {
-        "F": ['UNC Charlotte-Main [qbmu7q] {Track 2}', 'JW Clay Blvd/UNC Charlotte [94n758] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +10": {
-        "F": ['Parkwood [agg92h] {Track 1}', '9th St [jbgd5w] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +11": {
-        "F": ['9th St [jbgd5w] {Track 1}', '7th St [ammcjr] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +12": {
-        "F": ['7th St [ammcjr] {Track 1}', 'CTC/Arena [wzf8xm] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +13": {
-        "F": ['CTC/Arena [wzf8xm] {Track 1}', '3rd St/Convention Center [8gux49] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +14": {
-        "F": ['3rd St/Convention Center [8gux49] {Track 1}', 'Brooklyn Village [9fqx48] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +15": {
-        "F": ['Brooklyn Village [9fqx48] {Track 1}', 'Carson [vf7j79] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +16": {
-        "F": ['Carson [vf7j79] {Track 1}', 'Bland St [tsa6m9] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +17": {
-        "F": ['Bland St [tsa6m9] {Track 1}', 'East West Blvd [x9zqv7] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +18": {
-        "F": ['East West Blvd [x9zqv7] {Track 1}', 'New Bern [ay5set] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +19": {
-        "F": ['New Bern [ay5set] {Track 1}', 'Scaleybark [7u9rw6] {Track 1}'],
+        "F": ['Centrum [766k3c] {Track 1}', 'Carolina Place [xm9ckv] {Track 1}'],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Fantasy +2": {
-        "F": ['JW Clay Blvd/UNC Charlotte [94n758] {Track 1}', 'McCullough [9rc657] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +20": {
-        "F": ['Scaleybark [7u9rw6] {Track 1}', 'Woodlawn [btcvqb] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +21": {
-        "F": ['Woodlawn [btcvqb] {Track 1}', 'Tyvola [7pdndj] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +22": {
-        "F": ['Tyvola [7pdndj] {Track 1}', 'Archdale [8xkk98] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +23": {
-        "F": ['Archdale [8xkk98] {Track 1}', 'Arrowood [ncyqr4] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +24": {
-        "F": ['Arrowood [ncyqr4] {Track 1}', 'Sharon Rd West [e7pmce] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +25": {
-        "F": ['Sharon Rd West [e7pmce] {Track 1}', 'I-485/South Blvd [arhc9b] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +26": {
-        "F": ['I-485/South Blvd [arhc9b] {Track 1}', 'Sharon Rd West [e7pmce] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +27": {
-        "F": ['Sharon Rd West [e7pmce] {Track 2}', 'Arrowood [ncyqr4] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +28": {
-        "F": ['Arrowood [ncyqr4] {Track 2}', 'Archdale [8xkk98] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +29": {
-        "F": ['Archdale [8xkk98] {Track 2}', 'Tyvola [7pdndj] {Track 2}'],
+        "F": ['Carolina Place [xm9ckv] {Track 1}', 'Ballantyne [r752g9] {Track 1}'],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Fantasy +3": {
-        "F": ['McCullough [9rc657] {Track 1}', 'University City Blvd [x6e3cm] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +30": {
-        "F": ['Tyvola [7pdndj] {Track 2}', 'Woodlawn [btcvqb] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +31": {
-        "F": ['Woodlawn [btcvqb] {Track 2}', 'Scaleybark [7u9rw6] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +32": {
-        "F": ['Scaleybark [7u9rw6] {Track 2}', 'New Bern [ay5set] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +33": {
-        "F": ['New Bern [ay5set] {Track 2}', 'East West Blvd [x9zqv7] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +34": {
-        "F": ['East West Blvd [x9zqv7] {Track 2}', 'Bland St [tsa6m9] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +35": {
-        "F": ['Bland St [tsa6m9] {Track 2}', 'Carson [vf7j79] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +36": {
-        "F": ['Carson [vf7j79] {Track 2}', 'Brooklyn Village [9fqx48] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +37": {
-        "F": ['Brooklyn Village [9fqx48] {Track 2}', '3rd St/Convention Center [8gux49] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +38": {
-        "F": ['3rd St/Convention Center [8gux49] {Track 2}', 'CTC/Arena [wzf8xm] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +39": {
-        "F": ['CTC/Arena [wzf8xm] {Track 2}', '7th St [ammcjr] {Track 2}'],
+        "F": ['Ballantyne [r752g9] {Track 1}', 'Johnston [j5q5rq] {Track 1}'],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Fantasy +4": {
-        "F": ['University City Blvd [x6e3cm] {Track 1}', 'Tom Hunter [y46p25] {Track 1}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +40": {
-        "F": ['7th St [ammcjr] {Track 2}', '9th St [jbgd5w] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +41": {
-        "F": ['9th St [jbgd5w] {Track 2}', 'Parkwood [agg92h] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +42": {
-        "F": ['Parkwood [agg92h] {Track 2}', '25th St [hdvctu] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +43": {
-        "F": ['25th St [hdvctu] {Track 2}', '36th St [qyc6e7] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +44": {
-        "F": ['36th St [qyc6e7] {Track 2}', 'Sugar Creek [5y9nhv] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +45": {
-        "F": ['Sugar Creek [5y9nhv] {Track 2}', 'Old Concord Rd [r3ep8d] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +46": {
-        "F": ['Old Concord Rd [r3ep8d] {Track 2}', 'Tom Hunter [y46p25] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +47": {
-        "F": ['Tom Hunter [y46p25] {Track 2}', 'University City Blvd [x6e3cm] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +48": {
-        "F": ['University City Blvd [x6e3cm] {Track 2}', 'McCullough [9rc657] {Track 2}'],
-    },
-    "~ CATS / Blue Line / UNC - South Blvd / Fantasy +49": {
-        "F": ['McCullough [9rc657] {Track 2}', 'JW Clay Blvd/UNC Charlotte [94n758] {Track 2}'],
+        "F": ['Johnston [j5q5rq] {Track 1}', 'Community House [bn6e3y] {Track 2}'],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Fantasy +5": {
-        "F": ['Tom Hunter [y46p25] {Track 1}', 'Old Concord Rd [r3ep8d] {Track 1}'],
+        "F": ['Community House [bn6e3y] {Track 2}', 'Johnston [j5q5rq] {Track 2}'],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Fantasy +6": {
-        "F": ['Old Concord Rd [r3ep8d] {Track 1}', 'Sugar Creek [5y9nhv] {Track 1}'],
+        "F": ['Johnston [j5q5rq] {Track 2}', 'Ballantyne [r752g9] {Track 2}'],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Fantasy +7": {
-        "F": ['Sugar Creek [5y9nhv] {Track 1}', '36th St [qyc6e7] {Track 1}'],
+        "F": ['Ballantyne [r752g9] {Track 2}', 'Carolina Place [xm9ckv] {Track 2}'],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Fantasy +8": {
-        "F": ['36th St [qyc6e7] {Track 1}', '25th St [hdvctu] {Track 1}'],
+        "F": ['Carolina Place [xm9ckv] {Track 2}', 'Centrum [766k3c] {Track 2}'],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Fantasy +9": {
-        "F": ['25th St [hdvctu] {Track 1}', 'Parkwood [agg92h] {Track 1}'],
+        "F": ['Centrum [766k3c] {Track 2}', 'I-485/South Blvd [arhc9b] {Track 2}'],
     },
     "~ CATS / Blue Line / UNC - South Blvd / Present": {
         "F": ['CATS / Blue Line / UNC - South Blvd'],
@@ -12740,6 +12888,79 @@ Segments = {
     },
     "~ CATS / Gold Line / French St - Sunnyside Ave / Present +9": {
         "F": ['Tryon St [s2f8uz] {Track 1}', 'CTC/Arena [stpe4m] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy": {
+        "F": ['Charlotte Gateway Station [nw82bf] {Track 1}'],
+        "Swap": [('Charlotte Gateway Station [nw82bf] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +1'), ('Old Concord Rd [r3ep8d] {Track 4}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +2'), ('John Kirk/UNC [835b9p] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +3'), ('Harrisburg [e78td3] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +4'), ('Rocky River [8vxvjj] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +5'), ('Wilshire [wqrxge] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +6'), ('Concord [nacsbe] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +7'), ('Carolinas Medical Center [vgfndb] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +8'), ('Kannapolis [eja7dj] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +9'), ('Landis [drg4bh] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +10'), ('China Grove [936tr3] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +11'), ('Peeler [gupexk] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +12'), ('Salisbury [6g5vh7] {Track 2}', 'Salisbury [6g5vh7] {Track 1}'), ('Salisbury [6g5vh7] {Track 2}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +13'), ('Peeler [gupexk] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +14'), ('China Grove [936tr3] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +15'), ('Landis [drg4bh] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +16'), ('Kannapolis [eja7dj] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +17'), ('Carolinas Medical Center [vgfndb] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +18'), ('Concord [nacsbe] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +19'), ('Wilshire [wqrxge] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +20'), ('Rocky River [8vxvjj] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +21'), ('Harrisburg [e78td3] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +22'), ('John Kirk/UNC [835b9p] {Track 1}', '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +23')],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +1": {
+        "F": ['Charlotte Gateway Station [nw82bf] {Track 1}', 'Old Concord Rd [r3ep8d] {Track 4}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +10": {
+        "F": ['Landis [drg4bh] {Track 2}', 'China Grove [936tr3] {Track 2}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +11": {
+        "F": ['China Grove [936tr3] {Track 2}', 'Peeler [gupexk] {Track 2}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +12": {
+        "F": ['Peeler [gupexk] {Track 2}', 'Salisbury [6g5vh7] {Track 2}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +13": {
+        "F": ['Salisbury [6g5vh7] {Track 2}', 'Peeler [gupexk] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +14": {
+        "F": ['Peeler [gupexk] {Track 1}', 'China Grove [936tr3] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +15": {
+        "F": ['China Grove [936tr3] {Track 1}', 'Landis [drg4bh] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +16": {
+        "F": ['Landis [drg4bh] {Track 1}', 'Kannapolis [eja7dj] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +17": {
+        "F": ['Kannapolis [eja7dj] {Track 1}', 'Carolinas Medical Center [vgfndb] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +18": {
+        "F": ['Carolinas Medical Center [vgfndb] {Track 1}', 'Concord [nacsbe] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +19": {
+        "F": ['Concord [nacsbe] {Track 1}', 'Wilshire [wqrxge] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +2": {
+        "F": ['Old Concord Rd [r3ep8d] {Track 4}', 'John Kirk/UNC [835b9p] {Track 2}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +20": {
+        "F": ['Wilshire [wqrxge] {Track 1}', 'Rocky River [8vxvjj] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +21": {
+        "F": ['Rocky River [8vxvjj] {Track 1}', 'Harrisburg [e78td3] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +22": {
+        "F": ['Harrisburg [e78td3] {Track 1}', 'John Kirk/UNC [835b9p] {Track 1}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +23": {
+        "F": ['John Kirk/UNC [835b9p] {Track 1}', 'Old Concord Rd [r3ep8d] {Track 3}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +3": {
+        "F": ['John Kirk/UNC [835b9p] {Track 2}', 'Harrisburg [e78td3] {Track 2}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +4": {
+        "F": ['Harrisburg [e78td3] {Track 2}', 'Rocky River [8vxvjj] {Track 2}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +5": {
+        "F": ['Rocky River [8vxvjj] {Track 2}', 'Wilshire [wqrxge] {Track 2}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +6": {
+        "F": ['Wilshire [wqrxge] {Track 2}', 'Concord [nacsbe] {Track 2}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +7": {
+        "F": ['Concord [nacsbe] {Track 2}', 'Carolinas Medical Center [vgfndb] {Track 2}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +8": {
+        "F": ['Carolinas Medical Center [vgfndb] {Track 2}', 'Kannapolis [eja7dj] {Track 2}'],
+    },
+    "~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy +9": {
+        "F": ['Kannapolis [eja7dj] {Track 2}', 'Landis [drg4bh] {Track 2}'],
     },
     "~ CCDOA / Blue Line / Terminal 1 - D Gates / Fantasy": {
         "F": ['CCDOA / Blue Line / Terminal 1 - D Gates'],
@@ -21973,11 +22194,6 @@ Lines = {
                 "Minneapolis - Fargo": {'Mode': 'Intercity Rail', 'Stations': 'Amtrak / Alexandrian / Minneapolis - Fargo'},
             },
         },
-        "Black River": {
-            "Fantasy": {
-                "Raleigh - Wilmington": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Black River / Raleigh - Wilmington / Fantasy', 'Alt': [['Raleigh Union Station [cgfy9h] {Track 1}', 'Raleigh Union Station [cgfy9h] {Track 2}']]},
-            },
-        },
         "Blue Water": {
             "Fantasy": {
                 "Chicago - Port Huron": {'Mode': 'Intercity Rail', 'Stations': '~ Amtrak / Blue Water / Chicago - Port Huron / Fantasy', 'Alt': [['Port Huron [uzz9rp] {Track 1}', 'Port Huron [uzz9rp] {Track 2}']]},
@@ -22213,15 +22429,10 @@ Lines = {
     "CATS": {
         "Blue Line": {
             "Fantasy": {
-                "UNC - South Blvd": {'Mode': 'Light Rail', 'Stations': '~ CATS / Blue Line / UNC - South Blvd / Fantasy', 'Color': '#0168B3', 'Alt': [['UNC Charlotte-Main [qbmu7q] {Track 1}', 'UNC Charlotte-Main [qbmu7q] {Track 2}'], ['I-485/South Blvd [arhc9b] {Track 1}', 'I-485/South Blvd [arhc9b] {Track 2}']]},
+                "UNC - South Blvd": {'Mode': 'Light Rail', 'Stations': '~ CATS / Blue Line / UNC - South Blvd / Fantasy', 'Color': '#0168B3', 'Alt': [['UNC Charlotte-Main [qbmu7q] {Track 1}', 'UNC Charlotte-Main [qbmu7q] {Track 2}'], ['I-485/South Blvd [arhc9b] {Track 1}', 'I-485/South Blvd [arhc9b] {Track 2}'], ['Community House [bn6e3y] {Track 1}', 'Community House [bn6e3y] {Track 2}']], 'Name': 'UNC - Community House'},
             },
             "Present": {
                 "UNC - South Blvd": {'Mode': 'Light Rail', 'Stations': '~ CATS / Blue Line / UNC - South Blvd / Present', 'Color': '#0168B3', 'Alt': [['UNC Charlotte-Main [qbmu7q] {Track 1}', 'UNC Charlotte-Main [qbmu7q] {Track 2}'], ['I-485/South Blvd [arhc9b] {Track 1}', 'I-485/South Blvd [arhc9b] {Track 2}']]},
-            },
-        },
-        "Gastonia Line": {
-            "Fantasy": {
-                "Charlotte - Kings Mountain": {'Mode': 'Heavy Rail', 'Stations': 'CATS / Gastonia Line / Charlotte - Kings Mountain', 'Alt': [['Charlotte Gateway Station [nw82bf] {Track 1}', 'Charlotte Gateway Station [nw82bf] {Track 2}'], ['Kings Mountain [pjhkp9] {Track 1}', 'Kings Mountain [pjhkp9] {Track 2}']], 'Color': '#29C743'},
             },
         },
         "Gold Line": {
@@ -22230,6 +22441,31 @@ Lines = {
             },
             "Present": {
                 "French St - Sunnyside Ave": {'Mode': 'Streetcar', 'Stations': '~ CATS / Gold Line / French St - Sunnyside Ave / Present', 'Color': '#FFB200'},
+            },
+        },
+        "Green Line": {
+            "Fantasy": {
+                "Charlotte - Kings Mountain": {'Mode': 'Heavy Rail', 'Stations': 'CATS / Green Line / Charlotte - Kings Mountain', 'Alt': [['Charlotte Gateway Station [nw82bf] {Track 1}', 'Charlotte Gateway Station [nw82bf] {Track 2}'], ['Kings Mountain [pjhkp9] {Track 1}', 'Kings Mountain [pjhkp9] {Track 2}']]},
+            },
+        },
+        "Orange Line": {
+            "Fantasy": {
+                "Charlotte - Rock Hill": {'Mode': 'Heavy Rail', 'Stations': 'CATS / Orange Line / Charlotte - Rock Hill', 'Alt': [['Charlotte Gateway Station [nw82bf] {Track 1}', 'Charlotte Gateway Station [nw82bf] {Track 2}']]},
+            },
+        },
+        "Purple Line": {
+            "Fantasy": {
+                "Charlotte - Marshville": {'Mode': 'Heavy Rail', 'Stations': 'CATS / Purple Line / Charlotte - Marshville', 'Alt': [['Charlotte Gateway Station [nw82bf] {Track 1}', 'Charlotte Gateway Station [nw82bf] {Track 2}']]},
+            },
+        },
+        "Red Line": {
+            "Fantasy": {
+                "Charlotte - Mooresville": {'Mode': 'Heavy Rail', 'Stations': 'CATS / Red Line / Charlotte - Mooresville', 'Color': '#9C292B', 'Alt': [['Charlotte Gateway Station [nw82bf] {Track 1}', 'Charlotte Gateway Station [nw82bf] {Track 2}']]},
+            },
+        },
+        "Yellow Line": {
+            "Fantasy": {
+                "Charlotte - Salisbury": {'Mode': 'Heavy Rail', 'Stations': '~ CATS / Yellow Line / Charlotte - Salisbury / Fantasy', 'Alt': [['Charlotte Gateway Station [nw82bf] {Track 1}', 'Charlotte Gateway Station [nw82bf] {Track 2}'], ['Salisbury [6g5vh7] {Track 1}', 'Salisbury [6g5vh7] {Track 2}']]},
             },
         },
     },
@@ -23740,6 +23976,7 @@ Destinations = {
         'Wilfrid Laurier University Brantford Campus': {"Location": (43.14084, -80.26223), "Exists": ['Present', 'Fantasy'], "Image": 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCHpLodgaV9XGYvkTE-SbPpv0fXNs0CaTA13WFtUgG3ST66Epzr9nDh_Fz&s=10'},
         'Wilfrid Laurier University Waterloo Campus': {"Location": (43.47389, -80.52950), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.wlu.ca/_common/photo-galleries/future-students/gallery-images/laurier-alumni-field-aerial-shot-in-fall.jpg'},
         'Willamette University': {"Location": (44.93523, -123.03071), "Stations": ['Salem [b9gkgv]'], "FutureStations": ['Salem [b9gkgv]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://www.commonapp.org/static/15d11487ba71b78c750761ebd495215d/willamette-university_298.png'},
+        'Wingate University': {"Location": (34.98500, -80.44438), "FutureStations": ['Wingate [j6z9rc]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://spcc.edu/wp-content/uploads/2025/05/Stegall1.jpeg'},
         'Winona State University': {"Location": (44.04739, -91.64328), "Stations": ['Winona [qcb8s9]'], "FutureStations": ['Winona [qcb8s9]'], "Exists": ['Present', 'Fantasy'], "Image": 'https://news.winona.edu/wp-content/uploads/2025/10/WSU-Campus-Drone-Kryzsko-Commons.png'},
         'Woodbury University': {"Location": (34.20808, -118.34116), "Exists": ['Present', 'Fantasy'], "Image": 'https://woodbury.edu/wp-content/uploads/2018/09/Discover-Woodbury-e1541099418755.jpg'},
         'Wright State University': {"Location": (39.78462, -84.05873), "Exists": ['Present', 'Fantasy'], "Image": 'https://www.appily.com/sites/default/files/styles/max_1200/public/images/hero/college/206604_hero.jpg?itok=THQ7D7b-'},
