@@ -1,0 +1,40 @@
+name: Deploy Map
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write          # to push the built site to gh-pages, and nothing else
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262          # v4, pinned: a moved tag cannot change what runs here
+        with:
+          persist-credentials: false
+
+      # Nothing is built here: the page published is the one main.py made and you previewed
+      - name: Stage deploy folder
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp CNAME _site/
+          cp -r assets _site/
+          mkdir -p _site/data
+          cp -r data/images _site/data/images
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453          # v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          publish_branch: gh-pages
+          force_orphan: true          # gh-pages keeps only the latest build

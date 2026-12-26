@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self'; connect-src https://nominatim.openstreetmap.org; worker-src blob:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jebbe's trains</title>
+<meta name="description" content="An optimistic future for North American rail transit: an interactive map of the trains running today and the network that could be, with stations, lines, projects and a trip planner.">
+<link rel="canonical" href="%SITE%/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="jebbe's trains">
+<meta property="og:title" content="jebbe's trains">
+<meta property="og:description" content="An optimistic future for North American rail transit">
+<meta property="og:url" content="%SITE%/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://a.basemaps.cartocdn.com">
+<link rel="dns-prefetch" href="https://b.basemaps.cartocdn.com">
+<link rel="dns-prefetch" href="https://c.basemaps.cartocdn.com">
+<style>
+%STYLES%
+</style>
+</head>
+<body>
+<noscript><p class="NoScript">This map needs JavaScript to draw the lines and stations. Turn it on for this site and reload the page.</p></noscript>
+%TEMPLATE%
+<div id="TransitMap"></div>
+<script>%LEAFLET%</script>
+<script>%STARTMAP%</script>
+<script>%SPLASH%</script>
+<script>
+%MAPJS%
+</script>
+%DATA%
+</body>
+</html>
