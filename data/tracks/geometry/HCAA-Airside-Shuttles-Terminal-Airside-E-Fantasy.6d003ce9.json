@@ -1,0 +1,12 @@
+{
+ "route": ["HCAA", "Airside Shuttles", "Terminal - Airside E", "Fantasy"],
+ "single": false,
+ "paths": [
+  [0],
+  [1]
+ ],
+ "pieces": [
+  [27979720,-82535289,-2074,-1653,-423,-293],
+  [27979759,-82535339,-2372,-1917,-114,-79]
+ ]
+}

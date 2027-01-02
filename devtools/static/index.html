@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Track tracer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="/static/tracer.css">
+</head>
+<body data-tool="trace">
+<header id="topbar">
+  <div class="brand"><b>Track tracer</b></div>
+  <nav class="tabs" id="toolsw" aria-label="Tool">
+    <button data-t="draw" title="Draw, erase, reshape and lock track"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M4.5 15.5l-3-3M8 12 4 8M11.5 8.5l-4-4M15 5l-3-3"/></svg>Draw</button>
+    <button data-t="stations" title="Stations and their platforms"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="10" height="9" rx="2"/><path d="M3 7h10M5.5 14l1.5-3M10.5 14 9 11"/></svg>Stations</button>
+    <button data-t="trace" title="Trace a route through its stops and waypoints"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="3.5" cy="12.5" r="2"/><circle cx="12.5" cy="3.5" r="2"/><path d="M5 11.5C9 10 7 6 11 4.5"/></svg>Routes</button>
+    <button data-t="dests" title="Airports, venues and campuses: which stations serve them"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15s5-4.6 5-8.5a5 5 0 0 0-10 0C3 10.4 8 15 8 15Z"/><circle cx="8" cy="6.5" r="1.8"/></svg>Destinations</button>
+  </nav>
+  <div class="seg mapsw" id="mapsw" title="Which map you are working on"><button data-m="present">Present</button><button data-m="future">Future</button></div>
+  <div id="searchwrap">
+    <input id="stsearch" placeholder="Find a station…" autocomplete="off" aria-label="Find a station">
+    <div id="stresults" hidden></div>
+  </div>
+  <div class="grow"></div>
+  <span id="graphinfo" class="chip"></span>
+  <div id="maintwrap">
+    <button id="maintbtn" class="icon" title="OSM update report" aria-expanded="false"><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="3.8" rx="5.2" ry="2"/><path d="M2.8 3.8v8.4c0 1.1 2.3 2 5.2 2s5.2-.9 5.2-2V3.8M2.8 8c0 1.1 2.3 2 5.2 2s5.2-.9 5.2-2"/></svg></button>
+    <div id="maint" class="pop" hidden>
+      <h3>OSM update report</h3>
+      <div id="report" class="muted">none</div>
+      <div class="btns"><button id="recompile" class="refreshAll" title="Re-route every line on both maps from its stops and waypoints">Refresh every line</button></div>
+    </div>
+  </div>
+</header>
+<div id="map">
+  <div id="modebar" hidden>
+    <span class="seg"><button data-tool="draw" title="Draw track: click to place nodes (hold left Shift to line it up straight on and level with other tracks' ends; Ctrl: straight on only, right Shift: no snapping); drag any node to reshape">Draw</button><button data-tool="parallel" title="Parallel to existing track (P)">Parallel</button><button data-tool="crossover" title="Crossover between two parallel tracks: hover to preview, click to add (F flips its lean, S scissors, [ ] length)">Crossover</button><button data-tool="trail" title="Lay track over a trail, path or old railway from OpenStreetMap: hover to see it, click to build (zoom 14+)">Trail</button></span><span class="seg"><button data-tool="adopt" title="Select track (click; Shift+click adds), then Erase (Delete), Reshape (R) or Restore. Custom track: click or Shift+drag a box round its nodes to drag, delete or simplify them">Select</button></span><span class="seg"><button data-tool="direction" title="Click track to lock it one way (the whole stretch to the next junction); again to turn it round; again to open it">Direction</button><button data-tool="nogo" title="Click track to close it to every route (the whole stretch to the next junction); click again to open it">No-go</button><button data-tool="only" title="Keep track to some operators: pick them, then click track (the whole stretch to the next junction). No other operator's route may use it; click again to open it">Operators</button></span>
+    <span id="dirhint" hidden></span>
+  </div>
+  <div id="bpbar" hidden><span id="bpcount"></span><button id="bpbuild" class="primary" title="Make all blueprints real (B)">Build</button><button id="bpclear" title="Discard all blueprints">Clear</button></div>
+  <div id="zoomhint">Zoom in to see track (zoom 9+)</div>
+  <div id="refreshprog" hidden><div class="head"><b>Refreshing every line</b><button class="icon" title="Hide (it keeps going)">&times;</button></div><div class="bar"><i></i></div><div class="txt"></div><div class="name"></div><button id="refreshstop" title="Stops it: every line stays as it was">Stop</button></div>
+  <div id="parhud" class="hudbar" hidden>
+    <div class="hg"><span>Distance</span><input id="pardist" type="number" min="2" max="60" step="0.5" value="4.5"> m</div>
+    <div class="hg"><span>Side</span><button id="parflip" title="Flip to the other side (F)">&#8644; Left</button></div>
+    <div class="hg"><span>Tracks</span><span class="seg" id="partracks"><button data-n="1">1</button><button data-n="2">2</button><button data-n="3">3</button><button data-n="4">4</button></span></div>
+    <div class="hg"><button id="paradd" class="primary" disabled>Add parallel</button></div>
+    <div class="hg hint" id="parhint">Click a track to select it</div>
+  </div>
+  <div id="xohud" class="hudbar" hidden>
+    <div class="hg"><span>Length</span><input id="xolen" type="number" min="15" max="400" step="5" value="60"> m</div>
+    <div class="hg"><button id="xoflip" title="Lean the other way (F)">&#10530; Lean</button><button id="xoscissors" title="Both diagonals: a scissors crossover (S)">Scissors</button></div>
+    <div class="hg hint" id="xohint">Hover a track that has a parallel track beside it</div>
+  </div>
+  <div id="onlyhud" class="hudbar" hidden>
+    <div class="hg"><span>Only for</span><span id="onlylist"></span><input id="onlyadd" placeholder="Add an operator" aria-label="Add an operator"></div>
+    <div class="hg hint" id="onlyhint"></div>
+  </div>
+  <div id="trailhud" class="hudbar" hidden><div class="hg"><span>Trail</span></div><div class="hg hint" id="trailhint">Hover a trail, path or old railway</div></div>
+  <div id="hud" class="hudbar" hidden>
+    <div class="hg"><span>Tracks</span><span class="seg" id="hudtracks"><button data-n="1" title="Single track (key 1)">1</button><button data-n="2" title="Double track (key 2)">2</button><button data-n="3" title="3 tracks (key 3)">3</button><button data-n="4" title="4 tracks (key 4)">4</button></span></div>
+    <div class="hg multi"><button id="hudside" title="Put the extra tracks on the other side of the line you draw (F)">&#8644;</button><input id="hudspace" type="number" min="2" max="60" step="0.5" value="4.5" title="Distance between tracks, metres ([ and ])" aria-label="Track spacing in metres"> m</div>
+    <div class="hg" id="hudread"></div>
+    <div class="hg" id="hudsel" hidden></div>
+  </div>
+</div>
+<div id="sizer" role="separator" aria-orientation="vertical" aria-label="Side panel width" tabindex="0" title="Drag to change the width · double-click for the usual width"><button id="foldside" class="icon" title="Hide the side panel"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button></div>
+<aside id="side">
+  <div id="filterrow" class="trace-only"><input id="filter" type="search" placeholder="Find a route…" autocomplete="off" aria-label="Find a route" title="Find a route on this map ( / )"></div>
+  <section id="routes" class="trace-only" aria-label="Routes">
+    <div class="phead"><h2>Routes</h2><button id="newroute" class="primary sm" title="Create a route in the detailed map">+ Route</button></div>
+    <div id="newform" hidden></div>
+    <div id="tree"></div>
+    <footer id="treelegend"><span><i class="dot ok"></i>Traced</span><span><i class="dot has"></i>Stops, not traced</span><span><i class="dot"></i>Empty</span><span class="mapb both">P·F</span> both maps</footer>
+  </section>
+  <section id="routebox" class="trace-only">
+    <div class="rmtop"><button id="toroutes" class="link" title="Back to the list of routes; this one stays open">‹ All routes</button><span class="grow"></span><button id="rmnewroute" title="Create another route of this operator">＋ Route</button><button id="rmnewpat">＋ Pattern</button><button id="deselect" class="icon" aria-label="Close this route" hidden title="Close this route (Esc) so map clicks do not edit it"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></button></div>
+    <div class="rhead">
+      <div class="rtitles"><div id="routeop" class="eyebrow"></div><h3 id="routetitle">No route selected</h3></div>
+      <button id="renroute" class="icon" hidden title="Rename this service pattern" aria-label="Rename"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 2.5l3 3L6 13H3v-3z"/></svg></button>
+      <button id="showroute" class="icon" hidden title="Show the whole route on the map (Z)" aria-label="Show the whole route on the map"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10"/></svg></button>
+    </div>
+    <div class="rmeta"><div id="routemeta"></div></div>
+    <div class="rmbtns" id="rmenuwrap" hidden>
+      <span class="seg" id="rtmaps" role="group" aria-label="Maps this route is on"><button data-v="present" title="On the Present map only">Present</button><button data-v="both" title="On both maps">Both</button><button data-v="future" title="On the Future map only">Future</button></span>
+      <button id="undo" class="icon" title="Undo the last change to the waypoints (Ctrl+Z)" aria-label="Undo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 4 2.5 7l3 3M3 7h6.5a3.5 3.5 0 0 1 0 7H8"/></svg></button>
+      <button id="delroute" class="icon" hidden title="Delete this route, its stops and its waypoints" aria-label="Delete route"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.7 9.5h6.6L12 4M6.8 6.5v4.5M9.2 6.5v4.5"/></svg></button>
+    </div>
+    <div id="mapsRow" hidden>
+      <div class="rtlinks"><span id="mapsNote"></span><button id="rmcopy" class="link" hidden>Copy to</button><span id="rmdone" role="img" aria-label="Copied" title="Copied" hidden>✓</span></div>
+      <div class="rtset">
+        <div class="rtpair"><select id="rtmode" aria-label="Mode" title="What kind of service this is (its color and line weight on the map)"></select><span id="modeScopes" hidden><select id="rtmodefor" aria-label="Which versions the mode applies to"></select></span></div>
+        <div class="rtpair rtcolor"><input type="color" id="rtcolor" title="This line's own color on the map's Routes view (both maps)"><input id="rtcolorhex" maxlength="7" spellcheck="false" autocomplete="off" placeholder="#RRGGBB" aria-label="Color as a hex code" title="Type or paste a hex code (#1A2B3C or 1A2B3C), then Enter"><button id="rtcolorauto" class="icon" aria-label="Another automatic color"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.7-4M13.5 2v3h-3"/></svg></button><label id="rtshortrow">Tag<input id="rtshort" maxlength="14" spellcheck="false" autocomplete="off"></label></div>
+      </div>
+    </div>
+    <div id="routeinfo"></div>
+  </section>
+  <section id="stopbox" class="trace-only" hidden></section>
+  <section id="thrubox" class="trace-only" hidden></section>
+  <section id="edmaps" hidden>
+    <div><b id="edmapsn"></b><span class="seg" id="edmapsv"><button data-v="present" title="On the Present map only: gone by the Future">Present</button><button data-v="both" title="On the Present and Future maps">Both</button><button data-v="future" title="On the Future map only">Future</button></span></div>
+  </section>
+  <section id="edpanel" hidden>
+    <div class="edhead"><input id="edname" placeholder="Custom track" autocomplete="off" aria-label="Track name"><button id="eddone" class="icon" title="Done (Esc)" aria-label="Done"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></button></div>
+    <div id="edtracksrow" class="edrow"><span class="lab">Tracks</span><span class="seg" id="edtracks"><button data-n="1">1</button><button data-n="2">2</button><button data-n="3">3</button><button data-n="4">4</button></span>
+      <span class="multi"><button id="edside" title="Put the extra tracks on the other side">&#8644;</button><input id="edspace" type="number" min="2" max="60" step="0.5" value="4.5" title="Distance between tracks, metres" aria-label="Track spacing in metres"> m <button id="edsep" title="Untie the parallel tracks: each becomes its own single track with its own nodes (Ctrl+Z undoes)">Separate</button></span></div>
+    <div id="edsegrow" class="edrow"><span class="lab" id="edsegn"></span><span class="seg" id="edsegmode"><button data-s="0" title="Straight segments">Straight</button><button data-s="1" title="Curved segments">Curved</button></span></div>
+    <div id="edsimprow" class="edrow" title="Fewer nodes to the right (the curve stays within that many metres of its shape); all the way left for a node every 10 m. Works on the highlighted stretch, or the whole track"><span class="lab">Simplify</span><input id="edsimp" type="range" min="0" max="15" step="0.5" value="1.5"> <span id="edsimpv" class="muted"></span></div>
+    <div class="btns"><button id="eddelete" title="Delete the highlighted stretch (Delete key), or the whole track when nothing is highlighted">Delete track</button></div>
+    <div id="edstatus" class="muted"></div>
+  </section>
+  <div id="stfindrow" class="stations-only"><input id="stfind" type="search" placeholder="Find a station…" autocomplete="off" aria-label="Find a station" title="Find a station by its name, municipality or subdivision ( / )"></div>
+  <div id="stfound" class="stations-only" hidden></div>
+  <section id="stpanel" hidden></section>
+  <section id="dstpanel" hidden></section>
+  <section id="trackbox" class="draw-only">
+    <h3>Track changes</h3>
+    <p class="muted hint">Lines near track you changed can be re-routed in one go.</p>
+    <div id="editsbox" class="btns">
+      <button id="refreshAffected" class="primary" disabled title="Nothing changed since the last refresh.">Refresh affected lines</button>
+      <button id="undoEdit" title="Remove the most recent draw / erase edit">Undo last edit</button>
+      <button id="refreshAll" class="refreshAll" title="Re-route every line on both maps from its stops and waypoints">Refresh every line</button>
+    </div>
+    <div id="changedlist" hidden></div>
+  </section>
+  <section id="viewbox" class="draw-only">
+    <h3>Show on the map</h3>
+    <div class="btns toggles">
+      <button id="showErased" title="Show erased track as dashed red">Erased track</button>
+      <button class="showDirs" title="Every one-way, closed or operator-only stretch of track">Track rules</button>
+    </div>
+  </section>
+  <section id="keys" class="draw-only">
+    <details>
+      <summary><h3>Keys</h3></summary>
+      <dl class="keylist">
+        <dt>W A S D</dt><dd>Pan (Shift: faster)</dd><dt>Q / E</dt><dd>Zoom out / in</dd><dt>1 – 4</dt><dd>Number of tracks while drawing (1 – 9 for a new station or platforms)</dd>
+        <dt>Click</dt><dd>Add a node (the track is a spline through every node)</dd><dt>Drag node</dt><dd>Move it · right-click: delete it and the segments that meet there · Alt+click: remove only the node</dd><dt>Drag / Shift+click</dt><dd>Select track nodes in a box (Shift adds), then drag one, nudge with the arrows or press Delete</dd><dt>Drag ● midpoint</dt><dd>Add a node there</dd><dt>Backspace</dt><dd>Remove the last node</dd><dt>Enter / Esc</dt><dd>Finish the track</dd>
+        <dt>Ctrl</dt><dd>Straight segment while drawing</dd><dt>Left Shift</dt><dd>Line up with other tracks (purple guides)</dd><dt>Right Shift</dt><dd>No snapping onto track</dd><dt>B</dt><dd>Build blueprints</dd>
+        <dt>P / F</dt><dd>Parallel tool / flip the side extra tracks go</dd><dt>[ ]</dt><dd>Track spacing while drawing</dd><dt>Ctrl+Z</dt><dd>Undo</dd><dt>Esc</dt><dd>One step back: stop drawing, clear a selection, close what is open, then leave the tool</dd>
+      </dl>
+    </details>
+  </section>
+</aside>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="/static/ask.js"></script>
+<script src="/static/tracer.js"></script>
+<script src="/static/combo.js"></script>
+<script src="/static/crossover.js"></script>
+<script src="/static/stations.js"></script>
+<script src="/static/stops.js"></script>
+<script src="/static/through.js"></script>
+<script src="/static/dests.js"></script>
+<script src="/static/directions.js"></script>
+<script src="/static/routes.js"></script>
+<script src="/static/layout.js"></script>
+</body>
+</html>

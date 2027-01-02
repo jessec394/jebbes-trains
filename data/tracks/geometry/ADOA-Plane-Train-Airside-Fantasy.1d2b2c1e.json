@@ -1,0 +1,10 @@
+{
+ "route": ["ADOA", "Plane Train", "Airside", "Fantasy"],
+ "single": true,
+ "paths": [
+  [0]
+ ],
+ "pieces": [
+  [33640840,-84443640,-41,22025,-200,555,200,-555,39,-20805]
+ ]
+}

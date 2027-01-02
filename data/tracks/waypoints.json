@@ -1,0 +1,218 @@
+{
+ "routes": {
+  "Amtrak": {
+   "Hoosier": {
+    "Chicago - Cincinnati": {
+     "Fantasy": {
+      "waypoints": [
+       {
+        "stop": "Chicago Union Station [dfvd8t] {Track 26}"
+       },
+       {
+        "stop": "Crawfordsville [e6yvgk]"
+       },
+       [
+        39.737224,
+        -86.295891
+       ],
+       {
+        "stop": "Indianapolis Union Station [m2ah9m] {Track 2}"
+       },
+       [
+        39.73894,
+        -86.295204
+       ]
+      ]
+     }
+    }
+   },
+   "Illini/Saluki": {
+    "Chicago - Carbondale": {
+     "Present": {
+      "waypoints": [
+       {
+        "stop": "Chicago Union Station [dfvd8t] {Track 18}"
+       },
+       [
+        41.86069,
+        -87.642904
+       ],
+       {
+        "stop": "Homewood [p6grvx] {Track 2}"
+       },
+       [
+        41.86078,
+        -87.642553
+       ]
+      ]
+     }
+    }
+   },
+   "Desert Wind": {
+    "Denver - Los Angeles": {
+     "Fantasy": {
+      "waypoints": [
+       {
+        "stop": "Denver Union Station [2qtrdp] {Track 8}"
+       },
+       [
+        39.804852,
+        -105.004197
+       ]
+      ]
+     }
+    }
+   },
+   "Texas Eagle": {
+    "Chicago - Los Angeles": {
+     "Present": {
+      "waypoints": [
+       {
+        "stop": "Chicago Union Station [dfvd8t] {Track 18}"
+       },
+       {
+        "stop": "Dallas EBJ Union Station [jce4s9] {Track 2}"
+       },
+       [
+        32.817287,
+        -97.003098
+       ],
+       {
+        "stop": "Fort Worth Central Station [9pv3yq] {Track 3}"
+       },
+       [
+        32.813247,
+        -97.012711
+       ]
+      ]
+     },
+     "Fantasy": {
+      "waypoints": [
+       {
+        "stop": "Chicago Union Station [dfvd8t] {Track 18}"
+       },
+       {
+        "stop": "Dallas EBJ Union Station [jce4s9] {Track 2}"
+       },
+       [
+        32.817287,
+        -97.003098
+       ],
+       {
+        "stop": "Fort Worth Central Station [9pv3yq] {Track 3}"
+       },
+       [
+        32.813247,
+        -97.012711
+       ]
+      ]
+     }
+    }
+   },
+   "Bluebonnet": {
+    "Dallas - San Antonio": {
+     "Fantasy": {
+      "waypoints": [
+       {
+        "stop": "Dallas EBJ Union Station [jce4s9] {Track 1}"
+       },
+       [
+        32.815483,
+        -96.967531
+       ],
+       {
+        "stop": "Fort Worth Central Station [9pv3yq] {Track 3}"
+       },
+       [
+        32.815159,
+        -96.967489
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "CTA": {
+   "Blue Line": {
+    "O'Hare - Forest Park": {
+     "Present": {
+      "waypoints": [
+       {
+        "stop": "O'Hare [vsmghv] {Track 1}"
+       },
+       {
+        "stop": "Rosemont [qdxvxk] {Track 1}"
+       },
+       [
+        41.984042,
+        -87.865471
+       ]
+      ]
+     },
+     "Fantasy": {
+      "waypoints": [
+       {
+        "stop": "O'Hare [vsmghv] {Track 1}"
+       },
+       {
+        "stop": "Rosemont [qdxvxk] {Track 1}"
+       },
+       [
+        41.984042,
+        -87.865471
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "Caltrain": {
+   "Caltrain": {
+    "Express": {
+     "Present": {
+      "waypoints": [
+       {
+        "stop": "4th & King [aergwb] {Track 3}"
+       },
+       {
+        "stop": "Sunnyvale [9xxsqz] {Track 1}"
+       },
+       [
+        37.353712,
+        -121.936939
+       ],
+       {
+        "stop": "San Jose Diridon Station [26dvv4] {Track 5}"
+       },
+       [
+        37.353691,
+        -121.936671
+       ]
+      ]
+     },
+     "Fantasy": {
+      "waypoints": [
+       {
+        "stop": "San Francisco Salesforce TC [2cx7xu] {Track 1}"
+       },
+       {
+        "stop": "Sunnyvale [9xxsqz] {Track 1}"
+       },
+       [
+        37.353742,
+        -121.937261
+       ],
+       {
+        "stop": "San Jose Diridon Station [26dvv4] {Track 5}"
+       },
+       [
+        37.353857,
+        -121.937084
+       ]
+      ]
+     }
+    }
+   }
+  }
+ }
+}
